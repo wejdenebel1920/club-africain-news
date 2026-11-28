@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:24:32.6907017+00:00",
+  "generatedAt": "2026-11-28T20:14:17.7518438+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -53,8 +53,8 @@
       "url": "https://news.google.com/rss/search?q=%22Club+Africain%22+football+OR+Ligue+OR+CAF+OR+mercato&hl=fr&gl=TN&ceid=TN:fr",
       "lang": "fr",
       "ok": true,
-      "fetchedCount": 96,
-      "keptCount": 75,
+      "fetchedCount": 100,
+      "keptCount": 78,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "lang": "ar",
       "ok": true,
       "fetchedCount": 92,
-      "keptCount": 73,
+      "keptCount": 70,
       "error": null
     }
   ],
@@ -174,7 +174,7 @@
       "D": 95,
       "B": 98,
       "baseScore": 90,
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "mosaiquefm",
@@ -246,7 +246,7 @@
       "D": 78,
       "B": 84,
       "baseScore": 85,
-      "articleCount": 3
+      "articleCount": 2
     },
     {
       "id": "beinsports",
@@ -282,7 +282,7 @@
       "D": 88,
       "B": 82,
       "baseScore": 85,
-      "articleCount": 16
+      "articleCount": 18
     },
     {
       "id": "lapresse",
@@ -408,7 +408,7 @@
       "D": 84,
       "B": 82,
       "baseScore": 80,
-      "articleCount": 7
+      "articleCount": 10
     },
     {
       "id": "nessma_tuniscope",
@@ -444,7 +444,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 49
+      "articleCount": 50
     },
     {
       "id": "google_news_ar",
@@ -462,7 +462,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 48
+      "articleCount": 44
     },
     {
       "id": "x_twitter",
@@ -485,12 +485,262 @@
   ],
   "articles": [
     {
-      "id": "0b0e8e0f909f",
+      "id": "000f9fd36323",
+      "title": "ليلة تونسية متناقضة .. فوز للترجي والإفريقي يدفع الثمن",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOWnN1aENwakJaWVR0MDlQZWZxOVJzRTZtWF82ckhhWDQwUjQ4Y3J4UUNXZUhNbjlfbGo1ei1XNFpvSHM4UWFZT3Z4ZW1GQVhfRlJV?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T19:57:20.0000000Z",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "شبكة تواصل الإخبارية",
+      "sourceNameAr": "شبكة تواصل الإخبارية",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 86,
+      "verification": "verified",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 4,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "a09667aeb585",
+      "title": "ليلة تونسية متناقضة .. فوز للترجي والإفريقي يدفع الثمن",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOUEtqcUw3d1g0dWFhak93ZGlOT2ZjeTEtYVFNbmlkV2hEM0JPa1UwQkEzYzJISjNDbjdkZlZCWVBXTFR0YS11Njc5LVk3bUhvemVsdjFXeXYzd183czhCblQ4TG1XMmhkbXJqcGxRRXFramt4ZlBrdGZJMEVkV3F0UlZVbWpYWlNjeUtnWTJ2WGUzZVFodFkyVlVDOGJ6b0dwTDlyM29YMC1SWUVLQ0ROQ1FNOVVTWE5HVk5JX043dGd3bjdxQk5XMVBOaThXcFV4V21jeGVSUDd6UkZsek1SbUl5aHZNOXhpT0hGaUxqa3l3ZVpmWmlBQ2ZoaFFtQ2tmUng5S2hFSjBjUmIzZ0tXcDR3UHdteW5OZXR2LU9RZXdRSzdNdlRtWnVqamF1RTRKLXpyVHptMUoyOXZYb2hCZzk5Q1lZVHlrbEdKSmFnTWd6QXNiZGVISzI0dWt4YjNycV8tdHR0NXdYdzFRNG1nY2Y2LU92RDFrYmw2MzZVOGVHN3dDTEJfbU00V1Ewb045eU9QeGVPRk0xcDBHS0lDTmtwbE0wSGZFVlcydEo2dmcyNk5DR2V5VjBHOGxwZTBIOGEzUnliYlAtaGo4VGV1eHJvMzBRWWsxTExpZk1B?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T19:50:31.0000000Z",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 93,
+      "verification": "verified",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 4,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "96e97b342100",
+      "title": "الجندي المجهول في الزمالك هذا الموسم بعد الفوز على الإفريقي",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNRlBqcUc0TFBlWGRWWkhOLTJjQVJLWkUtYk5uZkxHTC1TeU5mNUZiajU0aWRudUVTZ19PczFLM3diV2hhNVNiX3FUZlkyZVVZd1Y4YTBXLW80bE1zNTBVeFhadE1HcEZSeE5qZU95eklZWGttNy1xLTRINDB3M1YtZndpTlY1dnlXS19XVGgtZlN4NmJtU1pjVmJkOUZXM2t5OXRsbFlZT016YkNJZW5GUkdQeWdMdzdIUW5WbEI0M19RSDNfR0p3TEFsbGRTZm8tbWFtN1QxR0k2QVBZV3pEa2t5QTZDRXViLWIwQXJGX0hiU0dGbmNkdjFPWDczQm9RT1N6S0RCbjRCN3MxMVRWVjhIcWRPajZFTzV6ZHpaSGt2YTFhbGFxZFlObzl0UXpXcTFKLWhnZXFVS25sR2U2X2h6ZGp0NVlteGpMS3NfM2RicF90ZnFWNVJDWk5MOTQwTWRBNk55RmpZWjlzTVZvQUliTzg4cGx6bVV4Y1VrR3h2dUVNZkcybmhnU0ZHMkFNN1ZLVVlQNFVTMXNveWNJX0t1Ml9PNFVtVWRTX2JOQW42akZ3c0FTdFR0Q2NvQ25scW9LWUFuc0VHVVowd3gyV2NSM0c0S0Q1U0ZZeEdoaUJwWGZmYkswRVdKMy1CMjJyR1ZLV09FYTdCNkVmVVZNMmJaVE8zUTdtNGVHcGlMSkQ?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T19:39:18.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 93,
+      "verification": "verified",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 4,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "49b12eba9a19",
+      "title": "شيكوبانزا كشف عيوبه.. ماذا يحتاج الإفريقي لإنعاش حظوظه بأبطال إفريقيا؟",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1bjhSdGZsbElCMkpMcDBHeTVBZTNnWXUxZXFGbEtCOXNDXy0tSG1sTjlHZGFNSC1vbXdST1U4V0dRcU1xaE1rcHJDckFLak1u?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T19:34:15.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "إرم نيوز",
+      "sourceNameAr": "إرم نيوز",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 82,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "9ce2a25a3ee2",
+      "title": "دوري أبطال إفريقيا.. الزمالك يتغلب على الإفريقي وفوز الترجي وبيراميدز",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxQWjdfTmtZXzNwU0l1NU5oOWFRQ3lKYmhWci1jZ1J2SDFaQmxnVnlBWC16TGgxcnZpUDBaN0tIYzZlUFliQ1hQU3VmaWMzbFNjZFZXeWN2OWhaS1pOOElXN3BjcVp1OXZPV1U0cmctZFRSTU9zTU5BWFpZd19abnV6Sm91MGVFQkZCODRJQWw1M0pLbXJNUnI0SDJzOGdpN2xlWVRzRjZiWkRWZmt6djJ2ZWF2Ulp0RzYzTDFDOUdrYWZmemRyYTVXbGRYbnhNUmRZUWY4SXNGeU95a0tZUHp4bXdEVUM3ZnRBbDU0TlBMYjJlSGhzWUNpbV9NWTBhNlI3Q3MySXhaQkxfZFR1SDdsT2J0WDVlck9ZVGtlUFI5UF9SMzBJWlJiU0ZDSEw1MlJPYUJPdkp0bzVna2xKem02WGk2eEdTVGQ5RDZBVGlibzh5aDdzUm8zdGc1c0tNVHMxb0l5NjFITUh0bndoRURqejRUb3pMckVlZ05SNnZjaTNlNFpQWW5hNUJ0NG9qVkl2dWlOLU9BdlNBYjFHNWkxZUZXRHF2QWVCSkJoYUo5TXlwRjRLNk82ZmhZbFNmN3VVajJCVERQVFFNM1dhRXBuTEZiVUxhTThvYUl1bUliYk5mV1RnUGdJbWZGUEJmNFoyeHhRRDNraWVmRjVXdkJRU3hxMTlEZWlkd21PNVFnNy1zUFhLYXJrcjVOX090SjdlVXdvQXZGT3IzdDdwZGJzekYxN1Z6c1B0eEpDbGlZeDZmdFlDMmRjcWFSN3UyNFBiM21JbUpuTlRSenNZRWdYV0F5bmF2QlF4NW0zdThmc2l4ZnA0STVFMzlXU2JyRlFGenFjcnZ3VTFHd2JEZjlublZXZ2NRLXdwcEtweU9YaG8xQ1hq?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T19:27:15.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "صحيفة الخليج",
+      "sourceNameAr": "صحيفة الخليج",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 90,
+      "verification": "verified",
+      "corroborationCount": 2,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 8,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "fa4638337e1f",
+      "title": "معتمد جمال يوجه إنذارًا للزمالك بعد الفوز على الإفريقي",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQZGhXUGFVcHpWMEhCbzh3MTVCYzlleTZxTG1QaVdYZHZjTHYyRFNkUGFNZUFYX05HU0wxempVY3JqNjlLS29Jb3RrMW1yczFOUHVKXzFfTEluOHNNajZGVGtybFlfbmpNalh5TGpRMFJiT2pfckM3SElwRFl5ekFRaFF5ZWRBUUJMaFY0RUtKM0w4cU93V3hpTk9NeENkZ0h3ekxHMVhfcmk1ekpJenJqOENGNUFLelVRanlEUFNoT2lqXzJCZmRFZ1l3X0hFMGlpNWFCWERkYUtUdTVtcTdIdkhlS0pYeUxkYjU0TzFLcTA0M082a1d4MGhPckhSd1VmNk5uNklsMU9ZMEtxQU1tUWNuSXE4OWdHLVBLZWNYcnVEZ2RfUk16bDNkd2FoRnhiMVM5c08tZHlIQ01HcVZSZEgyZFl6Y1F6REQ1WDlCMzIxSTJ2cVlBc2lYZGJFdnNnTURSdjZjay1QYWlqZENha19MdU9KM0ZRZGVjdW1WR2pZeU0wYlptMGZoVGIyZ25WQk5OVVRBMmFhNWdBTXkxSXQzV3JuZVJaTWFlX05TYjkyMm95M3pDbFYxUTg2NmNuZlVrM0haYUdIRnF5bjV6bThDVUxRUEcxNTZQXzI2NEVpMW5BTzFvRi1xWUEzclE?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T19:26:57.0000000Z",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 89,
+      "verification": "verified",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 0,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "3e2c56c3d49c",
+      "title": "مباراة الزمالك تفضح نقطة ضعف كبيرة في النادي الإفريقي",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQd2lNLUVXbnFVY1ladDdCd0VBRFNXR0lVVGc0VXVQbGItWjdOWXpERGtmMTYxOGljdmtzaGhrMkRMTW9pWlMzNjZpZzl5aFY4MDF6YlI0cDdOeVRCd1BfcjVxVmowdlRPX1Q0SjR0V1gtc1hXMHRRN092bzBQY255Y29LNEFsbWdLbTVRdGdmbFlrYUl6T0ZMNUlGRGlGZXFvdnh1ZTdHbGN6NFhZVGZmLTJCZ1dQd1lValFyNjhwcDJCNU9ZdTFiY0FSU3FTZk5hMmpOeDVKZ0RRZndBUks0U3h3UmhSa25EN1NYenVmVExJeU45WmRIMHJOXzhzRTdvSTEyT3N6VGxfeDlZVXF5LV9XSWpHV3l5cUNLYXJ0Q1VLTWc4TUNlZU5aVzFKdE5BdVdMSmQ1UktOenZMOXJQLTF3Qmh4YUV6akZNMkpJS0JQMVJpUjFsQ2NaTHlXbkRjUThwOGhkVlZLOGU0UTFRQndiTDl5SnE0S1hLZlJuRGxYYUcwM0lrbG5ySXdoNzdDMG5iMWtFTEdHMUxneVpjV0hNanp5dkNtMTZTX09hWmJGek1YTkNQbnFiand0ODJuakdnZk1kRC1CLXA2LXFWY1NfSmRzV3FtWEpudll0M19DWTdoelJR?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T19:14:53.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 89,
+      "verification": "verified",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 0,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "b02e73b1eb79",
+      "title": "Moataz Jamal : Le match contre le Club Africain n'… | Yalla Shoot",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQkxkOFlCenFWUEhDWlYzUjJaN3NnbVNPSURObW1mVDZnM054Y2hJLVRLTnp4OE84TGtheWpWZ1UyNzc3UzQzeHJyYWNvSDlLazFKQmRhLTkyWFhic1lyQ2ZvVEZJY01leUlRSkZHamVBbjA3N051TUZ0VGNnXzR5NzdfTWVEVTNaT0xPeWxESXFfbzMyTlhNRW5kWHlpUXVNdlV3RkY1TWVOSlA5MTNQUU13OV8yZmhIWVpCVFBSMTBZcUY4VERHOWFUVE5WTl94UFVSX2JHVnRnN2JUNGRQMUt0QkFXN1VaVmY0SGJ2Qi1yR0E1X0ZHSDB5Y0tscmc?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T19:10:13.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "allafrica",
+      "sourceName": "AllAfrica / YSScores",
+      "sourceNameAr": "أول أفريكا / واي إس سكورز",
+      "sourceDomain": "allafrica.com",
+      "sourceCategory": "international",
+      "score": 84,
+      "verification": "verified",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 80,
+        "corroborationBonus": 0,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "2430f15232b2",
+      "title": "Le coach du Club Africain commente la défaite cont… | Yalla Shoot",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT2gtVmpOaENnSDEzOE1CRmM2RjN4enlGVThqTmc2bTg0OWhqMkNYUmVGeXdvOV93RUl2VGZ6YmRtM2FYS2hnalN4NnpsSjdvNVJuZmI5eGZPU2YwV0NvX3B3OEgzc2RzM0o4Ull4SjhKN2dUdlAyalBlSlYxejBTNTgtdUpVN2VocUFsT2FiU21TREJ2ODlTQ2VUZmdEcDNRWDM3MHFjbUZ5c2s?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T18:59:51.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "allafrica",
+      "sourceName": "AllAfrica / YSScores",
+      "sourceNameAr": "أول أفريكا / واي إس سكورز",
+      "sourceDomain": "allafrica.com",
+      "sourceCategory": "international",
+      "score": 84,
+      "verification": "verified",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 80,
+        "corroborationBonus": 0,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "b5c88f23665f",
+      "title": "دوري أبطال إفريقيا: الترجي يفتتح مشواره بانتصار والإفريقي يتعثر في القاهرة",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNeW9JZ0Rod2ItUm9oV2NwQl96SGN6WlJxZVBhQWJlQVFLQjE2dG94b3I3b2xET2NyNzljRnJZOFdMLWlVVnpPU2ZOcC1DbjRFTl81Y19yVEhIckkzc004WHo3RGJGYi1PaVE4el9lcmJoRzR1MmYzQTMyX0hGYlhSMndldXBteUJHRnB2RDNSS2dEUkxVU3JCRE12QWs4Q3VJX0RrU1lUaUFVREdzaTBaMktpVFRQN29kcDRPeUxYb0k1b1pISU9Zb19nRnd0b3ZaVW84R3ZEcFV6WUk5WkFkVHBMZ1I1eGdnY0dUV0pPdHAxUHhjeEVkTm1CblZTQUpVZkoxdHdhUGR6YXVncDFfaHpzYWttNDhxWW9XV1lOS1JzbF9ZQ3FTNmQ5SElWM1VwNEVWYXhHNGRMeFhodC02eW4wb2pHWnl1RXl3?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T18:52:55.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "Espacemanager",
+      "sourceNameAr": "Espacemanager",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 90,
+      "verification": "verified",
+      "corroborationCount": 2,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 8,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "e10135f38890",
       "title": "دوري أبطال إفريقيا .. الزمالك المصري ينتصر على نادي الإفريقي التونسي (1-0)",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMTDM3S012bDZ0Rlp4YmhzSzBMNWFVa2lzbUpqSTc4REJtTC0wTWhQbE9KeU9IcV91TWtQRU83UHowbXZPelJKblNEajVhc1VaSVlhVFkzbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRWFxVUNwQ2V6TC10eFNhUlJXeVRBR2NNenZUaTQ5aVZYRnhzRDdwaGJOeWJ3SzRlLXFTUVBsSnk2RnZPMUhVeXE1MmtKNGt3SThRR0podUM2UGNf?oc=5",
       "thumbnail": "",
-      "publishedAt": "2026-11-28T18:51:03.0000000Z",
+      "publishedAt": "2026-11-28T18:52:04.0000000Z",
       "lang": "ar",
       "topic": "caf",
       "isVideo": false,
@@ -710,33 +960,8 @@
       }
     },
     {
-      "id": "1902bbaed6c4",
-      "title": "رابطة الأبطال: بداية متعثرة للنادي الافريقي",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQVjFIdVhzb2djWW8ycWUwNzlpRHJaUmpDU0cwMDg5MDRESFZEQnRtb3JmaFl3X2w5dktaMEEzY2psTFZEUjFqWHczSUlYLURIQWtuTG5aS1RIZmYyREhWcHRYNTdXVWRvWUdva2FwYlU3cEVZN3c1MTFMVFp3SktkMTg3UWFfRWhKQ3BMaUZRMWdvT1NxUzZoV3U5ay00cThnZm9udWxoci1PU2NoMlJfaVpfc0tXZ2tWaU5qb2pOMmJicDl5bjFUaVA2Y2VKOTgzZVNDdXhYd1VZRm5WYldlY0dPN1A4WWM0V1BTZ3NfQTN0LWh0ZDVqUW9KUDRCZGJBUkpiSk5xVDBMXzJmdUN6X3Z0Z3ROdFdFajliYjVrdVNDWUt1YUxweWVSeHJlektkLVN3ZVhvYkR5QUlNZHBPd1pmZ3JIV2EtX3ZMSUZmdXVxand1MzBZLVhTRUhtUmJaTXdJMkV2WFNvOTdSQWxRV0RnMy0zbG1vTWFILW9GT1Z1WnpsOFFQa2RlSjY0NnNpQUV1RFJvYjhsNlZrb3lwYlhpWnhfd3pGNmtsVVhxbW5idTQ?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-28T18:07:29.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "جريدة الصباح نيوز",
-      "sourceNameAr": "جريدة الصباح نيوز",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 86,
-      "verification": "verified",
-      "corroborationCount": 1,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 4,
-        "freshnessDelta": 4,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "23c8b39a2271",
-      "title": "النادي الإفريقي ينهزم أمام الزمالك المصري في افتتاح دور مجموعات رابطة الأبطال الإفريقية",
+      "title": "كأس رابطة الأبطال الإفريقية... النادي الإفريقي يستهل مشواره في دور المجموعات بهزيمة ضد مستضيفه الزمالك المصري 1 – 0",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByR2ttT2V0aHhiV0J6THU5OWFUZkRzTVZTa3JBd0F0UzctVVVVMXFtUkp4VG9aNGNiUnFibjRLcTZoUlczd0tOakgxVEhZQ0VOcFZHYTAyRjA?oc=5",
       "thumbnail": "",
@@ -1035,31 +1260,6 @@
       }
     },
     {
-      "id": "0d2ca1c641bd",
-      "title": "شاهد مجانًا.. بث مباشر مباراة الزمالك والإفريقي التونسي الآن في دوري أبطال إفريقيا",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNOUw3b2Ezc3dHOGNqRnhwQTI1WURKVF9UTE5ZMFZQVXZGNGNkVWhhdnFBek9lVTRFSW9vUXAzVEJtV3NEYklhVHNsSXBJTExScm5MSmNqV0JkWHhVZ2U2em9aOF9fcTh6QzJDWUdPdERRWjBfUTd6MG1mQmZmU1YwUTlEOHlNR0VEQjFFREdidXUtNC1fQ1FVemJnTmN4QnRkQWtGcU55bzM4SE9qVXVkSWtpMDdrZ0JRTlNBYjRRWDJCbHF5QjhIWU81Tk1qbnl1WW1UTDdQM0pwazZuLUFxMEZUR3ZuQ3VlcXM3c1hKWHN3RzJ4alJVeWgzS0FVSGJvazN5LV9FVDJhTWRLNzFyaHItN0NWaEFwOW1ic3FPaGZ3TGpmNVg3TnVMYWdreWFCeTA1cXBRZW5qZmJq?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-28T15:20:22.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "365Scores",
-      "sourceNameAr": "365Scores",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 90,
-      "verification": "verified",
-      "corroborationCount": 2,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 8,
-        "freshnessDelta": 4,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "af79e82f68b1",
       "title": "مشاهدة مباراة النادي الافريقي والزمالك المصري..بث مباشر..",
       "summary": "",
@@ -1160,6 +1360,31 @@
       }
     },
     {
+      "id": "ed82a8c97f93",
+      "title": "بث مباشر نتيجة مباراة الزمالك والإفريقي في دوري الأبطال",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxOeTZZXzc5eHNnTWUybFJSdzE1aURHUVphTHRGNTh5MVBILUhXM1JvWDVrcjRvZVRpNkJabW16Z1FUZ3pYSFlfUnBhWlRSNkRCeFZfVkZNWjV4MnZSWW5HT0Q1R05Nc09zaExYN0VOR0VEZGxKd09WUXg0dDRLRlpxQ3BNeHN4d0tid2xqZmVrRWhEbmZuOVlrZmVJdjRlSnNGLWpaTlRkakFOdnN2MFNrRy1vMVJjVVBEQ0ZQVGZKclhhX2daczJBQ21oX3ZFZ1RnbThSbzBza08tNVpwMWxPRjFBMGVja1VzUDVoUkJtbXJaMzlaOHU5TTkzNjRPLW9YTHBzZFhNcERNWlN3VEp4T2pMYnQwN0sza19OYlRSaklsc2NDa1NFT1FWa0RaUlhZOTVxcVlTWVk5SFJzWGJNQkxOd3lSQ3cwYXMwLXNTNGp1SDdWU1VmQndoa3NkdFVJYlNyaVRBeDROUGc3QmFXbi1XU3lveUxHbWFiR1V1MFR6MDZpWDVCSmlTNDFFdzNNcy1BRU50WFVxTjJJTkhZczlXSnc3TTJMeDRrLWhOUjJxLWdxMWVTUlZTc1ZZZzJUWV8zaVg0NU5MbVphckxyUjRJc25aVTBfZVJ1dEZ5Wk41eWI0bFFBd2h4MFlnLUZFY3B6S0tHQ2tvd2hxTGlvdGNwMlVyTlJqUFpVQlJZQzhKbUJxd1VrQXVuQU8xVVpPbS16Z0Q0LTAxNFpvT2N2ek1Id0ZMX1UweHktYmkwdU12V3lrQUIwUmFkcllldnJQdkV5Qnd3X1R1aTVDclktbFNlM0poaDVyX25ya21DNUl2QQ?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T15:00:43.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 100,
+      "verification": "verified",
+      "corroborationCount": 3,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 12,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "5d93c99832af",
       "title": "Ligue des Champions CAF : où suivre le derby Zamalek – Club Africain en direct ?",
       "summary": "",
@@ -1179,31 +1404,6 @@
       "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": 4,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "ed82a8c97f93",
-      "title": "بث مباشر نتيجة مباراة الزمالك والإفريقي في دوري الأبطال",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxOeTZZXzc5eHNnTWUybFJSdzE1aURHUVphTHRGNTh5MVBILUhXM1JvWDVrcjRvZVRpNkJabW16Z1FUZ3pYSFlfUnBhWlRSNkRCeFZfVkZNWjV4MnZSWW5HT0Q1R05Nc09zaExYN0VOR0VEZGxKd09WUXg0dDRLRlpxQ3BNeHN4d0tid2xqZmVrRWhEbmZuOVlrZmVJdjRlSnNGLWpaTlRkakFOdnN2MFNrRy1vMVJjVVBEQ0ZQVGZKclhhX2daczJBQ21oX3ZFZ1RnbThSbzBza08tNVpwMWxPRjFBMGVja1VzUDVoUkJtbXJaMzlaOHU5TTkzNjRPLW9YTHBzZFhNcERNWlN3VEp4T2pMYnQwN0sza19OYlRSaklsc2NDa1NFT1FWa0RaUlhZOTVxcVlTWVk5SFJzWGJNQkxOd3lSQ3cwYXMwLXNTNGp1SDdWU1VmQndoa3NkdFVJYlNyaVRBeDROUGc3QmFXbi1XU3lveUxHbWFiR1V1MFR6MDZpWDVCSmlTNDFFdzNNcy1BRU50WFVxTjJJTkhZczlXSnc3TTJMeDRrLWhOUjJxLWdxMWVTUlZTc1ZZZzJUWV8zaVg0NU5MbVphckxyUjRJc25aVTBfZVJ1dEZ5Wk41eWI0bFFBd2h4MFlnLUZFY3B6S0tHQ2tvd2hxTGlvdGNwMlVyTlJqUFpVQlJZQzhKbUJxd1VrQXVuQU8xVVpPbS16Z0Q0LTAxNFpvT2N2ek1Id0ZMX1UweHktYmkwdU12V3lrQUIwUmFkcllldnJQdkV5Qnd3X1R1aTVDclktbFNlM0poaDVyX25ya21DNUl2QQ?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-28T14:56:08.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "score": 100,
-      "verification": "verified",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 85,
         "corroborationBonus": 12,
         "freshnessDelta": 4,
         "rumorPenalty": 0
@@ -1274,13 +1474,13 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 100,
+      "score": 97,
       "verification": "verified",
       "corroborationCount": 3,
       "scoreBreakdown": {
         "baseScore": 85,
         "corroborationBonus": 12,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1299,13 +1499,38 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 89,
+      "score": 85,
       "verification": "verified",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 85,
         "corroborationBonus": 0,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "b686e1f0be5b",
+      "title": "تعرف على مشوار الزمالك والإفريقي التونسي بدوري أبطال إفريقيا",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94Yk9tUWptOC1yWUNWRVR2ei1BY2xZMlYtYThWWHp3aml5Vk9fb285X09pZlpLNDVneDFmMGdLanhsMWVubFNGWmxOZUhXZ19tY25hWFhR?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T13:17:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "بوابة الأهرام",
+      "sourceNameAr": "بوابة الأهرام",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 86,
+      "verification": "verified",
+      "corroborationCount": 2,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 8,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1360,10 +1585,10 @@
       }
     },
     {
-      "id": "bcbff5b928ff",
+      "id": "c7e8d4369c8e",
       "title": "كيفية مشاهدة البث المباشر لمباراة الإفريقي والزمالك",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnFvYnR1S3I0LUhLX2ZYcWhjZ0t4ak1KX05EOWlZaDdKVEI2MkpNZGNQZG1UNVpRb3NPa1FBakQ2bmxJaGdiTnlFeVVkYU4yRkhyOWtxd0lKRVhrcTVGQzU5SVJraVZiV0Uwc0J4OV9yMHU4aVFQOXlKLWhwQnVadWk3Vm51czUxX2tXTnRQMmFLUEtKanNmWEJ3dlkwNmcxeE5zSnNzTXRqTlhKUTFheVZMdzV0VXVSWXg4NlBFbzI0Rjl4R2sxZ0tyNzl0UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNbThPcnBKd29Odm9fU0lyVXotWWFNTFhDQUotSW94c1dHSE56QlFENFRNUUlXRHpkdUxSUmt6aXktNnVfbmJDb1hxZFNZZk9mSXY1NFVJQ2d4NnZ3NldWQ0FqaTNTTElSR1RsZWdOV3lCdGhDNVZ3VGlIaTlJbkxkZ3N4Wk9zZ3c3Qnl6V3VvUm9KQ0I0ZGs5eWVEYzJGQmozUVVxbndyZ2VNOU8yRlBCRDlyVWhUdTBKVTJqNXhud2FWOXVIbFlOM25zY0NjcEJfYjJ6RXZ5SlVJUkVEajRvYU9DeUVhOXl4cERZV1Jyci1FM0JNbGtnZzFJSzJUUnY3eklxRGZHdFg0ODI3M2xCbHBwMjJBVTdQY3g0cGFSdk92eEc4UWVIY1hMWUhMeUUwT0Y0UHdfeXMwaUV2VWVyNlNKYi1vaDl1RUpadFVzWW1jakpXTXZhMVl0VW05d1JfQWNpZVgtaVh3SGFVNVZMWmF3MXBwbWRjbk1mWC02X3RiSDR5OEtFNUVPS0NKTUwzQUZiYnJvUTNtUm9BalFfOGppYlkxbks3ZFhFbERpcHd4THlyQ0UycFZxTzBQSFBXNHl4X0dJTmxETHBZQjQ0cFdJYWdYcXhtRDAyRnp3?oc=5",
       "thumbnail": "",
       "publishedAt": "2026-11-28T12:34:44.0000000Z",
       "lang": "ar",
@@ -1555,31 +1780,6 @@
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 8,
-        "freshnessDelta": 0,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "b71d044ad6a8",
-      "title": "النادي الإفريقي والزمالك.. تاريخ من المواجهات القوية وذكريات لا تُنسى",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxOc2pzSTdzSnpHaUR1Y01MZm9JeHF3TW11RjJzZmZyT0NGRElfczNsTVVCeGJwc2FxQ0ZlSTl2UE9qNDVIRmM5eWV1M1NEdWpwRjA4aER2dF9peVBUMUg1bmYwSFNCdDhoVlBkRFZhUHJtRG5ZWE1ucUpqV3lxbXQ2V3VwNklka2cwU3hocnc2UFowcXdKT3VuY0pjaU5HdUh3TndoQ1NtMVdZcGdSeWx5MVN5c3VLc1BkS0IzWF83SG9ybGJ6X2lYYjItNThvbVJTU284Sm9hbldLMm8xQnU3S2NRdmxVVkp1ZGhJUXRCaFJ1YjlIQm5XNXctTFpPWWNCNTI1d0JuaU1MSFhqcG1BTjM5Z0RzbVlCNmFCOFctellMRWdQNDJaZVlaOXBWRFA4MXBjaVoxcXFXbWZxSUxrSEo1aGhuRDZjTDJqaUtHRWZyRVpnZmJ5ZTRmaXYwRFhsN3ZLSTYxRkNSWDZsMDJUbE44aFhKeUotU21WNnZ2aGZlYzBMS09XUWFOUko5ako0OEhFclhpbVdwc0dDa1NGcE9CZjJ6WERGR1ZrOE9NTnBIMy1vdkExTFlOQ1U1RHV2SFRmRXlRRnozVTBZaTFDZUQ2NnVieDBidHg2TXp2ZGNUQldRMUJ0Q0NfUXBiTEpPQnUyc2FRc0tHdXBUcW1ONmNLQk9kUzEwdnRJa2lkMExlS2JDdFRkaU5fLVNQRG9PbXVxNWR3dDVZRFpDeDFSZEtYRjllZTNORzd6TE1xWDNxLXBSZWEzTFNqaVV2dmQ1cnpkVmhTbW93cEJxNldiUmdIc2l1ZUNMRENmdFpfLUFlUjhlZF9iVlJTZkNZWTA?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-28T09:39:46.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 85,
-      "verification": "verified",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 0,
         "freshnessDelta": 0,
         "rumorPenalty": 0
       }
@@ -1785,31 +1985,6 @@
       }
     },
     {
-      "id": "aa595e5107fc",
-      "title": "5 غيابات تضرب الزمالك قبل مواجهة الإفريقي في دوري أبطال إفريقيا",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mQ1BCWmVSM3VYdHlza0lPVjJKRlBOM2lVRWVvb09laXZ6dUZ5NUJfMFJlbGFLbWZnT1FiVVRPVnRLVG5TTkZqOEtjVHU5TDVOSzVB?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-27T21:46:26.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "شبكة تواصل الإخبارية",
-      "sourceNameAr": "شبكة تواصل الإخبارية",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 86,
-      "verification": "verified",
-      "corroborationCount": 2,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 8,
-        "freshnessDelta": 0,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "f93da20fec88",
       "title": "قمّة الزمالك والنادي الإفريقي محطّ الأنظار",
       "summary": "",
@@ -1849,13 +2024,13 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 86,
+      "score": 82,
       "verification": "verified",
       "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 8,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -1874,13 +2049,13 @@
       "sourceNameAr": "Ahraminfo",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 90,
+      "score": 86,
       "verification": "verified",
       "corroborationCount": 4,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -1899,13 +2074,13 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 78,
+      "score": 74,
       "verification": "press",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -2030,31 +2205,6 @@
       "scoreBreakdown": {
         "baseScore": 85,
         "corroborationBonus": 12,
-        "freshnessDelta": -4,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "085ffb9ca4d3",
-      "title": "عقوبة مالية ضد الإفريقي التونسي قبل مواجهة الزمالك",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SdlRNdTJ4ZWF2ODlCajFMOVR4VHBvVG9XMmFaX1ZxSnM0RlJ2bmpyalhteWZ6ay1SVlQtMHNjYy13QWFYa2VkX1IzSnZjaHl0?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-27T17:03:12.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "جريدة الأهالي المصرية",
-      "sourceNameAr": "جريدة الأهالي المصرية",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 78,
-      "verification": "verified",
-      "corroborationCount": 1,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 4,
         "freshnessDelta": -4,
         "rumorPenalty": 0
       }
@@ -2460,31 +2610,6 @@
       }
     },
     {
-      "id": "cc38692e36a5",
-      "title": "مصر.. وزير الشباب يشكر جماهير النادي الإفريقي على مبادرتهم",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNX01NellRX0ZvQXRLTjhQT1lwSlNCUHJpX0NqbWVYQmIwY1hlNXpmOEQtX0YyVHB3M0ZaaWdjS01NbnVQcXk2dGliQU1xUVVBSXdJSlVSWk9qVnNORDlwcW5od08wWXdVOWVhS09fcGdLa0d6aVZWY3RtSmJjc3VFVnIwT1FKWmZ6MU1aSV9ocDlFVTdCV1JtUU81YlBnbXBKUkRBd2pQbkE1R0JENVBCQWNxMjVLZ0lDVGI2RE9LZ1JTb2dJZ095OUV6Tnp1eEhsaGhCaFZ1X3VrcDJacXNUdllTTDRWZmNkdl8taVo2UU41dnNWMnlFTTk3MnI2cjlteFBKZFlVSUxRXzVQSGVuR0RmWDlOckg3T3l2cTRfdDFVMGpLODdYcHp2NmUzXzltanlKOW10ZEc2RklSWW9z?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-26T22:46:16.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "شبكة دال",
-      "sourceNameAr": "شبكة دال",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 74,
-      "verification": "press",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
-        "freshnessDelta": -4,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "c37d9a09b49f",
       "title": "Zamalek – Club Africain : les compos probables avant le choc",
       "summary": "",
@@ -2574,13 +2699,13 @@
       "sourceNameAr": "اليوم السابع",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 74,
-      "verification": "press",
+      "score": 70,
+      "verification": "rumor",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": -4,
+        "freshnessDelta": -8,
         "rumorPenalty": 0
       }
     },
@@ -2885,6 +3010,31 @@
       }
     },
     {
+      "id": "66a6ae812ee7",
+      "title": "كيف يُهدد الإفريقي الزمالك؟ 3 أسلحة تكشف مصادر الخطورة",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPbUlRRjNFakFzWU0yTmc3NXc5Vk1Oc3hpTERNTnMtTGhXajlzQTd1UEZXN1Y2UC10QmdoWXU4N2E1aGR1bWZSZWJ4QS1CWGpyU204X2gtVkkwSThzMmJJSGZCc1FfNFY3VGxwbnoxVERqVDhGNVBtVVNEWGxTN09yWVNMREY5QnNuVGRGaG5BTnFBNUZWYlRWYkROTi10SklzWFlhMHpHVkNOazFGZWZDY0lvekNScndiYng5eElnV210XzlaVUdtcEJsN3N0b294QjRXY1hRak0ybDh0TEpleDMwdlhZMC16dG1tVzVlWDA3dVVJRDVzRm8xZGtXQ3d1RkF3X0dFQTBTNFF3bWJndkJSaUtickkzajdadmhrejBUeC1ETmE2RDhaTy1sZS1oSHJwNV9HUngxTFNIVHVMY0Q2Um9UYnVYR1d5MFNDWHlLekcyeDNRU2MwQmtaZ0FBdlFWX2RISjkxTmYwa1oxeUl1aURTRWctdTlBSkhJRXZVWDRvRExiWEw1dmh5dGJOUHZqR3ppMmRXNWlGREMyTTNObjVVSnZqODJHX1dza3NmU3pNSXdBQktaMGs0cEVXdE1jQmlrY2ZuNWVNbTNjWHFiSmxwZ3g5OUJCTVY1MWZlQzY4VklJTA?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-26T13:15:52.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 77,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 0,
+        "freshnessDelta": -8,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "e81c0aec0556",
       "title": "Ligue des champions CAF : le Club Africain attend des précisions sur ses billets avant le Zamalek",
       "summary": "",
@@ -2930,31 +3080,6 @@
       "scoreBreakdown": {
         "baseScore": 89,
         "corroborationBonus": 12,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "56101f47c4b3",
-      "title": "برنامج النادي الإفريقي في القاهرة",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQa2pXTW1ISlRZaEJVUkZaS1k1XzV4QWlrbURkNk5xcUJyVWUwSXk1Q0J1U2RrT00xOXFHR3RrNS1YZjhiTXdoM0RFNm5RYjNvMGh4S2dTSGVQd19sdmtma2tDSGpTQllHbnduMWdtZmJNMno3dTlpUG10aVNnVy1XanF3RldjQm1GWEJUUTcxNG8ycnBXNE8tejRoTUdZeXMwWGZGY3JVU0IxWlNVb25nYUhadzVZU3d5UFRNUFExN3hDdXlQWmxJLWlDc1Z4amlXc0tGZlpnLUx6U3dfSms5X2ZOZEZWZm5XSlBNa2gzY3dIMWdrM3BTM3A3RTZZa2tuemN6SFRRSzN5MVMwN3dFYjJTSGNVQmpPc2JNZ0x3UEtqS0dBR0xlTkRleF9pVm1HQTN0ZnhMaVpJcHRGRE4zbzJEaC00S011U2FuXzdITXNGSlpjaXVUa1hjWlpzY1NINFN5QzRQZUxPWVh5?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-26T10:56:46.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "اكسبراس أف أم",
-      "sourceNameAr": "اكسبراس أف أم",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "rumor",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -3010,56 +3135,6 @@
       }
     },
     {
-      "id": "6c813934b5d6",
-      "title": "وفد النادي الإفريقي يسافر اليوم إلى القاهرة",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNZlAwZFlScjlVXzJod1E4bGxxbTJjOWw5UEItM3J6M0d2SWVhU0N1Ynk0b1J2MnV0Y2RnQnNHT1hPWE5tNmtWVUtTSDR4VmlFVkdFZi1NSy1nNnpDRTFPRWxXTktoNWZzZ28zcFR3Qk9UNjZJLUJqNmpKV2J6MW5Cd09XUEhHVmlpNmJLOEI2MlpPNGFsXzlneENKd3ZnNUZRWWZOdVZxV1g2aXJnWEN4YVhQV2lCQzE3ZXMzaFZVLXFuS21FdlBHRjJCR1JkNW5VbnVSVU1VakxCajhLSWRhVjVYYlI2QjBnUXVvdjhTQ2h2S3hxRmFNdXdWYXJzeHpVZnIwdUdJLVk2Q1FfckhHaGFfWlBNNmQ4emVlS1p3cVNMNG5xQS0tbUM3ZnAtam9XVi03ejBOcndrYnU5bjF6djVDLTZLSkpib0hVVEc4bUExY3Q0Z3lwQlFkZ2szdFhQWU1WWm84My1haGc2ZnFLMVBQWGRBcHByMzZ2TGVfY3Y1NGVnNDBXdkJUTXR5T3hka0hQVHBzNjlQOUd5M3JTbl9zc1lNRF8xa2lDbVJ5eEItMzA3NW40?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-26T08:40:26.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "جريدة الصباح نيوز",
-      "sourceNameAr": "جريدة الصباح نيوز",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "rumor",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "01a9a3f3c906",
-      "title": "أول صور لجمهور الإفريقي التونسي لحظة التبرع بالدم لضحايا حادث الدائري",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRSTBPTGpjZ3dNZ040QWlraVVUMnA5VkMycE5FX2xFNkxab0JkZEkwSzdFMnRKeG9XV1pTWENEOFlzdFhwSDBDbFd4TTRtZHhn?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-26T05:11:44.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "إرم نيوز",
-      "sourceNameAr": "إرم نيوز",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "rumor",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "3e8f28078d4c",
       "title": "نجم الإفريقي السابق لـ\"إرم نيوز\": أزمة الزمالك تفتح الطريق للعودة بنقاط الفوز",
       "summary": "",
@@ -3074,12 +3149,12 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "rumor",
-      "corroborationCount": 0,
+      "score": 74,
+      "verification": "verified",
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 0,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -3135,31 +3210,6 @@
       }
     },
     {
-      "id": "1dc97199410b",
-      "title": "جماهير الإفريقي التونسي تكتسح شوارع القاهرة قبل مواجهة الزمالك (فيديو)",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nY1lfa0QyZHFVVlVuQTdxUkktNXpzYmFuQjJOUHJqX3BNaWJSLXBOTDJKVGFJUU1TWTNXZW03cHVGcDhzWHVRMkxXTFYwOGh3?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-25T19:32:43.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "إرم نيوز",
-      "sourceNameAr": "إرم نيوز",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 82,
-      "verification": "verified",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "46a31dbcb8cf",
       "title": "USM Alger : finaliste du club africain de l’année 2026 · SNA",
       "summary": "",
@@ -3210,31 +3260,6 @@
       }
     },
     {
-      "id": "677680c540b6",
-      "title": "Club Africain : Franck Alain Kanté disponible pour le choc face au Zamalek",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IWm9PUTZuSWJ1RWVPay13MnQ0TmJRNEpsTUF5ZUhIOGFzQUR5aDlFTnhQc3JERm5PSnU4Yk5ZcndUbEV0bzFsRnh6YUVIYUNmSEE1Qjk5TnViZ3J5d3R0YUZPaFRwdDNMTHd1Ym1tblBDdjR5akhfMHBB?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-24T00:54:58.0000000Z",
-      "lang": "fr",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "cafonline",
-      "sourceName": "CAF Online",
-      "sourceNameAr": "موقع الاتحاد الإفريقي لكرة القدم (CAF)",
-      "sourceDomain": "cafonline.com",
-      "sourceCategory": "official",
-      "score": 90,
-      "verification": "official",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 90,
-        "corroborationBonus": 12,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "6d75e1a96aa9",
       "title": "Club africain: Franck Allan Kanté bon pour le service...",
       "summary": "",
@@ -3249,12 +3274,12 @@
       "sourceNameAr": "موزاييك أف أم",
       "sourceDomain": "mosaiquefm.net",
       "sourceCategory": "tunisian_sports",
-      "score": 81,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 77,
+      "verification": "press",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 89,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3360,56 +3385,6 @@
       }
     },
     {
-      "id": "4b2eb7c3a545",
-      "title": "حقيقة رغبة النادي الإفريقي في ضم مدافع منتخب تونس",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPTUc4S2ZwN21uYW5YX25DWE9IVWZZMUNoTDRnQWZNWHQxXzFJT3dKeEdpdmxCdk14bmZhSDROUTM5OHBtTS1NelZsdGVkemJ4dXNrSzBMVndHNzRlNlpUM2JUVkhuSmZ5N1RrZFpRa0hkc0VkVnJyWkJtakRJVEdHSFlibDZmQkhTdklMamhzdFdFYWhVY3BFMU00dTVtMEVJOWpJYmx6aU1pa0psWUpxSjFSSk41WXY1cUY4elNEeE5ReWdWZ2N6aXJTdXdsQ0llQ2JxOUhGUUFKY0xkVnMxb3dKenhBdzk2X3lSUUJIdDBjMy1KLV9ZLVl5QkZTSzJOYW9RdUFORFhyaDBPTEVHYmZfcHBTZ1VuVEFwNXdvZkNYc01mQVd0NmpjWUFlMjllSS1OLW8yN2tNVGNkZWVzZnRwV1I1dEZUeWtRQVMxLU9YRjc0SVNlUnVqX3ZCZTAtNDNYVHp5RXZTcExRYjdVd2I4b2kxRVhGZjMzcDl2aThEcUFKYUE3REtndGFxcUJKZU90NWVuTHRfT1JvclBlbDJpd2RkNkhmMXBqdXIxbXZ2a0gzRDFyWDltcExzR1FaX211ZER5WQ?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-08T08:00:00.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "score": 73,
-      "verification": "press",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 0,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "8d5525578470",
-      "title": "لاعب واحد فقط أفلت من غضب جماهير الإفريقي بعد التعادل مع ساقية الدائر",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPNmg1QUlweGc3WGwxRzFWRWJKLWdjMTVvODhOVXI2U1hOMVRRei12YXFLUXM5Qk1iMU9mNmxwRDFTb2hIaU1RZnBDR1pUQ1ZQOEdSaWdrN2tRZF8yQ0hJbVpqSTlqQjI0MHU5QVBfWWJoUm5TS2NVLUZtblBzbmkyR3hIR1hrckxkWWZEcjI3c08yZ0lfRXFfUllITlk5TkRwTC1LSm9Hc0xDeHdsUDJWMzZIMjdRYWREZXd3cjFldkl1bXI4S3M3VWQ5RkZ0aUpRTk11dzNRWWUyY29pTnNvZXRGd1hZWHA1TlN3X1M4dzJhclR0UGZlYVpBR2hrZjNFYU5lS1RjUlR3S3d4cTF2RTlIX2xSVXBEV1o0Q0tZcVRPU2FqNlBBZ28zVERhX1RjRTk2NzVjeW5oSGQ2NFlwWDVOMWJIS3d4aV90UHlOTEtGQXBwSmJsUGtHLUczWWJFRUtoRnZSMEw3T0lWcWlCdEoyZmxtSFNldmRWQnF4ZmhqWHVIXzFnY1JXNFgxbUh1SlR2cVBCSWRna0RWZ1R5aXFrZllwYkwtcFNPbF9BeVpBSjlvRXZmN3BvYlhaazJQUDNZeWVRZVgtWDNDMVZWMk1BVWNSalFiZ2JFWHdRRjc?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-07T08:00:00.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "score": 73,
-      "verification": "press",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 0,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "57c97a349139",
       "title": "Résultat Progrès SE - Club Africain (0-0) la 7e journée de Ligue I Pro (Tunisie) 2026/2027 07/11",
       "summary": "",
@@ -3460,25 +3435,50 @@
       }
     },
     {
-      "id": "c3dcaa0d4043",
-      "title": "3 لاعبين لم يعد لهم مكان في النادي الإفريقي التونسي",
+      "id": "1e99f5be7690",
+      "title": "Résultat Stade Tunisien - Club Africain (2-1) la 3e journée de Ligue I Pro (Tunisie) 2026/2027 03/11",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOR2dvVi1uOVFEd0VnYllWSUxjWEZ0OWh2aDNFSG8yRzFLR3dtOTlRS01sa29SNUM3Z2xraUtVTjFSSDUyc25VcVh6UWMyOWNVWXMyNjRWQmFpdnd4Y3laVWtDa0lBWVQxS2FYVWJuTjFuLXlIMTU4ZTBCdE5fSUVDSjV3X0R6YjkzLWlZVzVBcExYdHlIVWdHYXJ4RGFUdjJsMTdhZTBFYVE4Z1k4cHZHUlZvbnVqQjFqV0pxTE9Va0xXTGV6aDBBSEtjM2lraEU2ZDZxaHItUUtmRmx2NUgyd3loQ2xvU2xvb2V0QV9ZX05MOGlmQklnVng2SDNRX00yd1NLUDUtdlN1WXBoSTFOdGtkXzdsdVhkaUNqdDV0U3lwN1pRVGJ3WDhZSWpoWk1PRXNnR2xjVGNkX3ZxMjBXVEdGZzYxSVRKRXF4NTlMUWlMLV9GeEJ5al90REc2ZHBRWTdmVkVfZVYwME9iTlM5bmJFdHNMNmhBbkhwSEYtRFNGcUpUREpzTl9nNGF6WG8wN2NFZ3lJZHVJaWoweHAwMTRwcDFRdE9vbWJHZWJ2Y2djb1lhSGNpQTJmMlpTSkl5c19fdWlsNThtdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzVJZmd4SFdzb2J4c2NOZlo3WnR4bWZyNHRMSEdKeDRXQXVoemI0X09nUkthcUY5VjhGXzFweGFkMXNzMEZrakVDbDdUbTlhbUdGbWxkOVk2TlBBdTUtNk9JeHY3X3hkcmJvWUlmc2FkeG81cFpBRzBkVW5Ed3NmRHEtT2RIdTN2NVNyeg?oc=5",
       "thumbnail": "",
-      "publishedAt": "2026-11-05T08:00:00.0000000Z",
-      "lang": "ar",
+      "publishedAt": "2026-11-03T08:00:00.0000000Z",
+      "lang": "fr",
       "topic": "ligue1",
       "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "score": 73,
-      "verification": "press",
+      "sourceId": "google_news_fr",
+      "sourceName": "Foot Mercato",
+      "sourceNameAr": "Foot Mercato",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
       "corroborationCount": 0,
       "scoreBreakdown": {
-        "baseScore": 85,
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "931e18a94590",
+      "title": "Résultat Club Africain - Bizertin (3-2) la 6e journée de Ligue I Pro (Tunisie) 2026/2027 29/10",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeU82S2dsanM2dGlrYmxIOXVndWw3Q2FiNHhoZjJRZUxfbGFpaHBObFNXMTZIdmVJZGIxekFtY05QLUY1UldiT0lVbzRNLWZ1NFg3aG5rZXdXRjVERnpPQzVqWEg5eUJmUXY2TVdLOVc5UnhBT2pfOVY3UDd2LTQzYnBKVVA?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-10-29T07:00:00.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Foot Mercato",
+      "sourceNameAr": "Foot Mercato",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
         "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
