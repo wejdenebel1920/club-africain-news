@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:13:39.5501053+00:00",
+  "generatedAt": "2026-11-29T23:11:19.2178134+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -54,7 +54,7 @@
       "lang": "fr",
       "ok": true,
       "fetchedCount": 100,
-      "keptCount": 91,
+      "keptCount": 90,
       "error": null
     },
     {
@@ -300,7 +300,7 @@
       "D": 82,
       "B": 92,
       "baseScore": 84,
-      "articleCount": 4
+      "articleCount": 3
     },
     {
       "id": "foot24",
@@ -635,18 +635,18 @@
       }
     },
     {
-      "id": "be3b44bd5c45",
-      "title": "Zamalek - Club Africain (Phase de Poules/Ligue des Champions) - revivez les moments forts du match - Sports - Sports",
+      "id": "2955bed60b1d",
+      "title": "Ligue des champions de la CAF : Zamalek bat Club Africain 1-0, Sherif salue un premier succès fondateur",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCb0UxdFdDTGR5ellRM3huRkJtWkpEc21mQ1RUTFhJbVpGN0dWQnI0LUU5VWJsSTYyNVZEZEFrUWRaQkNfbnZpZ00ycnEzNUFxTUF3b2dB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uMHBCSHNZajhTSHFBLUJYWFhpYl9sZThuTXlnd00zb3N0UVRNOWljNnVidDlkcHM5cUp0cTRaUUZjV3lkQ1FfWHhmdmZZNTg?oc=5",
       "thumbnail": "",
-      "publishedAt": "2026-11-28T23:30:51.0000000Z",
+      "publishedAt": "2026-11-29T05:03:00.0000000Z",
       "lang": "fr",
       "topic": "caf",
       "isVideo": false,
       "sourceId": "google_news_fr",
-      "sourceName": "Ahraminfo",
-      "sourceNameAr": "Ahraminfo",
+      "sourceName": "懂球帝",
+      "sourceNameAr": "懂球帝",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "score": 90,
@@ -674,13 +674,13 @@
       "sourceNameAr": "الهيئة الوطنية للإعلام",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 90,
+      "score": 86,
       "verification": "verified",
       "corroborationCount": 3,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -699,13 +699,13 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 85,
-      "verification": "verified",
+      "score": 81,
+      "verification": "press",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 85,
         "corroborationBonus": 0,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -1230,6 +1230,31 @@
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 4,
+        "freshnessDelta": -4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "1f00a007e699",
+      "title": "Zamalek - Club Africain (Phase de Poules/Ligue des Champions) - revivez les moments forts du match - Sports - Sports",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjdzSk9hX3VLdXlKdUU3QVZQRS12S3NZZ29ZblRCamNTZkctcF8tX2tzMVZpaHp5Zlg0ZS00MUZWMWMwSTZYWHgyaGxOeWxLTzlDWE80UHZaTTc0UXdvTGlCQkxVSGxVY2RtZFQ1OUp6MWVSREMxNGNWS25Ec2Y0VUhGMzFlTTg5cXVIOFB6M1dSdWVuaVhDRjhjUnpVLWxDMDJXcVliS01oOE5EMWgtd2w4X191eGR3QjJqVw?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T15:43:34.0000000Z",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Ahraminfo",
+      "sourceNameAr": "Ahraminfo",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 86,
+      "verification": "verified",
+      "corroborationCount": 3,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 12,
         "freshnessDelta": -4,
         "rumorPenalty": 0
       }
@@ -2910,18 +2935,18 @@
       }
     },
     {
-      "id": "44156e42577f",
-      "title": "Club Africain – Espérance de Tunis : lien streaming, chaîne tv pour regarder le match",
+      "id": "4dd6f6fe802c",
+      "title": "Club Africain - Espérance de Tunis en direct - Ligue 1 tunisienne : Football Scores & Résultats - 22/11/2026",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcVh5SFphUUdTb2tfYi1CT1hjODVYMVVhVWNmTFoyYnNxVTFwYm5nUkU5RFVNMEloOHJiS0ZRLUJ5ZlA1VmE1TjFHUkhodjZpd1NKX0ROdzJiSjMzSW9yLWM0QzAxMUF5b2VEdTVkVG1ZTU5mdW5rVk15ZFltZVhrNC1faTRmZEI1WnFTR1ZtOGRQcGhzZldsSk5pazZONVlmWGZ1cHBwZEhhcWdDT2ZqQTFJTzV3eTBDdDU0M2FiVnk0TktOVC1ScEFtOUk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcHBlMUJkZmlmQXlxU1NVUVRhME5hRWZ2al9sQU5ORWxMSXJSTkpnaGlkb1N0bXJwbXhzTUFNeXNJT1Bsb2ZobHhIdXY5QTRyWWlpcWJTX3FGLTJxbFJNRkhhbmRPQlhweC1GN0tfUEt6cFpXV09LZm1ZbUFlb3dMaWVSdGdrUGs2MHRZZmdvaWVzT3JxbkNJclE0OFdSV0g0OFZ2MWhsTUVuajZIRk5KdmJCUWgxdkZ0YWc?oc=5",
       "thumbnail": "",
-      "publishedAt": "2026-11-22T11:14:09.0000000Z",
+      "publishedAt": "2026-11-22T12:24:33.0000000Z",
       "lang": "fr",
       "topic": "ligue1",
       "isVideo": false,
       "sourceId": "google_news_fr",
-      "sourceName": "Webmanagercenter",
-      "sourceNameAr": "Webmanagercenter",
+      "sourceName": "Eurosport",
+      "sourceNameAr": "Eurosport",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "score": 66,
@@ -2991,31 +3016,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOENya1pmcWtwRGNEdC1EWmJORHVJdkZaM1JOS3hxZmpuRjZlUXlSVUhuSjZZMmN4czZNVU5NQ2VzSGNrT2E4eDNUOFlIczJpY1lDMDlydjFNSml2dXB3Y0tWRTFJdlJiR2ItOE9sXzVJYzNudUZaNk1YMkEwME96c1RYQUFyN2lTWWV4d2hTVUdfNFNhYUVuWWJ3ZUplSG9sTTZ3dkxLeWNQaXBXb0pBYTdEdlV2cWR2?oc=5",
       "thumbnail": "",
       "publishedAt": "2026-11-21T13:08:36.0000000Z",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Eurosport",
-      "sourceNameAr": "Eurosport",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 66,
-      "verification": "rumor",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "8c20406f54c1",
-      "title": "Club Africain - ES Sahel Statistiques: Football Scores & Résultats",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZnRNckRYMVpSY2JOWkFOX1hLOWlvSk9UaEd1MEhnbjM2UzI0UDN1YjJaZGRnLVM5dEpYT1Z5Tl9PaGZ4UE1RMjhaTGJSUDZWMm9lcjlObTJiTzI4dE9qM1dKVjk4c3ZHMmtXUXh0M2NlSGs3YVlreVh1aHdzYXFFaTNuZzRQa19WWHdmbGJQb1RkazN1aS1peU44LVRfdGI1RnpnMFcxN3NxbDBiYVkybA?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-21T05:23:38.0000000Z",
       "lang": "fr",
       "topic": "ligue1",
       "isVideo": false,
@@ -3299,37 +3299,12 @@
       "sourceNameAr": "Eurosport",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 4,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "7c39a84c238d",
-      "title": "Ligue 1 tunisienne : l’Espérance se rapproche du leader, le Club Africain freiné et le CSS gagne une place",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV1g3QmVkWXgyenBvYzFHa19DbFMxcExSY1Q4bDZtQ2xiRUZ6c25vTmVVZEZ5SVh2LVZIWHZRT0J4NmFuOHVhZ2gtZkl0RV9xVzdBOWFxUTdweHRtSnZaTlZmcHNIdXZ0eEVSbVFseGFyVXZER21ZYS1WeGVLWUdFdFZTQ0V0VjQtSzhsTjNoYVVqNzlXdmhkZXg4elNIMzQ4Y29kWTJxR0ZXcmJEcGtpdTFSeHlhMnZDSFZoSFhfWHN3cE95b2wzZldGOHlHS0NBLWZNcg?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-07T08:00:00.0000000Z",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "lapresse",
-      "sourceName": "La Presse de Tunisie",
-      "sourceNameAr": "لا بريس التونسية",
-      "sourceDomain": "lapresse.tn",
-      "sourceCategory": "tunisian_press",
-      "score": 76,
-      "verification": "verified",
-      "corroborationCount": 1,
-      "scoreBreakdown": {
-        "baseScore": 84,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3360,31 +3335,6 @@
       }
     },
     {
-      "id": "19eb85e85831",
-      "title": "Progrés Sakiet Eddaïer - Club Africain en direct - Ligue 1 tunisienne : Football Scores & Résultats - 07/11/2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekdNZGJaMWFfdHRVQnY4Ymxzd2RQT3htQldZY003X2hOWWdmNUNzbjNlQUJiT290ZW8wSFN6ZnUyek0zT055SlNlX0dXNFVlUjdlbGtXVU03VWp0djJwT0Q3cXFEcHNkTUQ5MG9ha0ptV3E5aDJ4U0JGRm02RTMwdHVfMWFQckRtVEt0LWd5X2JDWHF4TjNkQjd1SGNHaWJjNExYN01FMzF6YlY4dXJnY0ZtNV9fbWFVLUdCLTdnTQ?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-07T08:00:00.0000000Z",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Eurosport",
-      "sourceNameAr": "Eurosport",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "verified",
-      "corroborationCount": 1,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 4,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "1a7fae6eb274",
       "title": "Progrés Sakiet Eddaïer - Club Africain Compositions : Ligue 1 tunisienne Football",
       "summary": "",
@@ -3399,21 +3349,21 @@
       "sourceNameAr": "Eurosport",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
     },
     {
-      "id": "fca901efd89d",
-      "title": "Progrés Sakiet Eddaïer - Club Africain autres matches : direct Football mises à jour",
+      "id": "19eb85e85831",
+      "title": "Progrés Sakiet Eddaïer - Club Africain en direct - Ligue 1 tunisienne : Football Scores & Résultats - 07/11/2026",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRU5VbVlZbWdHQTBxUW00OHRFVlVMWGJwRURvRVg2M3c5OHBlUjdqUWtGSmhJQnhqdElGcGhWNkJ4WWl1cDNXN0ZQZkQ3OWw3RnVleDBfaXJmU1hLVWtualM4amFxOXpTM3Q1Y3dpdHBNOEdVdWwwX3NVY2RIR2NDSHFYUkRRNE1mVXV3cGppMm5SXzh4bTk5NHhEbmZ6cnV4UHRmVEpES2hoNEd3aG5tRmVBaWxBc1VZcG4xdGF4QVNSZHBWS3hGV1ZFbnRWUktp?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekdNZGJaMWFfdHRVQnY4Ymxzd2RQT3htQldZY003X2hOWWdmNUNzbjNlQUJiT290ZW8wSFN6ZnUyek0zT055SlNlX0dXNFVlUjdlbGtXVU03VWp0djJwT0Q3cXFEcHNkTUQ5MG9ha0ptV3E5aDJ4U0JGRm02RTMwdHVfMWFQckRtVEt0LWd5X2JDWHF4TjNkQjd1SGNHaWJjNExYN01FMzF6YlY4dXJnY0ZtNV9fbWFVLUdCLTdnTQ?oc=5",
       "thumbnail": "",
       "publishedAt": "2026-11-07T08:00:00.0000000Z",
       "lang": "fr",
@@ -3460,6 +3410,31 @@
       }
     },
     {
+      "id": "fca901efd89d",
+      "title": "Progrés Sakiet Eddaïer - Club Africain autres matches : direct Football mises à jour",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRU5VbVlZbWdHQTBxUW00OHRFVlVMWGJwRURvRVg2M3c5OHBlUjdqUWtGSmhJQnhqdElGcGhWNkJ4WWl1cDNXN0ZQZkQ3OWw3RnVleDBfaXJmU1hLVWtualM4amFxOXpTM3Q1Y3dpdHBNOEdVdWwwX3NVY2RIR2NDSHFYUkRRNE1mVXV3cGppMm5SXzh4bTk5NHhEbmZ6cnV4UHRmVEpES2hoNEd3aG5tRmVBaWxBc1VZcG4xdGF4QVNSZHBWS3hGV1ZFbnRWUktp?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-07T08:00:00.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Eurosport",
+      "sourceNameAr": "Eurosport",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "8acb2b5f87bd",
       "title": "Ligue 1-J07 : Formation rentrante du Club Africain face au PSSE",
       "summary": "",
@@ -3479,6 +3454,31 @@
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 76,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "01ef891fbdda",
+      "title": "Club Africain - Espérance de Tunis en direct - Ligue 1 tunisienne : Football Scores & Résultats - 02/06/2024",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjlHMWdJVVlPeWRsckZhWGVvb1BuZ29MRUgtc1A3TzlGVE9jaVNJc0daYWd3eFJuN2lDc0NIRHlJZzIwNS02bVNOX1FiUEYyeFpVUzlqUFVKYjAxeTJUeFF6U2UweWNkVjZQck1WSV94ZWlYbXI5eHVQX1VMZTZGenlMZmh3TmhidkthN3FLTGVwYTR5UnpDYmFYMGJ1VTVYYWxFM1c3VHctRGZUMmhmNkhIQ0JYZ3pDdjNfeGVpVQ?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-05T22:43:29.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Eurosport",
+      "sourceNameAr": "Eurosport",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
         "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
