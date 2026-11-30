@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:55:13.2836130+00:00",
+  "generatedAt": "2026-11-30T20:34:10.4580167+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -53,8 +53,8 @@
       "url": "https://news.google.com/rss/search?q=%22Club+Africain%22+football+OR+Ligue+OR+CAF+OR+mercato&hl=fr&gl=TN&ceid=TN:fr",
       "lang": "fr",
       "ok": true,
-      "fetchedCount": 99,
-      "keptCount": 80,
+      "fetchedCount": 98,
+      "keptCount": 81,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "lang": "ar",
       "ok": true,
       "fetchedCount": 100,
-      "keptCount": 77,
+      "keptCount": 78,
       "error": null
     }
   ],
@@ -210,7 +210,7 @@
       "D": 82,
       "B": 88,
       "baseScore": 87,
-      "articleCount": 2
+      "articleCount": 3
     },
     {
       "id": "transfermarkt",
@@ -282,7 +282,7 @@
       "D": 88,
       "B": 82,
       "baseScore": 85,
-      "articleCount": 22
+      "articleCount": 24
     },
     {
       "id": "lapresse",
@@ -462,7 +462,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 44
+      "articleCount": 43
     },
     {
       "id": "x_twitter",
@@ -574,13 +574,13 @@
       "sourceNameAr": "Mondialsport.ci",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 86,
+      "score": 82,
       "verification": "verified",
       "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 4,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1035,31 +1035,6 @@
       }
     },
     {
-      "id": "be3b44bd5c45",
-      "title": "Zamalek - Club Africain (Phase de Poules/Ligue des Champions) - revivez les moments forts du match - Sports - Sports",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCb0UxdFdDTGR5ellRM3huRkJtWkpEc21mQ1RUTFhJbVpGN0dWQnI0LUU5VWJsSTYyNVZEZEFrUWRaQkNfbnZpZ00ycnEzNUFxTUF3b2dB?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-28T23:30:51.0000000Z",
-      "lang": "fr",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Ahraminfo",
-      "sourceNameAr": "Ahraminfo",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 86,
-      "verification": "verified",
-      "corroborationCount": 6,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": -4,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "099fc18897b3",
       "title": "سيد إبراهيم: خروج السعيد أربك حسابات الزمالك أمام الإفريقي التونسي",
       "summary": "",
@@ -1174,13 +1149,13 @@
       "sourceNameAr": "Africa Top Sports",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 86,
+      "score": 82,
       "verification": "verified",
       "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
-        "freshnessDelta": -4,
+        "freshnessDelta": -8,
         "rumorPenalty": 0
       }
     },
@@ -1785,6 +1760,31 @@
       }
     },
     {
+      "id": "f7e7a52b8528",
+      "title": "الزمالك ضد النادي الإفريقي",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPQ0pJTnlsODZRT2x0UnhQZXlRYmlCdmtvdlY5MldzSnNxVlh1N3BQU1c1NXVFYmJUd3dLSzdsUDlXX29qazFnNUtsamFFZHo3aHFrREhkLVlzdmFxdVRWWURPMGhnSXRKSDVqWDJLdlFDV0hzQU5tZ1FKR1NaMXJaQThNQXlCLTg4TFBGaVZjTGNad0hyMFBudFNBejh0UE53eHVGZ1BtbVUwWTJsVUtJeUozQ0RTUFN0ZktacG5tUTJlbHRoczlCVVd1ZENZYXV1Nm43UGxiU2syaUdHV2JJVlpOYXFmU3JXaFduNkR1Xzc1eEg0Z0FJUVNIYS1YMV9JeU5kbVpqRTUtMHdFRFNzcGxmbHdVWWdZS1otWVlJQmt1OHFHeVVnbVRzSjA2ZDVwTHZOVG5id0dpb3RDVktQY3BZWVVlWmhzaVJJRmFMN1N5SjhUcG1KbVpiSG9kTnF4bEFjVDg3Y1pqY09fVVdfQUhpT19iZUhOM3NBbnlUeTkyNW9abUU1YTdkTEk5QTVv?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T16:00:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 77,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 0,
+        "freshnessDelta": -8,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "759d15076e5f",
       "title": "بث مباشر لحظة بلحظة: مباراة الزمالك والإفريقي التونسي في دوري أبطال أفريقيا 2027",
       "summary": "",
@@ -1830,6 +1830,31 @@
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 4,
+        "freshnessDelta": -8,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "1f00a007e699",
+      "title": "Zamalek - Club Africain (Phase de Poules/Ligue des Champions) - revivez les moments forts du match - Sports - Sports",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjdzSk9hX3VLdXlKdUU3QVZQRS12S3NZZ29ZblRCamNTZkctcF8tX2tzMVZpaHp5Zlg0ZS00MUZWMWMwSTZYWHgyaGxOeWxLTzlDWE80UHZaTTc0UXdvTGlCQkxVSGxVY2RtZFQ1OUp6MWVSREMxNGNWS25Ec2Y0VUhGMzFlTTg5cXVIOFB6M1dSdWVuaVhDRjhjUnpVLWxDMDJXcVliS01oOE5EMWgtd2w4X191eGR3QjJqVw?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-28T15:43:34.0000000Z",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Ahraminfo",
+      "sourceNameAr": "Ahraminfo",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 82,
+      "verification": "verified",
+      "corroborationCount": 6,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 12,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2422,31 +2447,6 @@
       "sourceId": "google_news_ar",
       "sourceName": "Masrawy",
       "sourceNameAr": "Masrawy",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 78,
-      "verification": "verified",
-      "corroborationCount": 2,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 8,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "4bc7c852e8a8",
-      "title": "رابطة الأبطال الإفريقية.. النادي الإفريقي من أجل نتيجة إيجابية في القاهرة",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQemZOT0ZLRTlGUjF6VnJ0UlFBblh1NE9fdHNyQ09xbTd3X25UdjFKWGVRNUVKQXVNdWZkUFlvZDgzVG5BNTNwQWxPYm9pUWJ0Q2EzNTlkU3ZfRDdJOGJVVFpwVVVfLUtKR2Q1QTVJSEx1ZEdRYWVmb0Z3WGVnamZQRnQ5MnpBZDZaUW9Pc2FTR09SOFJ1VDB3NEViY1UycTN6NExaZHVFNlVZdnJhdlZfQjk5aXNxMXpoT2R2cTljS3NjMVNZOHZzR3dENHhVaGxMb1l5U0w4Z3I4a01SNEFKN1pTS2ZRX3V0ZGo5WkZjQS1vQ3FpSzlkQWxIT0JlVVRSVWE4YzM3bnNzR1RESlFoTDRoSXMwUGJIYzg1Y1JJQ2JsMWtTZk1ucXJrd0dNYmd2c0diN2FCbU8tNWU0TjNXY1VReUhSVFYzMG1sNThveE45SzFmVndOWXNRdmFXa09sT3NldXR4N1F4c0MtS0h5MHd0MlVEcGFuTGdpUDhhb3Z4S3dLclhYNG5rQzN6WWVmc2tWdXc5UEhSV0R1b3BxOEw3LWZYMGJFYkFtSWlCTVpzUS1B?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-28T07:58:19.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "جريدة الصباح نيوز",
-      "sourceNameAr": "جريدة الصباح نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "score": 78,
@@ -3185,6 +3185,31 @@
       }
     },
     {
+      "id": "2e0686e59df6",
+      "title": "Ligue 1 : Le Club Sportif Sfaxien, le Club Africain et l'ES Zarzis sanctionnés par la LNFP",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY3owekU2WFpkZnIwaURLRG1wQ0xydjIxYXpLOGdPZjZyMWhGaVhQSUxNb2hkRk1vRjdHek5QMFA2emdRd2FpZnBOZVpXZ2h4MTdXZmpTS1BmU0VTZ1NQSzhZLW9lRTFtWG5jdzF3MHZkLVVQakpYVEszRDFGLTZrTHEyR3dZRDJ5ODBOZ3lIdFd4emR6STBlRWNzcWRHcTR4dHBjeGlIQzJ6TFBaaUlnVkk2RjQ1VkZrRjJEQlVIblpaakRUVXo00gHMAUFVX3lxTE5IOXVDa1VBZWRoTnFfN1JTdG1uZlREVVBnYzN4ejQzcFk0WE1CbUsteXVoN2F2b0dPeWxFSmR1Tmx6emx0X0ZMeGx0bTJnUnpYQkxzajZ5RGdqdGFMUm5KX2JvZnk1ck4wcXJPMGoyZklqUE52MXVfcDhabGxmR243ZE5IRXR6NDA3TkpzNUZmaHd1S0pmMU5JMTV4UXNuMFVGZWJTN0pBYTBhNEVrTjF3WkowWDBfZXFURGZoVlFMUWdDNjJkZ0h0NHpYUQ?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-26T16:41:16.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "kawarji",
+      "sourceName": "Kawarji",
+      "sourceNameAr": "كوارجي",
+      "sourceDomain": "kawarji.com",
+      "sourceCategory": "tunisian_sports",
+      "score": 79,
+      "verification": "verified",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 87,
+        "corroborationBonus": 4,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "1d55fb4cdcd7",
       "title": "أسبقية على الزمالك.. ماذا يقول التاريخ في مواجهات الإفريقي مع أندية مصر؟",
       "summary": "",
@@ -3443,31 +3468,6 @@
       "publishedAt": "2026-11-22T12:10:00.0000000Z",
       "lang": "fr",
       "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Foot Mercato",
-      "sourceNameAr": "Foot Mercato",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 66,
-      "verification": "rumor",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "4fabc140de95",
-      "title": "Résultat Zamalek - Club Africain (1-0) la 1re journée de Ligue des Champions de la CAF 2026/2027 28/11",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTDlSQW1Jck04dFFzNmU5MmJkWHFpc1M1SmtxNlk5RGdIZTg3UXlCV3Z6N0ZaZHowcm1leEE5UnMwc0l0MG93Um9DUV9IRnlfNFhxa3o5QUtONmhOcXRINkgxN2xzNzFaaDdzb2p2bExhWUliYlozRWE5dkVjZVkyenE5Yw?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-13T18:14:53.0000000Z",
-      "lang": "fr",
-      "topic": "caf",
       "isVideo": false,
       "sourceId": "google_news_fr",
       "sourceName": "Foot Mercato",
