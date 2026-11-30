@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:51:31.2322073+00:00",
+  "generatedAt": "2026-11-30T02:50:27.2116962+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -300,7 +300,7 @@
       "D": 82,
       "B": 92,
       "baseScore": 84,
-      "articleCount": 2
+      "articleCount": 1
     },
     {
       "id": "foot24",
@@ -444,7 +444,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 59
+      "articleCount": 60
     },
     {
       "id": "google_news_ar",
@@ -3185,31 +3185,6 @@
       }
     },
     {
-      "id": "66a6ae812ee7",
-      "title": "كيف يُهدد الإفريقي الزمالك؟ 3 أسلحة تكشف مصادر الخطورة",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPbUlRRjNFakFzWU0yTmc3NXc5Vk1Oc3hpTERNTnMtTGhXajlzQTd1UEZXN1Y2UC10QmdoWXU4N2E1aGR1bWZSZWJ4QS1CWGpyU204X2gtVkkwSThzMmJJSGZCc1FfNFY3VGxwbnoxVERqVDhGNVBtVVNEWGxTN09yWVNMREY5QnNuVGRGaG5BTnFBNUZWYlRWYkROTi10SklzWFlhMHpHVkNOazFGZWZDY0lvekNScndiYng5eElnV210XzlaVUdtcEJsN3N0b294QjRXY1hRak0ybDh0TEpleDMwdlhZMC16dG1tVzVlWDA3dVVJRDVzRm8xZGtXQ3d1RkF3X0dFQTBTNFF3bWJndkJSaUtickkzajdadmhrejBUeC1ETmE2RDhaTy1sZS1oSHJwNV9HUngxTFNIVHVMY0Q2Um9UYnVYR1d5MFNDWHlLekcyeDNRU2MwQmtaZ0FBdlFWX2RISjkxTmYwa1oxeUl1aURTRWctdTlBSkhJRXZVWDRvRExiWEw1dmh5dGJOUHZqR3ppMmRXNWlGREMyTTNObjVVSnZqODJHX1dza3NmU3pNSXdBQktaMGs0cEVXdE1jQmlrY2ZuNWVNbTNjWHFiSmxwZ3g5OUJCTVY1MWZlQzY4VklJTA?oc=5",
-      "thumbnail": "",
-      "publishedAt": "2026-11-26T13:15:52.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "score": 77,
-      "verification": "press",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 0,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "9a6c9c176cb9",
       "title": "Ligue des Champions CAF-J2 : Vente en ligne des billets du match Club Africain-Young Africans",
       "summary": "",
@@ -3447,6 +3422,31 @@
       "sourceId": "google_news_ar",
       "sourceName": "إرم نيوز",
       "sourceNameAr": "إرم نيوز",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "179755d84d39",
+      "title": "Résultat Club Africain - Tunis (0-0) la 8e journée de Ligue I Pro (Tunisie) 2026/2027 22/11",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNHNWQnpDdWZtS0JkbEhzZTlpWnpXMTFURzNVVkIyNXhJeWRkeVluQzVFMW1ERG05OFNnN19XeE9xeFBNUHQxOXdpMU1fZ1ZCZ05EeHZPNGhwaWZmUnZBOFd6NUU3RDdKbE1FMklXNTdHREpYbzVTaE1DRnd3aThDR3k2emE?oc=5",
+      "thumbnail": "",
+      "publishedAt": "2026-11-22T12:10:00.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Foot Mercato",
+      "sourceNameAr": "Foot Mercato",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "score": 66,
