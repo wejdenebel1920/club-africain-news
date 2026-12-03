@@ -22,6 +22,7 @@ if (-not (Test-Path (Join-Path $DataDir "matches.json")) -and (Test-Path $Collec
 } else {
     Sync-MatchesBundle -ProjectRoot $ProjectRoot
 }
+Sync-CultureBundles -ProjectRoot $ProjectRoot
 
 $script:Sessions = @{}
 if (Test-Path $SessionsPath) {
@@ -123,6 +124,21 @@ try {
                     $Res.OutputStream.Write($bytes, 0, $bytes.Length)
                 } else {
                     Send-Json -Response $Res -Data ([PSCustomObject]@{ matches = @() })
+                }
+            }
+            elseif (($Path -eq "/api/public/songs" -or $Path -eq "/api/public/tifos") -and $Method -eq "GET") {
+                $kind = if ($Path -eq "/api/public/songs") { "songs" } else { "tifos" }
+                $cPath = Join-Path $DataDir "$kind.json"
+                if (Test-Path $cPath) {
+                    $bytes = [System.IO.File]::ReadAllBytes($cPath)
+                    $Res.ContentType = "application/json; charset=utf-8"
+                    $Res.Headers.Add("Cache-Control", "no-store")
+                    $Res.StatusCode = 200
+                    $Res.OutputStream.Write($bytes, 0, $bytes.Length)
+                } else {
+                    $empty = [PSCustomObject]@{}
+                    Add-Member -InputObject $empty -MemberType NoteProperty -Name $kind -Value @() -Force
+                    Send-Json -Response $Res -Data $empty
                 }
             }
 
@@ -395,6 +411,91 @@ try {
                     Write-Utf8Json -Path $sourcesPath -Object $sourcesCfg -Depth 10
                     Send-Json -Response $Res -Data (Build-AdminPayload -ProjectRoot $ProjectRoot)
                 }
+                elseif ($Path -match "^/api/admin/(songs|tifos)$" -and $Method -eq "POST") {
+                    $kind = $Matches[1]
+                    $body = Read-RequestJson -Request $Req
+                    $data = Get-CultureData -ProjectRoot $ProjectRoot -Kind $kind
+                    $list = New-Object System.Collections.Generic.List[object]
+                    foreach ($x in @($data.$kind)) { if ($null -ne $x) { $list.Add($x) } }
+                    $newId = ($kind.Substring(0, 4)) + "_" + ([guid]::NewGuid().ToString("N").Substring(0, 8))
+                    $dateStr = if ($body.date) { [string]$body.date } else { (Get-Date).ToString("yyyy-MM-dd") }
+                    $yr = if ($body.year) { [int]$body.year } elseif ($dateStr -match "^(\d{4})") { [int]$Matches[1] } else { (Get-Date).Year }
+                    if ($kind -eq "songs") {
+                        $item = [PSCustomObject]@{
+                            id = $newId
+                            title = [string]$body.title
+                            titleAr = [string]$body.titleAr
+                            group = [string]$body.group
+                            groupCode = [string]$body.groupCode
+                            creator = [string]$body.creator
+                            album = [string]$body.album
+                            date = $dateStr
+                            year = $yr
+                            lang = if ($body.lang) { [string]$body.lang } else { "ar" }
+                            theme = [string]$body.theme
+                            lyrics = [string]$body.lyrics
+                            story = [string]$body.story
+                            audioUrl = [string]$body.audioUrl
+                        }
+                    } else {
+                        $item = [PSCustomObject]@{
+                            id = $newId
+                            title = [string]$body.title
+                            titleAr = [string]$body.titleAr
+                            group = [string]$body.group
+                            groupCode = [string]$body.groupCode
+                            creator = [string]$body.creator
+                            date = $dateStr
+                            year = $yr
+                            match = [string]$body.match
+                            competition = [string]$body.competition
+                            stadium = [string]$body.stadium
+                            bannerText = [string]$body.bannerText
+                            story = [string]$body.story
+                            imageUrl = if ($body.imageUrl) { [string]$body.imageUrl } else { "" }
+                            sourceUrl = [string]$body.sourceUrl
+                        }
+                    }
+                    $list.Insert(0, $item)
+                    Save-CultureData -ProjectRoot $ProjectRoot -Kind $kind -ItemsList $list.ToArray()
+                    Send-Json -Response $Res -Data (Build-AdminPayload -ProjectRoot $ProjectRoot)
+                }
+                elseif ($Path -match "^/api/admin/(songs|tifos)/([^/]+)$") {
+                    $kind = $Matches[1]
+                    $itemId = [System.Uri]::UnescapeDataString($Matches[2])
+                    $data = Get-CultureData -ProjectRoot $ProjectRoot -Kind $kind
+                    $list = New-Object System.Collections.Generic.List[object]
+                    foreach ($x in @($data.$kind)) { if ($null -ne $x) { $list.Add($x) } }
+
+                    if ($Method -eq "PUT") {
+                        $body = Read-RequestJson -Request $Req
+                        foreach ($it in $list) {
+                            if ([string]$it.id -eq $itemId) {
+                                foreach ($p in $body.PSObject.Properties) {
+                                    if ($p.Name -ne "id") {
+                                        Add-Member -InputObject $it -MemberType NoteProperty -Name $p.Name -Value $p.Value -Force
+                                    }
+                                }
+                                if ($it.date -and ([string]$it.date) -match "^(\d{4})" -and -not $body.PSObject.Properties["year"]) {
+                                    Add-Member -InputObject $it -MemberType NoteProperty -Name "year" -Value ([int]$Matches[1]) -Force
+                                }
+                                break
+                            }
+                        }
+                        Save-CultureData -ProjectRoot $ProjectRoot -Kind $kind -ItemsList $list.ToArray()
+                        Send-Json -Response $Res -Data (Build-AdminPayload -ProjectRoot $ProjectRoot)
+                    }
+                    elseif ($Method -eq "DELETE") {
+                        for ($i = $list.Count - 1; $i -ge 0; $i--) {
+                            if ([string]$list[$i].id -eq $itemId) { $list.RemoveAt($i) }
+                        }
+                        Save-CultureData -ProjectRoot $ProjectRoot -Kind $kind -ItemsList $list.ToArray()
+                        Send-Json -Response $Res -Data (Build-AdminPayload -ProjectRoot $ProjectRoot)
+                    }
+                    else {
+                        Send-Json -Response $Res -Data ([PSCustomObject]@{ error = "Method Not Allowed" }) -StatusCode 405
+                    }
+                }
                 else {
                     Send-Json -Response $Res -Data ([PSCustomObject]@{ error = "Not Found" }) -StatusCode 404
                 }
@@ -404,6 +505,8 @@ try {
             else {
                 if ($Path -eq "/") { $Path = "/index.html" }
                 elseif ($Path -eq "/stats" -or $Path -eq "/stats/") { $Path = "/stats.html" }
+                elseif ($Path -eq "/chansons" -or $Path -eq "/chansons/") { $Path = "/chansons.html" }
+                elseif ($Path -eq "/tifos" -or $Path -eq "/tifos/") { $Path = "/tifos.html" }
                 elseif ($Path -eq "/admin" -or $Path -eq "/admin/") { $Path = "/admin.html" }
 
                 $rel = $Path.TrimStart("/").Replace("/", "\")

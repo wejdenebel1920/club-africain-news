@@ -1,34 +1,86 @@
-# Club Africain News — Football V1 (FR / عربي)
+# Club Africain News — Portail Football, Matchcenter & Curva Nord (FR / عربي)
 
-Agrégateur quotidien d'actualités football du **Club Africain** (100 % sources gratuites, zéro dépendance externe requise sous Windows, et prêt pour un hébergement statique gratuit sur mobile).
+Portail web complet et bilingue (**Français / Arabe**, LTR/RTL) dédié au **Club Africain** : agrégateur d'actualités football 100 % sources gratuites, centre statistique automatisé (**CA Stats** via Bzzoiro Sports Data API v2), bibliothèques culturelles (**Chansons & Paroles** et **Tifos & Histoires**), console d'administration locale (`/admin`) et déploiement statique autonome (PWA) sur **GitHub Pages**.
 
-## Fonctionnalités
-- **Bilingue Français / Arabe (RTL/LTR)** dès la V1.
-- **Périmètre Football V1** : Ligue 1, Coupes nationales, Ligue des Champions CAF, Effectif & Infirmerie, Mercato, Communiqués & Vidéos officielles.
-- **Collecte 100 % gratuite** :
-  - Chaîne YouTube officielle (`@ClubAfricainOfficielle`) via flux Atom gratuit.
-  - Flux RSS/Atom directs de la presse tunisienne (`Mosaïque FM` FR/AR, `Kawarji`, `Diwan FM`).
-  - Agrégation Google News RSS (FR + AR) couvrant `La Presse`, `Le Quotidien`, `Foot24`, `Tunisie Numérique`, `beIN Sports`, `CAFOnline`, `Winwin/Kooora`, etc.
-- **Menu « CA Stats » (`/stats` / `stats.html`)** : archives des matchs du Club Africain (`data/matches.json`), statistiques collectives, chronologie des événements et notes individuelles des joueurs.
-- **Console d'administration locale (`/admin`)** + **Mode Statique / PWA mobile** (`public/` autonome avec `manifest.json` et `icon.svg`).
+> 📘 **Documentation technique complète** : consultez [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md) pour le guide détaillé de l'architecture, des API, des scripts PowerShell, de la sécurité et du déploiement.
 
 ---
 
-## Option A — Lancement local sur PC Windows
-1. Double-cliquez sur **`start.bat`** (collecte les flux en direct et ouvre `http://localhost:8088`).
-2. Ou en ligne de commande :
+## Fonctionnalités principales
+
+- **Portail Actualités (`index.html` / `/`)** :
+  - Collecte gratuite via flux RSS/Atom (`YouTube @ClubAfricainOfficielle`, `Mosaïque FM` FR/AR, `Kawarji`, `Diwan FM`, `Google News RSS` FR/AR) orchestrée par `scripts/collect.ps1`.
+  - Barème de fiabilité pondéré (`/100`), corroboration multi-sources et filtrage par rubriques (`CAF CL`, `Ligue 1 & Coupes`, `Effectif & Infirmerie`, `Mercato`, `Officiel & Vidéos`).
+  - Bandeaux **Flash Info**, **Prochain Match** et section vidéo **CA TV**.
+- **CA Stats — Matchcenter & Archives (`stats.html` / `/stats`)** :
+  - Synchronisation automatisée avec **Bzzoiro Sports Data API v2** via `scripts/collect_stats.ps1`.
+  - Match en direct, prochains matchs avec probabilités IA (`1 / X / 2`, `xG`), archives des matchs (statistiques collectives avec barres comparatives, événements, compositions, notes individuelles des joueurs), classements **Ligue 1** & **CAF Champions League**, forme sur 10 matchs, leaders, staff technique et effectif.
+- **Bibliothèque des Chansons & Paroles (`chansons.html` / `/chansons`)** :
+  - Répertoire des chants et albums de la Curva Nord (1998–2026), filtrable par groupe ultras / créateur (`AW95`, `LC03`, `NV07`, `DC07`, `CN`), par date/année et par recherche plein texte, avec lecteur de paroles et copie rapide.
+- **Bibliothèque des Tifos & Histoires (`tifos.html` / `/tifos`)** :
+  - Archives historiques des tifos et *dakhlas* (1995–2026) avec photos vérifiées (`public/assets/tifos/`), messages de banderoles, stades, contextes et récits, filtrables par groupe ultras et par date.
+- **Console Rédaction (`admin.html` / `/admin`)** :
+  - Authentification locale par jeton (`sessions.json`), lancement à la demande de la collecte RSS et de la synchronisation Bzzoiro, modération, rédaction manuelle, gestion des bandeaux, flux, barèmes et CRUD complet des **Chansons** et **Tifos**.
+
+---
+
+## Lancement rapide en local (Windows)
+
+1. *(Optionnel pour CA Stats)* Copiez `config/secrets.example.json` vers `config/secrets.json` (ignoré par Git) et renseignez votre clé Bzzoiro :
+   ```json
+   {
+     "bzzoiroApiKey": "VOTRE_CLE_API_BZZOIRO"
+   }
+   ```
+2. Double-cliquez sur **`start.bat`** ou lancez en PowerShell :
    ```powershell
    powershell -ExecutionPolicy Bypass -File scripts\collect.ps1
+   powershell -ExecutionPolicy Bypass -File scripts\collect_stats.ps1
    powershell -ExecutionPolicy Bypass -File scripts\server.ps1 -Port 8088
    ```
+3. Accédez aux interfaces :
+   - Portail public : `http://localhost:8088/`
+   - CA Stats : `http://localhost:8088/stats`
+   - Chansons : `http://localhost:8088/chansons`
+   - Tifos : `http://localhost:8088/tifos`
+   - Console Rédaction : `http://localhost:8088/admin` *(mot de passe par défaut : `ca1920`, modifiable dans Paramètres)*
 
 ---
 
-## Option B — Mise en ligne gratuite pour téléphone (GitHub Pages + mise à jour auto)
-Le dossier `public/` est désormais **100 % autonome** et accompagné du workflow `.github/workflows/deploy.yml` :
-1. Créez un dépôt public sur **GitHub** (ex. `club-africain-news`) et déposez tout le contenu de `E:\club-africain-news` sur la branche `main`.
-2. Sur GitHub, allez dans **Settings → Pages → Build and deployment → Source** et choisissez **GitHub Actions**.
-3. Allez dans l'onglet **Actions** → **Update & Deploy Club Africain News** → cliquez sur **Run workflow** (ensuite il s'exécutera automatiquement 2 fois par jour à 10h00 et 22h00, heure de Tunis).
-4. Ouvrez l'URL `https://<votre-pseudo>.github.io/club-africain-news/` sur votre téléphone et utilisez **« Ajouter à l'écran d'accueil »** pour l'installer comme une application mobile.
+## Architecture rapide
 
-*(Fonctionne aussi avec **Cloudflare Pages** ou **Netlify** en choisissant `public` comme dossier de publication.)*
+```text
+club-africain-news/
+├── config/
+│   ├── site.json              # Titres, bandeaux, modération, hash mot de passe admin
+│   ├── sources.json           # Sources, pondération F/R/C/D/B et flux RSS/Atom
+│   └── secrets.example.json   # Modèle de secrets locaux (copier vers secrets.json, gitignored)
+├── data/                      # Sources de vérité JSON + bundles JS générés
+├── docs/
+│   └── DOCUMENTATION.md       # Documentation technique et fonctionnelle détaillée
+├── public/                    # Site statique autonome (PWA) publié sur GitHub Pages
+│   ├── assets/tifos/          # Photos locales vérifiées des tifos
+│   ├── data/                  # Copies JSON + JS (window.__CA_*_DATA__) pour mode statique / file://
+│   ├── index.html, app.js
+│   ├── stats.html, stats.js
+│   ├── chansons.html, chansons.js
+│   ├── tifos.html, tifos.js
+│   ├── admin.html, admin.js, admin.css
+│   └── styles.css
+├── scripts/
+│   ├── collect.ps1            # Collecteur RSS / YouTube Atom + scoring
+│   ├── collect_stats.ps1      # Collecteur Bzzoiro Sports Data API v2
+│   ├── cms_helper.ps1         # Fusion CMS, génération JSON/JS et helpers
+│   └── server.ps1             # Serveur HTTP local + API publique & admin
+├── .github/workflows/deploy.yml
+└── start.bat
+```
+
+---
+
+## Déploiement GitHub Pages
+
+Le dossier `public/` est 100 % autonome (données embarquées en `.json` et `.js`) et déployé automatiquement par `.github/workflows/deploy.yml` sur GitHub Pages :
+1. Sur GitHub : **Settings → Pages → Build and deployment → Source** → **GitHub Actions**.
+2. Ajoutez le secret `BZZOIRO_API_KEY` dans **Settings → Secrets and variables → Actions** si vous synchronisez les statistiques en CI.
+3. Déclenchez un déploiement via un `push` sur `main` ou depuis l'onglet **Actions → Run workflow**.

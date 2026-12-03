@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#dc052d" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Chansons &amp; Paroles — Curva Nord Club Africain | أغاني النادي الإفريقي</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Aller au contenu</a>
+
+  <!-- Main Sticky Club Header -->
+  <header class="fcb-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-ca.svg" alt="Club Africain" class="crest-logo" />
+        <div class="brand-text">
+          <strong id="site-title">CLUB AFRICAIN</strong>
+          <span id="site-subtitle" class="brand-sub" data-i18n="songsHeaderSub">Curva Nord • Chansons &amp; Paroles</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" class="main-nav-link" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" class="main-nav-link" data-i18n="menuStats">CA Stats</a>
+        <a href="chansons.html" class="main-nav-link active" data-i18n="menuSongs">Chansons</a>
+        <a href="tifos.html" class="main-nav-link" data-i18n="menuTifos">Tifos</a>
+        <a href="index.html#official-channels" class="main-nav-link" data-i18n="menuClub">Club &amp; Canaux</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button id="btn-lang-fr" class="lang-btn active" type="button">FR</button>
+          <button id="btn-lang-ar" class="lang-btn" type="button">عربي</button>
+        </div>
+        <a href="/admin" class="header-admin-link" data-i18n="adminLink">Admin</a>
+        <button id="btn-mobile-menu" class="hamburger-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer hidden" role="dialog" aria-modal="true" aria-label="Menu mobile">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div class="drawer-brand">
+          <img src="assets/logo-ca.svg" alt="Club Africain" />
+          <strong>CLUB AFRICAIN</strong>
+        </div>
+        <button id="btn-drawer-close" class="drawer-close" type="button" aria-label="Fermer">✕</button>
+      </div>
+      <nav class="drawer-links">
+        <a href="index.html" class="drawer-link" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" class="drawer-link" data-i18n="menuStats">CA Stats</a>
+        <a href="chansons.html" class="drawer-link active" data-i18n="menuSongs">Chansons</a>
+        <a href="tifos.html" class="drawer-link" data-i18n="menuTifos">Tifos</a>
+        <a href="index.html#official-channels" class="drawer-link" data-i18n="menuClub">Club &amp; Canaux</a>
+        <a href="/admin" class="drawer-link" data-i18n="adminFooterLink">Console d'administration</a>
+      </nav>
+      <div class="drawer-footer">
+        <div class="lang-switch" role="group" aria-label="Language mobile">
+          <button id="mob-lang-fr" class="lang-btn active" type="button">FR</button>
+          <button id="mob-lang-ar" class="lang-btn" type="button">عربي</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="stats-stadium-hero culture-hero-songs">
+      <div class="container stats-hero-inner">
+        <div>
+          <h1 data-i18n="songsTitle">BIBLIOTHÈQUE DES CHANSONS &amp; PAROLES</h1>
+          <p class="stats-hero-sub" data-i18n="songsSubtitle">Chants historiques, hymnes de la Curva Nord et paroles classées par groupe ultras, créateur et date.</p>
+        </div>
+        <div class="stats-kpi-row">
+          <div class="stats-kpi-box">
+            <strong id="kpi-songs-count">—</strong>
+            <span data-i18n="kpiSongs">Chants archivés</span>
+          </div>
+          <div class="stats-kpi-box">
+            <strong id="kpi-songs-groups">—</strong>
+            <span data-i18n="kpiGroups">Groupes / Créateurs</span>
+          </div>
+          <div class="stats-kpi-box">
+            <strong id="kpi-songs-span">—</strong>
+            <span data-i18n="kpiSpan">Période</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="stats-toolbar-head">
+          <div id="songs-notice" class="stats-notice hidden"></div>
+          <span class="meta-updated" id="songs-count-label"></span>
+        </div>
+
+        <!-- Group Quick Filter Chips -->
+        <div id="songs-group-chips" class="culture-chips-row"></div>
+
+        <!-- Search & Date/Sort Filters -->
+        <div class="filters-bar stats-filters-4">
+          <input id="songs-search" type="search" enterkeyhint="search" data-i18n-placeholder="songsSearchPh" placeholder="Rechercher un titre, des paroles, un album..." />
+          <select id="songs-group" aria-label="Groupe ultras / Créateur">
+            <option value="" data-i18n="allGroups">Tous les groupes / créateurs</option>
+          </select>
+          <select id="songs-year" aria-label="Année / Date">
+            <option value="" data-i18n="allYears">Toutes les dates</option>
+          </select>
+          <select id="songs-sort" aria-label="Tri">
+            <option value="date_desc" data-i18n="sortNewest">Plus récents d'abord</option>
+            <option value="date_asc" data-i18n="sortOldest">Plus anciens d'abord</option>
+            <option value="group" data-i18n="sortByGroup">Par groupe / créateur</option>
+          </select>
+        </div>
+
+        <div id="songs-grid" class="culture-grid">
+          <div class="empty-card" data-i18n="loading">Chargement…</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lyrics Reader Modal -->
+  <div id="lyrics-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lyrics-modal-title">
+    <div class="modal-card">
+      <button id="lyrics-modal-close" class="modal-close" type="button" aria-label="Fermer">✕</button>
+      <div id="lyrics-modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="fcb-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-logo-row">
+          <img src="assets/logo-ca.svg" alt="Club Africain" />
+          <strong>CLUB AFRICAIN — CURVA NORD ARCHIVES</strong>
+        </div>
+        <p data-i18n="songsFooterNote">Bibliothèque culturelle des chants du Club Africain — classée par groupe ultras, créateur et date.</p>
+      </div>
+      <div class="footer-links-col">
+        <a href="index.html" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" data-i18n="menuStats">CA Stats</a>
+        <a href="chansons.html" data-i18n="menuSongs">Chansons</a>
+        <a href="tifos.html" data-i18n="menuTifos">Tifos</a>
+        <a href="/admin" data-i18n="adminFooterLink">Console d'administration</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/songs.js"></script>
+  <script src="chansons.js"></script>
+</body>
+</html>

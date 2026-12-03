@@ -2301,10 +2301,12 @@ button, a, [role="button"], .topic-tab, .lang-btn {
 .avail-inj { background: #fee2e2; color: #991b1b; }
 
 @media (max-width: 1024px) {
+  .main-nav-link { padding: 7px 10px; font-size: 0.98rem; }
   .upcoming-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .form-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .squad-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .staff-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .culture-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 768px) {
@@ -2312,7 +2314,308 @@ button, a, [role="button"], .topic-tab, .lang-btn {
   .leaders-grid,
   .form-summary-grid,
   .squad-grid,
-  .staff-grid {
+  .staff-grid,
+  .culture-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* 11. Curva Nord Libraries: Chansons & Tifos */
+.culture-hero-songs {
+  background:
+    linear-gradient(110deg, rgba(16, 12, 24, 0.94) 0%, rgba(140, 10, 32, 0.84) 55%, rgba(0, 14, 41, 0.9) 100%),
+    url("assets/tifos/fb-2026-09-06-humanity.jpg") center / cover no-repeat;
+}
+
+.culture-hero-tifos {
+  background:
+    linear-gradient(110deg, rgba(220, 5, 45, 0.85) 0%, rgba(0, 14, 41, 0.9) 60%, rgba(0, 14, 41, 0.96) 100%),
+    url("assets/tifos/fb-2026-09-06-humanity.jpg") center / cover no-repeat;
+}
+
+.culture-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.culture-chip {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.culture-chip.active {
+  background: var(--fcb-red);
+  border-color: var(--fcb-red);
+  color: #fff;
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.culture-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tifo-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.tifo-card-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.tifo-visual {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: var(--fcb-navy);
+  overflow: hidden;
+}
+
+#tifo-modal .modal-thumb {
+  max-height: 70vh;
+  object-fit: contain;
+  background: #0b1120;
+}
+
+.tifo-visual.tifo-archive-art,
+.tifo-visual.is-fallback {
+  background:
+    repeating-linear-gradient(
+      135deg,
+      rgba(220, 5, 45, 0.9) 0px,
+      rgba(220, 5, 45, 0.9) 24px,
+      rgba(0, 14, 41, 0.94) 24px,
+      rgba(0, 14, 41, 0.94) 48px
+    );
+}
+
+.tifo-archive-center {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px 18px 36px;
+  background: radial-gradient(circle at center, rgba(0, 14, 41, 0.72) 0%, rgba(0, 14, 41, 0.9) 100%);
+  color: #fff;
+  gap: 5px;
+}
+
+.tifo-archive-crest {
+  font-family: "Barlow Condensed", "Cairo", sans-serif;
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: 8px;
+  padding: 2px 12px;
+  background: rgba(220, 5, 45, 0.75);
+}
+
+.tifo-archive-slogan {
+  font-family: "Barlow Condensed", "Cairo", sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.2;
+  max-width: 28ch;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.tifo-archive-center small {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.tifo-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tifo-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 14, 41, 0.2) 0%, rgba(0, 14, 41, 0.72) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 10px 12px;
+}
+
+.tifo-year-pill {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--fcb-navy);
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.culture-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ultras-badge {
+  display: inline-block;
+  background: var(--fcb-red);
+  color: #fff;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-family: "Barlow Condensed", "Cairo", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.culture-date {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.culture-group-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--fcb-navy);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.culture-title {
+  margin: 0;
+  font-family: "Barlow Condensed", "Cairo", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.culture-subtitle {
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.culture-meta-line {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.lyrics-preview {
+  margin: 4px 0;
+  padding: 10px 12px;
+  background: var(--bg);
+  border-inline-start: 3px solid var(--fcb-red);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  color: var(--ink);
+}
+
+.tifo-banner-quote {
+  background: #fff5f6;
+  border: 1px solid #f7c5ce;
+  color: var(--fcb-red-dark);
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.culture-excerpt {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.culture-card-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.culture-modal-badges {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.culture-story-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+
+.culture-story-box p {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.lyrics-full-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.lyrics-full-box {
+  margin: 0;
+  padding: 14px 16px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--fcb-red);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.85;
+  white-space: pre-wrap;
+  color: var(--ink);
 }

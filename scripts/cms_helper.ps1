@@ -367,6 +367,9 @@ function Build-AdminPayload {
 
     $sources = if ($news -and $news.sources) { @($news.sources) } elseif ($sourcesCfg -and $sourcesCfg.sources) { @($sourcesCfg.sources) } else { @() }
 
+    $songsData = Get-CultureData -ProjectRoot $ProjectRoot -Kind "songs"
+    $tifosData = Get-CultureData -ProjectRoot $ProjectRoot -Kind "tifos"
+
     return [PSCustomObject]@{
         generatedAt = if ($news) { [string]$news.generatedAt } else { (Get-Date).ToString("o") }
         stats = [PSCustomObject]@{
@@ -382,6 +385,8 @@ function Build-AdminPayload {
         feeds = [object[]]$mergedFeeds
         sources = [object[]]$sources
         articles = [object[]]$allArticles
+        songs = [object[]]@($songsData.songs | Where-Object { $null -ne $_ })
+        tifos = [object[]]@($tifosData.tifos | Where-Object { $null -ne $_ })
     }
 }
 
@@ -402,19 +407,65 @@ function Sync-PublicJsBundle {
     [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "news.json"), $json, $script:Utf8NoBom)
 }
 
-function Sync-MatchesBundle {
-    param([string]$ProjectRoot)
-    $matchesJsonPath = [System.IO.Path]::Combine($ProjectRoot, "data", "matches.json")
-    if (-not (Test-Path $matchesJsonPath)) { return }
-    $json = [System.IO.File]::ReadAllText($matchesJsonPath, [System.Text.Encoding]::UTF8)
-    $jsContent = "window.__CA_MATCHES_DATA__ = " + $json + ";"
+function Sync-DataJsonBundle {
+    param([string]$ProjectRoot, [string]$BaseName, [string]$GlobalVarName)
+    $srcJsonPath = [System.IO.Path]::Combine($ProjectRoot, "data", "$BaseName.json")
+    if (-not (Test-Path $srcJsonPath)) { return }
+    $json = [System.IO.File]::ReadAllText($srcJsonPath, [System.Text.Encoding]::UTF8)
+    $jsContent = "window.$GlobalVarName = " + $json + ";"
 
-    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($ProjectRoot, "data", "matches.js"), $jsContent, $script:Utf8NoBom)
+    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($ProjectRoot, "data", "$BaseName.js"), $jsContent, $script:Utf8NoBom)
 
     $pubDataDir = [System.IO.Path]::Combine($ProjectRoot, "public", "data")
     if (-not (Test-Path $pubDataDir)) {
         New-Item -ItemType Directory -Path $pubDataDir -Force | Out-Null
     }
-    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "matches.json"), $json, $script:Utf8NoBom)
-    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "matches.js"), $jsContent, $script:Utf8NoBom)
+    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "$BaseName.json"), $json, $script:Utf8NoBom)
+    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "$BaseName.js"), $jsContent, $script:Utf8NoBom)
+}
+
+function Sync-MatchesBundle {
+    param([string]$ProjectRoot)
+    Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "matches" -GlobalVarName "__CA_MATCHES_DATA__"
+}
+
+function Get-CultureData {
+    param([string]$ProjectRoot, [ValidateSet("songs", "tifos")][string]$Kind)
+    $path = [System.IO.Path]::Combine($ProjectRoot, "data", "$Kind.json")
+    $data = Read-Utf8Json -Path $path
+    if ($null -eq $data) {
+        $obj = [PSCustomObject]@{
+            generatedAt = (Get-Date).ToString("o")
+            notice = ""
+        }
+        Add-Member -InputObject $obj -MemberType NoteProperty -Name $Kind -Value @() -Force
+        Write-Utf8Json -Path $path -Object $obj -Depth 10
+        return $obj
+    }
+    return $data
+}
+
+function Save-CultureData {
+    param([string]$ProjectRoot, [ValidateSet("songs", "tifos")][string]$Kind, $ItemsList, [string]$Notice = "")
+    $path = [System.IO.Path]::Combine($ProjectRoot, "data", "$Kind.json")
+    $existing = Get-CultureData -ProjectRoot $ProjectRoot -Kind $Kind
+    $finalNotice = if ($Notice) { $Notice } else { [string]$existing.notice }
+    $list = New-Object System.Collections.ArrayList
+    foreach ($it in @($ItemsList)) {
+        if ($null -ne $it) { [void]$list.Add($it) }
+    }
+    $obj = [PSCustomObject]@{
+        generatedAt = (Get-Date).ToString("o")
+        notice = $finalNotice
+    }
+    Add-Member -InputObject $obj -MemberType NoteProperty -Name $Kind -Value $list -Force
+    Write-Utf8Json -Path $path -Object $obj -Depth 10
+    $globalVar = if ($Kind -eq "songs") { "__CA_SONGS_DATA__" } else { "__CA_TIFOS_DATA__" }
+    Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName $Kind -GlobalVarName $globalVar
+}
+
+function Sync-CultureBundles {
+    param([string]$ProjectRoot)
+    Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "songs" -GlobalVarName "__CA_SONGS_DATA__"
+    Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "tifos" -GlobalVarName "__CA_TIFOS_DATA__"
 }

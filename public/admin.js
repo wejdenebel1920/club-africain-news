@@ -11,6 +11,7 @@
       adminConsole: "Console Rédaction",
       navDashboard: "Tableau de bord",
       navArticles: "Articles & Modération",
+      navCulture: "Chansons & Tifos",
       navBanners: "Match & Flash Info",
       navSources: "Sources & Flux RSS",
       navSettings: "Paramètres",
@@ -72,6 +73,7 @@
       adminConsole: "لوحة التحرير",
       navDashboard: "لوحة القيادة",
       navArticles: "المقالات والمراقبة",
+      navCulture: "الأغاني والتيفوهات",
       navBanners: "المباراة والخبر العاجل",
       navSources: "المصادر وخلاصات RSS",
       navSettings: "الإعدادات",
@@ -406,10 +408,58 @@
       .join("");
   }
 
+  function renderCulture() {
+    const songs = state.data.songs || [];
+    const tifos = state.data.tifos || [];
+
+    const songsEl = document.getElementById("adm-songs-list");
+    if (songsEl) {
+      songsEl.innerHTML = songs.map((s) => `
+        <div class="adm-article-row">
+          <div class="adm-article-main">
+            <div class="adm-badges">
+              <span class="badge badge-feat">${escapeHtml(s.groupCode || "CA")}</span>
+              <span class="badge badge-info">${escapeHtml(s.group || "")}</span>
+              <span class="badge badge-info">${escapeHtml(s.date || s.year || "—")}</span>
+            </div>
+            <h4>${escapeHtml(s.title)}</h4>
+            <div class="muted-text">${escapeHtml(s.album || "")}</div>
+          </div>
+          <div class="adm-article-actions">
+            <button type="button" class="btn btn-sm btn-outline" data-edit-song="${escapeHtml(s.id)}">${escapeHtml(t("btnEdit"))}</button>
+            <button type="button" class="btn btn-sm btn-danger" data-delete-song="${escapeHtml(s.id)}">${escapeHtml(t("btnDelete"))}</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    const tifosEl = document.getElementById("adm-tifos-list");
+    if (tifosEl) {
+      tifosEl.innerHTML = tifos.map((tf) => `
+        <div class="adm-article-row">
+          <div class="adm-article-main">
+            <div class="adm-badges">
+              <span class="badge badge-feat">${escapeHtml(tf.groupCode || "CA")}</span>
+              <span class="badge badge-info">${escapeHtml(tf.group || "")}</span>
+              <span class="badge badge-info">${escapeHtml(tf.date || tf.year || "—")}</span>
+            </div>
+            <h4>${escapeHtml(tf.title)}</h4>
+            <div class="muted-text">${escapeHtml(tf.match || "")} ${tf.stadium ? `• ${escapeHtml(tf.stadium)}` : ""}</div>
+          </div>
+          <div class="adm-article-actions">
+            <button type="button" class="btn btn-sm btn-outline" data-edit-tifo="${escapeHtml(tf.id)}">${escapeHtml(t("btnEdit"))}</button>
+            <button type="button" class="btn btn-sm btn-danger" data-delete-tifo="${escapeHtml(tf.id)}">${escapeHtml(t("btnDelete"))}</button>
+          </div>
+        </div>
+      `).join("");
+    }
+  }
+
   function renderAll() {
     if (!state.data) return;
     renderDashboard();
     renderArticles();
+    renderCulture();
     renderBannersAndSettings();
     renderSourcesAndFeeds();
   }
@@ -760,6 +810,139 @@
     document.getElementById(cid).addEventListener("click", () => {
       document.getElementById("source-editor-modal").classList.add("hidden");
     });
+  });
+
+  function openSongModal(song = null) {
+    document.getElementById("song-modal-title").textContent = song ? "Modifier la chanson" : "Nouvelle chanson";
+    document.getElementById("edit-song-id").value = song ? song.id : "";
+    document.getElementById("edit-song-title").value = song ? (song.title || "") : "";
+    document.getElementById("edit-song-title-ar").value = song ? (song.titleAr || "") : "";
+    document.getElementById("edit-song-group").value = song ? (song.group || "") : "";
+    document.getElementById("edit-song-code").value = song ? (song.groupCode || "") : "";
+    document.getElementById("edit-song-creator").value = song ? (song.creator || "") : "";
+    document.getElementById("edit-song-album").value = song ? (song.album || "") : "";
+    document.getElementById("edit-song-date").value = song ? (song.date || "") : "";
+    document.getElementById("edit-song-lang").value = song ? (song.lang || "ar") : "ar";
+    document.getElementById("edit-song-theme").value = song ? (song.theme || "") : "";
+    document.getElementById("edit-song-lyrics").value = song ? (song.lyrics || "") : "";
+    document.getElementById("edit-song-story").value = song ? (song.story || "") : "";
+    document.getElementById("edit-song-audio").value = song ? (song.audioUrl || "") : "";
+    document.getElementById("song-editor-modal").classList.remove("hidden");
+  }
+
+  function openTifoModal(tf = null) {
+    document.getElementById("tifo-modal-title").textContent = tf ? "Modifier le tifo" : "Nouveau tifo";
+    document.getElementById("edit-tifo-id").value = tf ? tf.id : "";
+    document.getElementById("edit-tifo-title").value = tf ? (tf.title || "") : "";
+    document.getElementById("edit-tifo-title-ar").value = tf ? (tf.titleAr || "") : "";
+    document.getElementById("edit-tifo-group").value = tf ? (tf.group || "") : "";
+    document.getElementById("edit-tifo-code").value = tf ? (tf.groupCode || "") : "";
+    document.getElementById("edit-tifo-creator").value = tf ? (tf.creator || "") : "";
+    document.getElementById("edit-tifo-date").value = tf ? (tf.date || "") : "";
+    document.getElementById("edit-tifo-match").value = tf ? (tf.match || "") : "";
+    document.getElementById("edit-tifo-stadium").value = tf ? (tf.stadium || "") : "";
+    document.getElementById("edit-tifo-banner").value = tf ? (tf.bannerText || "") : "";
+    document.getElementById("edit-tifo-story").value = tf ? (tf.story || "") : "";
+    document.getElementById("edit-tifo-img").value = tf ? (tf.imageUrl || "") : "";
+    document.getElementById("edit-tifo-src").value = tf ? (tf.sourceUrl || "") : "";
+    document.getElementById("tifo-editor-modal").classList.remove("hidden");
+  }
+
+  document.getElementById("btn-new-song").addEventListener("click", () => openSongModal(null));
+  document.getElementById("btn-new-tifo").addEventListener("click", () => openTifoModal(null));
+  ["song-close", "song-cancel"].forEach((id) => document.getElementById(id).addEventListener("click", () => document.getElementById("song-editor-modal").classList.add("hidden")));
+  ["tifo-close", "tifo-cancel"].forEach((id) => document.getElementById(id).addEventListener("click", () => document.getElementById("tifo-editor-modal").classList.add("hidden")));
+
+  document.getElementById("adm-songs-list").addEventListener("click", async (e) => {
+    const ed = e.target.closest("[data-edit-song]");
+    if (ed) {
+      const s = (state.data.songs || []).find((x) => x.id === ed.getAttribute("data-edit-song"));
+      if (s) openSongModal(s);
+      return;
+    }
+    const del = e.target.closest("[data-delete-song]");
+    if (del) {
+      if (!confirm("Supprimer cette chanson ?")) return;
+      try {
+        state.data = await api(`/api/admin/songs/${encodeURIComponent(del.getAttribute("data-delete-song"))}`, { method: "DELETE" });
+        renderAll();
+        showToast(t("savedMsg"));
+      } catch (err) { showToast(err.message, true); }
+    }
+  });
+
+  document.getElementById("adm-tifos-list").addEventListener("click", async (e) => {
+    const ed = e.target.closest("[data-edit-tifo]");
+    if (ed) {
+      const tf = (state.data.tifos || []).find((x) => x.id === ed.getAttribute("data-edit-tifo"));
+      if (tf) openTifoModal(tf);
+      return;
+    }
+    const del = e.target.closest("[data-delete-tifo]");
+    if (del) {
+      if (!confirm("Supprimer ce tifo ?")) return;
+      try {
+        state.data = await api(`/api/admin/tifos/${encodeURIComponent(del.getAttribute("data-delete-tifo"))}`, { method: "DELETE" });
+        renderAll();
+        showToast(t("savedMsg"));
+      } catch (err) { showToast(err.message, true); }
+    }
+  });
+
+  document.getElementById("song-editor-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const id = document.getElementById("edit-song-id").value;
+    const payload = {
+      title: document.getElementById("edit-song-title").value.trim(),
+      titleAr: document.getElementById("edit-song-title-ar").value.trim(),
+      group: document.getElementById("edit-song-group").value.trim(),
+      groupCode: document.getElementById("edit-song-code").value.trim(),
+      creator: document.getElementById("edit-song-creator").value.trim(),
+      album: document.getElementById("edit-song-album").value.trim(),
+      date: document.getElementById("edit-song-date").value.trim(),
+      lang: document.getElementById("edit-song-lang").value,
+      theme: document.getElementById("edit-song-theme").value.trim(),
+      lyrics: document.getElementById("edit-song-lyrics").value.trim(),
+      story: document.getElementById("edit-song-story").value.trim(),
+      audioUrl: document.getElementById("edit-song-audio").value.trim()
+    };
+    try {
+      state.data = await api(id ? `/api/admin/songs/${encodeURIComponent(id)}` : "/api/admin/songs", {
+        method: id ? "PUT" : "POST",
+        body: JSON.stringify(payload)
+      });
+      document.getElementById("song-editor-modal").classList.add("hidden");
+      renderAll();
+      showToast(t("savedMsg"));
+    } catch (err) { showToast(err.message, true); }
+  });
+
+  document.getElementById("tifo-editor-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const id = document.getElementById("edit-tifo-id").value;
+    const payload = {
+      title: document.getElementById("edit-tifo-title").value.trim(),
+      titleAr: document.getElementById("edit-tifo-title-ar").value.trim(),
+      group: document.getElementById("edit-tifo-group").value.trim(),
+      groupCode: document.getElementById("edit-tifo-code").value.trim(),
+      creator: document.getElementById("edit-tifo-creator").value.trim(),
+      date: document.getElementById("edit-tifo-date").value.trim(),
+      match: document.getElementById("edit-tifo-match").value.trim(),
+      stadium: document.getElementById("edit-tifo-stadium").value.trim(),
+      bannerText: document.getElementById("edit-tifo-banner").value.trim(),
+      story: document.getElementById("edit-tifo-story").value.trim(),
+      imageUrl: document.getElementById("edit-tifo-img").value.trim(),
+      sourceUrl: document.getElementById("edit-tifo-src").value.trim()
+    };
+    try {
+      state.data = await api(id ? `/api/admin/tifos/${encodeURIComponent(id)}` : "/api/admin/tifos", {
+        method: id ? "PUT" : "POST",
+        body: JSON.stringify(payload)
+      });
+      document.getElementById("tifo-editor-modal").classList.add("hidden");
+      renderAll();
+      showToast(t("savedMsg"));
+    } catch (err) { showToast(err.message, true); }
   });
 
   // Boot

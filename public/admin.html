@@ -45,6 +45,7 @@
         <nav class="side-nav" aria-label="Menu administration">
           <button class="side-nav-btn active" data-tab="dashboard" data-i18n="navDashboard">Tableau de bord</button>
           <button class="side-nav-btn" data-tab="articles" data-i18n="navArticles">Articles &amp; Modération</button>
+          <button class="side-nav-btn" data-tab="culture" data-i18n="navCulture">Chansons &amp; Tifos</button>
           <button class="side-nav-btn" data-tab="banners" data-i18n="navBanners">Match &amp; Flash Info</button>
           <button class="side-nav-btn" data-tab="sources" data-i18n="navSources">Sources &amp; Flux RSS</button>
           <button class="side-nav-btn" data-tab="settings" data-i18n="navSettings">Paramètres</button>
@@ -341,7 +342,111 @@
           </div>
         </form>
       </section>
+
+      <!-- Tab: Chansons & Tifos -->
+      <section id="tab-culture" class="admin-tab">
+        <div class="panel" style="margin-bottom: 18px;">
+          <div class="panel-head">
+            <h3 data-i18n="songsManageTitle">Bibliothèque des Chansons &amp; Paroles</h3>
+            <div style="display:flex;gap:8px;">
+              <a href="/chansons" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Voir Chansons ↗</a>
+              <button type="button" id="btn-new-song" class="btn btn-sm btn-primary">+ Nouvelle chanson</button>
+            </div>
+          </div>
+          <div id="adm-songs-list" class="adm-articles-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h3 data-i18n="tifosManageTitle">Bibliothèque des Tifos &amp; Histoires</h3>
+            <div style="display:flex;gap:8px;">
+              <a href="/tifos" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Voir Tifos ↗</a>
+              <button type="button" id="btn-new-tifo" class="btn btn-sm btn-primary">+ Nouveau tifo</button>
+            </div>
+          </div>
+          <div id="adm-tifos-list" class="adm-articles-list"></div>
+        </div>
+      </section>
     </div>
+  </div>
+
+  <!-- Modal: Create / Edit Song -->
+  <div id="song-editor-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <form id="song-editor-form" class="modal-card">
+      <div class="modal-head">
+        <h3 id="song-modal-title">Nouvelle chanson</h3>
+        <button type="button" id="song-close" class="modal-close">✕</button>
+      </div>
+      <input type="hidden" id="edit-song-id" />
+      <div class="form-grid">
+        <div class="two-cols">
+          <div><label class="field-label">Titre (FR) *</label><input type="text" id="edit-song-title" required /></div>
+          <div><label class="field-label">Titre (AR)</label><input type="text" id="edit-song-title-ar" dir="rtl" /></div>
+        </div>
+        <div class="two-cols">
+          <div><label class="field-label">Groupe Ultras / Catégorie *</label><input type="text" id="edit-song-group" placeholder="ex: African Winners (AW95)" required /></div>
+          <div><label class="field-label">Sigle (Badge)</label><input type="text" id="edit-song-code" placeholder="ex: AW95, LC03, NV07, DC07" /></div>
+        </div>
+        <div class="two-cols">
+          <div><label class="field-label">Créateur</label><input type="text" id="edit-song-creator" /></div>
+          <div><label class="field-label">Album / Contexte</label><input type="text" id="edit-song-album" /></div>
+        </div>
+        <div class="two-cols">
+          <div><label class="field-label">Date (YYYY-MM-DD)</label><input type="text" id="edit-song-date" placeholder="2020-10-04" /></div>
+          <div>
+            <label class="field-label">Langue</label>
+            <select id="edit-song-lang"><option value="ar">AR / Tunisien</option><option value="mixed">Mixte</option><option value="fr">FR</option></select>
+          </div>
+        </div>
+        <div><label class="field-label">Thème</label><input type="text" id="edit-song-theme" /></div>
+        <div><label class="field-label">Paroles *</label><textarea id="edit-song-lyrics" rows="5" required></textarea></div>
+        <div><label class="field-label">Histoire / Contexte</label><textarea id="edit-song-story" rows="2"></textarea></div>
+        <div><label class="field-label">Lien Audio / YouTube</label><input type="url" id="edit-song-audio" placeholder="https://..." /></div>
+        <div class="modal-actions">
+          <button type="button" id="song-cancel" class="btn btn-outline">Annuler</button>
+          <button type="submit" class="btn btn-primary">Enregistrer</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- Modal: Create / Edit Tifo -->
+  <div id="tifo-editor-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <form id="tifo-editor-form" class="modal-card">
+      <div class="modal-head">
+        <h3 id="tifo-modal-title">Nouveau tifo</h3>
+        <button type="button" id="tifo-close" class="modal-close">✕</button>
+      </div>
+      <input type="hidden" id="edit-tifo-id" />
+      <div class="form-grid">
+        <div class="two-cols">
+          <div><label class="field-label">Titre du tifo (FR) *</label><input type="text" id="edit-tifo-title" required /></div>
+          <div><label class="field-label">Titre (AR)</label><input type="text" id="edit-tifo-title-ar" dir="rtl" /></div>
+        </div>
+        <div class="two-cols">
+          <div><label class="field-label">Groupe Ultras *</label><input type="text" id="edit-tifo-group" placeholder="ex: Leaders Clubistes (LC03)" required /></div>
+          <div><label class="field-label">Sigle (Badge)</label><input type="text" id="edit-tifo-code" placeholder="ex: LC03, AW95" /></div>
+        </div>
+        <div class="two-cols">
+          <div><label class="field-label">Créateur</label><input type="text" id="edit-tifo-creator" /></div>
+          <div><label class="field-label">Date (YYYY-MM-DD)</label><input type="text" id="edit-tifo-date" placeholder="2023-05-07" /></div>
+        </div>
+        <div class="two-cols">
+          <div><label class="field-label">Match / Occasion</label><input type="text" id="edit-tifo-match" /></div>
+          <div><label class="field-label">Stade</label><input type="text" id="edit-tifo-stadium" placeholder="Stade Hammadi Agrebi, Radès" /></div>
+        </div>
+        <div><label class="field-label">Message / Banderole</label><input type="text" id="edit-tifo-banner" /></div>
+        <div><label class="field-label">Histoire du tifo *</label><textarea id="edit-tifo-story" rows="4" required></textarea></div>
+        <div class="two-cols">
+          <div><label class="field-label">Image (URL ou assets/tifos/...)</label><input type="text" id="edit-tifo-img" placeholder="https://... ou assets/tifos/..." /></div>
+          <div><label class="field-label">Lien Source / Média</label><input type="url" id="edit-tifo-src" placeholder="https://..." /></div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="tifo-cancel" class="btn btn-outline">Annuler</button>
+          <button type="submit" class="btn btn-primary">Enregistrer</button>
+        </div>
+      </div>
+    </form>
   </div>
 
   <!-- Modal: Create / Edit Article -->
