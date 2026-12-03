@@ -14,7 +14,7 @@
   <div id="login-screen" class="login-screen">
     <form id="login-form" class="login-card">
       <div class="login-brand">
-        <div class="crest">CA</div>
+        <img src="assets/logo-ca.svg" alt="Club Africain" style="width:44px;height:44px;object-fit:contain;background:#fff;border-radius:50%;padding:3px;border:1px solid var(--border);flex-shrink:0;" />
         <div>
           <h1 data-i18n="loginTitle">Console d'administration</h1>
           <p data-i18n="loginSub">Club Africain News — Rédaction &amp; Modération</p>
@@ -35,7 +35,7 @@
     <aside class="sidebar">
       <div class="sidebar-top">
         <div class="sidebar-brand">
-          <div class="crest">CA</div>
+          <img src="assets/logo-ca.svg" alt="Club Africain" style="width:40px;height:40px;object-fit:contain;background:#fff;border-radius:50%;padding:3px;flex-shrink:0;" />
           <div>
             <strong>CA Admin</strong>
             <small data-i18n="adminConsole">Console Rédaction</small>
@@ -69,6 +69,7 @@
         </div>
         <div class="header-actions">
           <button id="btn-new-article-top" class="btn btn-dark" type="button" data-i18n="newArticleBtn">+ Nouvel article</button>
+          <button id="btn-collect-stats" class="btn btn-outline" type="button" data-i18n="collectStatsBtn">↻ Sync Stats</button>
           <button id="btn-collect-now" class="btn btn-primary" type="button" data-i18n="collectNowBtn">↻ Lancer la collecte RSS</button>
         </div>
       </header>
@@ -100,9 +101,21 @@
           </div>
         </div>
 
+        <div class="panel" style="margin-bottom: 18px;">
+          <div class="panel-head">
+            <h3 data-i18n="statsSyncTitle">Synchronisation CA Stats (Bzzoiro API v2)</h3>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a href="/stats" target="_blank" rel="noopener" class="btn btn-sm btn-outline" data-i18n="viewStatsPage">Voir CA Stats ↗</a>
+              <button type="button" class="btn btn-sm btn-primary" data-sync-action="stats" data-i18n="collectStatsBtn">↻ Sync Stats</button>
+            </div>
+          </div>
+          <div id="dashboard-stats-sync" class="stats-sync-grid"></div>
+        </div>
+
         <div class="panel">
           <div class="panel-head">
             <h3 data-i18n="feedsStatusTitle">État des flux gratuits (RSS / YouTube Atom)</h3>
+            <button type="button" class="btn btn-sm btn-outline" data-sync-action="news" data-i18n="collectNowBtn">↻ Lancer la collecte RSS</button>
           </div>
           <div id="dashboard-feeds-grid" class="feeds-grid"></div>
         </div>
@@ -223,7 +236,10 @@
       <!-- Tab: Sources & Feeds -->
       <section id="tab-sources" class="admin-tab">
         <div class="panel" style="margin-bottom: 18px;">
-          <h3 data-i18n="feedsManageTitle">Gestion des flux RSS / YouTube Atom</h3>
+          <div class="panel-head">
+            <h3 data-i18n="feedsManageTitle">Gestion des flux RSS / YouTube Atom</h3>
+            <button type="button" class="btn btn-sm btn-primary" data-sync-action="news" data-i18n="collectNowBtn">↻ Lancer la collecte RSS</button>
+          </div>
           <div id="adm-feeds-list" class="adm-feeds-list"></div>
 
           <form id="add-feed-form" class="add-feed-form">

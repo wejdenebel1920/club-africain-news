@@ -1,5 +1,7 @@
-# Sessions administratives actives (ne pas pousser)
+# Sessions administratives actives et secrets locaux (ne pas pousser)
 data/sessions.json
+config/secrets.json
+.env
 
 # Fichiers temporaires et logs
 *.log

@@ -9,12 +9,18 @@ $ErrorActionPreference = "Stop"
 $PublicDir = Join-Path $ProjectRoot "public"
 $DataDir = Join-Path $ProjectRoot "data"
 $CollectScript = Join-Path $PSScriptRoot "collect.ps1"
+$CollectStatsScript = Join-Path $PSScriptRoot "collect_stats.ps1"
 $SessionsPath = Join-Path $DataDir "sessions.json"
 
 if (-not (Test-Path (Join-Path $DataDir "news.json"))) {
     & $CollectScript -ProjectRoot $ProjectRoot | Out-Null
 } else {
     Sync-PublicJsBundle -ProjectRoot $ProjectRoot
+}
+if (-not (Test-Path (Join-Path $DataDir "matches.json")) -and (Test-Path $CollectStatsScript)) {
+    try { & $CollectStatsScript -ProjectRoot $ProjectRoot | Out-Null } catch {}
+} else {
+    Sync-MatchesBundle -ProjectRoot $ProjectRoot
 }
 
 $script:Sessions = @{}
@@ -107,6 +113,18 @@ try {
                 $payload = Build-PublicPayload -ProjectRoot $ProjectRoot
                 Send-Json -Response $Res -Data $payload
             }
+            elseif ($Path -eq "/api/public/matches" -and $Method -eq "GET") {
+                $matchesPath = Join-Path $DataDir "matches.json"
+                if (Test-Path $matchesPath) {
+                    $bytes = [System.IO.File]::ReadAllBytes($matchesPath)
+                    $Res.ContentType = "application/json; charset=utf-8"
+                    $Res.Headers.Add("Cache-Control", "no-store")
+                    $Res.StatusCode = 200
+                    $Res.OutputStream.Write($bytes, 0, $bytes.Length)
+                } else {
+                    Send-Json -Response $Res -Data ([PSCustomObject]@{ matches = @() })
+                }
+            }
 
             # --- ADMIN AUTH ---
             elseif ($Path -eq "/api/admin/login" -and $Method -eq "POST") {
@@ -148,9 +166,19 @@ try {
                     Send-Json -Response $Res -Data (Build-AdminPayload -ProjectRoot $ProjectRoot)
                 }
                 elseif ($Path -eq "/api/admin/collect" -and $Method -eq "POST") {
-                    $collectOutput = (& $CollectScript -ProjectRoot $ProjectRoot | Out-String)
+                    $collectOutput = (& $CollectScript -ProjectRoot $ProjectRoot *>&1 | Out-String)
                     $state = Build-AdminPayload -ProjectRoot $ProjectRoot
-                    Add-Member -InputObject $state -MemberType NoteProperty -Name "collectLog" -Value $collectOutput -Force
+                    Add-Member -InputObject $state -MemberType NoteProperty -Name "collectLog" -Value $collectOutput.Trim() -Force
+                    Send-Json -Response $Res -Data $state
+                }
+                elseif ($Path -eq "/api/admin/collect-stats" -and $Method -eq "POST") {
+                    $statsOutput = if (Test-Path $CollectStatsScript) {
+                        (& $CollectStatsScript -ProjectRoot $ProjectRoot *>&1 | Out-String)
+                    } else {
+                        "collect_stats.ps1 introuvable."
+                    }
+                    $state = Build-AdminPayload -ProjectRoot $ProjectRoot
+                    Add-Member -InputObject $state -MemberType NoteProperty -Name "collectStatsLog" -Value $statsOutput.Trim() -Force
                     Send-Json -Response $Res -Data $state
                 }
                 elseif ($Path -eq "/api/admin/articles" -and $Method -eq "POST") {
@@ -375,6 +403,7 @@ try {
             # --- STATIC FILES & PAGE ROUTES ---
             else {
                 if ($Path -eq "/") { $Path = "/index.html" }
+                elseif ($Path -eq "/stats" -or $Path -eq "/stats/") { $Path = "/stats.html" }
                 elseif ($Path -eq "/admin" -or $Path -eq "/admin/") { $Path = "/admin.html" }
 
                 $rel = $Path.TrimStart("/").Replace("/", "\")
@@ -397,12 +426,14 @@ try {
                 }
             }
         } catch {
-            $Res.StatusCode = 500
-            $err = [System.Text.Encoding]::UTF8.GetBytes((ConvertTo-Json -InputObject ([PSCustomObject]@{ error = $_.Exception.Message })))
-            $Res.ContentType = "application/json; charset=utf-8"
-            $Res.OutputStream.Write($err, 0, $err.Length)
+            try {
+                $Res.StatusCode = 500
+                $err = [System.Text.Encoding]::UTF8.GetBytes((ConvertTo-Json -InputObject ([PSCustomObject]@{ error = $_.Exception.Message })))
+                $Res.ContentType = "application/json; charset=utf-8"
+                $Res.OutputStream.Write($err, 0, $err.Length)
+            } catch {}
         } finally {
-            $Res.Close()
+            try { $Res.Close() } catch {}
         }
     }
 } finally {

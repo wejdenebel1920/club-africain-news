@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Maher Kanzari",
+    "nameAr": "ماهر الكنزاري",
+    "roleFr": "Entraîneur principal",
+    "roleAr": "المدرب الرئيسي",
+    "nationality": "Tunisie",
+    "category": "head"
+  },
+  {
+    "name": "Ahmed Touihri",
+    "nameAr": "أحمد التويحري",
+    "roleFr": "Entraîneur adjoint",
+    "roleAr": "مساعد مدرب",
+    "nationality": "Tunisie",
+    "category": "assistant"
+  },
+  {
+    "name": "Khaled Melliti",
+    "nameAr": "خالد المليتي",
+    "roleFr": "Entraîneur adjoint",
+    "roleAr": "مساعد مدرب",
+    "nationality": "Tunisie",
+    "category": "assistant"
+  },
+  {
+    "name": "Sami Zammit",
+    "nameAr": "سامي الزميط",
+    "roleFr": "Entraîneur adjoint",
+    "roleAr": "مساعد مدرب",
+    "nationality": "Tunisie",
+    "category": "assistant"
+  },
+  {
+    "name": "Mohamed Amine Ksiksi",
+    "nameAr": "محمد أمين الكسيكسي",
+    "roleFr": "Entraîneur des gardiens",
+    "roleAr": "مدرب الحراس",
+    "nationality": "Tunisie",
+    "category": "goalkeeper"
+  },
+  {
+    "name": "Ammar Nebigh",
+    "nameAr": "عمار النابغ",
+    "roleFr": "Préparateur physique",
+    "roleAr": "معد بدني",
+    "nationality": "Tunisie",
+    "category": "fitness"
+  },
+  {
+    "name": "Raouf Hammami",
+    "nameAr": "رؤوف الحمامي",
+    "roleFr": "Préparateur physique adjoint",
+    "roleAr": "معد بدني مساعد",
+    "nationality": "Tunisie",
+    "category": "fitness"
+  }
+]

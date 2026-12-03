@@ -9,12 +9,16 @@ function Read-Utf8Json {
 }
 
 function Write-Utf8Json {
-    param([string]$Path, $Object, [int]$Depth = 10)
+    param([string]$Path, $Object, [int]$Depth = 10, [switch]$Compress)
     $dir = Split-Path -Parent $Path
     if (-not (Test-Path $dir)) {
         New-Item -ItemType Directory -Path $dir -Force | Out-Null
     }
-    $json = ConvertTo-Json -InputObject $Object -Depth $Depth
+    $json = if ($Compress) {
+        ConvertTo-Json -InputObject $Object -Depth $Depth -Compress
+    } else {
+        ConvertTo-Json -InputObject $Object -Depth $Depth
+    }
     [System.IO.File]::WriteAllText($Path, $json, $script:Utf8NoBom)
 }
 
@@ -226,10 +230,10 @@ function Get-MergedArticles {
     }
 
     if ($merged.Count -eq 0) {
-        return ,@()
+        return @()
     }
     $sorted = @($merged | Sort-Object @{Expression = "featured"; Descending = $true}, @{Expression = "publishedAt"; Descending = $true}, @{Expression = "score"; Descending = $true})
-    return ,$sorted
+    return $sorted
 }
 
 function Build-PublicPayload {
@@ -237,7 +241,7 @@ function Build-PublicPayload {
     $news = Read-Utf8Json -Path ([System.IO.Path]::Combine($ProjectRoot, "data", "news.json"))
     $sourcesCfg = Read-Utf8Json -Path ([System.IO.Path]::Combine($ProjectRoot, "config", "sources.json"))
     $publicSite = Get-PublicSiteConfig -ProjectRoot $ProjectRoot
-    $allArticles = Get-MergedArticles -ProjectRoot $ProjectRoot
+    $allArticles = @(Get-MergedArticles -ProjectRoot $ProjectRoot | Where-Object { $null -ne $_ })
 
     $published = @($allArticles | Where-Object { $_.status -eq "published" } | ForEach-Object {
         [PSCustomObject]@{
@@ -294,7 +298,44 @@ function Build-AdminPayload {
     $news = Read-Utf8Json -Path ([System.IO.Path]::Combine($ProjectRoot, "data", "news.json"))
     $sourcesCfg = Read-Utf8Json -Path ([System.IO.Path]::Combine($ProjectRoot, "config", "sources.json"))
     $publicSite = Get-PublicSiteConfig -ProjectRoot $ProjectRoot
-    $allArticles = @(Get-MergedArticles -ProjectRoot $ProjectRoot)
+    $allArticles = @(Get-MergedArticles -ProjectRoot $ProjectRoot | Where-Object { $null -ne $_ })
+
+    $matchesData = Read-Utf8Json -Path ([System.IO.Path]::Combine($ProjectRoot, "data", "matches.json"))
+    $statsSync = $null
+    if ($matchesData) {
+        $l1Rank = $null
+        $l1Pts = $null
+        if ($matchesData.standings -and $matchesData.standings.ligue1 -and $matchesData.standings.ligue1.standings) {
+            $caRow = @($matchesData.standings.ligue1.standings | Where-Object { [int]$_.team_id -eq 1899 } | Select-Object -First 1)
+            if ($caRow.Count -gt 0) {
+                $l1Rank = $caRow[0].position
+                $l1Pts = $caRow[0].pts
+            }
+        }
+        $statsSync = [PSCustomObject]@{
+            ok = $true
+            generatedAt = [string]$matchesData.generatedAt
+            source = [string]$matchesData.source
+            matchesCount = @($matchesData.matches | Where-Object { $null -ne $_ }).Count
+            upcomingCount = @($matchesData.upcoming | Where-Object { $null -ne $_ }).Count
+            squadCount = @($matchesData.squad | Where-Object { $null -ne $_ }).Count
+            liveCount = @($matchesData.live | Where-Object { $null -ne $_ }).Count
+            ligue1Rank = $l1Rank
+            ligue1Pts = $l1Pts
+        }
+    } else {
+        $statsSync = [PSCustomObject]@{
+            ok = $false
+            generatedAt = $null
+            source = "Bzzoiro Sports Data API v2"
+            matchesCount = 0
+            upcomingCount = 0
+            squadCount = 0
+            liveCount = 0
+            ligue1Rank = $null
+            ligue1Pts = $null
+        }
+    }
 
     $publishedCount = @($allArticles | Where-Object { $_.status -eq "published" }).Count
     $hiddenCount = @($allArticles | Where-Object { $_.status -eq "hidden" }).Count
@@ -337,6 +378,7 @@ function Build-AdminPayload {
             rumors = $rumorCount
         }
         site = $publicSite
+        statsSync = $statsSync
         feeds = [object[]]$mergedFeeds
         sources = [object[]]$sources
         articles = [object[]]$allArticles
@@ -358,4 +400,21 @@ function Sync-PublicJsBundle {
     }
     [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "news.js"), $jsContent, $script:Utf8NoBom)
     [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "news.json"), $json, $script:Utf8NoBom)
+}
+
+function Sync-MatchesBundle {
+    param([string]$ProjectRoot)
+    $matchesJsonPath = [System.IO.Path]::Combine($ProjectRoot, "data", "matches.json")
+    if (-not (Test-Path $matchesJsonPath)) { return }
+    $json = [System.IO.File]::ReadAllText($matchesJsonPath, [System.Text.Encoding]::UTF8)
+    $jsContent = "window.__CA_MATCHES_DATA__ = " + $json + ";"
+
+    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($ProjectRoot, "data", "matches.js"), $jsContent, $script:Utf8NoBom)
+
+    $pubDataDir = [System.IO.Path]::Combine($ProjectRoot, "public", "data")
+    if (-not (Test-Path $pubDataDir)) {
+        New-Item -ItemType Directory -Path $pubDataDir -Force | Out-Null
+    }
+    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "matches.json"), $json, $script:Utf8NoBom)
+    [System.IO.File]::WriteAllText([System.IO.Path]::Combine($pubDataDir, "matches.js"), $jsContent, $script:Utf8NoBom)
 }

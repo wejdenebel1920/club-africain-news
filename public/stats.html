@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#dc052d" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>CA Stats — Matchcenter &amp; Archives | إحصائيات النادي الإفريقي</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Aller au contenu</a>
+
+  <!-- Main Sticky Club Header -->
+  <header class="fcb-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-ca.svg" alt="Club Africain" class="crest-logo" />
+        <div class="brand-text">
+          <strong id="site-title">CLUB AFRICAIN</strong>
+          <span id="site-subtitle" class="brand-sub" data-i18n="statsHeaderSub">CA Stats • Matchcenter &amp; Archives</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" class="main-nav-link" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" class="main-nav-link active" data-i18n="menuStats">CA Stats</a>
+        <a href="index.html#official-channels" class="main-nav-link" data-i18n="menuClub">Club &amp; Canaux</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button id="btn-lang-fr" class="lang-btn active" type="button">FR</button>
+          <button id="btn-lang-ar" class="lang-btn" type="button">عربي</button>
+        </div>
+        <a href="/admin" class="header-admin-link" data-i18n="adminLink">Admin</a>
+        <button id="btn-mobile-menu" class="hamburger-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer hidden" role="dialog" aria-modal="true" aria-label="Menu mobile">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div class="drawer-brand">
+          <img src="assets/logo-ca.svg" alt="Club Africain" />
+          <strong>CLUB AFRICAIN</strong>
+        </div>
+        <button id="btn-drawer-close" class="drawer-close" type="button" aria-label="Fermer">✕</button>
+      </div>
+      <nav class="drawer-links">
+        <a href="index.html" class="drawer-link" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" class="drawer-link active" data-i18n="menuStats">CA Stats</a>
+        <a href="index.html#official-channels" class="drawer-link" data-i18n="menuClub">Club &amp; Canaux</a>
+        <a href="/admin" class="drawer-link" data-i18n="adminFooterLink">Console d'administration</a>
+      </nav>
+      <div class="drawer-footer">
+        <div class="lang-switch" role="group" aria-label="Language mobile">
+          <button id="mob-lang-fr" class="lang-btn active" type="button">FR</button>
+          <button id="mob-lang-ar" class="lang-btn" type="button">عربي</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Stadium Hero Banner for Matchcenter -->
+    <section class="stats-stadium-hero">
+      <div class="container stats-hero-inner">
+        <div>
+          <h1 data-i18n="archiveTitle">CA STATS — MATCHCENTER &amp; ARCHIVES</h1>
+          <p class="stats-hero-sub" data-i18n="archiveSubtitle">Classements en direct, calendrier &amp; prédictions, statistiques collectives, compositions et notes des joueurs.</p>
+        </div>
+        <div class="stats-kpi-row">
+          <div class="stats-kpi-box">
+            <strong id="kpi-matches">—</strong>
+            <span data-i18n="kpiMatches">Matchs archivés</span>
+          </div>
+          <div class="stats-kpi-box">
+            <strong id="kpi-rank">—</strong>
+            <span data-i18n="kpiRank">Rang Ligue 1</span>
+          </div>
+          <div class="stats-kpi-box">
+            <strong id="kpi-points">—</strong>
+            <span data-i18n="kpiPoints">Points (L1)</span>
+          </div>
+          <div class="stats-kpi-box">
+            <strong id="kpi-form-pills" class="hero-form-pills">—</strong>
+            <span data-i18n="kpiForm">Forme récente</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="stats-toolbar-head">
+          <div id="stats-notice" class="stats-notice hidden"></div>
+          <span class="meta-updated" id="stats-updated" data-i18n="loadingArchives">Chargement des archives…</span>
+        </div>
+
+        <!-- Live Match Banner (when CA is playing live) -->
+        <div id="live-match-banner" class="live-match-banner hidden"></div>
+
+        <!-- Upcoming Fixtures & AI Predictions -->
+        <section id="upcoming-section" class="upcoming-section hidden">
+          <div class="section-subhead">
+            <h2 data-i18n="upcomingTitle">Prochains matchs &amp; Prédictions IA</h2>
+            <button id="btn-toggle-upcoming" class="btn-link-muted hidden" type="button" data-i18n="showAllUpcoming">Voir tout le calendrier</button>
+          </div>
+          <div id="upcoming-grid" class="upcoming-grid"></div>
+        </section>
+
+        <!-- Matchcenter Main Tabs -->
+        <div class="stats-tabs" role="tablist" aria-label="Sections Matchcenter">
+          <button class="stats-tab-btn active" type="button" role="tab" aria-selected="true" data-tab="matches" data-i18n="tabMatches">Matchs &amp; Archives</button>
+          <button class="stats-tab-btn" type="button" role="tab" aria-selected="false" data-tab="standings" data-i18n="tabStandings">Classements</button>
+          <button class="stats-tab-btn" type="button" role="tab" aria-selected="false" data-tab="squad" data-i18n="tabSquad">Effectif &amp; Leaders</button>
+        </div>
+
+        <!-- Panel 1: Matches & Archives -->
+        <div id="panel-matches" class="stats-tab-panel active">
+          <div class="filters-bar stats-filters-4">
+            <input id="stats-search" type="search" enterkeyhint="search" data-i18n-placeholder="searchOpponentPh" placeholder="Rechercher un adversaire ou une équipe..." />
+            <select id="stats-competition" aria-label="Compétition">
+              <option value="" data-i18n="allCompetitions">Toutes les compétitions</option>
+            </select>
+            <select id="stats-season" aria-label="Saison">
+              <option value="" data-i18n="allSeasons">Toutes les saisons</option>
+            </select>
+            <select id="stats-outcome" aria-label="Résultat">
+              <option value="" data-i18n="allOutcomes">Tous les résultats</option>
+              <option value="W" data-i18n="outcomeWin">Victoires</option>
+              <option value="D" data-i18n="outcomeDraw">Nuls</option>
+              <option value="L" data-i18n="outcomeLoss">Défaites</option>
+            </select>
+          </div>
+
+          <section class="matches-list" id="matches-list">
+            <div class="empty-card" data-i18n="loading">Chargement…</div>
+          </section>
+        </div>
+
+        <!-- Panel 2: Standings -->
+        <div id="panel-standings" class="stats-tab-panel">
+          <div id="standings-container" class="standings-stack"></div>
+        </div>
+
+        <!-- Panel 3: Squad & Leaders -->
+        <div id="panel-squad" class="stats-tab-panel">
+          <div id="form-summary-container" class="form-summary-grid"></div>
+          <div id="leaders-container" class="leaders-grid"></div>
+          <div id="staff-block" class="staff-block hidden">
+            <div class="section-subhead">
+              <h2 data-i18n="staffTitle">Staff Technique</h2>
+            </div>
+            <div id="staff-grid" class="staff-grid"></div>
+          </div>
+          <div class="squad-block">
+            <div class="section-subhead">
+              <h2 data-i18n="squadTitle">Effectif Club Africain</h2>
+              <div class="squad-filters">
+                <input id="squad-search" type="search" data-i18n-placeholder="squadSearchPh" placeholder="Filtrer un joueur..." />
+                <select id="squad-pos" aria-label="Poste">
+                  <option value="" data-i18n="allPositions">Tous les postes</option>
+                  <option value="G" data-i18n="posG">Gardiens</option>
+                  <option value="D" data-i18n="posD">Défenseurs</option>
+                  <option value="M" data-i18n="posM">Milieux</option>
+                  <option value="F" data-i18n="posF">Attaquants</option>
+                </select>
+              </div>
+            </div>
+            <div id="squad-grid" class="squad-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fcb-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-logo-row">
+          <img src="assets/logo-ca.svg" alt="Club Africain" />
+          <strong>CA STATS — MATCHCENTER</strong>
+        </div>
+        <p data-i18n="statsFooterNote">CA Stats — Archive indépendante et non officielle alimentée par Bzzoiro Sports Data (API v2) et nos archives vérifiées.</p>
+      </div>
+      <div class="footer-links-col">
+        <a href="index.html" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" data-i18n="menuStats">CA Stats</a>
+        <a href="/admin" data-i18n="adminFooterLink">Console d'administration</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Static bundle for file:// and static hosting -->
+  <script src="data/matches.js"></script>
+  <script src="stats.js"></script>
+</body>
+</html>

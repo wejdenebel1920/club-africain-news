@@ -17,12 +17,23 @@
       viewPublicSite: "Voir le site public ↗",
       logoutBtn: "Déconnexion",
       newArticleBtn: "+ Nouvel article",
+      collectStatsBtn: "↻ Sync Stats",
       collectNowBtn: "↻ Lancer la collecte RSS",
       kpiTotal: "Total articles",
       kpiPublished: "Publiés (Public)",
       kpiHidden: "Masqués / Brouillons",
       kpiFeatured: "À la Une (Épinglés)",
       kpiManual: "Articles rédaction",
+      statsSyncTitle: "Synchronisation CA Stats (Bzzoiro API v2)",
+      viewStatsPage: "Voir CA Stats ↗",
+      syncSourceLabel: "Source",
+      syncLastLabel: "Dernière sync",
+      syncMatchesLabel: "Matchs archivés",
+      syncUpcomingLabel: "À venir",
+      syncRankLabel: "Ligue 1",
+      syncSquadLabel: "Effectif",
+      notSyncedYet: "Non synchronisé",
+      syncRunning: "Synchronisation en cours…",
       feedsStatusTitle: "État des flux gratuits (RSS / YouTube Atom)",
       admSearchPh: "Rechercher un article, une source...",
       statusAll: "Tous les statuts",
@@ -48,6 +59,7 @@
       confirmDelete: "Supprimer définitivement cet article ?",
       confirmDeleteFeed: "Supprimer ce flux RSS ?",
       collectDone: "Collecte RSS terminée avec succès.",
+      collectStatsDone: "Statistiques Bzzoiro synchronisées avec succès.",
       savedMsg: "Modifications enregistrées et publiées.",
       lastCollect: "Dernière collecte :"
     },
@@ -66,12 +78,23 @@
       viewPublicSite: "معاينة الموقع العام ↗",
       logoutBtn: "تسجيل الخروج",
       newArticleBtn: "+ مقال جديد",
+      collectStatsBtn: "↻ تحديث الإحصائيات",
       collectNowBtn: "↻ تشغيل جمع الأخبار",
       kpiTotal: "إجمالي المقالات",
       kpiPublished: "منشورة (للعموم)",
       kpiHidden: "مخفية / مسودة",
       kpiFeatured: "أخبار رئيسية",
       kpiManual: "مقالات التحرير",
+      statsSyncTitle: "مزامنة إحصائيات النادي (Bzzoiro API v2)",
+      viewStatsPage: "معاينة صفحة الإحصائيات ↗",
+      syncSourceLabel: "المصدر",
+      syncLastLabel: "آخر مزامنة",
+      syncMatchesLabel: "مباريات مؤرشفة",
+      syncUpcomingLabel: "مباريات قادمة",
+      syncRankLabel: "الرابطة 1",
+      syncSquadLabel: "اللاعبون",
+      notSyncedYet: "غير متزامن",
+      syncRunning: "جاري التحديث…",
       feedsStatusTitle: "حالة الخلاصات المجانية",
       admSearchPh: "ابحث عن مقال أو مصدر...",
       statusAll: "كل الحالات",
@@ -97,6 +120,7 @@
       confirmDelete: "هل تريد حذف هذا المقال نهائياً؟",
       confirmDeleteFeed: "هل تريد حذف هذه الخلاصة؟",
       collectDone: "تم تحديث الخلاصات بنجاح.",
+      collectStatsDone: "تم تحديث إحصائيات النادي بنجاح.",
       savedMsg: "تم حفظ التغييرات وتحديث الموقع.",
       lastCollect: "آخر تجميع:"
     }
@@ -202,6 +226,38 @@
       ? `${t("lastCollect")} ${formatDate(state.data.generatedAt)}`
       : "";
 
+    const ss = state.data.statsSync || {};
+    const statsSyncEl = document.getElementById("dashboard-stats-sync");
+    if (statsSyncEl) {
+      const rankTxt = ss.ligue1Rank ? `${ss.ligue1Rank}e (${ss.ligue1Pts ?? 0} pts)` : "—";
+      statsSyncEl.innerHTML = `
+        <div class="sync-stat-box">
+          <span>${escapeHtml(t("syncSourceLabel"))}</span>
+          <strong><span class="dot ${ss.ok ? "dot-ok" : "dot-err"}"></span>${escapeHtml(ss.source || "Bzzoiro API v2")}</strong>
+        </div>
+        <div class="sync-stat-box">
+          <span>${escapeHtml(t("syncLastLabel"))}</span>
+          <strong>${ss.generatedAt ? escapeHtml(formatDate(ss.generatedAt)) : escapeHtml(t("notSyncedYet"))}</strong>
+        </div>
+        <div class="sync-stat-box">
+          <span>${escapeHtml(t("syncMatchesLabel"))}</span>
+          <strong>${ss.matchesCount ?? 0}</strong>
+        </div>
+        <div class="sync-stat-box">
+          <span>${escapeHtml(t("syncUpcomingLabel"))}</span>
+          <strong>${ss.upcomingCount ?? 0}</strong>
+        </div>
+        <div class="sync-stat-box">
+          <span>${escapeHtml(t("syncSquadLabel"))}</span>
+          <strong>${ss.squadCount ?? 0}</strong>
+        </div>
+        <div class="sync-stat-box">
+          <span>${escapeHtml(t("syncRankLabel"))}</span>
+          <strong>${escapeHtml(rankTxt)}</strong>
+        </div>
+      `;
+    }
+
     const feeds = state.data.feeds || [];
     document.getElementById("dashboard-feeds-grid").innerHTML = feeds
       .map((f) => {
@@ -304,13 +360,16 @@
     document.getElementById("adm-feeds-list").innerHTML = feeds
       .map((f) => {
         const enabled = f.enabled !== false;
+        const dotCls = !enabled ? "dot-off" : f.ok ? "dot-ok" : "dot-err";
+        const counts = enabled && f.fetchedCount != null ? ` • ${f.keptCount || 0}/${f.fetchedCount || 0}` : "";
         return `
           <div class="adm-feed-row">
             <div>
-              <strong>${escapeHtml(f.id)}</strong>
+              <strong><span class="dot ${dotCls}"></span>${escapeHtml(f.id)}</strong>
               <span class="badge badge-info">${escapeHtml(f.type)}</span>
-              <span class="badge badge-info">${escapeHtml((f.lang || "").toUpperCase())}</span>
+              <span class="badge badge-info">${escapeHtml((f.lang || "").toUpperCase())}${counts}</span>
               <div class="muted-text">${escapeHtml(f.url)}</div>
+              ${f.error ? `<div style="color:var(--ca-red);font-size:0.78rem;margin-top:3px;">${escapeHtml(f.error)}</div>` : ""}
             </div>
             <div style="display:flex;gap:6px;align-items:center;">
               <button type="button" class="btn btn-sm ${enabled ? "btn-success" : "btn-outline"}" data-feed-toggle="${escapeHtml(f.id)}" data-enabled="${enabled}">
@@ -428,18 +487,35 @@
     });
   });
 
-  document.getElementById("btn-collect-now").addEventListener("click", async (e) => {
-    const btn = e.currentTarget;
-    btn.disabled = true;
+  async function runSync(kind, btn) {
+    const allSyncBtns = document.querySelectorAll("#btn-collect-now, #btn-collect-stats, [data-sync-action]");
+    const origText = btn ? btn.textContent : "";
+    allSyncBtns.forEach((b) => { b.disabled = true; });
+    if (btn) btn.textContent = t("syncRunning");
     try {
-      state.data = await api("/api/admin/collect", { method: "POST" });
-      renderAll();
-      showToast(t("collectDone"));
+      if (kind === "stats") {
+        state.data = await api("/api/admin/collect-stats", { method: "POST" });
+        const ss = state.data.statsSync || {};
+        renderAll();
+        showToast(`${t("collectStatsDone")} (${ss.matchesCount || 0} matchs, ${ss.upcomingCount || 0} à venir)`);
+      } else {
+        state.data = await api("/api/admin/collect", { method: "POST" });
+        const st = state.data.stats || {};
+        renderAll();
+        showToast(`${t("collectDone")} (${st.total || 0} articles)`);
+      }
     } catch (err) {
       showToast(err.message, true);
     } finally {
-      btn.disabled = false;
+      if (btn) btn.textContent = origText;
+      allSyncBtns.forEach((b) => { b.disabled = false; });
     }
+  }
+
+  document.getElementById("btn-collect-stats").addEventListener("click", (e) => runSync("stats", e.currentTarget));
+  document.getElementById("btn-collect-now").addEventListener("click", (e) => runSync("news", e.currentTarget));
+  document.querySelectorAll("[data-sync-action]").forEach((btn) => {
+    btn.addEventListener("click", () => runSync(btn.getAttribute("data-sync-action"), btn));
   });
 
   document.getElementById("btn-new-article-top").addEventListener("click", () => openArticleModal(null));

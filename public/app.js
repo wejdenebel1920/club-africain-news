@@ -1,30 +1,38 @@
 (function () {
   const I18N = {
     fr: {
+      skipToContent: "Aller au contenu",
+      menuNews: "Actualités",
+      menuStats: "CA Stats",
+      menuTv: "CA TV",
+      menuClub: "Club & Canaux",
+      utilityTickets: "Billetterie",
       breakingLabel: "FLASH INFO",
-      adminLink: "Administration",
+      adminLink: "Admin",
       adminFooterLink: "Console d'administration",
-      topicAll: "À la Une",
+      topicAll: "Tout Football",
       topicCaf: "Ligue des Champions CAF",
       topicLigue1: "Ligue 1 & Coupes",
       topicSquad: "Effectif & Infirmerie",
       topicMercato: "Mercato",
       topicOfficial: "Officiel & Vidéos",
-      ticketCta: "Billetterie officielle ↗",
-      featuredTitle: "À la Une",
-      latestNewsTitle: "Toute l'actualité football",
+      matchcenterStatsCta: "Matchcenter & Stats",
+      ticketCta: "Billetterie ↗",
+      featuredTitle: "À LA UNE",
+      latestNewsTitle: "ACTUALITÉS FOOTBALL",
       searchPlaceholder: "Rechercher un joueur, un match, une actu...",
-      langAll: "Toutes les langues (FR + AR)",
+      langAll: "FR + AR",
       langFrOnly: "Français uniquement",
       langArOnly: "العربية فقط",
       sortFeatured: "Pertinence & À la Une",
       sortDate: "Plus récents d'abord",
-      loadMore: "Charger plus d'articles",
-      videosTitle: "Vidéos Officielles CA",
-      videosDesc: "Dernières publications de la chaîne officielle du club.",
-      officialHubTitle: "Canaux Officiels & Stats",
-      officialHubDesc: "Accès direct aux pages officielles du Club Africain et aux résultats en direct.",
-      footerNote: "Club Africain News — Portail d'actualités football (FR / عربي).",
+      loadMore: "Voir plus d'actualités",
+      videosTitle: "CA TV — VIDÉOS OFFICIELLES",
+      videosDesc: "Conférences de presse, entraînements et temps forts du Club Africain.",
+      videosAllCta: "Chaîne YouTube ↗",
+      officialHubTitle: "CANAUX OFFICIELS & STATISTIQUES",
+      officialHubDesc: "Accès direct aux plateformes officielles du Club Africain et aux données en direct.",
+      footerNote: "Club Africain News — Portail d'actualités football et archives statistiques (FR / عربي).",
       featuredBadge: "À la Une",
       readArticle: "Lire l'article",
       openSource: "Lire sur la source ↗",
@@ -46,30 +54,38 @@
       }
     },
     ar: {
+      skipToContent: "الانتقال إلى المحتوى",
+      menuNews: "الأخبار",
+      menuStats: "إحصائيات النادي",
+      menuTv: "تلفزة النادي",
+      menuClub: "النادي والقنوات",
+      utilityTickets: "التذاكر",
       breakingLabel: "خبر عاجل",
       adminLink: "الإدارة",
       adminFooterLink: "لوحة التحكم والإدارة",
-      topicAll: "الرئيسية",
+      topicAll: "كل كرة القدم",
       topicCaf: "دوري أبطال إفريقيا",
       topicLigue1: "البطولة والكأس",
       topicSquad: "الرصيد البشري والإصابات",
       topicMercato: "الميركاتو",
       topicOfficial: "رسمي وفيديوهات",
-      ticketCta: "بوابة التذاكر الرسمية ↗",
+      matchcenterStatsCta: "مركز المباريات والإحصائيات",
+      ticketCta: "بوابة التذاكر ↗",
       featuredTitle: "أبرز الأخبار",
-      latestNewsTitle: "كل أخبار كرة القدم",
+      latestNewsTitle: "أخبار كرة القدم",
       searchPlaceholder: "ابحث عن لاعب، مباراة، خبر...",
-      langAll: "كل اللغات (عربي + فرنسي)",
+      langAll: "عربي + فرنسي",
       langFrOnly: "الفرنسية فقط",
       langArOnly: "العربية فقط",
       sortFeatured: "الأهم والأبرز",
       sortDate: "الأحدث أولاً",
-      loadMore: "تحميل المزيد من الأخبار",
-      videosTitle: "فيديوهات النادي الرسمية",
-      videosDesc: "أحدث منشورات القناة الرسمية للنادي الإفريقي.",
+      loadMore: "عرض المزيد من الأخبار",
+      videosTitle: "تلفزة النادي — الفيديوهات الرسمية",
+      videosDesc: "الندوات الصحفية، الحصص التدريبية وأبرز لحظات النادي الإفريقي.",
+      videosAllCta: "قناة يوتيوب ↗",
       officialHubTitle: "القنوات الرسمية والإحصائيات",
-      officialHubDesc: "روابط مباشرة للصفحات الرسمية للنادي ونتائج المباريات.",
-      footerNote: "أخبار النادي الإفريقي — بوابة أخبار كرة القدم (عربي / FR).",
+      officialHubDesc: "روابط مباشرة للصفحات الرسمية للنادي ومنصات الإحصائيات.",
+      footerNote: "أخبار النادي الإفريقي — بوابة أخبار كرة القدم والأرشيف الإحصائي (عربي / FR).",
       featuredBadge: "خبر رئيسي",
       readArticle: "قراءة المقال",
       openSource: "قراءة من المصدر ↗",
@@ -92,10 +108,10 @@
     }
   };
 
-  const PAGE_SIZE = 24;
+  const PAGE_SIZE = 18;
 
   const state = {
-    uiLang: "fr",
+    uiLang: localStorage.getItem("ca_ui_lang") === "ar" ? "ar" : "fr",
     topic: "all",
     articleLang: "all",
     sortBy: "featured",
@@ -124,18 +140,32 @@
         day: "2-digit",
         month: "short",
         hour: "2-digit",
-        minute: "2-digit"
+        minute: "2-digit",
+        hour12: false
       });
     } catch {
       return iso;
     }
   }
 
+  function setLanguage(lang) {
+    state.uiLang = lang === "ar" ? "ar" : "fr";
+    localStorage.setItem("ca_ui_lang", state.uiLang);
+    applyLanguage();
+  }
+
   function applyLanguage() {
     document.documentElement.lang = state.uiLang;
     document.documentElement.dir = state.uiLang === "ar" ? "rtl" : "ltr";
-    document.getElementById("btn-lang-fr").classList.toggle("active", state.uiLang === "fr");
-    document.getElementById("btn-lang-ar").classList.toggle("active", state.uiLang === "ar");
+
+    ["btn-lang-fr", "mob-lang-fr"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle("active", state.uiLang === "fr");
+    });
+    ["btn-lang-ar", "mob-lang-ar"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle("active", state.uiLang === "ar");
+    });
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
@@ -158,30 +188,35 @@
     const site = state.data.site || {};
     const isAr = state.uiLang === "ar";
 
-    const title = isAr ? (site.siteTitleAr || "أخبار النادي الإفريقي") : (site.siteTitleFr || "Club Africain News");
+    const title = isAr ? (site.siteTitleAr || "أخبار النادي الإفريقي") : (site.siteTitleFr || "CLUB AFRICAIN");
     const subtitle = isAr
       ? (site.siteSubtitleAr || "بوابة أخبار كرة القدم لجماهير النادي الإفريقي")
-      : (site.siteSubtitleFr || "Le portail d'actualités football des supporters clubistes");
+      : (site.siteSubtitleFr || "Actualités Football • Portail Clubiste");
 
     document.getElementById("site-title").textContent = title;
     document.getElementById("site-subtitle").textContent = subtitle;
 
-    // Breaking news bar
     const breakingBar = document.getElementById("breaking-bar");
-    const breakingText = isAr ? (site.breakingAr || site.breakingFr) : (site.breakingFr || site.breakingAr);
-    if (site.breakingEnabled && breakingText) {
-      breakingBar.classList.remove("hidden");
-      const textEl = document.getElementById("breaking-text");
-      if (site.breakingUrl) {
-        textEl.innerHTML = `<a href="${escapeHtml(site.breakingUrl)}" target="_blank" rel="noopener">${escapeHtml(breakingText)}</a>`;
+    const spacer = document.getElementById("utility-spacer");
+    if (breakingBar) {
+      const breakingText = isAr ? (site.breakingAr || site.breakingFr) : (site.breakingFr || site.breakingAr);
+      if (site.breakingEnabled && breakingText) {
+        breakingBar.classList.remove("hidden");
+        if (spacer) spacer.classList.add("hidden");
+        const textEl = document.getElementById("breaking-text");
+        if (textEl) {
+          if (site.breakingUrl) {
+            textEl.innerHTML = `<a href="${escapeHtml(site.breakingUrl)}" target="_blank" rel="noopener">${escapeHtml(breakingText)}</a>`;
+          } else {
+            textEl.textContent = breakingText;
+          }
+        }
       } else {
-        textEl.textContent = breakingText;
+        breakingBar.classList.add("hidden");
+        if (spacer) spacer.classList.remove("hidden");
       }
-    } else {
-      breakingBar.classList.add("hidden");
     }
 
-    // Match banner
     const mb = site.matchBanner || {};
     const bannerEl = document.getElementById("match-banner");
     if (mb.enabled !== false && (mb.titleFr || mb.titleAr)) {
@@ -193,6 +228,8 @@
       if (mb.ticketUrl) {
         ticketBtn.href = mb.ticketUrl;
         ticketBtn.classList.remove("hidden");
+        const utilTicket = document.getElementById("utility-ticket-link");
+        if (utilTicket) utilTicket.href = mb.ticketUrl;
       } else {
         ticketBtn.classList.add("hidden");
       }
@@ -240,10 +277,7 @@
     const side = top.slice(1, 3);
     const heroSrc = state.uiLang === "ar" ? (hero.sourceNameAr || hero.sourceName) : hero.sourceName;
     const heroVerif = I18N[state.uiLang].verif[hero.verification] || hero.verification;
-
-    const heroImg = hero.thumbnail
-      ? `<img class="hero-card-bg" src="${escapeHtml(hero.thumbnail)}" alt="" />`
-      : "";
+    const heroCover = hero.thumbnail || "assets/bg-tifo.jpg";
 
     const sideHtml = side
       .map((a) => {
@@ -251,7 +285,7 @@
         const topic = I18N[state.uiLang].topics[a.topic] || a.topic;
         const src = state.uiLang === "ar" ? (a.sourceNameAr || a.sourceName) : a.sourceName;
         return `
-          <article class="sub-hero-card" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
+          <article class="hero-sub-card" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
             <div>
               <div class="article-meta">
                 ${a.featured ? `<span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>` : ""}
@@ -260,7 +294,7 @@
               </div>
               <h3>${renderArticleTitleAction(a)}</h3>
             </div>
-            <div class="article-footer">
+            <div class="card-footer">
               <span class="source-chip">${escapeHtml(src)}</span>
               <span>${escapeHtml(formatDate(a.publishedAt))}</span>
             </div>
@@ -270,23 +304,23 @@
       .join("");
 
     grid.innerHTML = `
-      <article class="hero-card" dir="${hero.lang === "ar" ? "rtl" : "ltr"}">
-        ${heroImg}
-        <div class="hero-card-inner">
+      <article class="hero-lead-card" dir="${hero.lang === "ar" ? "rtl" : "ltr"}">
+        <img class="hero-lead-img" src="${escapeHtml(heroCover)}" alt="" />
+        <div class="hero-lead-overlay">
           <div class="article-meta">
             <span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>
             <span class="badge badge-${escapeHtml(hero.verification)}">${escapeHtml(heroVerif)}</span>
             <span class="badge badge-lang">${escapeHtml((hero.lang || "").toUpperCase())}</span>
           </div>
-          <h3>${renderArticleTitleAction(hero)}</h3>
-          ${hero.summary ? `<p class="hero-summary">${escapeHtml(hero.summary)}</p>` : ""}
-          <div class="hero-meta">
+          <h2>${renderArticleTitleAction(hero)}</h2>
+          ${hero.summary ? `<p class="hero-lead-summary">${escapeHtml(hero.summary)}</p>` : ""}
+          <div class="hero-lead-meta">
             <span>${escapeHtml(heroSrc)}</span>
             <span>• ${escapeHtml(formatDate(hero.publishedAt))}</span>
           </div>
         </div>
       </article>
-      <div class="featured-stack">${sideHtml}</div>
+      <div class="hero-side-stack">${sideHtml}</div>
     `;
   }
 
@@ -317,7 +351,7 @@
     document.getElementById("results-count").textContent = `${items.length} ${t("articlesUnit")}`;
 
     if (!items.length) {
-      listEl.innerHTML = `<div class="side-card"><p>${escapeHtml(t("noResults"))}</p></div>`;
+      listEl.innerHTML = `<div class="empty-card" style="grid-column: 1 / -1;"><p>${escapeHtml(t("noResults"))}</p></div>`;
       document.getElementById("load-more-wrap").classList.add("hidden");
       return;
     }
@@ -336,8 +370,8 @@
         const topicLabel = I18N[state.uiLang].topics[a.topic] || a.topic;
         const srcName = state.uiLang === "ar" ? (a.sourceNameAr || a.sourceName) : a.sourceName;
 
-        const thumbHtml = a.thumbnail
-          ? `<div class="article-thumb-wrap"><img class="article-thumb" src="${escapeHtml(a.thumbnail)}" alt="${escapeHtml(a.title)}" loading="lazy" /></div>`
+        const mediaHtml = a.thumbnail
+          ? `<div class="card-media"><img src="${escapeHtml(a.thumbnail)}" alt="${escapeHtml(a.title)}" loading="lazy" /></div>`
           : "";
 
         const actionBtn = a.body && a.body.trim().length > 0
@@ -345,25 +379,23 @@
           : (a.url ? `<a class="read-more-link" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a>` : "");
 
         return `
-          <article class="article-card ${a.featured ? "is-featured" : ""}" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
-            <div class="article-inner">
-              ${thumbHtml}
-              <div class="article-body">
-                <div class="article-meta">
-                  ${a.featured ? `<span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>` : ""}
-                  <span class="badge badge-${escapeHtml(a.verification)}">${escapeHtml(verifLabel)}</span>
-                  <span class="badge badge-topic">${escapeHtml(topicLabel)}</span>
-                  <span class="badge badge-lang">${escapeHtml((a.lang || "").toUpperCase())}</span>
+          <article class="fcb-news-card ${a.featured ? "is-featured" : ""}" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
+            ${mediaHtml}
+            <div class="card-content">
+              <div class="article-meta">
+                ${a.featured ? `<span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>` : ""}
+                <span class="badge badge-${escapeHtml(a.verification)}">${escapeHtml(verifLabel)}</span>
+                <span class="badge badge-topic">${escapeHtml(topicLabel)}</span>
+                <span class="badge badge-lang">${escapeHtml((a.lang || "").toUpperCase())}</span>
+              </div>
+              <h3>${renderArticleTitleAction(a)}</h3>
+              ${a.summary ? `<p class="card-summary">${escapeHtml(a.summary)}</p>` : ""}
+              <div class="card-footer">
+                <div>
+                  <span class="source-chip">${escapeHtml(srcName)}</span>
+                  <span>• ${escapeHtml(formatDate(a.publishedAt))}</span>
                 </div>
-                <h3>${renderArticleTitleAction(a)}</h3>
-                ${a.summary ? `<p class="article-summary">${escapeHtml(a.summary)}</p>` : ""}
-                <div class="article-footer">
-                  <div>
-                    <span class="source-chip">${escapeHtml(srcName)}</span>
-                    <span>• ${escapeHtml(formatDate(a.publishedAt))}</span>
-                  </div>
-                  ${actionBtn}
-                </div>
+                ${actionBtn}
               </div>
             </div>
           </article>
@@ -372,27 +404,31 @@
       .join("");
   }
 
-  function renderSidebar() {
+  function renderShowcaseBands() {
     const videos = (state.data.articles || []).filter((a) => a.isVideo && a.thumbnail).slice(0, 4);
-    document.getElementById("videos-list").innerHTML = videos.length
+    const videosEl = document.getElementById("videos-list");
+    videosEl.innerHTML = videos.length
       ? videos
           .map((v) => `
-            <a class="video-item" href="${escapeHtml(v.url)}" target="_blank" rel="noopener" dir="${v.lang === "ar" ? "rtl" : "ltr"}">
-              <img src="${escapeHtml(v.thumbnail)}" alt="${escapeHtml(v.title)}" loading="lazy" />
-              <span class="video-item-title">${escapeHtml(v.title)}</span>
+            <a class="tv-card" href="${escapeHtml(v.url)}" target="_blank" rel="noopener" dir="${v.lang === "ar" ? "rtl" : "ltr"}">
+              <div class="tv-thumb-wrap">
+                <img src="${escapeHtml(v.thumbnail)}" alt="${escapeHtml(v.title)}" loading="lazy" />
+                <span class="tv-play-badge" aria-hidden="true">▶</span>
+              </div>
+              <div class="tv-card-title">${escapeHtml(v.title)}</div>
             </a>
           `)
           .join("")
-      : `<p class="side-desc">—</p>`;
+      : `<p class="band-sub">—</p>`;
 
     const links = state.data.officialLinks || [];
     document.getElementById("official-links-list").innerHTML = links
       .map((s) => {
         const label = state.uiLang === "ar" ? (s.nameAr || s.name) : s.name;
         return `
-          <a class="official-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener">
+          <a class="channel-tile" href="${escapeHtml(s.url)}" target="_blank" rel="noopener">
             <span>${escapeHtml(label)}</span>
-            <span>↗</span>
+            <span aria-hidden="true">↗</span>
           </a>
         `;
       })
@@ -413,14 +449,14 @@
           <span class="badge badge-${escapeHtml(article.verification)}">${escapeHtml(verifLabel)}</span>
           <span class="badge badge-topic">${escapeHtml(topicLabel)}</span>
         </div>
-        <h2 id="modal-title" style="margin: 8px 0 6px;">${escapeHtml(article.title)}</h2>
+        <h2 id="modal-title" style="margin: 10px 0 6px;">${escapeHtml(article.title)}</h2>
         <div style="font-size: 0.84rem; color: var(--muted); margin-bottom: 10px;">
           <strong>${escapeHtml(srcName)}</strong> • ${escapeHtml(formatDate(article.publishedAt))}
         </div>
         ${article.thumbnail ? `<img class="modal-thumb" src="${escapeHtml(article.thumbnail)}" alt="${escapeHtml(article.title)}" />` : ""}
         ${article.summary ? `<p style="font-weight: 600; color: var(--ink);">${escapeHtml(article.summary)}</p>` : ""}
         ${article.body ? `<div class="modal-body-text">${escapeHtml(article.body)}</div>` : ""}
-        ${article.url ? `<a class="ticket-btn" style="display:inline-block;margin-top:8px;" href="${escapeHtml(article.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a>` : ""}
+        ${article.url ? `<a class="btn-fcb btn-fcb-red" style="margin-top:8px;" href="${escapeHtml(article.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a>` : ""}
       </div>
     `;
     document.getElementById("article-modal").classList.remove("hidden");
@@ -430,36 +466,35 @@
     renderSiteChrome();
     renderFeatured();
     renderFeed();
-    renderSidebar();
+    renderShowcaseBands();
   }
 
-  function hideAdminLinksForStaticHosting() {
-    document.querySelectorAll(".admin-entry-btn, a[href='/admin']").forEach((el) => {
-      el.classList.add("hidden");
-    });
+  function syncPublicAdminVisibility() {
+    const isLocalServer = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+    if (!isLocalServer) {
+      document.querySelectorAll('a[href="/admin"]').forEach((el) => el.classList.add("hidden"));
+    }
   }
 
   async function tryLoadFromApi() {
-    if (window.location.protocol === "file:") {
-      hideAdminLinksForStaticHosting();
-      return;
-    }
-    try {
-      const res = await fetch("/api/public/news", { cache: "no-store" });
-      if (res.ok && (res.headers.get("content-type") || "").includes("application/json")) {
-        state.data = await res.json();
-        renderAll();
-        return;
+    if (window.location.protocol === "file:") return;
+    const isLocalServer = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+    if (isLocalServer) {
+      try {
+        const res = await fetch("/api/public/news");
+        if (res.ok) {
+          state.data = await res.json();
+          renderAll();
+          return;
+        }
+      } catch {
+        // fallback below
       }
-    } catch {
-      // Not running on local PowerShell server; fall back to static JSON bundle
     }
-
-    hideAdminLinksForStaticHosting();
     try {
-      const staticRes = await fetch(`data/news.json?t=${Date.now()}`, { cache: "no-store" });
-      if (staticRes.ok) {
-        state.data = await staticRes.json();
+      const res2 = await fetch("data/news.json", { cache: "no-store" });
+      if (res2.ok) {
+        state.data = await res2.json();
         renderAll();
       }
     } catch {
@@ -467,21 +502,49 @@
     }
   }
 
-  // Event listeners
-  document.getElementById("btn-lang-fr").addEventListener("click", () => {
-    state.uiLang = "fr";
-    applyLanguage();
-  });
-  document.getElementById("btn-lang-ar").addEventListener("click", () => {
-    state.uiLang = "ar";
-    applyLanguage();
+  // Mobile Drawer Controls
+  const drawer = document.getElementById("mobile-drawer");
+  const menuBtn = document.getElementById("btn-mobile-menu");
+  const closeBtn = document.getElementById("btn-drawer-close");
+
+  function openDrawer() {
+    drawer.classList.remove("hidden");
+    menuBtn.setAttribute("aria-expanded", "true");
+    closeBtn.focus();
+  }
+
+  function closeDrawer() {
+    drawer.classList.add("hidden");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.focus();
+  }
+
+  menuBtn.addEventListener("click", openDrawer);
+  closeBtn.addEventListener("click", closeDrawer);
+  document.getElementById("drawer-backdrop").addEventListener("click", closeDrawer);
+  document.querySelectorAll(".drawer-anchor").forEach((link) => {
+    link.addEventListener("click", closeDrawer);
   });
 
-  document.querySelectorAll("#topic-nav .nav-pill").forEach((pill) => {
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!drawer.classList.contains("hidden")) closeDrawer();
+      const modal = document.getElementById("article-modal");
+      if (!modal.classList.contains("hidden")) modal.classList.add("hidden");
+    }
+  });
+
+  // Language buttons (desktop + mobile)
+  document.getElementById("btn-lang-fr").addEventListener("click", () => setLanguage("fr"));
+  document.getElementById("btn-lang-ar").addEventListener("click", () => setLanguage("ar"));
+  document.getElementById("mob-lang-fr").addEventListener("click", () => setLanguage("fr"));
+  document.getElementById("mob-lang-ar").addEventListener("click", () => setLanguage("ar"));
+
+  document.querySelectorAll("#topic-nav .topic-tab").forEach((pill) => {
     pill.addEventListener("click", () => {
       state.topic = pill.getAttribute("data-topic");
       state.limit = PAGE_SIZE;
-      document.querySelectorAll("#topic-nav .nav-pill").forEach((p) => p.classList.toggle("active", p === pill));
+      document.querySelectorAll("#topic-nav .topic-tab").forEach((p) => p.classList.toggle("active", p === pill));
       renderFeatured();
       renderFeed();
     });
@@ -524,6 +587,7 @@
     }
   });
 
+  syncPublicAdminVisibility();
   applyLanguage();
   tryLoadFromApi();
 })();

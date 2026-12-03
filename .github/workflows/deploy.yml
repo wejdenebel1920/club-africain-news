@@ -2,8 +2,8 @@ name: Update & Deploy Club Africain News
 
 on:
   schedule:
-    # Actualisation automatique toutes les 30 minutes
-    - cron: "*/30 * * * *"
+    # Actualisation automatique 2 fois par jour : 10h00 et 22h00 (heure de Tunis UTC+1 = 09:00 et 21:00 UTC)
+    - cron: "0 9,21 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -29,13 +29,19 @@ jobs:
         shell: pwsh
         run: ./scripts/collect.ps1
 
-      - name: Commit updated news data if changed
+      - name: Sync Club Africain stats via Bzzoiro API v2
+        shell: pwsh
+        env:
+          BZZOIRO_API_KEY: ${{ secrets.BZZOIRO_API_KEY }}
+        run: ./scripts/collect_stats.ps1
+
+      - name: Commit updated news & stats data if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/news.js public/data/news.json public/data/news.js
+          git add data/news.json data/news.js public/data/news.json public/data/news.js data/matches.json data/matches.js public/data/matches.json public/data/matches.js
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update Club Africain football news [skip ci]"
+            git commit -m "chore: update Club Africain news & stats [skip ci]"
             git push
           fi
 
