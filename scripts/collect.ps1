@@ -13,6 +13,35 @@ if (-not (Test-Path $DataDir)) {
     New-Item -ItemType Directory -Path $DataDir -Force | Out-Null
 }
 
+. (Join-Path $PSScriptRoot "cms_helper.ps1")
+
+$ExistingCacheByUrl = @{}
+$ExistingNewsPath = Join-Path $DataDir "news.json"
+$ExistingArticlesList = @()
+if (Test-Path $ExistingNewsPath) {
+    try {
+        $prevNews = Read-Utf8Json -Path $ExistingNewsPath
+        if ($prevNews -and $prevNews.articles) {
+            $ExistingArticlesList = @($prevNews.articles)
+            foreach ($pa in $ExistingArticlesList) {
+                if ($pa.url -and ($pa.body -or $pa.thumbnail)) {
+                    $ExistingCacheByUrl[[string]$pa.url] = $pa
+                }
+            }
+        }
+    } catch {}
+}
+
+function Clean-HtmlFull {
+    param([string]$Text)
+    if ([string]::IsNullOrWhiteSpace($Text)) { return "" }
+    $decoded = [System.Net.WebUtility]::HtmlDecode($Text)
+    $withBreaks = [regex]::Replace($decoded, "(?i)</(p|div|br|li|h[1-6])>", "`n`n")
+    $noTags = [regex]::Replace($withBreaks, "<[^>]+>", " ")
+    $lines = @($noTags -split "`n+" | ForEach-Object { ([regex]::Replace($_, "\s+", " ")).Trim() } | Where-Object { $_.Length -gt 0 })
+    return ($lines -join "`n`n")
+}
+
 $Config = Get-Content -Path $ConfigPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $SourcesById = @{}
 foreach ($s in $Config.sources) {
@@ -183,6 +212,7 @@ foreach ($feed in $Config.feeds) {
                 $RawItems.Add([PSCustomObject]@{
                     title = $cleanTitle
                     summary = $summary
+                    body = ""
                     url = $link
                     thumbnail = $thumb
                     publishedAt = $dt.ToString("o")
@@ -198,13 +228,26 @@ foreach ($feed in $Config.feeds) {
                 $status.keptCount++
             }
         } else {
+            $rssNs = New-Object System.Xml.XmlNamespaceManager($doc.NameTable)
+            $rssNs.AddNamespace("content", "http://purl.org/rss/1.0/modules/content/")
+            $rssNs.AddNamespace("media", "http://search.yahoo.com/mrss/")
             $items = $doc.SelectNodes("//item")
             $status.fetchedCount = $items.Count
             foreach ($item in $items) {
                 $rawTitle = [string]$item.title
                 $link = [string]$item.link
                 $pub = [string]$item.pubDate
-                $desc = Clean-Html ([string]$item.description)
+                $rawDesc = [string]$item.description
+                $desc = Clean-Html $rawDesc
+                $encodedNode = $item.SelectSingleNode("content:encoded", $rssNs)
+                $rawBodySource = if ($encodedNode -and -not [string]::IsNullOrWhiteSpace($encodedNode.InnerText)) { $encodedNode.InnerText } else { $rawDesc }
+                $rssBody = Clean-HtmlFull $rawBodySource
+                if ($rssBody.Length -lt 220) { $rssBody = "" }
+
+                $rssThumb = ""
+                $mThumb = $item.SelectSingleNode("media:content", $rssNs)
+                if ($mThumb -and $mThumb.GetAttribute("url")) { $rssThumb = $mThumb.GetAttribute("url") }
+                if (-not $rssThumb -and $item.enclosure -and $item.enclosure.url) { $rssThumb = [string]$item.enclosure.url }
 
                 $resolvedSourceId = $feed.sourceId
                 $cleanTitle = Clean-Html $rawTitle
@@ -226,6 +269,7 @@ foreach ($feed in $Config.feeds) {
                     if ($desc.StartsWith($cleanTitle)) {
                         $desc = ""
                     }
+                    $rssBody = ""
                 }
 
                 if ($feed.filterRequired -and -not (Is-ClubAfricainFootball -Title $cleanTitle -Summary $desc)) {
@@ -240,8 +284,9 @@ foreach ($feed in $Config.feeds) {
                 $RawItems.Add([PSCustomObject]@{
                     title = $cleanTitle
                     summary = $desc
+                    body = $rssBody
                     url = $link
-                    thumbnail = ""
+                    thumbnail = $rssThumb
                     publishedAt = $dt.ToString("o")
                     publishedUtc = $dt
                     lang = $feed.lang
@@ -272,6 +317,32 @@ foreach ($it in ($RawItems | Sort-Object publishedUtc -Descending)) {
     $UniqueItems.Add($it)
 }
 
+# Preserve previously cached articles if any feed failed (e.g. HTTP 429 rate-limit)
+$FailedFeeds = @($FeedStatuses | Where-Object { -not $_.ok })
+if ($FailedFeeds.Count -gt 0 -and $ExistingArticlesList.Count -gt 0) {
+    foreach ($pa in $ExistingArticlesList) {
+        if (-not $pa.url -or $SeenUrls.ContainsKey([string]$pa.url)) { continue }
+        $dtPrev = Parse-DateSafe ([string]$pa.publishedAt)
+        $SeenUrls[[string]$pa.url] = $true
+        $UniqueItems.Add([PSCustomObject]@{
+            title = [string]$pa.title
+            summary = [string]$pa.summary
+            body = if ($pa.body) { [string]$pa.body } else { "" }
+            url = [string]$pa.url
+            thumbnail = [string]$pa.thumbnail
+            publishedAt = [string]$pa.publishedAt
+            publishedUtc = $dtPrev
+            lang = [string]$pa.lang
+            sourceId = [string]$pa.sourceId
+            sourceName = [string]$pa.sourceName
+            sourceNameAr = [string]$pa.sourceNameAr
+            sourceDomain = [string]$pa.sourceDomain
+            topic = [string]$pa.topic
+            isVideo = [bool]$pa.isVideo
+        })
+    }
+}
+
 $NowUtc = (Get-Date).ToUniversalTime()
 $KeywordsMap = @{}
 for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
@@ -281,10 +352,25 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
 $ScoredArticles = New-Object System.Collections.Generic.List[object]
 $SourceArticleCounts = @{}
 
+$DetailFetches = 0
 for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
     $it = $UniqueItems[$i]
     $src = $SourcesById[$it.sourceId]
     $baseScore = [int]$src.baseScore
+
+    $artBody = [string]$it.body
+    $artThumb = [string]$it.thumbnail
+    if ($ExistingCacheByUrl.ContainsKey($it.url)) {
+        $prev = $ExistingCacheByUrl[$it.url]
+        if ([string]::IsNullOrWhiteSpace($artBody) -and $prev.body) { $artBody = [string]$prev.body }
+        if ([string]::IsNullOrWhiteSpace($artThumb) -and $prev.thumbnail) { $artThumb = [string]$prev.thumbnail }
+    }
+    if ([string]::IsNullOrWhiteSpace($artBody) -and -not $it.isVideo -and $DetailFetches -lt 25 -and $it.url -notmatch '^https?://news\.google\.com/') {
+        $DetailFetches++
+        $fetched = Fetch-ArticleDetails -Url $it.url -TimeoutMs 4500
+        if ($fetched.body) { $artBody = [string]$fetched.body }
+        if ([string]::IsNullOrWhiteSpace($artThumb) -and $fetched.thumbnail) { $artThumb = [string]$fetched.thumbnail }
+    }
 
     $kwA = $KeywordsMap[$i]
     $corroboratingSources = New-Object System.Collections.Generic.HashSet[string]
@@ -329,8 +415,9 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
         id = [System.BitConverter]::ToString(([System.Security.Cryptography.MD5]::Create()).ComputeHash([System.Text.Encoding]::UTF8.GetBytes($it.url))).Replace("-", "").Substring(0, 12).ToLowerInvariant()
         title = $it.title
         summary = $it.summary
+        body = $artBody
         url = $it.url
-        thumbnail = $it.thumbnail
+        thumbnail = $artThumb
         publishedAt = $it.publishedAt
         lang = $it.lang
         topic = $it.topic
@@ -391,7 +478,6 @@ $JsonPath = Join-Path $DataDir "news.json"
 $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 [System.IO.File]::WriteAllText($JsonPath, $JsonOutput, $Utf8NoBom)
 
-. (Join-Path $PSScriptRoot "cms_helper.ps1")
 Sync-PublicJsBundle -ProjectRoot $ProjectRoot
 
 Write-Host "Collected $($SortedArticles.Count) football articles across $($FeedStatuses.Count) free feeds."

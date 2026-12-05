@@ -34,6 +34,10 @@
       featuredBadge: "À la Une",
       readArticle: "Lire l'article",
       openSource: "Lire sur la source ↗",
+      loadingArticle: "Chargement du texte complet…",
+      sourceOnlyHint: "Extrait fourni par le flux externe. Retrouvez l'intégralité de l'article sur la source originale :",
+      prevSlide: "Actualité précédente",
+      nextSlide: "Actualité suivante",
       updatedAt: "Mis à jour :",
       articlesUnit: "articles",
       noResults: "Aucune actualité ne correspond à votre recherche.",
@@ -85,6 +89,10 @@
       featuredBadge: "خبر رئيسي",
       readArticle: "قراءة المقال",
       openSource: "قراءة من المصدر ↗",
+      loadingArticle: "جاري تحميل النص الكامل للمقال…",
+      sourceOnlyHint: "ملخص من المصدر الخارجي. يمكنك قراءة المقال كاملاً عبر الرابط الأصلي:",
+      prevSlide: "الخبر السابق",
+      nextSlide: "الخبر التالي",
       updatedAt: "آخر تحديث:",
       articlesUnit: "خبر",
       noResults: "لا توجد أخبار مطابقة لبحثك.",
@@ -113,6 +121,9 @@
     sortBy: "featured",
     query: "",
     limit: PAGE_SIZE,
+    carouselIndex: 0,
+    carouselCount: 0,
+    carouselTimer: null,
     data: window.__CA_NEWS_DATA__ || { articles: [], officialLinks: [], site: {}, generatedAt: "" }
   };
 
@@ -239,16 +250,46 @@
   }
 
   function renderArticleTitleAction(article) {
-    if (article.body && article.body.trim().length > 0) {
-      return `<button type="button" class="open-reader-btn" data-id="${escapeHtml(article.id)}">${escapeHtml(article.title)}</button>`;
+    return `<button type="button" class="open-reader-btn" data-id="${escapeHtml(article.id)}">${escapeHtml(article.title)}</button>`;
+  }
+
+  function stopCarouselAuto() {
+    if (state.carouselTimer) {
+      clearInterval(state.carouselTimer);
+      state.carouselTimer = null;
     }
-    if (article.url) {
-      return `<a href="${escapeHtml(article.url)}" target="_blank" rel="noopener">${escapeHtml(article.title)}</a>`;
+  }
+
+  function startCarouselAuto() {
+    stopCarouselAuto();
+    if (state.carouselCount <= 1) return;
+    state.carouselTimer = setInterval(() => {
+      const modal = document.getElementById("article-modal");
+      if (modal && !modal.classList.contains("hidden")) return;
+      goToCarouselSlide(state.carouselIndex + 1);
+    }, 5500);
+  }
+
+  function goToCarouselSlide(idx) {
+    if (!state.carouselCount) return;
+    state.carouselIndex = ((idx % state.carouselCount) + state.carouselCount) % state.carouselCount;
+    const track = document.getElementById("featured-carousel-track");
+    if (track) {
+      track.style.transform = `translateX(-${state.carouselIndex * 100}%)`;
     }
-    return `<span>${escapeHtml(article.title)}</span>`;
+    const counter = document.getElementById("carousel-counter");
+    if (counter) {
+      counter.textContent = `${state.carouselIndex + 1} / ${state.carouselCount}`;
+    }
+    document.querySelectorAll("#featured-grid .carousel-dot").forEach((dot, i) => {
+      const active = i === state.carouselIndex;
+      dot.classList.toggle("active", active);
+      dot.setAttribute("aria-selected", String(active));
+    });
   }
 
   function renderFeatured() {
+    stopCarouselAuto();
     const sec = document.getElementById("featured-section");
     const grid = document.getElementById("featured-grid");
     const articles = state.data.articles || [];
@@ -256,68 +297,116 @@
     const showFeatured = state.topic === "all" && !state.query.trim() && state.articleLang === "all";
     if (!showFeatured || !articles.length) {
       sec.classList.add("hidden");
+      state.carouselCount = 0;
       return;
     }
 
-    const pinned = articles.filter((a) => a.featured);
-    const pool = pinned.length ? pinned : articles.filter((a) => a.verification === "official" || a.verification === "verified");
-    const top = (pool.length >= 3 ? pool : articles).slice(0, 3);
+    const sorted = [...articles].sort((a, b) => {
+      if (Boolean(b.featured) !== Boolean(a.featured)) return b.featured ? 1 : -1;
+      return new Date(b.publishedAt) - new Date(a.publishedAt);
+    });
+    const top = sorted.slice(0, 6);
 
     if (!top.length) {
       sec.classList.add("hidden");
+      state.carouselCount = 0;
       return;
     }
 
     sec.classList.remove("hidden");
-    const hero = top[0];
-    const side = top.slice(1, 3);
-    const heroSrc = state.uiLang === "ar" ? (hero.sourceNameAr || hero.sourceName) : hero.sourceName;
-    const heroVerif = I18N[state.uiLang].verif[hero.verification] || hero.verification;
-    const heroCover = hero.thumbnail || "assets/bg-tifo.jpg";
+    state.carouselCount = top.length;
+    if (state.carouselIndex >= top.length) state.carouselIndex = 0;
 
-    const sideHtml = side
+    const slidesHtml = top
       .map((a) => {
+        const src = state.uiLang === "ar" ? (a.sourceNameAr || a.sourceName) : a.sourceName;
         const verif = I18N[state.uiLang].verif[a.verification] || a.verification;
         const topic = I18N[state.uiLang].topics[a.topic] || a.topic;
-        const src = state.uiLang === "ar" ? (a.sourceNameAr || a.sourceName) : a.sourceName;
+        const cover = a.thumbnail || "assets/bg-tifo.jpg";
         return `
-          <article class="hero-sub-card" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
-            <div>
-              <div class="article-meta">
-                ${a.featured ? `<span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>` : ""}
-                <span class="badge badge-${escapeHtml(a.verification)}">${escapeHtml(verif)}</span>
-                <span class="badge badge-topic">${escapeHtml(topic)}</span>
+          <div class="hero-carousel-slide">
+            <article class="hero-lead-card hero-carousel-card" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
+              <img class="hero-lead-img" src="${escapeHtml(cover)}" alt="" onerror="this.onerror=null;this.src='assets/bg-tifo.jpg';" />
+              <div class="hero-lead-overlay">
+                <div class="article-meta">
+                  <span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>
+                  <span class="badge badge-${escapeHtml(a.verification)}">${escapeHtml(verif)}</span>
+                  <span class="badge badge-topic">${escapeHtml(topic)}</span>
+                  <span class="badge badge-lang">${escapeHtml((a.lang || "").toUpperCase())}</span>
+                </div>
+                <h2>${renderArticleTitleAction(a)}</h2>
+                ${a.summary ? `<p class="hero-lead-summary">${escapeHtml(a.summary)}</p>` : ""}
+                <div class="hero-carousel-foot">
+                  <div class="hero-lead-meta">
+                    <span>${escapeHtml(src)}</span>
+                    <span>• ${escapeHtml(formatDate(a.publishedAt))}</span>
+                  </div>
+                  <div class="hero-carousel-actions">
+                    <button type="button" class="btn-fcb btn-fcb-red open-reader-btn" data-id="${escapeHtml(a.id)}">${escapeHtml(t("readArticle"))} →</button>
+                    ${a.url ? `<a class="btn-fcb btn-fcb-outline-light" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a>` : ""}
+                  </div>
+                </div>
               </div>
-              <h3>${renderArticleTitleAction(a)}</h3>
-            </div>
-            <div class="card-footer">
-              <span class="source-chip">${escapeHtml(src)}</span>
-              <span>${escapeHtml(formatDate(a.publishedAt))}</span>
-            </div>
-          </article>
+            </article>
+          </div>
         `;
       })
       .join("");
 
+    const dotsHtml = top
+      .map((a, idx) => `<button type="button" class="carousel-dot ${idx === state.carouselIndex ? "active" : ""}" data-slide-to="${idx}" aria-label="${escapeHtml(a.title)}" aria-selected="${idx === state.carouselIndex}"></button>`)
+      .join("");
+
     grid.innerHTML = `
-      <article class="hero-lead-card" dir="${hero.lang === "ar" ? "rtl" : "ltr"}">
-        <img class="hero-lead-img" src="${escapeHtml(heroCover)}" alt="" />
-        <div class="hero-lead-overlay">
-          <div class="article-meta">
-            <span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>
-            <span class="badge badge-${escapeHtml(hero.verification)}">${escapeHtml(heroVerif)}</span>
-            <span class="badge badge-lang">${escapeHtml((hero.lang || "").toUpperCase())}</span>
+      <div class="hero-carousel" role="region" aria-roledescription="carousel" aria-label="${escapeHtml(t("featuredTitle"))}">
+        <div class="hero-carousel-viewport" dir="ltr">
+          <div id="featured-carousel-track" class="hero-carousel-track" style="transform: translateX(-${state.carouselIndex * 100}%);">
+            ${slidesHtml}
           </div>
-          <h2>${renderArticleTitleAction(hero)}</h2>
-          ${hero.summary ? `<p class="hero-lead-summary">${escapeHtml(hero.summary)}</p>` : ""}
-          <div class="hero-lead-meta">
-            <span>${escapeHtml(heroSrc)}</span>
-            <span>• ${escapeHtml(formatDate(hero.publishedAt))}</span>
-          </div>
+          ${top.length > 1 ? `
+            <button type="button" class="carousel-nav-btn prev" id="carousel-prev" aria-label="${escapeHtml(t("prevSlide"))}">‹</button>
+            <button type="button" class="carousel-nav-btn next" id="carousel-next" aria-label="${escapeHtml(t("nextSlide"))}">›</button>
+          ` : ""}
         </div>
-      </article>
-      <div class="hero-side-stack">${sideHtml}</div>
+        ${top.length > 1 ? `
+          <div class="carousel-controls-bar">
+            <div class="carousel-dots" role="tablist">${dotsHtml}</div>
+            <span id="carousel-counter" class="carousel-counter">${state.carouselIndex + 1} / ${top.length}</span>
+          </div>
+        ` : ""}
+      </div>
     `;
+
+    const carouselEl = grid.querySelector(".hero-carousel");
+    if (carouselEl && top.length > 1) {
+      const prevBtn = document.getElementById("carousel-prev");
+      const nextBtn = document.getElementById("carousel-next");
+      if (prevBtn) prevBtn.addEventListener("click", () => { goToCarouselSlide(state.carouselIndex - 1); startCarouselAuto(); });
+      if (nextBtn) nextBtn.addEventListener("click", () => { goToCarouselSlide(state.carouselIndex + 1); startCarouselAuto(); });
+      carouselEl.querySelectorAll(".carousel-dot").forEach((dot) => {
+        dot.addEventListener("click", () => {
+          goToCarouselSlide(Number(dot.getAttribute("data-slide-to") || 0));
+          startCarouselAuto();
+        });
+      });
+
+      let touchStartX = null;
+      const viewport = carouselEl.querySelector(".hero-carousel-viewport");
+      viewport.addEventListener("touchstart", (e) => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+      viewport.addEventListener("touchend", (e) => {
+        if (touchStartX === null) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        touchStartX = null;
+        if (Math.abs(dx) > 40) {
+          goToCarouselSlide(state.carouselIndex + (dx < 0 ? 1 : -1));
+          startCarouselAuto();
+        }
+      }, { passive: true });
+
+      carouselEl.addEventListener("mouseenter", stopCarouselAuto);
+      carouselEl.addEventListener("mouseleave", startCarouselAuto);
+      startCarouselAuto();
+    }
   }
 
   function renderFeed() {
@@ -367,12 +456,10 @@
         const srcName = state.uiLang === "ar" ? (a.sourceNameAr || a.sourceName) : a.sourceName;
 
         const mediaHtml = a.thumbnail
-          ? `<div class="card-media"><img src="${escapeHtml(a.thumbnail)}" alt="${escapeHtml(a.title)}" loading="lazy" /></div>`
+          ? `<div class="card-media"><img src="${escapeHtml(a.thumbnail)}" alt="${escapeHtml(a.title)}" loading="lazy" onerror="const m=this.closest('.card-media');if(m)m.remove();" /></div>`
           : "";
 
-        const actionBtn = a.body && a.body.trim().length > 0
-          ? `<button type="button" class="read-more-link open-reader-btn" data-id="${escapeHtml(a.id)}">${escapeHtml(t("readArticle"))} →</button>`
-          : (a.url ? `<a class="read-more-link" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a>` : "");
+        const actionBtn = `<button type="button" class="read-more-link open-reader-btn" data-id="${escapeHtml(a.id)}">${escapeHtml(t("readArticle"))} →</button>`;
 
         return `
           <article class="fcb-news-card ${a.featured ? "is-featured" : ""}" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
@@ -400,17 +487,20 @@
       .join("");
   }
 
-  function openReaderModal(articleId) {
+  async function openReaderModal(articleId) {
     const article = (state.data.articles || []).find((a) => a.id === articleId);
     if (!article) return;
 
     const verifLabel = I18N[state.uiLang].verif[article.verification] || article.verification;
     const topicLabel = I18N[state.uiLang].topics[article.topic] || article.topic;
     const srcName = state.uiLang === "ar" ? (article.sourceNameAr || article.sourceName) : article.sourceName;
+    const hasBody = Boolean(article.body && article.body.trim().length > 0);
+    const isLocalServer = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
 
     document.getElementById("modal-content").innerHTML = `
       <div dir="${article.lang === "ar" ? "rtl" : "ltr"}">
         <div class="article-meta">
+          ${article.featured ? `<span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>` : ""}
           <span class="badge badge-${escapeHtml(article.verification)}">${escapeHtml(verifLabel)}</span>
           <span class="badge badge-topic">${escapeHtml(topicLabel)}</span>
         </div>
@@ -418,13 +508,47 @@
         <div style="font-size: 0.84rem; color: var(--muted); margin-bottom: 10px;">
           <strong>${escapeHtml(srcName)}</strong> • ${escapeHtml(formatDate(article.publishedAt))}
         </div>
-        ${article.thumbnail ? `<img class="modal-thumb" src="${escapeHtml(article.thumbnail)}" alt="${escapeHtml(article.title)}" />` : ""}
+        <div id="modal-thumb-slot">
+          ${article.thumbnail ? `<img class="modal-thumb" src="${escapeHtml(article.thumbnail)}" alt="${escapeHtml(article.title)}" onerror="this.remove();" />` : ""}
+        </div>
         ${article.summary ? `<p style="font-weight: 600; color: var(--ink);">${escapeHtml(article.summary)}</p>` : ""}
-        ${article.body ? `<div class="modal-body-text">${escapeHtml(article.body)}</div>` : ""}
-        ${article.url ? `<a class="btn-fcb btn-fcb-red" style="margin-top:8px;" href="${escapeHtml(article.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a>` : ""}
+        <div id="modal-body-slot">
+          ${hasBody
+            ? `<div class="modal-body-text">${escapeHtml(article.body)}</div>`
+            : (isLocalServer && article.url
+                ? `<div class="modal-loading-note">${escapeHtml(t("loadingArticle"))}</div>`
+                : `<div class="modal-source-hint">${escapeHtml(t("sourceOnlyHint"))}</div>`)}
+        </div>
+        ${article.url ? `<div class="modal-source-actions"><a class="btn-fcb btn-fcb-red" href="${escapeHtml(article.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a></div>` : ""}
       </div>
     `;
     document.getElementById("article-modal").classList.remove("hidden");
+
+    if (!hasBody && isLocalServer && article.url) {
+      try {
+        const res = await fetch(`/api/public/article-content?id=${encodeURIComponent(article.id)}&url=${encodeURIComponent(article.url)}`);
+        if (res.ok) {
+          const payload = await res.json();
+          const bodySlot = document.getElementById("modal-body-slot");
+          const thumbSlot = document.getElementById("modal-thumb-slot");
+          if (payload.thumbnail && !article.thumbnail && thumbSlot) {
+            article.thumbnail = payload.thumbnail;
+            thumbSlot.innerHTML = `<img class="modal-thumb" src="${escapeHtml(payload.thumbnail)}" alt="${escapeHtml(article.title)}" onerror="this.remove();" />`;
+          }
+          if (payload.body && payload.body.trim().length > 0 && bodySlot) {
+            article.body = payload.body;
+            bodySlot.innerHTML = `<div class="modal-body-text">${escapeHtml(payload.body)}</div>`;
+          } else if (bodySlot) {
+            bodySlot.innerHTML = `<div class="modal-source-hint">${escapeHtml(t("sourceOnlyHint"))}</div>`;
+          }
+        }
+      } catch {
+        const bodySlot = document.getElementById("modal-body-slot");
+        if (bodySlot) {
+          bodySlot.innerHTML = `<div class="modal-source-hint">${escapeHtml(t("sourceOnlyHint"))}</div>`;
+        }
+      }
+    }
   }
 
   function renderAll() {

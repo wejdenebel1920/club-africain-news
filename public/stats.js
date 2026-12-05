@@ -925,15 +925,33 @@
 
     block.classList.remove("hidden");
     const isAr = state.uiLang === "ar";
+    const getInitials = (name) => {
+      const parts = String(name || "").trim().split(/\s+/).filter(Boolean);
+      if (!parts.length) return "CA";
+      if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+      return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    };
+    const renderAvatar = (photoUrl, name, cls = "") => `
+      <div class="person-avatar person-avatar-sm ${cls}">
+        <span class="person-avatar-fallback" aria-hidden="true">${esc(getInitials(name))}</span>
+        ${photoUrl ? `<img class="person-avatar-img" src="${esc(photoUrl)}" alt="${esc(name)}" loading="lazy" onerror="this.remove();" />` : ""}
+      </div>
+    `;
+
     grid.innerHTML = filtered
       .map((s) => {
         const displayName = isAr ? (s.nameAr || s.name) : s.name;
         const displayRole = isAr ? (s.roleAr || s.roleFr) : s.roleFr;
         return `
           <article class="staff-card ${s.category === "head" ? "is-head-coach" : ""}">
-            <span class="staff-role-badge">${esc(displayRole)}</span>
-            <strong class="staff-name">${esc(displayName)}</strong>
-            <div class="staff-nat">${esc(s.nationality || "Tunisie")}</div>
+            <div class="person-profile-row">
+              ${renderAvatar(s.photoUrl || "", displayName, s.category === "head" ? "is-legend" : "")}
+              <div class="person-profile-info">
+                <span class="staff-role-badge">${esc(displayRole)}</span>
+                <strong class="staff-name">${esc(displayName)}</strong>
+                <div class="staff-nat">${esc(s.nationality || "Tunisie")}</div>
+              </div>
+            </div>
           </article>
         `;
       })
@@ -964,14 +982,25 @@
     grid.innerHTML = filtered
       .map((p) => {
         const injured = p.availability && p.availability !== "available";
+        const photoUrl = p.id ? `https://sports.bzzoiro.com/img/player/${p.id}/` : "";
+        const parts = String(p.name || "").trim().split(/\s+/).filter(Boolean);
+        const initials = parts.length > 1 ? (parts[0][0] + parts[parts.length - 1][0]).toUpperCase() : (parts[0] || "CA").slice(0, 2).toUpperCase();
         return `
           <article class="squad-card">
             <div class="squad-card-top">
               <span class="squad-jersey">#${esc(p.jersey_number ?? "–")}</span>
               <span class="pos-badge pos-${esc(p.position || "M")}">${esc(p.position || "—")}</span>
             </div>
-            <strong class="squad-name">${esc(p.name)}</strong>
-            <div class="squad-meta">${esc(p.nationality || "—")}${p.date_of_birth ? ` · ${esc(p.date_of_birth)}` : ""}</div>
+            <div class="person-profile-row">
+              <div class="person-avatar person-avatar-sm">
+                <span class="person-avatar-fallback" aria-hidden="true">${esc(initials)}</span>
+                ${photoUrl ? `<img class="person-avatar-img" src="${esc(photoUrl)}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove();" />` : ""}
+              </div>
+              <div class="person-profile-info">
+                <strong class="squad-name">${esc(p.name)}</strong>
+                <div class="squad-meta">${esc(p.nationality || "—")}${p.date_of_birth ? ` · ${esc(p.date_of_birth)}` : ""}</div>
+              </div>
+            </div>
             <div class="squad-card-foot">
               <span class="avail-pill ${injured ? "avail-inj" : "avail-ok"}">
                 ${injured ? esc(p.injury_type || t("availInjured")) : esc(t("availOk"))}

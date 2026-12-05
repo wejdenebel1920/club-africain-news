@@ -114,6 +114,19 @@ try {
                 $payload = Build-PublicPayload -ProjectRoot $ProjectRoot
                 Send-Json -Response $Res -Data $payload
             }
+            elseif ($Path -eq "/api/public/article-content" -and $Method -eq "GET") {
+                $qId = [string]$Req.QueryString["id"]
+                $payload = Build-PublicPayload -ProjectRoot $ProjectRoot
+                $matchArt = @($payload.articles | Where-Object { [string]$_.id -eq $qId }) | Select-Object -First 1
+                if ($matchArt -and $matchArt.body) {
+                    Send-Json -Response $Res -Data ([PSCustomObject]@{ ok = $true; body = [string]$matchArt.body; thumbnail = [string]$matchArt.thumbnail })
+                } elseif ($matchArt -and $matchArt.url) {
+                    $fetched = Fetch-ArticleDetails -Url ([string]$matchArt.url) -TimeoutMs 6000
+                    Send-Json -Response $Res -Data ([PSCustomObject]@{ ok = $true; body = [string]$fetched.body; thumbnail = [string]$fetched.thumbnail })
+                } else {
+                    Send-Json -Response $Res -Data ([PSCustomObject]@{ ok = $false; body = ""; thumbnail = "" })
+                }
+            }
             elseif ($Path -eq "/api/public/matches" -and $Method -eq "GET") {
                 $matchesPath = Join-Path $DataDir "matches.json"
                 if (Test-Path $matchesPath) {

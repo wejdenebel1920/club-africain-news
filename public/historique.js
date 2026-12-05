@@ -151,6 +151,27 @@
       .trim();
   }
 
+  function getInitials(name) {
+    const parts = String(name || "")
+      .replace(/\(.*?\)/g, "")
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean);
+    if (!parts.length) return "CA";
+    if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+    return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+  }
+
+  function renderAvatar(photoUrl, name, extraCls = "") {
+    const initials = getInitials(name);
+    return `
+      <div class="person-avatar ${extraCls}">
+        <span class="person-avatar-fallback" aria-hidden="true">${esc(initials)}</span>
+        ${photoUrl ? `<img class="person-avatar-img" src="${esc(photoUrl)}" alt="${esc(name)}" loading="lazy" onerror="this.remove();" />` : ""}
+      </div>
+    `;
+  }
+
   function buildCollectedData(histData, matchesData) {
     const basePlayers = Array.isArray(histData?.players) ? histData.players : [];
     const baseCoaches = Array.isArray(histData?.coaches) ? histData.coaches : [];
@@ -168,13 +189,15 @@
     squad.forEach((sp) => {
       const key = normalizeName(sp.name);
       if (!key) return;
+      const bzzPhoto = sp.id ? `https://sports.bzzoiro.com/img/player/${sp.id}/` : "";
       if (playerMap.has(key)) {
         const existing = playerMap.get(key);
         existing.isCurrent = true;
         if (!existing.nationality && sp.nationality) existing.nationality = sp.nationality;
+        if (!existing.photoUrl && bzzPhoto) existing.photoUrl = bzzPhoto;
         return;
       }
-      const apps = sp.appearances_365d ? `${sp.appearances_365d} matchs (365j)` : "Effectif 2026/2027";
+      const apps = sp.apps_365d ? `${sp.apps_365d} matchs (365j)` : "Effectif 2026/2027";
       playerMap.set(key, {
         id: `sq_${sp.id || key}`,
         name: sp.name,
@@ -183,11 +206,14 @@
         decade: "2020s",
         position: sp.position || "",
         nationality: sp.nationality || "Tunisie",
+        photoUrl: bzzPhoto,
         legend: false,
         isCurrent: true,
         record: apps,
         honours: "Effectif actuel du Club Africain",
-        bioFr: sp.injured ? "Joueur de l'effectif actuel (actuellement blessé)." : "Joueur de l'effectif professionnel actuel du Club Africain.",
+        bioFr: sp.availability && sp.availability !== "available"
+          ? "Joueur de l'effectif actuel (actuellement blessé)."
+          : "Joueur de l'effectif professionnel actuel du Club Africain.",
         bioAr: "لاعب ضمن الرصيد البشري الحالي للنادي الإفريقي."
       });
     });
@@ -204,6 +230,7 @@
       if (coachMap.has(key)) {
         const existing = coachMap.get(key);
         existing.isCurrent = true;
+        if (!existing.photoUrl && st.photoUrl) existing.photoUrl = st.photoUrl;
         return;
       }
       coachMap.set(key, {
@@ -213,6 +240,7 @@
         periods: "2026–Présent",
         decade: "2020s",
         nationality: st.nationality || "Tunisie",
+        photoUrl: st.photoUrl || "",
         champion: false,
         isCurrent: true,
         honours: st.roleFr || "Staff technique actuel",
@@ -349,11 +377,16 @@
               </div>
               <span class="culture-date">${esc(p.era || "—")}</span>
             </div>
-            <h3 class="history-person-name">${esc(displayName)}</h3>
-            ${secondaryName && secondaryName !== displayName ? `<div class="culture-subtitle">${esc(secondaryName)}</div>` : ""}
-            <div class="history-person-meta">
-              ${p.nationality ? `<span>${esc(p.nationality)}</span>` : ""}
-              ${p.record ? `<span>• ${esc(p.record)}</span>` : ""}
+            <div class="person-profile-row">
+              ${renderAvatar(p.photoUrl, displayName, p.legend ? "is-legend" : "")}
+              <div class="person-profile-info">
+                <h3 class="history-person-name">${esc(displayName)}</h3>
+                ${secondaryName && secondaryName !== displayName ? `<div class="culture-subtitle">${esc(secondaryName)}</div>` : ""}
+                <div class="history-person-meta">
+                  ${p.nationality ? `<span>${esc(p.nationality)}</span>` : ""}
+                  ${p.record ? `<span>• ${esc(p.record)}</span>` : ""}
+                </div>
+              </div>
             </div>
             ${p.honours ? `<div class="history-person-honours"><strong>${esc(t("honoursLabel"))}</strong> ${esc(p.honours)}</div>` : ""}
             ${bio ? `<p class="history-person-bio">${esc(bio)}</p>` : ""}
@@ -412,10 +445,15 @@
               </div>
               <span class="culture-date">${esc(c.periods || "—")}</span>
             </div>
-            <h3 class="history-person-name">${esc(displayName)}</h3>
-            ${secondaryName && secondaryName !== displayName ? `<div class="culture-subtitle">${esc(secondaryName)}</div>` : ""}
-            <div class="history-person-meta">
-              ${c.nationality ? `<span>${esc(c.nationality)}</span>` : ""}
+            <div class="person-profile-row">
+              ${renderAvatar(c.photoUrl, displayName, c.champion ? "is-legend" : "")}
+              <div class="person-profile-info">
+                <h3 class="history-person-name">${esc(displayName)}</h3>
+                ${secondaryName && secondaryName !== displayName ? `<div class="culture-subtitle">${esc(secondaryName)}</div>` : ""}
+                <div class="history-person-meta">
+                  ${c.nationality ? `<span>${esc(c.nationality)}</span>` : ""}
+                </div>
+              </div>
             </div>
             ${honours ? `<div class="history-person-honours"><strong>${esc(t("honoursLabel"))}</strong> ${esc(honours)}</div>` : ""}
             ${bio ? `<p class="history-person-bio">${esc(bio)}</p>` : ""}

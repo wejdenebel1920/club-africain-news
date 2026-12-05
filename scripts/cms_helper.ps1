@@ -206,7 +206,7 @@ function Get-MergedArticles {
                 id = $id
                 title = if ($ov -and $null -ne $ov.title) { [string]$ov.title } else { [string]$a.title }
                 summary = if ($ov -and $null -ne $ov.summary) { [string]$ov.summary } else { [string]$a.summary }
-                body = if ($ov -and $null -ne $ov.body) { [string]$ov.body } else { "" }
+                body = if ($ov -and $null -ne $ov.body) { [string]$ov.body } elseif ($a.body) { [string]$a.body } else { "" }
                 url = if ($ov -and $null -ne $ov.url) { [string]$ov.url } else { [string]$a.url }
                 thumbnail = if ($ov -and $null -ne $ov.thumbnail) { [string]$ov.thumbnail } else { [string]$a.thumbnail }
                 publishedAt = [string]$a.publishedAt
@@ -474,4 +474,67 @@ function Sync-CultureBundles {
     Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "songs" -GlobalVarName "__CA_SONGS_DATA__"
     Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "tifos" -GlobalVarName "__CA_TIFOS_DATA__"
     Sync-HistoryBundle -ProjectRoot $ProjectRoot
+}
+
+function Extract-ArticleContentFromHtml {
+    param([string]$Html)
+    if ([string]::IsNullOrWhiteSpace($Html)) {
+        return [PSCustomObject]@{ body = ""; thumbnail = "" }
+    }
+
+    $thumb = ""
+    if ($Html -match '<meta[^>]+(?:property|name)=["''](?:og:image|twitter:image)["''][^>]+content=["'']([^"'']+)["'']' -or
+        $Html -match '<meta[^>]+content=["'']([^"'']+)["''][^>]+(?:property|name)=["''](?:og:image|twitter:image)["'']') {
+        $cand = [System.Net.WebUtility]::HtmlDecode($Matches[1]).Trim()
+        if ($cand -match '^https?://' -and $cand -notmatch '^https?://(?:www\.)?kawarji\.com/') { $thumb = $cand }
+    }
+
+    $bodyHtml = $Html
+    if ($Html -match '(?is)<article\b[^>]*>(.*?)</article>') {
+        $bodyHtml = $Matches[1]
+    }
+    $bodyHtml = [regex]::Replace($bodyHtml, '(?is)<(script|style|noscript|nav|header|footer|aside|form)[^>]*>.*?</\1>', ' ')
+
+    $paras = New-Object System.Collections.Generic.List[string]
+    $seen = @{}
+    foreach ($m in [regex]::Matches($bodyHtml, '(?is)<p[^>]*>(.*?)</p>')) {
+        $txt = [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value)
+        $txt = [regex]::Replace($txt, '<[^>]+>', ' ')
+        $txt = [regex]::Replace($txt, '\s+', ' ').Trim()
+        if ($txt.Length -lt 35) { continue }
+        if ($txt -match '(?i)il n''y a pas encore de commentaires|tous droits r[eé]serv[eé]s|cookies?|abonnez-vous|politique de confidentialit') { continue }
+        if (-not $seen.ContainsKey($txt)) {
+            $seen[$txt] = $true
+            $paras.Add($txt)
+        }
+        if ($paras.Count -ge 18) { break }
+    }
+
+    return [PSCustomObject]@{
+        body = ($paras -join "`n`n")
+        thumbnail = $thumb
+    }
+}
+
+function Fetch-ArticleDetails {
+    param([string]$Url, [int]$TimeoutMs = 5000)
+    if ([string]::IsNullOrWhiteSpace($Url) -or $Url -notmatch '^https?://' -or $Url -match '^https?://news\.google\.com/') {
+        return [PSCustomObject]@{ body = ""; thumbnail = "" }
+    }
+    try {
+        $req = [System.Net.HttpWebRequest]::Create($Url)
+        $req.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ClubAfricainNewsBot/1.0"
+        $req.Timeout = $TimeoutMs
+        $req.ReadWriteTimeout = $TimeoutMs
+        $req.AllowAutoRedirect = $true
+        $resp = $req.GetResponse()
+        $stream = $resp.GetResponseStream()
+        $reader = New-Object System.IO.StreamReader($stream, [System.Text.Encoding]::UTF8)
+        $html = $reader.ReadToEnd()
+        $reader.Close()
+        $resp.Close()
+        return (Extract-ArticleContentFromHtml -Html $html)
+    } catch {
+        return [PSCustomObject]@{ body = ""; thumbnail = "" }
+    }
 }
