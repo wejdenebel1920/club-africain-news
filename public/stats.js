@@ -7,14 +7,14 @@
       statsUtilityTag: "MATCHCENTER • CLASSEMENTS, ARCHIVES & PRÉDICTIONS",
       utilityTickets: "Billetterie",
       menuNews: "Actualités",
-      menuStats: "Stats",
+      menuStats: "Matchs",
       menuCulture: "Tifos & Chansons",
       menuTv: "CA TV",
       menuClub: "Club & Canaux",
       adminLink: "Admin",
       adminFooterLink: "Console d'administration",
-      statsHeaderSub: "Stats • Matchcenter & Archives",
-      archiveTitle: "STATS — MATCHCENTER & ARCHIVES",
+      statsHeaderSub: "Matchs • Matchcenter & Archives",
+      archiveTitle: "MATCHS — MATCHCENTER & ARCHIVES",
       archiveSubtitle: "Classements en direct, calendrier & prédictions, statistiques collectives, compositions et notes des joueurs.",
       loadingArchives: "Chargement des archives…",
       archivesUpdatedAt: "Mis à jour :",
@@ -117,21 +117,21 @@
       availOk: "Disponible",
       availInjured: "Blessé",
       appsLabel: "Matchs (365j)",
-      statsFooterNote: "Stats — Archive indépendante et non officielle alimentée par Bzzoiro Sports Data (API v2) et nos archives vérifiées."
+      statsFooterNote: "Matchs — Archive indépendante et non officielle alimentée par Bzzoiro Sports Data (API v2) et nos archives vérifiées."
     },
     ar: {
       skipToContent: "الانتقال إلى المحتوى",
       statsUtilityTag: "مركز المباريات • الترتيب، الأرشيف والتوقعات",
       utilityTickets: "التذاكر",
       menuNews: "الأخبار",
-      menuStats: "الإحصائيات",
+      menuStats: "المباريات",
       menuCulture: "التيفوهات والأغاني",
       menuTv: "تلفزة النادي",
       menuClub: "النادي والقنوات",
       adminLink: "الإدارة",
       adminFooterLink: "لوحة التحكم والإدارة",
-      statsHeaderSub: "الإحصائيات • مركز المباريات والأرشيف",
-      archiveTitle: "الإحصائيات — مركز المباريات والأرشيف",
+      statsHeaderSub: "المباريات • مركز المباريات والأرشيف",
+      archiveTitle: "المباريات — مركز المباريات والأرشيف",
       archiveSubtitle: "الترتيب المباشر، الرزنامة والتوقعات، الإحصائيات الجماعية، التشكيلات وتقييمات اللاعبين.",
       loadingArchives: "جاري تحميل الأرشيف…",
       archivesUpdatedAt: "آخر تحديث:",
@@ -234,7 +234,7 @@
       availOk: "جاهز",
       availInjured: "مصاب",
       appsLabel: "مشاركات (365ي)",
-      statsFooterNote: "الإحصائيات — أرشيف مستقل وغير رسمي مدعوم ببيانات Bzzoiro Sports Data."
+      statsFooterNote: "المباريات — أرشيف مستقل وغير رسمي مدعوم ببيانات Bzzoiro Sports Data."
     }
   };
 

@@ -3,7 +3,7 @@
     fr: {
       skipToContent: "Aller au contenu",
       menuNews: "Actualités",
-      menuStats: "Stats",
+      menuStats: "Matchs",
       menuCulture: "Tifos & Chansons",
       menuTv: "CA TV",
       menuClub: "Club & Canaux",
@@ -53,7 +53,7 @@
     ar: {
       skipToContent: "الانتقال إلى المحتوى",
       menuNews: "الأخبار",
-      menuStats: "الإحصائيات",
+      menuStats: "المباريات",
       menuCulture: "التيفوهات والأغاني",
       menuTv: "تلفزة النادي",
       menuClub: "النادي والقنوات",
