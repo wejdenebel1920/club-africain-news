@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#dc052d" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Historique — Club Africain (1920–2026) | تاريخ النادي الإفريقي</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=9" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Aller au contenu</a>
+
+  <!-- Main Sticky Club Header -->
+  <header class="fcb-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-ca.svg" alt="Club Africain" class="crest-logo" />
+        <div class="brand-text">
+          <strong id="site-title">CLUB AFRICAIN</strong>
+          <span id="site-subtitle" class="brand-sub" data-i18n="historyHeaderSub">Mémoire &amp; Patrimoine • Depuis 1920</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" class="main-nav-link" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" class="main-nav-link" data-i18n="menuStats">Matchs</a>
+        <a href="tifos-chansons.html" class="main-nav-link" data-i18n="menuCulture">Tifos &amp; Chansons</a>
+        <a href="historique.html" class="main-nav-link active" data-i18n="menuHistory">Historique</a>
+        <a href="#official-channels" class="main-nav-link" data-i18n="menuClub">Club &amp; Canaux</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button id="btn-lang-fr" class="lang-btn active" type="button">FR</button>
+          <button id="btn-lang-ar" class="lang-btn" type="button">عربي</button>
+        </div>
+        <a href="/admin" class="header-admin-link" data-i18n="adminLink">Admin</a>
+        <button id="btn-mobile-menu" class="hamburger-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer hidden" role="dialog" aria-modal="true" aria-label="Menu mobile">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div class="drawer-brand">
+          <img src="assets/logo-ca.svg" alt="Club Africain" />
+          <strong>CLUB AFRICAIN</strong>
+        </div>
+        <button id="btn-drawer-close" class="drawer-close" type="button" aria-label="Fermer">✕</button>
+      </div>
+      <nav class="drawer-links">
+        <a href="index.html" class="drawer-link" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" class="drawer-link" data-i18n="menuStats">Matchs</a>
+        <a href="tifos-chansons.html" class="drawer-link" data-i18n="menuCulture">Tifos &amp; Chansons</a>
+        <a href="historique.html" class="drawer-link active" data-i18n="menuHistory">Historique</a>
+        <a href="#official-channels" class="drawer-link drawer-anchor" data-i18n="menuClub">Club &amp; Canaux</a>
+        <a href="/admin" class="drawer-link" data-i18n="adminFooterLink">Console d'administration</a>
+      </nav>
+      <div class="drawer-footer">
+        <div class="lang-switch" role="group" aria-label="Language mobile">
+          <button id="mob-lang-fr" class="lang-btn active" type="button">FR</button>
+          <button id="mob-lang-ar" class="lang-btn" type="button">عربي</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="stats-stadium-hero history-hero">
+      <div class="container stats-hero-inner">
+        <div>
+          <h1 data-i18n="historyTitle">HISTORIQUE DU CLUB AFRICAIN</h1>
+          <p class="stats-hero-sub" data-i18n="historySubtitle">Depuis le 4 octobre 1920 à Bab Jedid — Histoire, palmarès complet, joueurs légendaires &amp; actuels, et entraîneurs du club.</p>
+        </div>
+        <div class="stats-kpi-row">
+          <div class="stats-kpi-box">
+            <strong id="kpi-hist-founded">1920</strong>
+            <span data-i18n="kpiFounded">Fondation</span>
+          </div>
+          <div class="stats-kpi-box">
+            <strong id="kpi-hist-trophies">—</strong>
+            <span data-i18n="kpiTrophies">Trophées majeurs</span>
+          </div>
+          <div class="stats-kpi-box">
+            <strong id="kpi-hist-players">—</strong>
+            <span data-i18n="kpiPlayers">Joueurs recensés</span>
+          </div>
+          <div class="stats-kpi-box">
+            <strong id="kpi-hist-coaches">—</strong>
+            <span data-i18n="kpiCoaches">Entraîneurs &amp; Staff</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <!-- Main Tabs -->
+        <div class="stats-tabs" role="tablist" aria-label="Sections Historique">
+          <button class="stats-tab-btn active" type="button" role="tab" aria-selected="true" data-history-tab="overview" data-i18n="tabOverview">Histoire &amp; Palmarès</button>
+          <button class="stats-tab-btn" type="button" role="tab" aria-selected="false" data-history-tab="players" data-i18n="tabPlayers">Joueurs</button>
+          <button class="stats-tab-btn" type="button" role="tab" aria-selected="false" data-history-tab="coaches" data-i18n="tabCoaches">Entraîneurs</button>
+        </div>
+
+        <!-- Panel 1: Overview (Identity, Honours, Timeline) -->
+        <div id="panel-overview" class="stats-tab-panel active">
+          <div id="history-identity-grid" class="history-identity-grid"></div>
+
+          <div class="culture-section-head" style="margin-top: 28px;">
+            <h2 data-i18n="honoursTitle">Palmarès officiel</h2>
+            <span id="honours-total-label" class="meta-updated"></span>
+          </div>
+          <div id="history-honours-grid" class="history-honours-grid"></div>
+
+          <div class="culture-section-head" style="margin-top: 34px;">
+            <h2 data-i18n="timelineTitle">Grandes époques du club (1920 – 2026)</h2>
+          </div>
+          <div id="history-timeline" class="history-timeline"></div>
+        </div>
+
+        <!-- Panel 2: Players Directory -->
+        <div id="panel-players" class="stats-tab-panel">
+          <div class="stats-toolbar-head">
+            <span class="meta-updated" id="players-count-label"></span>
+          </div>
+          <div id="players-filter-chips" class="culture-chips-row"></div>
+          <div class="filters-bar stats-filters-4" style="grid-template-columns: minmax(0, 1.5fr) 1fr 1fr;">
+            <input id="players-search" type="search" enterkeyhint="search" data-i18n-placeholder="playersSearchPh" placeholder="Rechercher un joueur, un poste, un titre..." />
+            <select id="players-decade" aria-label="Époque">
+              <option value="" data-i18n="allEras">Toutes les époques</option>
+              <option value="1960s">1960–1970</option>
+              <option value="1970s">1970–1980</option>
+              <option value="1990s">1985–2000</option>
+              <option value="2000s">2000–2010</option>
+              <option value="2010s">2010–2020</option>
+              <option value="2020s" data-i18n="eraCurrent">2020–Présent (dont effectif actuel)</option>
+            </select>
+            <select id="players-pos" aria-label="Poste">
+              <option value="" data-i18n="allPositions">Tous les postes</option>
+              <option value="G" data-i18n="posG">Gardiens</option>
+              <option value="D" data-i18n="posD">Défenseurs</option>
+              <option value="M" data-i18n="posM">Milieux</option>
+              <option value="F" data-i18n="posF">Attaquants</option>
+            </select>
+          </div>
+          <div id="players-grid" class="history-people-grid"></div>
+        </div>
+
+        <!-- Panel 3: Coaches Directory -->
+        <div id="panel-coaches" class="stats-tab-panel">
+          <div class="stats-toolbar-head">
+            <span class="meta-updated" id="coaches-count-label"></span>
+          </div>
+          <div id="coaches-filter-chips" class="culture-chips-row"></div>
+          <div class="filters-bar" style="grid-template-columns: minmax(0, 1.6fr) 1fr;">
+            <input id="coaches-search" type="search" enterkeyhint="search" data-i18n-placeholder="coachesSearchPh" placeholder="Rechercher un entraîneur, une nationalité, un titre..." />
+            <select id="coaches-decade" aria-label="Époque">
+              <option value="" data-i18n="allEras">Toutes les époques</option>
+              <option value="1960s">1957–1970</option>
+              <option value="1970s">1970–1985</option>
+              <option value="1990s">1989–2002</option>
+              <option value="2000s">2005–2010</option>
+              <option value="2010s">2010–2020</option>
+              <option value="2020s" data-i18n="eraCurrentCoaches">2020–Présent (dont staff actuel)</option>
+            </select>
+          </div>
+          <div id="coaches-grid" class="history-people-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Officiel & Vidéos (Dark Navy Showcase Band) -->
+    <section id="tv-section" class="section-block fcb-tv-band">
+      <div class="container">
+        <div class="section-head section-head-light">
+          <div>
+            <h2 data-i18n="videosTitle">OFFICIEL &amp; VIDÉOS — CA TV</h2>
+            <p class="band-sub" data-i18n="videosDesc">Communications officielles, conférences de presse, entraînements et temps forts du Club Africain.</p>
+          </div>
+          <a href="https://www.youtube.com/@ClubAfricainOfficielle" target="_blank" rel="noopener" class="btn-fcb btn-fcb-outline-light" data-i18n="videosAllCta">Chaîne YouTube ↗</a>
+        </div>
+        <div id="videos-list" class="fcb-tv-grid"></div>
+      </div>
+    </section>
+
+    <!-- Official Channels & Stats Hub -->
+    <section id="official-channels" class="section-block partners-band">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="officialHubTitle">CANAUX OFFICIELS &amp; STATISTIQUES</h2>
+            <p class="band-sub-dark" data-i18n="officialHubDesc">Accès direct aux plateformes officielles du Club Africain et aux données en direct.</p>
+          </div>
+        </div>
+        <div id="official-links-list" class="fcb-channels-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fcb-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-logo-row">
+          <img src="assets/logo-ca.svg" alt="Club Africain" />
+          <strong>CLUB AFRICAIN — HISTORIQUE (1920–2026)</strong>
+        </div>
+        <p data-i18n="historyFooterNote">Mémoire du Club Africain — fondation à Bab Jedid, palmarès, joueurs historiques &amp; actuels et entraîneurs.</p>
+      </div>
+      <div class="footer-links-col">
+        <a href="index.html" data-i18n="menuNews">Actualités</a>
+        <a href="stats.html" data-i18n="menuStats">Matchs</a>
+        <a href="tifos-chansons.html" data-i18n="menuCulture">Tifos &amp; Chansons</a>
+        <a href="historique.html" data-i18n="menuHistory">Historique</a>
+        <a href="/admin" data-i18n="adminFooterLink">Console d'administration</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/history.js"></script>
+  <script src="data/matches.js"></script>
+  <script src="data/news.js"></script>
+  <script src="official-band.js?v=8"></script>
+  <script src="historique.js?v=10"></script>
+</body>
+</html>

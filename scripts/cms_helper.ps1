@@ -464,8 +464,14 @@ function Save-CultureData {
     Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName $Kind -GlobalVarName $globalVar
 }
 
+function Sync-HistoryBundle {
+    param([string]$ProjectRoot)
+    Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "history" -GlobalVarName "__CA_HISTORY_DATA__"
+}
+
 function Sync-CultureBundles {
     param([string]$ProjectRoot)
     Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "songs" -GlobalVarName "__CA_SONGS_DATA__"
     Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "tifos" -GlobalVarName "__CA_TIFOS_DATA__"
+    Sync-HistoryBundle -ProjectRoot $ProjectRoot
 }

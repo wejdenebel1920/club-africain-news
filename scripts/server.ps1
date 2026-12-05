@@ -126,6 +126,18 @@ try {
                     Send-Json -Response $Res -Data ([PSCustomObject]@{ matches = @() })
                 }
             }
+            elseif ($Path -eq "/api/public/history" -and $Method -eq "GET") {
+                $hPath = Join-Path $DataDir "history.json"
+                if (Test-Path $hPath) {
+                    $bytes = [System.IO.File]::ReadAllBytes($hPath)
+                    $Res.ContentType = "application/json; charset=utf-8"
+                    $Res.Headers.Add("Cache-Control", "no-store")
+                    $Res.StatusCode = 200
+                    $Res.OutputStream.Write($bytes, 0, $bytes.Length)
+                } else {
+                    Send-Json -Response $Res -Data ([PSCustomObject]@{ honours = @(); timeline = @(); players = @(); coaches = @() })
+                }
+            }
             elseif (($Path -eq "/api/public/songs" -or $Path -eq "/api/public/tifos") -and $Method -eq "GET") {
                 $kind = if ($Path -eq "/api/public/songs") { "songs" } else { "tifos" }
                 $cPath = Join-Path $DataDir "$kind.json"
@@ -506,6 +518,7 @@ try {
                 if ($Path -eq "/") { $Path = "/index.html" }
                 elseif ($Path -eq "/stats" -or $Path -eq "/stats/") { $Path = "/stats.html" }
                 elseif ($Path -eq "/tifos-chansons" -or $Path -eq "/tifos-chansons/" -or $Path -eq "/culture" -or $Path -eq "/culture/") { $Path = "/tifos-chansons.html" }
+                elseif ($Path -eq "/historique" -or $Path -eq "/historique/" -or $Path -eq "/history" -or $Path -eq "/history/") { $Path = "/historique.html" }
                 elseif ($Path -eq "/chansons" -or $Path -eq "/chansons/") { $Path = "/chansons.html" }
                 elseif ($Path -eq "/tifos" -or $Path -eq "/tifos/") { $Path = "/tifos.html" }
                 elseif ($Path -eq "/admin" -or $Path -eq "/admin/") { $Path = "/admin.html" }
