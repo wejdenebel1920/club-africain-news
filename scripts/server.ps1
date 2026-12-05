@@ -505,6 +505,7 @@ try {
             else {
                 if ($Path -eq "/") { $Path = "/index.html" }
                 elseif ($Path -eq "/stats" -or $Path -eq "/stats/") { $Path = "/stats.html" }
+                elseif ($Path -eq "/tifos-chansons" -or $Path -eq "/tifos-chansons/" -or $Path -eq "/culture" -or $Path -eq "/culture/") { $Path = "/tifos-chansons.html" }
                 elseif ($Path -eq "/chansons" -or $Path -eq "/chansons/") { $Path = "/chansons.html" }
                 elseif ($Path -eq "/tifos" -or $Path -eq "/tifos/") { $Path = "/tifos.html" }
                 elseif ($Path -eq "/admin" -or $Path -eq "/admin/") { $Path = "/admin.html" }

@@ -45,7 +45,7 @@
         <nav class="side-nav" aria-label="Menu administration">
           <button class="side-nav-btn active" data-tab="dashboard" data-i18n="navDashboard">Tableau de bord</button>
           <button class="side-nav-btn" data-tab="articles" data-i18n="navArticles">Articles &amp; Modération</button>
-          <button class="side-nav-btn" data-tab="culture" data-i18n="navCulture">Chansons &amp; Tifos</button>
+          <button class="side-nav-btn" data-tab="culture" data-i18n="navCulture">Tifos &amp; Chansons</button>
           <button class="side-nav-btn" data-tab="banners" data-i18n="navBanners">Match &amp; Flash Info</button>
           <button class="side-nav-btn" data-tab="sources" data-i18n="navSources">Sources &amp; Flux RSS</button>
           <button class="side-nav-btn" data-tab="settings" data-i18n="navSettings">Paramètres</button>
@@ -104,9 +104,9 @@
 
         <div class="panel" style="margin-bottom: 18px;">
           <div class="panel-head">
-            <h3 data-i18n="statsSyncTitle">Synchronisation CA Stats (Bzzoiro API v2)</h3>
+            <h3 data-i18n="statsSyncTitle">Synchronisation Stats (Bzzoiro API v2)</h3>
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <a href="/stats" target="_blank" rel="noopener" class="btn btn-sm btn-outline" data-i18n="viewStatsPage">Voir CA Stats ↗</a>
+              <a href="/stats" target="_blank" rel="noopener" class="btn btn-sm btn-outline" data-i18n="viewStatsPage">Voir Stats ↗</a>
               <button type="button" class="btn btn-sm btn-primary" data-sync-action="stats" data-i18n="collectStatsBtn">↻ Sync Stats</button>
             </div>
           </div>
@@ -349,7 +349,7 @@
           <div class="panel-head">
             <h3 data-i18n="songsManageTitle">Bibliothèque des Chansons &amp; Paroles</h3>
             <div style="display:flex;gap:8px;">
-              <a href="/chansons" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Voir Chansons ↗</a>
+              <a href="/tifos-chansons?tab=songs" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Voir Chansons ↗</a>
               <button type="button" id="btn-new-song" class="btn btn-sm btn-primary">+ Nouvelle chanson</button>
             </div>
           </div>
@@ -360,7 +360,7 @@
           <div class="panel-head">
             <h3 data-i18n="tifosManageTitle">Bibliothèque des Tifos &amp; Histoires</h3>
             <div style="display:flex;gap:8px;">
-              <a href="/tifos" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Voir Tifos ↗</a>
+              <a href="/tifos-chansons?tab=tifos" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Voir Tifos ↗</a>
               <button type="button" id="btn-new-tifo" class="btn btn-sm btn-primary">+ Nouveau tifo</button>
             </div>
           </div>

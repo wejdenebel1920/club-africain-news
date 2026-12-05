@@ -3,9 +3,8 @@
     fr: {
       skipToContent: "Aller au contenu",
       menuNews: "Actualités",
-      menuStats: "CA Stats",
-      menuSongs: "Chansons",
-      menuTifos: "Tifos",
+      menuStats: "Stats",
+      menuCulture: "Tifos & Chansons",
       menuTv: "CA TV",
       menuClub: "Club & Canaux",
       utilityTickets: "Billetterie",
@@ -17,7 +16,6 @@
       topicLigue1: "Ligue 1 & Coupes",
       topicSquad: "Effectif & Infirmerie",
       topicMercato: "Mercato",
-      topicOfficial: "Officiel & Vidéos",
       matchcenterStatsCta: "Matchcenter & Stats",
       ticketCta: "Billetterie ↗",
       featuredTitle: "À LA UNE",
@@ -29,9 +27,6 @@
       sortFeatured: "Pertinence & À la Une",
       sortDate: "Plus récents d'abord",
       loadMore: "Voir plus d'actualités",
-      videosTitle: "CA TV — VIDÉOS OFFICIELLES",
-      videosDesc: "Conférences de presse, entraînements et temps forts du Club Africain.",
-      videosAllCta: "Chaîne YouTube ↗",
       officialHubTitle: "CANAUX OFFICIELS & STATISTIQUES",
       officialHubDesc: "Accès direct aux plateformes officielles du Club Africain et aux données en direct.",
       footerNote: "Club Africain News — Portail d'actualités football et archives statistiques (FR / عربي).",
@@ -58,9 +53,8 @@
     ar: {
       skipToContent: "الانتقال إلى المحتوى",
       menuNews: "الأخبار",
-      menuStats: "إحصائيات النادي",
-      menuSongs: "الأغاني",
-      menuTifos: "التيفوهات",
+      menuStats: "الإحصائيات",
+      menuCulture: "التيفوهات والأغاني",
       menuTv: "تلفزة النادي",
       menuClub: "النادي والقنوات",
       utilityTickets: "التذاكر",
@@ -72,7 +66,6 @@
       topicLigue1: "البطولة والكأس",
       topicSquad: "الرصيد البشري والإصابات",
       topicMercato: "الميركاتو",
-      topicOfficial: "رسمي وفيديوهات",
       matchcenterStatsCta: "مركز المباريات والإحصائيات",
       ticketCta: "بوابة التذاكر ↗",
       featuredTitle: "أبرز الأخبار",
@@ -84,9 +77,6 @@
       sortFeatured: "الأهم والأبرز",
       sortDate: "الأحدث أولاً",
       loadMore: "عرض المزيد من الأخبار",
-      videosTitle: "تلفزة النادي — الفيديوهات الرسمية",
-      videosDesc: "الندوات الصحفية، الحصص التدريبية وأبرز لحظات النادي الإفريقي.",
-      videosAllCta: "قناة يوتيوب ↗",
       officialHubTitle: "القنوات الرسمية والإحصائيات",
       officialHubDesc: "روابط مباشرة للصفحات الرسمية للنادي ومنصات الإحصائيات.",
       footerNote: "أخبار النادي الإفريقي — بوابة أخبار كرة القدم والأرشيف الإحصائي (عربي / FR).",
@@ -408,37 +398,6 @@
       .join("");
   }
 
-  function renderShowcaseBands() {
-    const videos = (state.data.articles || []).filter((a) => a.isVideo && a.thumbnail).slice(0, 4);
-    const videosEl = document.getElementById("videos-list");
-    videosEl.innerHTML = videos.length
-      ? videos
-          .map((v) => `
-            <a class="tv-card" href="${escapeHtml(v.url)}" target="_blank" rel="noopener" dir="${v.lang === "ar" ? "rtl" : "ltr"}">
-              <div class="tv-thumb-wrap">
-                <img src="${escapeHtml(v.thumbnail)}" alt="${escapeHtml(v.title)}" loading="lazy" />
-                <span class="tv-play-badge" aria-hidden="true">▶</span>
-              </div>
-              <div class="tv-card-title">${escapeHtml(v.title)}</div>
-            </a>
-          `)
-          .join("")
-      : `<p class="band-sub">—</p>`;
-
-    const links = state.data.officialLinks || [];
-    document.getElementById("official-links-list").innerHTML = links
-      .map((s) => {
-        const label = state.uiLang === "ar" ? (s.nameAr || s.name) : s.name;
-        return `
-          <a class="channel-tile" href="${escapeHtml(s.url)}" target="_blank" rel="noopener">
-            <span>${escapeHtml(label)}</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-        `;
-      })
-      .join("");
-  }
-
   function openReaderModal(articleId) {
     const article = (state.data.articles || []).find((a) => a.id === articleId);
     if (!article) return;
@@ -470,7 +429,9 @@
     renderSiteChrome();
     renderFeatured();
     renderFeed();
-    renderShowcaseBands();
+    if (window.renderOfficialBand) {
+      window.renderOfficialBand(state.uiLang, state.data);
+    }
   }
 
   function syncPublicAdminVisibility() {

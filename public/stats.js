@@ -7,15 +7,14 @@
       statsUtilityTag: "MATCHCENTER • CLASSEMENTS, ARCHIVES & PRÉDICTIONS",
       utilityTickets: "Billetterie",
       menuNews: "Actualités",
-      menuStats: "CA Stats",
-      menuSongs: "Chansons",
-      menuTifos: "Tifos",
+      menuStats: "Stats",
+      menuCulture: "Tifos & Chansons",
       menuTv: "CA TV",
       menuClub: "Club & Canaux",
       adminLink: "Admin",
       adminFooterLink: "Console d'administration",
-      statsHeaderSub: "CA Stats • Matchcenter & Archives",
-      archiveTitle: "CA STATS — MATCHCENTER & ARCHIVES",
+      statsHeaderSub: "Stats • Matchcenter & Archives",
+      archiveTitle: "STATS — MATCHCENTER & ARCHIVES",
       archiveSubtitle: "Classements en direct, calendrier & prédictions, statistiques collectives, compositions et notes des joueurs.",
       loadingArchives: "Chargement des archives…",
       archivesUpdatedAt: "Mis à jour :",
@@ -118,22 +117,21 @@
       availOk: "Disponible",
       availInjured: "Blessé",
       appsLabel: "Matchs (365j)",
-      statsFooterNote: "CA Stats — Archive indépendante et non officielle alimentée par Bzzoiro Sports Data (API v2) et nos archives vérifiées."
+      statsFooterNote: "Stats — Archive indépendante et non officielle alimentée par Bzzoiro Sports Data (API v2) et nos archives vérifiées."
     },
     ar: {
       skipToContent: "الانتقال إلى المحتوى",
       statsUtilityTag: "مركز المباريات • الترتيب، الأرشيف والتوقعات",
       utilityTickets: "التذاكر",
       menuNews: "الأخبار",
-      menuStats: "إحصائيات النادي",
-      menuSongs: "الأغاني",
-      menuTifos: "التيفوهات",
+      menuStats: "الإحصائيات",
+      menuCulture: "التيفوهات والأغاني",
       menuTv: "تلفزة النادي",
       menuClub: "النادي والقنوات",
       adminLink: "الإدارة",
       adminFooterLink: "لوحة التحكم والإدارة",
-      statsHeaderSub: "إحصائيات النادي • مركز المباريات والأرشيف",
-      archiveTitle: "إحصائيات النادي — مركز المباريات والأرشيف",
+      statsHeaderSub: "الإحصائيات • مركز المباريات والأرشيف",
+      archiveTitle: "الإحصائيات — مركز المباريات والأرشيف",
       archiveSubtitle: "الترتيب المباشر، الرزنامة والتوقعات، الإحصائيات الجماعية، التشكيلات وتقييمات اللاعبين.",
       loadingArchives: "جاري تحميل الأرشيف…",
       archivesUpdatedAt: "آخر تحديث:",
@@ -236,7 +234,7 @@
       availOk: "جاهز",
       availInjured: "مصاب",
       appsLabel: "مشاركات (365ي)",
-      statsFooterNote: "إحصائيات النادي — أرشيف مستقل وغير رسمي مدعوم ببيانات Bzzoiro Sports Data."
+      statsFooterNote: "الإحصائيات — أرشيف مستقل وغير رسمي مدعوم ببيانات Bzzoiro Sports Data."
     }
   };
 
@@ -376,6 +374,8 @@
         el.setAttribute("placeholder", I18N[state.uiLang][key]);
       }
     });
+
+    window.dispatchEvent(new CustomEvent("ca:langchange", { detail: { lang: state.uiLang } }));
 
     if (state.loaded) {
       renderAll();
@@ -1081,6 +1081,9 @@
   menuBtn.addEventListener("click", openDrawer);
   closeBtn.addEventListener("click", closeDrawer);
   document.getElementById("drawer-backdrop").addEventListener("click", closeDrawer);
+  document.querySelectorAll(".drawer-anchor").forEach((link) => {
+    link.addEventListener("click", closeDrawer);
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !drawer.classList.contains("hidden")) {
       closeDrawer();
