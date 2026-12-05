@@ -1,0 +1,55 @@
+name: Daily Club Africain Matches & Stats Sync
+
+on:
+  schedule:
+    # Tous les soirs a 19h00 Africa/Tunis (18h00 UTC)
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-deploy"
+  cancel-in-progress: true
+
+jobs:
+  sync-matches:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Sync finished matches & stats (PowerShell)
+        shell: pwsh
+        env:
+          BZZOIRO_API_KEY: ${{ secrets.BZZOIRO_API_KEY }}
+        run: ./scripts/sync_matches_daily.ps1
+
+      - name: Commit updated matches data if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/matches.json data/matches.js public/data/matches.json public/data/matches.js
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Club Africain finished matches and stats [skip ci]"
+            git push
+          fi
+
+      - name: Upload static site artifact (public/)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    needs: sync-matches
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
