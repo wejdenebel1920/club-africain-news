@@ -21,7 +21,7 @@ Portail web complet et bilingue (**Français / Arabe**, LTR/RTL) dédié au **Cl
 - **Historique (`historique.html` / `/historique`)** :
   - Mémoire du Club Africain depuis le **4 octobre 1920** à Bab Jedid : identité et records, **palmarès officiel** (40 trophées majeurs), chronologie des grandes époques (1920–2026) et annuaire filtrable des **joueurs** (légendes historiques + effectif actuel) et **entraîneurs / staff** avec **photos de profil rondes**.
 - **Console Rédaction (`admin.html` / `/admin`)** :
-  - Authentification locale par jeton (`sessions.json`), collecte RSS et synchronisation stats à la demande, modération, rédaction manuelle, gestion des bandeaux, flux, barèmes et CRUD des **Chansons** et **Tifos**.
+  - Authentification locale par jeton (`sessions.json`), collecte RSS et synchronisation stats à la demande, modération, rédaction manuelle, gestion du Flash Info, flux, barèmes et CRUD des **Chansons** et **Tifos**.
 
 ---
 

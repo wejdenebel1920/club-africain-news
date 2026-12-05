@@ -224,26 +224,6 @@
       }
     }
 
-    const mb = site.matchBanner || {};
-    const bannerEl = document.getElementById("match-banner");
-    if (mb.enabled !== false && (mb.titleFr || mb.titleAr)) {
-      bannerEl.classList.remove("hidden");
-      document.getElementById("match-badge").textContent = isAr ? (mb.badgeAr || mb.badgeFr || "") : (mb.badgeFr || mb.badgeAr || "");
-      document.getElementById("match-title").textContent = isAr ? (mb.titleAr || mb.titleFr || "") : (mb.titleFr || mb.titleAr || "");
-      document.getElementById("match-meta").textContent = isAr ? (mb.metaAr || mb.metaFr || "") : (mb.metaFr || mb.metaAr || "");
-      const ticketBtn = document.getElementById("match-ticket-btn");
-      if (mb.ticketUrl) {
-        ticketBtn.href = mb.ticketUrl;
-        ticketBtn.classList.remove("hidden");
-        const utilTicket = document.getElementById("utility-ticket-link");
-        if (utilTicket) utilTicket.href = mb.ticketUrl;
-      } else {
-        ticketBtn.classList.add("hidden");
-      }
-    } else {
-      bannerEl.classList.add("hidden");
-    }
-
     document.getElementById("last-updated-label").textContent = state.data.generatedAt
       ? `${t("updatedAt")} ${formatDate(state.data.generatedAt)}`
       : "";
