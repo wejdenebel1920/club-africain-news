@@ -1,5 +1,5 @@
 {
-  "generatedAt": "12/07/2026 14:15:52",
+  "generatedAt": "12/07/2026 15:34:50",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -115,6 +115,27 @@
       "score": 100
     },
     {
+      "id": "a6784772d3e8",
+      "title": "الرابطة المحترفة الأولى: انطلاق بيع تذاكر مواجهة النجم الساحلي والنادي الإفريقي",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxOVHpoYnc4bXkzemlWVGFkVlpYS3JUcE02OTltQ25RRU1uQVVha245QTJScFZSZEI5SjRhWjhQYy1FeW5TcldGWjlBNFZyanlzLXBJMkZTMmNEZ2J2cmo5WTRUQlVsQVQ5eWtMMUZ2bThKWlNZZk9mdmhvNzgwVlktMlVsNnZiQjNUNEhGWGp3X0F4N3ZQSTM1Rnd5UzBYQUtxb3UxRGdKZUdoY25LU253ajNnUVdkT3NfVUtuUm0wVzFLbVJWUzdIS1ZyeUdNZkJpTXQybFdycVNqNEcwRUN1VncyMTlLQkZUNjFQUUw3ZF9kbXpWOHkyRVlVNXRWdjNVLTdfNGRzZlFiNmpUR2pPR0haWDVZZXJaNXczQnVGQl9hUG5BNmNNXzA3Mk1GckM0TGJZQzdQQ3AyaXluMFVwcloyWWdidEM5U3hxZ05wYTFFNXR3T2lXV2RkOXlKbVZST25lcXdXRGVROEo5Z2M4R1h6bjNlUkpoajlEWTdUdF96WXhYX1dJcDV0eHZlb2VfdXlfMFg3eU5PR01jWDdDeWx4cUgyaXZvZlhaTHFqcVF0RmxIMHJlTHFsSkFIekk4TkFDd04wTFJacXVtN2Q1X01qNzZ2S3hFS1JQWjRENkgySXV5QUtXQmlYb3M5amhmLVA4TjF0eWYycTJVNFkwMU1mZ1VuMklfc1h2NFBJalgwSkptNlUtRzdNZXZVMkVvY096anZYczN1NTVpWmxpRnhoQm94QkE5TmIzeXl0dkloaDN4YU4zb1o1TjdKOFJ5RGF4c1pQUEVOOUk5alNQVV9obWNkY0VhTFQ3a0hJQnRnN0RFa3RlTVFJV0R5LXQzTnEzVndKN2pLM1g1ODVnZFA0dmZqR2M2VlE5TEUyOWpobjN5TjIzVHpmVXpUbFREYS1HZXQtMWNlU3dDcC1PbThTMVFtTVIyUEJpc1ctSDM5UQ?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/07/2026 13:33:15",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "diwanfm",
+      "sourceName": "Diwan FM",
+      "sourceNameAr": "ديوان أف أم",
+      "sourceDomain": "diwanfm.net",
+      "sourceCategory": "tunisian_sports",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 97
+    },
+    {
       "id": "0b3d55958c7a",
       "title": "النادي الإفريقي يفقد خدمات مهيب الشامخ في الكلاسيكو أمام النجم الساحلي",
       "summary": "",
@@ -214,10 +235,52 @@
       "sourceNameAr": "جريدة الدستور",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
+    },
+    {
+      "id": "390a180cd9ad",
+      "title": "أشجّع يانغ أفريكانز \"التونسي\".. محلل تلفزيوني يفجّر غضب جماهير الإفريقي (فيديو)",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zUkRhX3dQTUp2ZW1HZTY5N2pRQWtsRERIMlV4NnJ2M2tVc3VHa0dNS25vdHZTSWNpT2JKS3Etb1FGcEFKcFdOOXNQc0dySW1h?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/06/2026 21:35:54",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "إرم نيوز",
+      "sourceNameAr": "إرم نيوز",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 82
+    },
+    {
+      "id": "bcedd5aadf98",
+      "title": "Ligue des champions CAF 2026-2027 : le Horoya AC coule à domicile, le Club Africain assure",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQREgzQS1UbTB0Q3NmbnNqTmxNZE9iSzNnQ0luNldEeEFxYkdBMl9sZThDTXJfVFdwdnMxSWM3ZFItWXE1djVHeHRwVW9XN1VUWjdVOUE4MGZkYmo3aVVLMlhpNk5NTS16eWhfdUVZWFdNZ2FBNHYzYko2UVBLcHZTTGxZNUNyM3RXektkNnRnZk4wZENIeUw3cmtYNC1yaGdpaGlQNF9ZM01TQjZVcGJjT0ZR?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/06/2026 21:32:19",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "africasport.org",
+      "sourceNameAr": "africasport.org",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 90
     },
     {
       "id": "51865c6d4bf7",
@@ -235,10 +298,10 @@
       "sourceNameAr": "جريدة القدس",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "356ce5bbfcbe",
@@ -283,27 +346,6 @@
       "score": 88
     },
     {
-      "id": "6f02c78a97a4",
-      "title": "النادي الافريقي: مهيب الشامخ يغيب عن مواجهة النجم الساحلي",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQdEgtUXo2WUdSLTAxT0VBem9qWWdMM2x6T3FSZk9VSGhjYWxiOUNPSWVtMDdmYlNZMGdMbTlPV0pkUVhNNHlYUE9ONjZKUGNXN3pTX2w4VEJ4UjZTMjFDVDZ4em5adld6eDBPMTJhVmlmX09BTkk5VXU3QlVzU0EyQTg2clRBM1JMTnBIN2Yya1lyZ1dzZTg0NTVjYlJTb0NTaHhaMjVsYW01SEVaVzg5NEZPRWNieWxGLVYtTHJlVGhCbDIwU0JrcGFmcHc1Tm9UZWxZSS1lbVJsNnZZbTRFZjViaXV3aW1mYk4tTHd6VUhITmhvT0JfbExhbVZEYi1jdzJLc0Y5cEphRGpNbHdCVmRsUE9TVXV4RDhLQlExaFdyYlB6N1NtNVVrZERMUDU5NmhCei03OFFoeTY4NVZQVlU0WG9TaGdDLWk3S0ZGb2ZyVXJ0dW0yNVFVWnhUdUZDSFU1Y19PT3FCWm9TMXM2d25JUDhKdVFHNUdIWkR3V3pHd01DY0Vpd1dOWjczN1RmY1B1bUxPczVqLTFteGpHZmFRV1hfcXpidmlTMGlDb2tvblhiTk1BY0xYU0ROUFF1RVhkdmZESUZnZTN0MmJYczVqczE2U25pX1JkOXRiczVMX1lBV0E?oc=5",
-      "thumbnail": "",
-      "publishedAt": "12/06/2026 15:20:00",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "jawharafm",
-      "sourceName": "Jawhara FM",
-      "sourceNameAr": "جوهرة أف أم",
-      "sourceDomain": "jawharafm.net",
-      "sourceCategory": "tunisian_sports",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 90
-    },
-    {
       "id": "8937fee0582d",
       "title": "L’OM en négociation avec un club africain pour ce défenseur",
       "summary": "",
@@ -340,10 +382,10 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "730cc20de10e",
@@ -424,10 +466,10 @@
       "sourceNameAr": "الموقف الرياضي",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "646ad6be2480",
@@ -487,10 +529,10 @@
       "sourceNameAr": "التلفزيون العربي",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "c24fa3ae0321",
@@ -592,10 +634,10 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "b662936e7cf0",
@@ -658,7 +700,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "51b65480f304",
@@ -679,7 +721,28 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
+    },
+    {
+      "id": "e00f4a237c61",
+      "title": "3 لاعبين مميزين وخيبة أمل.. تقييم لاعبي الإفريقي أمام يانغ أفريكانز في دوري أبطال أفريقيا",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxPcFhGT3ZFSWtjOXF5OUU2N0FLdHZ0bnFsM1VWQzRldDctaExpMmQzS3FPSTFCNVJzTXotWWFkLTZnOEFKazgzTFVkQ0tCRkJ2Q3RqaGRQalhpSmZ6RlBQa3FlTVdoUzY4SXNxbGRrQlh5QTY1WXFtUm50aXNlWWN6YmhaUW9sdlNIOV9qV3pYMEZYa1JQMXVsN0tRekpxYzczSnN5Z3FxU2FVSllkVWc5eWRpeHBZUlBQS3dvS1JLSlZKbE1scFJzNGNZakJDVk50MUdEUHZ6MmRUZDU4RkFqblQzYjZELVBmTXRxVmoyYi03ZF9SUFZSR08wcUFIZ0U0ZzI0TTZjU25URDdvOExsYnNKdFljT010bXZkLXpnc0ZJdWxra3V0ZnFFQWZ0MGxSWjM1YTZ4ZnZzeXB4b3RkTjFJS2t5WDdzSzQyWUFFbTJCMFh5MkJmTXR5bW5mdDNrMmlYY3A0Sko0SlU4cmpYSU9oOXpVUE1qc2lHV0dPSlY0cEtVVG1KLXlQZ0NUUl92eGZVYXBOVGZmbGNpNXNPX2g0aVdWZ1NNWEJNX29KaFRqQ0VXZzczTTZ2NFdSMmxoS241Y3ZoRVpkTm9penRmSi04WW1Cek9wRU5IeXZ2RkVYTURCYThLRGhBZ3pXNEtHR1pRb3Y0NldwaHZvOWFQRXpxS0RNQVRIV1QwbHFBVWREVEk1bkJN?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 19:30:29",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 93
     },
     {
       "id": "a396f8ca95b5",
@@ -697,10 +760,10 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "3a0d38167ec4",
@@ -787,6 +850,48 @@
       "score": 98
     },
     {
+      "id": "362633cdd287",
+      "title": "النادي الإفريقي.. فوز ثمين يخفي وراءه عدة مؤشرات مقلقة",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVmMySVIxa1Zfc3lkNnMyQk5vR2I1SG9XX2VOMmlRaGE2WHVJblNVS2VNRWZpYTU4MFBMTTA3N2ZYbUphVU9RYThOSU84alBtR09v?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 18:53:40",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "شبكة تواصل الإخبارية",
+      "sourceNameAr": "شبكة تواصل الإخبارية",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 78
+    },
+    {
+      "id": "707baa23028d",
+      "title": "النادي الإفريقي.. فوز ثمين يخفي وراءه عدة مؤشرات مقلقة",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQYThyVnhGanhxd01VTV9QeXBaVUNQeUF0QTdIOER1SVV2OUtOZXcxZHlSdUcxa0ZtSlNTWEZkT24tcF9mdFRPdlFpWGpOcGVUTzZBVWNfUnMwSFZ1WXM5ajN3YUdiMFBIaXB0Qi1uTGNWSFpRVFBZSTNfUDV6S2Z6VkNILTl4QkdqTmtMTFFXUldhcHRzaWdjUV9EYVJ3UWJIRzFGV0VsamhzVDFjeTV4eUhoTDhzSnZSczhQQ2RsRUtHU3RXY1RsQmVYUHBmUjBjaW1WT3ZFaWVmT2F5YVBRTHM3LUtZVkxyOXpCVzFydy1fTklQN2J3WVFMTHBtNS1xZzJ4d29WS3dqYTlSMUd2WTZrWDRmZzhNMTJjdXUtOUFvSFZ5TUFiY2xVSEl4MTVSdFUyb19RQXlnMHZqelNfWHlqVnU1T2x3ZDVVbWVYSmpFekhheTl0VkhUSGR2V3REVHN2M0tpM0tuWEJjbk9zYzVPLXUzUWtpcXctRG9ROTducVlDTzFhRkdMQXpxbjBoUTVTY2hqaUZrVVk5Q2p0ZGhsNE0wSHEwTnh2R0ZPSWRvanMwMVdBZ05MWUppRVlMZEppSHg4SUg5WWZ1aFJFWU5ENDFvNTh6THBaTHNJYVlyZE1M?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 18:53:24",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 85
+    },
+    {
       "id": "a8567c813cd2",
       "title": "Analyse : Club Africain-Young Africans passé au crible",
       "summary": "",
@@ -808,27 +913,6 @@
       "score": 84
     },
     {
-      "id": "67161b5d5631",
-      "title": "النادي الإفريقي.. فوز ثمين يخفي وراءه عدة مؤشرات مقلقة",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOdTJ5U3pER3JDekJUYThPLW41NGNyd3V4VnB6ZGlMOXREdlhYdWREajVJU3lvbjJjLVdUZWd1alR5Q05RM2phMHZRRjRZam45ZXRRMzlPZkJZLURwZjBmZzgzWWtISnh5QXd6YVFBTEZ5NzdCNzk5UEhocF9ZYnBoLVE1bzd3enF5NExDU3lHX1FPQ3ZuTzJFY0o3bmFIZGplSE9KTWc1MnVmNlhfeWQyRzFMbldyalBOWEFwRkFKajVyRnduUlM3a0FDNE5tVUFlaHFFaXg2cUFNMXpUbDhYS1JMVElsNEgwVlVRLXZtYUNDOEpCUURjbzRzUFU4SDFiTXdjNGNaVFRJbFo2TWgwNm1nSDNkdGYtYmYtend6RnZZR2xjTTdwUnRWUUlvMXYtbVNnbVY3Q2ZRZGtuVzFSby1IU294OWZtSnZhZ0ZaRlRteGQ5ZWxLbVV5TVl1UHdXX2k1ckJwSThiNEhpTzdMSlhDak9ZYXFwZlcwRi16UGpxTkZXc3BwS3ZRcGJIY3VjVzNtOU5HdFE2X3pTZGMtYTRIUS05Y0hhdFBEM19ZNjlzVUhTYnBFaGVuSnNKZDRuZm5fdVY1TFpYZUNvSjhlc2RjZDdkU2FCQW51MnNnSQ?oc=5",
-      "thumbnail": "",
-      "publishedAt": "12/05/2026 18:50:10",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "verification": "press",
-      "featured": false,
-      "isManual": false,
-      "score": 81
-    },
-    {
       "id": "d2c9298e70ed",
       "title": "شاهد.. النادي الإفريقي يحقق فوزاً صعباً على يانغ أفريكانز في دوري الأبطال",
       "summary": "",
@@ -847,7 +931,28 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
+    },
+    {
+      "id": "1fa56fed84a1",
+      "title": "Ligue des Champions CAF-J2 : Le Club Africain réalise le hold-up parfait face à Young Africans",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ1dFd1oyaVZqYVVsN3Qyd08zMWItRlRXamxPTGY0bVJjMllyZ1FEOE9LSWxaa2ZDV2gwN29MSGhQSDJMeUxzUkNwZDhiNXNuc0hINTBES1FrdmtJR3ZqaHZlOGhad0Z0TURIRmd1YXZnMnliaXpUVFc4ZFBkX2phM1k3aG9BR3kxY2kzcE5jRmVRUC02N3Z3WUZLN3JZSFFSSmhRTUQ1Vzd6RWRaVjdRbmZGMU02MzdTaV9kMHFpamN1UlJCRXhNbmM4WUd3UdIB0wFBVV95cUxNN0huMDE5M19zRFMxRXZEbUdsLTBZOWdhUEpOdTBxSS1sLVVUYUJkZWRDRDMtZV9GTi11LWlnOXNYR3YwLWhfTVh3VXR1WlpYbFdqa0ZTc2tLUkhxUWZRUVJKQVg0SDI4MFdyNW84V3pwazJGV0x0Q2hQUUMxZ19HSG91b0JEeTNPdzZHdXIyNHFJVklNcEhsMUo0T2hhNy1NSU1LeHFfQ2NsLVNIdmVNZVR3S1ptbDA2dWNwX25XbnpTbDVWRlVVZl9FTktEM2p2RUVV?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 18:09:49",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "kawarji",
+      "sourceName": "Kawarji",
+      "sourceNameAr": "كوارجي",
+      "sourceDomain": "kawarji.com",
+      "sourceCategory": "tunisian_sports",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 95
     },
     {
       "id": "f069fcb88954",
@@ -868,7 +973,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 86
+      "score": 90
     },
     {
       "id": "9ad4ecaeff8e",
@@ -892,6 +997,27 @@
       "score": 86
     },
     {
+      "id": "eaf96e978079",
+      "title": "Ligue des champions d’Afrique : le Club Africain domine Young Africans et se relance",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYnBLbmlEV2haWW8tYnBHRUI3cWFsYVF2QzBVU19FRk1QV2JwT1VPa3dyVlE1ZVRQOG5UZTQ1RWJZOGJ6dnB5MUtYRWZmbzVCa0VldmFrdm9tNGFIcXkzWFI0SW9LeU9DZ1E3Z1d4eUMwYmpxVDNNTnV3WEtUcWJQVzFIMkxOdmIxYlRLYnpoU0k3ZXQ5VFZoOU4tTWJvSURqelNWOG1qbnNhRVhmcno4YzVRMzRWdw?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 18:04:21",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "tunisienumerique",
+      "sourceName": "Tunisie Numérique",
+      "sourceNameAr": "تونس الرقمية",
+      "sourceDomain": "tunisienumerique.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 88
+    },
+    {
       "id": "23584c329225",
       "title": "أبطال إفريقيا.. ترتيب المجموعة الثانية بعد فوز الإفريقي ضد يانغ أفريكانز (فيديو)",
       "summary": "",
@@ -907,10 +1033,10 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "2e2fdf7e7e68",
@@ -931,7 +1057,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 86
     },
     {
       "id": "85df2cb482d7",
@@ -952,7 +1078,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "d8192425b2f1",
@@ -973,7 +1099,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 93
+      "score": 97
     },
     {
       "id": "65350dc9c89a",
@@ -1012,10 +1138,10 @@
       "sourceNameAr": "عربي21",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "7730ae885544",
@@ -1078,7 +1204,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 92
+      "score": 88
     },
     {
       "id": "032d58a6bf79",
@@ -1099,7 +1225,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 92
+      "score": 88
     },
     {
       "id": "b516868c258b",
@@ -1120,7 +1246,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "2c8fb338fded",
@@ -1207,6 +1333,27 @@
       "score": 78
     },
     {
+      "id": "1d9e4e6d93c5",
+      "title": "Ligue des Champions CAF : Composition probable du Club Africain face à Young Africans",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSExaSktrLVNFNXNuakxneGFzYk1nWXByNE5PUDhnUmpSSE03cjFoRnJ5TVpoa0JnazB5YTR1OXQ2S2QtM3psSXdwdTBQVkVoQVAzekY1TzhBOTI2UWcwS2Q0NW5KOW9oQkZ2em9YZ21SVTdlRUpoT1R0ckE1djVNR1pLdFVwV1B5RF9GV2JiSWFWZ3BfN0hsdzYtc3NWdlpFM01EOHRxTVNRdjhDa05yMGxnOFg0ZWpVc2pLNm9ScmdTQdIBxwFBVV95cUxNdEx2VVdsQlB3VE1menZTcWlDbXNfWTd1NlZTLWliTFFQMmNUdlE1djdIRF9ULVUtNnAtVE5WdnNuR0Z4VTZxd1RTeU5zTmJvUG9JM0U2dVZ5WmI4OUZ5Rm5vdG9vX1ZhdnNJZ1pRRTYxUGJLWnFsOHotWTlnRVdpUE1RbzVRZk1LRWQ2OXBmaE1xUFZqem16LW9Gc3ZIU0M5OUFaa194ejF1cGhXRjhOZXA4RFU1N01YNl9tZmxXOVB6SHg1RWFF?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 11:28:08",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "kawarji",
+      "sourceName": "Kawarji",
+      "sourceNameAr": "كوارجي",
+      "sourceDomain": "kawarji.com",
+      "sourceCategory": "tunisian_sports",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 91
+    },
+    {
       "id": "dcf12fc865cd",
       "title": "Club Africain - JS El Omrane Compositions : Ligue 1 tunisienne Football",
       "summary": "",
@@ -1289,6 +1436,27 @@
       "featured": false,
       "isManual": false,
       "score": 78
+    },
+    {
+      "id": "def6e593f077",
+      "title": "Ligue des Champions CAF-J2 : Le Club Africain face à Young Africans pour se relancer",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1Z1SmlXSmtEdXVBTEoxeWozYkQ4RGVJSW9mNzB5Uk1YN1dKYl9ncHR2RzBmYTFSb3FJam80S0wtR2tLd25lYk5TV1d4RXRwWmNNMHhHYktLb1Zwdm5lLTFOSF9KLVlkZXRjVXRZd0pHbV8zYXVrT1pPNi1INXpWbnI5NndYT1NfREM2Z1UyamI5MjFKY1dqOWdpTDZhVWhLSVMxdFlwcUVpLWFaUEQ0cWZsNmZPNXU3QUI2bmdSel_SAcYBQVVfeXFMTUs0ekE3WERhMUlkZXJwTTZSR0RxSmFoVnBONGphVmtwckp3WGk1V1hHRXRweTg5VExXam9zbTdxTFNSWFQxbHZib3l2LW51elUyUW5qcWlHRWZYa09NcGFWVU5uOUg1VWVaVDJ5NHpPdUJRMnl6TnRsTHBYdjcyWlZsc1NtVUZsTnJLNTlNdFNmWmNWZVVBN1pZU1Flb3h5eFRxelpiZ0wxeE1aYlo4UU5PWDVKd2NDbHZicHZnSlRYZXZCU09n?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 07:07:05",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "kawarji",
+      "sourceName": "Kawarji",
+      "sourceNameAr": "كوارجي",
+      "sourceDomain": "kawarji.com",
+      "sourceCategory": "tunisian_sports",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 91
     },
     {
       "id": "3bf51251e2c2",
@@ -1390,10 +1558,10 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "rumor",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 70
+      "score": 74
     },
     {
       "id": "401360dc7049",
@@ -1753,27 +1921,6 @@
       "score": 74
     },
     {
-      "id": "3384becc8447",
-      "title": "صفقة مرتقبة.. هل ينهي مدافع منتخب تونس أزمة اعتزال ياسين مرياح في الإفريقي؟",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5haklfd0RscGlUM1BGUUR1bzhEZEczZlF3RGlrN0MwNkdsU1R5V25kZzdCTTR3R21yZExoU0U3ZkNiM3piblpWc1BOYUJMMk5m?oc=5",
-      "thumbnail": "",
-      "publishedAt": "12/03/2026 20:14:41",
-      "lang": "ar",
-      "topic": "mercato",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "إرم نيوز",
-      "sourceNameAr": "إرم نيوز",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 70
-    },
-    {
       "id": "2d546d263e89",
       "title": "Club Africain vs Young Africans : compositions probables et dernières nouvelles",
       "summary": "",
@@ -1940,27 +2087,6 @@
       "featured": false,
       "isManual": false,
       "score": 70
-    },
-    {
-      "id": "2322859e3ebe",
-      "title": "Club Africain : Le onze rentrant face au Zamalek",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTdsRVJYV3J1clBfaXhZT1JBLVRGc2VnMEw4bUswUlNjb0d1WGhuOVBxTW82cjRseGRmeGR5MFZuSXVhQ3FNRXpPT3lpeFZEdW5jNFNKM1diZU1kaHlJcW5XYVR2THZXRk1TN3Zxb1JIcUQ4Vkd4MFoxQ0RoQ2xOMUdBczdjS0NhZTVldjNZTWNwNTVGS1FQUg?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/28/2026 15:16:00",
-      "lang": "fr",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "mosaiquefm",
-      "sourceName": "Mosaïque FM",
-      "sourceNameAr": "موزاييك أف أم",
-      "sourceDomain": "mosaiquefm.net",
-      "sourceCategory": "tunisian_sports",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 81
     },
     {
       "id": "9a2dfa0c53e0",
@@ -2278,27 +2404,6 @@
       "score": 66
     },
     {
-      "id": "f60e71ee7335",
-      "title": "Ligue 1 (J-8) : Un petit Derby… Club Africain & Espérance se neutralisent (0-0), Duel fermé par trop de calculs",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdV9uRTFNQjNfWUFEbmhZTTlBZnZ2cnByVWRtRnpnU3NZOV9zSEdsa1dTTnZhRDZ1dEVmRUhFWmlTSUFfVWVDaEl4ZFdidzNBUXh5YXJpWG1Sc2JabFVxdWNNcXAweFhNUnNzU0ZHSVp1eWVySDQyME1WZWxGYXo4Qno5b0dsZHU4cTVQai1xTHA4TTlnQTFxbUNTQlVhd1hzSTUwa1RVX09jWkM3TEp5UVBIbHZqQnlXTE5UM3pDMVVOckVSb0hKUThFeUtzdXliM1RjYml2ZFB2ejB5THc?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/23/2026 08:00:00",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Tunisie-Tribune",
-      "sourceNameAr": "Tunisie-Tribune",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
-    },
-    {
       "id": "60dbd9b96046",
       "title": "لاعبان تحت المجهر.. الديربي يفتح ملفاً ساخناً في الإفريقي",
       "summary": "",
@@ -2507,111 +2612,6 @@
       "featured": false,
       "isManual": false,
       "score": 72
-    },
-    {
-      "id": "227d7a1934cb",
-      "title": "Club Africain-Espérance : Après cinq communiqués, la FTF appelle à mettre fin à l’escalade",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1VMOThDTWVHRmtnd3J3QUcxOURWX3Y3aExsd2tTMDZKYjdxUWtPR0tjaS1qUm9kc1VTTkxhSFNpQUdpbUkzTHdlcWFWV25peUJ5blRYeFB1NkpJZE1hYWlvd1BKak1jVFZKQjR5LWEzTS1YME1hVWtfS1FjdDVuUk5kVEdmaDc2ckk0X0FzQVF0UDVfbG9lUDhEX1BWc243dXR3Zzl3VFM4Vmw4UE9TaVhmQ2JZS1Y4MFVqX09QX05QWEgzbjA1T1lNM21maTg?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/09/2026 08:00:00",
-      "lang": "fr",
-      "topic": "official",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "webdo",
-      "sourceNameAr": "webdo",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "official",
-      "featured": false,
-      "isManual": false,
-      "score": 66
-    },
-    {
-      "id": "4b2eb7c3a545",
-      "title": "حقيقة رغبة النادي الإفريقي في ضم مدافع منتخب تونس",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPTUc4S2ZwN21uYW5YX25DWE9IVWZZMUNoTDRnQWZNWHQxXzFJT3dKeEdpdmxCdk14bmZhSDROUTM5OHBtTS1NelZsdGVkemJ4dXNrSzBMVndHNzRlNlpUM2JUVkhuSmZ5N1RrZFpRa0hkc0VkVnJyWkJtakRJVEdHSFlibDZmQkhTdklMamhzdFdFYWhVY3BFMU00dTVtMEVJOWpJYmx6aU1pa0psWUpxSjFSSk41WXY1cUY4elNEeE5ReWdWZ2N6aXJTdXdsQ0llQ2JxOUhGUUFKY0xkVnMxb3dKenhBdzk2X3lSUUJIdDBjMy1KLV9ZLVl5QkZTSzJOYW9RdUFORFhyaDBPTEVHYmZfcHBTZ1VuVEFwNXdvZkNYc01mQVd0NmpjWUFlMjllSS1OLW8yN2tNVGNkZWVzZnRwV1I1dEZUeWtRQVMxLU9YRjc0SVNlUnVqX3ZCZTAtNDNYVHp5RXZTcExRYjdVd2I4b2kxRVhGZjMzcDl2aThEcUFKYUE3REtndGFxcUJKZU90NWVuTHRfT1JvclBlbDJpd2RkNkhmMXBqdXIxbXZ2a0gzRDFyWDltcExzR1FaX211ZER5WQ?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/08/2026 08:00:00",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "verification": "press",
-      "featured": false,
-      "isManual": false,
-      "score": 73
-    },
-    {
-      "id": "fca901efd89d",
-      "title": "Progrés Sakiet Eddaïer - Club Africain autres matches : direct Football mises à jour",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRU5VbVlZbWdHQTBxUW00OHRFVlVMWGJwRURvRVg2M3c5OHBlUjdqUWtGSmhJQnhqdElGcGhWNkJ4WWl1cDNXN0ZQZkQ3OWw3RnVleDBfaXJmU1hLVWtualM4amFxOXpTM3Q1Y3dpdHBNOEdVdWwwX3NVY2RIR2NDSHFYUkRRNE1mVXV3cGppMm5SXzh4bTk5NHhEbmZ6cnV4UHRmVEpES2hoNEd3aG5tRmVBaWxBc1VZcG4xdGF4QVNSZHBWS3hGV1ZFbnRWUktp?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/07/2026 08:00:00",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Eurosport",
-      "sourceNameAr": "Eurosport",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
-    },
-    {
-      "id": "1a7fae6eb274",
-      "title": "Progrés Sakiet Eddaïer - Club Africain Compositions : Ligue 1 tunisienne Football",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTnFvc2J3WkQyNEVqNHdoTGZHQnRkMzJTc1F6UzV0ZDlrdk9XTUlwcWlkR3J4LXNjRUpzZDNuV0xRYlJ5VlVicW5mZ2hrS0NqbGI3a1pSc0JRcHg3WllEbDFlbFY2RzFjUHZiVzJZWmROUFdjUk54T0RxdWtrLVlSb3hBRWZoSXVWci1oTTZhUnlUaHpPc0JaVi1YM2xLVENLMXNBcC1ZMUtVVVVoNm1hX3hyWmN4eEhKYUVlUDc5eVNLaFhPVUVwcg?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/07/2026 08:00:00",
-      "lang": "fr",
-      "topic": "squad",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Eurosport",
-      "sourceNameAr": "Eurosport",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
-    },
-    {
-      "id": "5d65c99d5403",
-      "title": "Progrés Sakiet Eddaïer - Club Africain Statistiques: Football Scores & Résultats",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORzhZMXlTLWVacGRjcFdsQVdiZFNoWnNrVGIzS19VU2ZyN3VOQ21ma0ZUYUkwWVNsYWh6MFNNbE5TUUJlVWRBckdJR0tIdklYbU5SZ1VVclZIcTVQRzc0OE82S0NsYzVQMEVUZl93N3IwMHFtWVUzVGYxTGRJZksyS1B4dFdncy1ZaGNEaXVuSExCSXBvQWRDUk05MTlpclNzZXRZd0xaaDRCbl9Eb3k3b0RyV0t0RHRuSzhpdFlHSmFmTzJUSEQw?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/07/2026 08:00:00",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Eurosport",
-      "sourceNameAr": "Eurosport",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
     }
   ]
 }
