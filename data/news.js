@@ -1,5 +1,5 @@
 window.__CA_NEWS_DATA__ = {
-  "generatedAt": "12/07/2026 02:49:20",
+  "generatedAt": "12/07/2026 03:53:20",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -322,7 +322,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 86
     },
     {
       "id": "730cc20de10e",
@@ -406,7 +406,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 86
     },
     {
       "id": "646ad6be2480",
@@ -574,7 +574,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "b662936e7cf0",
@@ -700,7 +700,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "3a0d38167ec4",
@@ -787,6 +787,27 @@ window.__CA_NEWS_DATA__ = {
       "score": 98
     },
     {
+      "id": "362633cdd287",
+      "title": "النادي الإفريقي.. فوز ثمين يخفي وراءه عدة مؤشرات مقلقة",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVmMySVIxa1Zfc3lkNnMyQk5vR2I1SG9XX2VOMmlRaGE2WHVJblNVS2VNRWZpYTU4MFBMTTA3N2ZYbUphVU9RYThOSU84alBtR09v?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 18:53:40",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "شبكة تواصل الإخبارية",
+      "sourceNameAr": "شبكة تواصل الإخبارية",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "press",
+      "featured": false,
+      "isManual": false,
+      "score": 74
+    },
+    {
       "id": "a8567c813cd2",
       "title": "Analyse : Club Africain-Young Africans passé au crible",
       "summary": "",
@@ -806,27 +827,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 84
-    },
-    {
-      "id": "67161b5d5631",
-      "title": "النادي الإفريقي.. فوز ثمين يخفي وراءه عدة مؤشرات مقلقة",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOdTJ5U3pER3JDekJUYThPLW41NGNyd3V4VnB6ZGlMOXREdlhYdWREajVJU3lvbjJjLVdUZWd1alR5Q05RM2phMHZRRjRZam45ZXRRMzlPZkJZLURwZjBmZzgzWWtISnh5QXd6YVFBTEZ5NzdCNzk5UEhocF9ZYnBoLVE1bzd3enF5NExDU3lHX1FPQ3ZuTzJFY0o3bmFIZGplSE9KTWc1MnVmNlhfeWQyRzFMbldyalBOWEFwRkFKajVyRnduUlM3a0FDNE5tVUFlaHFFaXg2cUFNMXpUbDhYS1JMVElsNEgwVlVRLXZtYUNDOEpCUURjbzRzUFU4SDFiTXdjNGNaVFRJbFo2TWgwNm1nSDNkdGYtYmYtend6RnZZR2xjTTdwUnRWUUlvMXYtbVNnbVY3Q2ZRZGtuVzFSby1IU294OWZtSnZhZ0ZaRlRteGQ5ZWxLbVV5TVl1UHdXX2k1ckJwSThiNEhpTzdMSlhDak9ZYXFwZlcwRi16UGpxTkZXc3BwS3ZRcGJIY3VjVzNtOU5HdFE2X3pTZGMtYTRIUS05Y0hhdFBEM19ZNjlzVUhTYnBFaGVuSnNKZDRuZm5fdVY1TFpYZUNvSjhlc2RjZDdkU2FCQW51MnNnSQ?oc=5",
-      "thumbnail": "",
-      "publishedAt": "12/05/2026 18:50:10",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "verification": "press",
-      "featured": false,
-      "isManual": false,
-      "score": 81
     },
     {
       "id": "d2c9298e70ed",
@@ -889,7 +889,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "2e2fdf7e7e68",
@@ -953,6 +953,27 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 90
+    },
+    {
+      "id": "f069fcb88954",
+      "title": "دوري الأبطال: النادي الإفريقي يفوز على يانغ أفريكانز التنزاني",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPNmhRVEk2Z3Nsd2NmZDNHZmpINDRaWnA4NEduM01uWEtydF9Jdi1WdnpGRzBhNUdWV0dBSF9lcHVjMTZsbnZuTjl3VmpqdVlsT0w0WWlWdG9YbVlvNFg4RjdIOGhPUmdZTFBYTlJ0cUc5WVRTb3Rva1l3SzRpQnBNdzZ2dEdyWk55dzRiZnFJa1BHemswNWN2VUxZR0pGR2RPdkZpb1Y3TW9ERE1MWGVJWGQtcXl2UkxfcDVWVWVyVzBCVjlraWxiQ3RjYjdWUXBUSlhaZG1qdDNTZWR0QzhlV0tydjBIRURhYy03WVJwNEZhczk2M0RzcHM5clBOMzJRYjA1ZUhldkl2NTFMZEJjSkJ3dWZZMWJtMFd1RkhOWE1DNFV1SVdGTlFYZ216alcxOU4wX0RPY0YzdjdnNlNrTjB3S29QOXJ0a3MyR012SDJiZ3JkdTNyODVkbUJNa0RZb3ZRcWRhWVZJRUZyTlhZMkNBU1lRanVZTWJ4dnFIT2ZvcEZKU2p2XzVRX2swdm9CckpFTFJJVlIwb2hHUnpSODBMc0ozYjQyczJNeE1JZEtfV1V5NTJMV0ZZbEMybjhjMXdpdERtOWV4NWppZXlzUzFYRGItT2JBRzA3dGdvZ0I5djRBVzFBTTRYVE1raWtWLUJURy1Ic0tTY2taSFdEdHdrQWNZeTA?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 17:59:00",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "jawharafm",
+      "sourceName": "Jawhara FM",
+      "sourceNameAr": "جوهرة أف أم",
+      "sourceDomain": "jawharafm.net",
+      "sourceCategory": "tunisian_sports",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 86
     },
     {
       "id": "d8192425b2f1",
@@ -1330,7 +1351,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "401360dc7049",
@@ -1375,6 +1396,27 @@ window.__CA_NEWS_DATA__ = {
       "score": 70
     },
     {
+      "id": "f6fde82e5264",
+      "title": "النادي الإفريقي ويانغ أفريكانز.. التشكيلة المحتملة للكنزاري",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ycWJ6V01kVDZhcHJGc3NxUWc2RVE1SlV2alUwYl9vR3VMWG1ySEV4UXd5S1JZaE51QVZCSXhHWjhFbWNPN3E4UzV2UzM3UDhvMmpZ?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/04/2026 18:26:06",
+      "lang": "ar",
+      "topic": "squad",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "شبكة تواصل الإخبارية",
+      "sourceNameAr": "شبكة تواصل الإخبارية",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 74
+    },
+    {
       "id": "83fabc1f4d1d",
       "title": "من بينها قطر.. 4 وجهات محتملة لاستضافة السوبر التونسي بين الإفريقي والترجي",
       "summary": "",
@@ -1394,27 +1436,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 77
-    },
-    {
-      "id": "f364f1d90b8d",
-      "title": "النادي الإفريقي ويانغ أفريكانز.. التشكيلة المحتملة للكنزاري وتغييرات منتظرة",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQN1hXY2p3bGN1RVNmMGZOWEZfY3BOMFdRQ2QzckhxRTdtSnAwdnNteTdva3hWZHBFMk1KYkZzTnZiZVFqTm5lNkZ6S0Z5aHFFNmJFWE5ZeXlUV01leVdsRW5pNk1CdklBMlVURWIwN3d4eXN2UHQ2TVJSLUF5Q1pYYjNDTU1EbHFVZVc5ZGJDdkt2bWthVk40dmwydjlPdGlEMGRvTExCdk0yd2tNaFVhNW9hdENUMDBBUWhQcWU2OE1VV25RdDVlOVVQeWc2U3RwTFh1NlBCU2k0aW9xSTg3eUw3SUIwSlBWckh6NU43ZEF4Vm1Xc0VTSmViMTJQeEdjanlVWFNteHE2RGtRbWZqQm9VY25SRk1OU25QbER4S045clZ1cEV6Nk14ZDQyMlo0ak9EOThQaEtDTk0zVXlEM2x5cjBVN0FYa1o4eEFGbkFzWWZuNHNBaFlERnpBS0JNelczRHNubXdRRjBSdzBzWE9DZVo0MVFqQ1R6WkRXbUZERVVQdVpCTURCTkg2aFdod0dmcFpRdDZjNkVTazQzTWdkX29YU2N4c1EwZ3I3QWJ5SC15dHlpclF5cklaZGRkMW43OXJUZnMtYVRPc0RvbW1DbFhhLW1fbW5UOE93MGduaDNCV1RLNW9iRVd1QnFmZk0zaENYYUFrQzYxV29TRG56dUp6WDhHWVJkQUpZS041VmpS?oc=5",
-      "thumbnail": "",
-      "publishedAt": "12/04/2026 18:17:50",
-      "lang": "ar",
-      "topic": "squad",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 81
     },
     {
       "id": "b682f75d88ea",
@@ -2591,27 +2612,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 72
-    },
-    {
-      "id": "227d7a1934cb",
-      "title": "Club Africain-Espérance : Après cinq communiqués, la FTF appelle à mettre fin à l’escalade",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1VMOThDTWVHRmtnd3J3QUcxOURWX3Y3aExsd2tTMDZKYjdxUWtPR0tjaS1qUm9kc1VTTkxhSFNpQUdpbUkzTHdlcWFWV25peUJ5blRYeFB1NkpJZE1hYWlvd1BKak1jVFZKQjR5LWEzTS1YME1hVWtfS1FjdDVuUk5kVEdmaDc2ckk0X0FzQVF0UDVfbG9lUDhEX1BWc243dXR3Zzl3VFM4Vmw4UE9TaVhmQ2JZS1Y4MFVqX09QX05QWEgzbjA1T1lNM21maTg?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/09/2026 08:00:00",
-      "lang": "fr",
-      "topic": "official",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "webdo",
-      "sourceNameAr": "webdo",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "official",
-      "featured": false,
-      "isManual": false,
-      "score": 66
     }
   ]
 };
