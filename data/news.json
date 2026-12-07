@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:51:14.3770095+00:00",
+  "generatedAt": "2026-12-07T10:57:59.8724652+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -36,7 +36,7 @@
       "lang": "fr",
       "ok": true,
       "fetchedCount": 10,
-      "keptCount": 0,
+      "keptCount": 1,
       "error": null
     },
     {
@@ -192,7 +192,7 @@
       "D": 80,
       "B": 85,
       "baseScore": 89,
-      "articleCount": 5
+      "articleCount": 4
     },
     {
       "id": "kawarji",
@@ -282,7 +282,7 @@
       "D": 88,
       "B": 82,
       "baseScore": 85,
-      "articleCount": 18
+      "articleCount": 13
     },
     {
       "id": "lapresse",
@@ -444,7 +444,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 39
+      "articleCount": 36
     },
     {
       "id": "google_news_ar",
@@ -462,7 +462,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 35
+      "articleCount": 30
     },
     {
       "id": "x_twitter",
@@ -484,6 +484,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "9d9e41c96afc",
+      "title": "Ligue 1-J9 : Vente des billets du match Etoile du Sahel-Club Africain",
+      "summary": "L’Etoile Sportive du Sahel a communiqué le détail de la vente des billets en vue de son match de Ligue 1 qui l'opposera ce mercredi au Club Africain....",
+      "body": "L’Etoile Sportive du Sahel a communiqué le détail de la vente des billets en vue de son match de Ligue 1 qui l'opposera ce mercredi au Club Africain.\n\nLa vente des billets sera effectuée à partir de ce jeudi en ligne à l'adresse suivante : billetterie.etoile-du-sahel et dans plusieurs endroits dans la région du Sahel.\n\nLes prix des billets seront de 15 et 30 dt.\n\nL'Etoile Sportive du Sahel recevra ce mercredi 09 décembre au stade olympique de Sousse à partir de 14h00 le Club Africain pour le compte de la 9ème journée de Ligue 1.\n\nLes virages du stade olympique de Sousse seront réservés aux abonnés.",
+      "url": "https://www.kawarji.com/actu-104484-ligue-1-j9-vente-des-billets-du-match-etoile-du-sahel-club-africain.html",
+      "thumbnail": "",
+      "publishedAt": "2026-12-07T10:49:00.0000000Z",
+      "lang": "fr",
+      "topic": "official",
+      "isVideo": false,
+      "sourceId": "kawarji",
+      "sourceName": "Kawarji",
+      "sourceNameAr": "كوارجي",
+      "sourceDomain": "kawarji.com",
+      "sourceCategory": "tunisian_sports",
+      "score": 95,
+      "verification": "official",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 87,
+        "corroborationBonus": 4,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
     {
       "id": "fb455265d4e9",
       "title": "Club Africain 2-0 CS Chebbien : Déclaration d'après match",
@@ -1202,13 +1228,13 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 85,
-      "verification": "verified",
+      "score": 81,
+      "verification": "press",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 85,
         "corroborationBonus": 0,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -1228,13 +1254,13 @@
       "sourceNameAr": "موزاييك أف أم",
       "sourceDomain": "mosaiquefm.net",
       "sourceCategory": "tunisian_sports",
-      "score": 97,
+      "score": 93,
       "verification": "verified",
       "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 89,
         "corroborationBonus": 8,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -2372,13 +2398,13 @@
       "sourceNameAr": "Eurosport",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 74,
-      "verification": "press",
+      "score": 70,
+      "verification": "rumor",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": -4,
+        "freshnessDelta": -8,
         "rumorPenalty": 0
       }
     },
@@ -3282,12 +3308,12 @@
       "sourceNameAr": "webdo",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3334,12 +3360,12 @@
       "sourceNameAr": "Ahraminfo",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3412,12 +3438,12 @@
       "sourceNameAr": "Foot Mercato",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3567,32 +3593,6 @@
       "sourceName": "beIN Sports",
       "sourceNameAr": "بي إن سبورتس",
       "sourceDomain": "beinsports.com",
-      "sourceCategory": "international",
-      "score": 77,
-      "verification": "verified",
-      "corroborationCount": 1,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 4,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "726203305c6d",
-      "title": "مفاجآت منتظرة في تشكيلة النادي الإفريقي أمام الزمالك",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQTnFldXdoOW5wQU5jYzB2TUEyYmFPV0dqaGpSRWM5SXFORHQ0M0xMT3ZaR0pnaktJNW5RMVN2WDZ5anNkQmF2dU15bkVaV0hZMFZ2bEE1QTJRSWF0QlltVklUUUl1MnlKQmdMaTVnM3dLTWVTNXpMdlh2MkI3N013d1dfdWFnNUFBcXVvTU9NSElsTTUtSmp2aFFqa2tMV3A0UVlKbzd5UDVhRm53SGZXRU5TTXpILXZuWW56allhZlV0eXVjTTlBc2hpVmZLRUFxd1ZvNjBPQW1IbzZzeWlqT3d3MXE4STFXMTZjWUdZVFlqd2VxdDEzNVRGcktwMUtkNV9pQjlxbjAwNnhiWnpfbnpNdXZaRkwwMzM4bTZwb09Gdi13dFZvZnhIMlREdTRDQ18yRks5dUFoekRtQWFXb19rT1hYSE8ySFl6WmtvTHU5QmJ6ZllQTHJJTUhCWnFleUloTjZOa0dwU3k0VXRQMFdpTk9EWGhZSlAtbXRQZnRhMWV2SXVHUTVyZ3hrTnpLQTVOOEUyUmJzZFItR2YyWFpRNnVtMjJ6OHUyZ0ZnMEhYd1JJMXpSRjhhVURBWjBObHpGaTk2LXdqZ1VSbVdwbElwcEJ0a1FFVENVVi1zZTFDS1JzRkE?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/27/2026 17:03:38",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
       "sourceCategory": "international",
       "score": 77,
       "verification": "verified",
