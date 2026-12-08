@@ -1,5 +1,5 @@
 {
-  "generatedAt": "12/08/2026 05:49:19",
+  "generatedAt": "12/08/2026 06:54:38",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -1228,27 +1228,6 @@
       "score": 74
     },
     {
-      "id": "7730ae885544",
-      "title": "Mesures de circulation pour le match du Club Africain et Young Africans",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmFmalRfaXdxQnp1Vl9rakxKcV9JZUhUX0JNb2p1d2VTVlZ6VG1XQk9FYTY0ZVdJSWgtOVNwNENGcUJnQ3lzX2RScjNkLWVPY0c1QjdrcFQzTkNibWEzZG1WbDFVQ2NoVGJMdjR2ZGF5bWtrUVA1ay1kNTJtWE52aThjazFOY3AzLVByUFp4YUFUTFlYTHFJaE5VMG5GLTJ1UFpWVjhnRVAyVl8tdXdVdnJGaGjSAboBQVVfeXFMUFowb3gxdlhwb2xLTk9lOS04dktNOXFva0JVZ281MW5tM2tiVFc3azV4a1pPc1MzT1k4Tk9kNWp3aHkzYnVqTllobDc0NG4ySDI0TnFvb1JmTW4tbFFhTUJ0Ykx6RThqUTBOZFlTcTRvS09TenR3Y2dMeXhQWnFlckFhbjNlVXVXeTVla214Y0RwNVR6OTQyRmM4RUdIeG0yLVF1TkhRdUJPSUY4X0FvMngtQk5nX0hTQ3dn?oc=5",
-      "thumbnail": "",
-      "publishedAt": "12/05/2026 16:00:00",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "nessma_tuniscope",
-      "sourceName": "Nessma / Tuniscope / Gnet",
-      "sourceNameAr": "نسمة / تونيسكوب / جي نت",
-      "sourceDomain": "tuniscope.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 80
-    },
-    {
       "id": "6db9b4d83dbf",
       "title": "Club Africain – Young Africans : sur quelle chaîne TV voir le match en direct ?",
       "summary": "",
@@ -2404,27 +2383,6 @@
       "score": 66
     },
     {
-      "id": "ba22a9252f1a",
-      "title": "حارس روما الإيطالي يفاجئ جماهير الإفريقي التونسي (صورة)",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xcm5KZVZnVTJlRHVyMldzdHcwbGJyc202VHBueUQ3NjdoSTVOWXd5X0Jva2dUTHVfc0drdkxXN1o2cUNiaWNrY2pqYVV6T2R3?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/23/2026 08:00:00",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "إرم نيوز",
-      "sourceNameAr": "إرم نيوز",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
-    },
-    {
       "id": "f60e71ee7335",
       "title": "Ligue 1 (J-8) : Un petit Derby… Club Africain & Espérance se neutralisent (0-0), Duel fermé par trop de calculs",
       "summary": "",
@@ -2438,6 +2396,27 @@
       "sourceId": "google_news_fr",
       "sourceName": "Tunisie-Tribune",
       "sourceNameAr": "Tunisie-Tribune",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "rumor",
+      "featured": false,
+      "isManual": false,
+      "score": 66
+    },
+    {
+      "id": "ba22a9252f1a",
+      "title": "حارس روما الإيطالي يفاجئ جماهير الإفريقي التونسي (صورة)",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xcm5KZVZnVTJlRHVyMldzdHcwbGJyc202VHBueUQ3NjdoSTVOWXd5X0Jva2dUTHVfc0drdkxXN1o2cUNiaWNrY2pqYVV6T2R3?oc=5",
+      "thumbnail": "",
+      "publishedAt": "11/23/2026 08:00:00",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "إرم نيوز",
+      "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "verification": "rumor",
@@ -2612,6 +2591,27 @@
       "featured": false,
       "isManual": false,
       "score": 72
+    },
+    {
+      "id": "227d7a1934cb",
+      "title": "Club Africain-Espérance : Après cinq communiqués, la FTF appelle à mettre fin à l’escalade",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1VMOThDTWVHRmtnd3J3QUcxOURWX3Y3aExsd2tTMDZKYjdxUWtPR0tjaS1qUm9kc1VTTkxhSFNpQUdpbUkzTHdlcWFWV25peUJ5blRYeFB1NkpJZE1hYWlvd1BKak1jVFZKQjR5LWEzTS1YME1hVWtfS1FjdDVuUk5kVEdmaDc2ckk0X0FzQVF0UDVfbG9lUDhEX1BWc243dXR3Zzl3VFM4Vmw4UE9TaVhmQ2JZS1Y4MFVqX09QX05QWEgzbjA1T1lNM21maTg?oc=5",
+      "thumbnail": "",
+      "publishedAt": "11/09/2026 08:00:00",
+      "lang": "fr",
+      "topic": "official",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "webdo",
+      "sourceNameAr": "webdo",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "official",
+      "featured": false,
+      "isManual": false,
+      "score": 66
     }
   ]
 }
