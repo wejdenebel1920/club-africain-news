@@ -1,5 +1,5 @@
 {
-  "generatedAt": "12/08/2026 06:54:38",
+  "generatedAt": "12/08/2026 08:19:22",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -93,27 +93,6 @@
     }
   ],
   "articles": [
-    {
-      "id": "13094af08315",
-      "title": "Espérance de Tunis - Club Africain Statistiques: Football Scores & Résultats",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUEh2S2Zmd1hXakhzU185SDluTWduTzIwcXNtRUNuMmxjZGVfSXFncmtfSk0wamNRSnFQRERqZVBPMl9vUWRXZmo3bTlJaU5HUlRwRHhHWjlZUkpuTHpvRzBPOV9MQW9PRjNLVU9JYmlZU0xpVnluQkVBZnlZM0t1NzhTODU5MUt3RkJ4RGJ2bl9LSHhQYkNEa1BKT3JBaDkzd0ZZazY1ek02NC0yNno5NWdJd1N5U2VzQ0tNOTBWUi0?oc=5",
-      "thumbnail": "",
-      "publishedAt": "12/07/2026 23:47:30",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Eurosport",
-      "sourceNameAr": "Eurosport",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "press",
-      "featured": false,
-      "isManual": false,
-      "score": 78
-    },
     {
       "id": "b14b49e4e8a8",
       "title": "النادي الإفريقي يهزم يانغ أفريكانز بهدف الزعلوني ويحقق أول انتصار في دور المجموعات لرابطة الأبطال",
@@ -233,27 +212,6 @@
       "sourceId": "google_news_ar",
       "sourceName": "شبكة تواصل الإخبارية",
       "sourceNameAr": "شبكة تواصل الإخبارية",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 82
-    },
-    {
-      "id": "d261fa1e003f",
-      "title": "\"ببركة الأولياء\".. تعليق ناري من محلل تونسي بعد فوز الإفريقي على يانغ أفريكانز",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44RXVFTFNmYm45Ni1nVnEyeUhUeE54TG9Hd1Y4dzl0akhQRlh5VHp4T0lPSVNjWm1KeEhuZWpYVE9qdWs3aEZ4Z2ttXy1yWF9T?oc=5",
-      "thumbnail": "",
-      "publishedAt": "12/07/2026 17:14:43",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "إرم نيوز",
-      "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "verification": "verified",
@@ -409,6 +367,27 @@
       "score": 78
     },
     {
+      "id": "390a180cd9ad",
+      "title": "أشجّع يانغ أفريكانز \"التونسي\".. محلل تلفزيوني يفجّر غضب جماهير الإفريقي (فيديو)",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zUkRhX3dQTUp2ZW1HZTY5N2pRQWtsRERIMlV4NnJ2M2tVc3VHa0dNS25vdHZTSWNpT2JKS3Etb1FGcEFKcFdOOXNQc0dySW1h?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/06/2026 21:35:54",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "إرم نيوز",
+      "sourceNameAr": "إرم نيوز",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 78
+    },
+    {
       "id": "51865c6d4bf7",
       "title": "واقعة غريبة في دوري أبطال إفريقيا.. الكرة ترفض دخول شباك الإفريقي التونسي",
       "summary": "",
@@ -512,6 +491,27 @@
       "featured": false,
       "isManual": false,
       "score": 78
+    },
+    {
+      "id": "36625ba54c1a",
+      "title": "مكافأة استثنائية للاعبي الزمالك بعد الفوز الإفريقي.. من دفع 250 دولاراً لكل لاعب؟",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxQaERFQ2kxeHA2b252ZWlsc3NNbnFrX2lwYVpEbVhjTHJJNThldGE3eUNxY2VsTzhLUmpqc3pTTWZTX0p5TlhQWS1OZnlUdl9jR3Znb2ZoSmhTV1JLMEg5XzFwU1c1Y2Z6ZWFuT2hMWlR1NU5NclhzcU44WGQwNzhSYUdodlZhWm1VcTN5clFCaEVSQU1PQUU4bHlFOUY4MnBzUnRtVldHZ1EtZ2RLamZuTUpDRDdhNHBjSU54RU5uSnJRbmdSWUxFNk5KV1EtLTAydTJ6VU9wZVIzSnFqNmVQMkp3eXFCUEZTdmc3aFRCZGU5RlktNTB0LTBQV2I0eF9TYThvRy00UWpUcldKNUlzVml5eTdtazZUSzhHYWZzVm1WQTlBV2duMmZCTHhhekpLR2t3WFhITElBeVU1X1ZlTllkb3hTWmJpVW1XcjNMeUk2ZkxsSXJab0hqaTRWWW01ZldUXzRua0xLWmZsOWhjU0RnYVRUNmIwTVZSOGR6ZDVoczRpSkg1VHZyMTg1S2wwdE9FWVE2dXlxZjR6NlAycVpISmNKa3dKM0xqbHI2dkp5TWR1aEpLZW1MaTRic1lsd1JVNkNDTy1NYk9PQ0V3UG9DbkpQVjY1eWtGTmc0UVpQTm96U0FDRVhta2pkQThrWWVEYy1pN2ktcENuTk9Ya1hqZEtFOExkNDZEWFJrS01KOEdsQ2dOUFZkcjRsVGpPN3otMjRsaW9tMno3dk1TMFRzV09aanJXZElaRmhhdDMtdDMzVEpLaS1iLU1NaVQ3YUdMN2hHV0NDYnpUT2NBcXd1SDl3eTJfclVmN3ZwTms5Vk5Zd2EwRW5HX3NoTHRJQnBRTndJWnJfbHVJejNONl9zUDlOZzEtSUlIekpvaWs2M3FzQ1pFMWZvVWpRdVplTEZRbmR1UHBzWjY1RXBXYmp0UDhWc2RHWlk2Mg?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/06/2026 12:33:07",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "صحيفة الخليج",
+      "sourceNameAr": "صحيفة الخليج",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "press",
+      "featured": false,
+      "isManual": false,
+      "score": 74
     },
     {
       "id": "730cc20de10e",
@@ -637,7 +637,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 92
+      "score": 88
     },
     {
       "id": "a95fd19d54c4",
@@ -655,10 +655,10 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "press",
+      "verification": "rumor",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 70
     },
     {
       "id": "cef4566e62d3",
@@ -679,7 +679,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 74
     },
     {
       "id": "c24fa3ae0321",
@@ -1606,25 +1606,25 @@
       "score": 70
     },
     {
-      "id": "f6fde82e5264",
-      "title": "النادي الإفريقي ويانغ أفريكانز.. التشكيلة المحتملة للكنزاري",
+      "id": "f364f1d90b8d",
+      "title": "النادي الإفريقي ويانغ أفريكانز.. التشكيلة المحتملة للكنزاري وتغييرات منتظرة",
       "summary": "",
       "body": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ycWJ6V01kVDZhcHJGc3NxUWc2RVE1SlV2alUwYl9vR3VMWG1ySEV4UXd5S1JZaE51QVZCSXhHWjhFbWNPN3E4UzV2UzM3UDhvMmpZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQN1hXY2p3bGN1RVNmMGZOWEZfY3BOMFdRQ2QzckhxRTdtSnAwdnNteTdva3hWZHBFMk1KYkZzTnZiZVFqTm5lNkZ6S0Z5aHFFNmJFWE5ZeXlUV01leVdsRW5pNk1CdklBMlVURWIwN3d4eXN2UHQ2TVJSLUF5Q1pYYjNDTU1EbHFVZVc5ZGJDdkt2bWthVk40dmwydjlPdGlEMGRvTExCdk0yd2tNaFVhNW9hdENUMDBBUWhQcWU2OE1VV25RdDVlOVVQeWc2U3RwTFh1NlBCU2k0aW9xSTg3eUw3SUIwSlBWckh6NU43ZEF4Vm1Xc0VTSmViMTJQeEdjanlVWFNteHE2RGtRbWZqQm9VY25SRk1OU25QbER4S045clZ1cEV6Nk14ZDQyMlo0ak9EOThQaEtDTk0zVXlEM2x5cjBVN0FYa1o4eEFGbkFzWWZuNHNBaFlERnpBS0JNelczRHNubXdRRjBSdzBzWE9DZVo0MVFqQ1R6WkRXbUZERVVQdVpCTURCTkg2aFdod0dmcFpRdDZjNkVTazQzTWdkX29YU2N4c1EwZ3I3QWJ5SC15dHlpclF5cklaZGRkMW43OXJUZnMtYVRPc0RvbW1DbFhhLW1fbW5UOE93MGduaDNCV1RLNW9iRVd1QnFmZk0zaENYYUFrQzYxV29TRG56dUp6WDhHWVJkQUpZS041VmpS?oc=5",
       "thumbnail": "",
-      "publishedAt": "12/04/2026 18:26:06",
+      "publishedAt": "12/04/2026 18:17:50",
       "lang": "ar",
       "topic": "squad",
       "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "شبكة تواصل الإخبارية",
-      "sourceNameAr": "شبكة تواصل الإخبارية",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 81
     },
     {
       "id": "b682f75d88ea",
@@ -2383,27 +2383,6 @@
       "score": 66
     },
     {
-      "id": "f60e71ee7335",
-      "title": "Ligue 1 (J-8) : Un petit Derby… Club Africain & Espérance se neutralisent (0-0), Duel fermé par trop de calculs",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdV9uRTFNQjNfWUFEbmhZTTlBZnZ2cnByVWRtRnpnU3NZOV9zSEdsa1dTTnZhRDZ1dEVmRUhFWmlTSUFfVWVDaEl4ZFdidzNBUXh5YXJpWG1Sc2JabFVxdWNNcXAweFhNUnNzU0ZHSVp1eWVySDQyME1WZWxGYXo4Qno5b0dsZHU4cTVQai1xTHA4TTlnQTFxbUNTQlVhd1hzSTUwa1RVX09jWkM3TEp5UVBIbHZqQnlXTE5UM3pDMVVOckVSb0hKUThFeUtzdXliM1RjYml2ZFB2ejB5THc?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/23/2026 08:00:00",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Tunisie-Tribune",
-      "sourceNameAr": "Tunisie-Tribune",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
-    },
-    {
       "id": "ba22a9252f1a",
       "title": "حارس روما الإيطالي يفاجئ جماهير الإفريقي التونسي (صورة)",
       "summary": "",
@@ -2417,6 +2396,27 @@
       "sourceId": "google_news_ar",
       "sourceName": "إرم نيوز",
       "sourceNameAr": "إرم نيوز",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "rumor",
+      "featured": false,
+      "isManual": false,
+      "score": 66
+    },
+    {
+      "id": "f60e71ee7335",
+      "title": "Ligue 1 (J-8) : Un petit Derby… Club Africain & Espérance se neutralisent (0-0), Duel fermé par trop de calculs",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdV9uRTFNQjNfWUFEbmhZTTlBZnZ2cnByVWRtRnpnU3NZOV9zSEdsa1dTTnZhRDZ1dEVmRUhFWmlTSUFfVWVDaEl4ZFdidzNBUXh5YXJpWG1Sc2JabFVxdWNNcXAweFhNUnNzU0ZHSVp1eWVySDQyME1WZWxGYXo4Qno5b0dsZHU4cTVQai1xTHA4TTlnQTFxbUNTQlVhd1hzSTUwa1RVX09jWkM3TEp5UVBIbHZqQnlXTE5UM3pDMVVOckVSb0hKUThFeUtzdXliM1RjYml2ZFB2ejB5THc?oc=5",
+      "thumbnail": "",
+      "publishedAt": "11/23/2026 08:00:00",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Tunisie-Tribune",
+      "sourceNameAr": "Tunisie-Tribune",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "verification": "rumor",
