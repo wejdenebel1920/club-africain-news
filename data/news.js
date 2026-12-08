@@ -1,5 +1,5 @@
 window.__CA_NEWS_DATA__ = {
-  "generatedAt": "12/08/2026 09:40:28",
+  "generatedAt": "12/08/2026 10:46:25",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -616,7 +616,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 81
+      "score": 77
     },
     {
       "id": "f406218ebc7c",
@@ -634,10 +634,10 @@ window.__CA_NEWS_DATA__ = {
       "sourceNameAr": "موزاييك أف أم",
       "sourceDomain": "mosaiquefm.net",
       "sourceCategory": "tunisian_sports",
-      "verification": "verified",
+      "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 85
+      "score": 81
     },
     {
       "id": "4357d02c9236",
@@ -1228,6 +1228,27 @@ window.__CA_NEWS_DATA__ = {
       "score": 82
     },
     {
+      "id": "85df2cb482d7",
+      "title": "الإفريقي التونسي يهزم يانج أفريكانز ويشعل مجموعة الزمالك في دوري الأبطال",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxPalpHbkFObVhFNWNJYW1LeFA0OEZTQzRieUJaSmRGamd1aWZnRzNyTFhQNTZfdzUzU2xCX1UwNjRKVGM1NHJlYkEyQkxWYXU3Sngxdzg0UXdPU0pWWEhZQk4zNlFzMkZpT2RmNXpoUVBFSms0bEZDamhPZUxmTlZtbldXVHFJc3NMLXlpbEFpUmZ2UHM0NUJ1RURueDVvcXAzNE00alFBWWM2T3JOemJnNlVZOFR6WkY2WUVsMzlNaTNmc19XT1RkYjlFUU1heEx5T1RFOE9pYVFSNFpEd191bHlmb1ptVVVJOTVGZHJTMnM3TS0zOHN2RUJvVzAtRmJDTDJGTWNFVDMyZlV2T2JJRnQtYnJnT1dJZ3EyWHBEOE1LcFN6bWp0MG54OUljVnFFQkVJSVNlV29jclBDdFFpR0ZsU1BybDBIRktpcTNQNm4tMFIxUFRXcmxzenpmQ0tTcVFwOTFPN0p0ZEM0dDJCRzFPa1ZfVktZWmQ4cE1CR2FmVG94ejI4cm1nSTJQbElVQ3FLVHNHZ3JNY0o0UG5qUE11SmlWMVhnX0xNd1M5Q3V1RGd0R09vYnpkTTdxNFhUb2ZBUy1STXhhR0FFVi1xbGxVbGNKR3hPTU43TzEtUkVyR2gtYmwyZTc5a1paMHY2Q0o4Z29GZDU0YTV4X2MxdWQzaDUtTmF0UGlMQVcxWkFVQ0JLUnpYSnZkbnVid9IBmARBVV95cUxOQXQzU0VibzJtRW15VWdzMjJNRTQ1TlRmS1BxaVJQQjNEWm1zNUFkWWpKRFFPZ2YyY2dzRDNEenprbFFWaUFITk5KcmpRUTVzWUJhNFhTelRPZ2tzZk1NQWRuZHRjUnVvendYeDc1bmcwY19lOEF2YlNKT0NiSkNQazU1S2h4dHJhMHJ2UWRvXzU1dW1Fa2FUVVNJR1R0ZzUxT0hXcUo1elVDZXVmZ25MWVJKTTMxdkZSamIxbTAzOWg2Rm5lblBCcF95VlJ4Y2RMcFg2QUFRLTVPeVlXOE5BenlhLXRBbEtENWNwTE02bmFhdzMtMGNPYzgwcDR6YXlnQ19fMGtjOHQ3TE5US0psb2Q0dHBjNnpLQU0yelJObi13aHA5al93TTE2YWxYVjJDc1NBYlgzMzRDeklTc3BBXzhUZFZlcTZGSXlxbnVoXzViR014ZVBFUDB3TW5McnE3dlFwZG5zNUlIamh5aE91enVvX09LTHNIU1A3T1JkalJmSGh6SmNkcXNUc1haUFVOTHVRcnhLSlo2THFtUjRvZXhvaEdmQ1l1NXlOY1k3aDhrQVAtWHFXdi1MN3pqZnhqRU0tdHAxUXM5ZnVncXEyOGNyZi1DWUh1OENsLU5HdnBIWVZpNmViM2xLQ1MtQ3BhVTB3dm0yVDZ0cWlnY3RJSzVNRlJmWHlSUDZQRTFnalI0Wk5xT2dvYg?oc=5",
+      "thumbnail": "",
+      "publishedAt": "12/05/2026 18:00:00",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "اليوم السابع",
+      "sourceNameAr": "اليوم السابع",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 78
+    },
+    {
       "id": "9306d6e1901b",
       "title": "دوري الأبطال: النادي الإفريقي يفوز على يونغ أفريكانز التنزاني",
       "summary": "",
@@ -1774,25 +1795,25 @@ window.__CA_NEWS_DATA__ = {
       "score": 70
     },
     {
-      "id": "f364f1d90b8d",
-      "title": "النادي الإفريقي ويانغ أفريكانز.. التشكيلة المحتملة للكنزاري وتغييرات منتظرة",
+      "id": "f6fde82e5264",
+      "title": "النادي الإفريقي ويانغ أفريكانز.. التشكيلة المحتملة للكنزاري",
       "summary": "",
       "body": "",
-      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQN1hXY2p3bGN1RVNmMGZOWEZfY3BOMFdRQ2QzckhxRTdtSnAwdnNteTdva3hWZHBFMk1KYkZzTnZiZVFqTm5lNkZ6S0Z5aHFFNmJFWE5ZeXlUV01leVdsRW5pNk1CdklBMlVURWIwN3d4eXN2UHQ2TVJSLUF5Q1pYYjNDTU1EbHFVZVc5ZGJDdkt2bWthVk40dmwydjlPdGlEMGRvTExCdk0yd2tNaFVhNW9hdENUMDBBUWhQcWU2OE1VV25RdDVlOVVQeWc2U3RwTFh1NlBCU2k0aW9xSTg3eUw3SUIwSlBWckh6NU43ZEF4Vm1Xc0VTSmViMTJQeEdjanlVWFNteHE2RGtRbWZqQm9VY25SRk1OU25QbER4S045clZ1cEV6Nk14ZDQyMlo0ak9EOThQaEtDTk0zVXlEM2x5cjBVN0FYa1o4eEFGbkFzWWZuNHNBaFlERnpBS0JNelczRHNubXdRRjBSdzBzWE9DZVo0MVFqQ1R6WkRXbUZERVVQdVpCTURCTkg2aFdod0dmcFpRdDZjNkVTazQzTWdkX29YU2N4c1EwZ3I3QWJ5SC15dHlpclF5cklaZGRkMW43OXJUZnMtYVRPc0RvbW1DbFhhLW1fbW5UOE93MGduaDNCV1RLNW9iRVd1QnFmZk0zaENYYUFrQzYxV29TRG56dUp6WDhHWVJkQUpZS041VmpS?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ycWJ6V01kVDZhcHJGc3NxUWc2RVE1SlV2alUwYl9vR3VMWG1ySEV4UXd5S1JZaE51QVZCSXhHWjhFbWNPN3E4UzV2UzM3UDhvMmpZ?oc=5",
       "thumbnail": "",
-      "publishedAt": "12/04/2026 18:17:50",
+      "publishedAt": "12/04/2026 18:26:06",
       "lang": "ar",
       "topic": "squad",
       "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
+      "sourceId": "google_news_ar",
+      "sourceName": "شبكة تواصل الإخبارية",
+      "sourceNameAr": "شبكة تواصل الإخبارية",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 81
+      "score": 74
     },
     {
       "id": "b682f75d88ea",
@@ -2023,7 +2044,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "6ef976324d74",
@@ -2570,27 +2591,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 70
-    },
-    {
-      "id": "08a06197ac91",
-      "title": "الشامخ أنقذ الإفريقي من خسارة ثقيلة.. مقدم تلفزيوني يفجّر ضجة بعد الديربي",
-      "summary": "",
-      "body": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGakhtUDJoWVJrZmVTd0NKcThGZkJYQ1hpdXNmUElfZDlrWnU4a0t3TnFqWnlIWVR5LVNyZkhPYUdZcXZkTHk2c1FnaTloeFJq?oc=5",
-      "thumbnail": "",
-      "publishedAt": "11/24/2026 08:00:00",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "إرم نيوز",
-      "sourceNameAr": "إرم نيوز",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
     },
     {
       "id": "bfcca4b590a6",
