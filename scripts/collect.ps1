@@ -162,6 +162,15 @@ function Is-ClubAfricainFootball {
     return $true
 }
 
+function Is-MatchSheetOrArchivedUrl {
+    param([string]$Url)
+    if ([string]::IsNullOrWhiteSpace($Url)) { return $false }
+    if ($Url -match '(?i)eurosport\.fr/.*/(?:live|2021-2022|2022-2023)/') { return $true }
+    if ($Url -match '(?i)(?:sofascore\.com|flashscore\.|lequipe\.fr/Football/match-direct|ysscores\.com/.*/match)') { return $true }
+    if ($Url -match 'kooora\.com/.*/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9|kooora\.com/.*/مباراة') { return $true }
+    return $false
+}
+
 function Resolve-PublisherSourceId {
     param([string]$PublisherName, [string]$PublisherUrl, [string]$DefaultSourceId)
     $hay = ($PublisherName + " " + $PublisherUrl).ToLowerInvariant()
@@ -170,6 +179,10 @@ function Resolve-PublisherSourceId {
     if ($hay -match "diwan|ديوان") { return "diwanfm" }
     if ($hay -match "jawhara|جوهرة") { return "jawharafm" }
     if ($hay -match "lapresse|la presse") { return "lapresse" }
+    if ($hay -match "kapitalis") { return "kapitalis" }
+    if ($hay -match "webdo") { return "webdo" }
+    if ($hay -match "realites|réalités") { return "realites" }
+    if ($hay -match "businessnews|business news") { return "businessnews" }
     if ($hay -match "lequotidien|le quotidien") { return "lequotidien" }
     if ($hay -match "tunisienumerique|tunisie numérique|تونس الرقمية") { return "tunisienumerique" }
     if ($hay -match "foot24|فوت 24|فوت24") { return "foot24" }
@@ -506,11 +519,12 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
     $hasCached = $ExistingCacheByUrl.ContainsKey($it.url)
     $cachedItem = if ($hasCached) { $ExistingCacheByUrl[$it.url] } else { $null }
     $alreadyResolved = $cachedItem -and $cachedItem.url -and ($cachedItem.url -notmatch '^https?://news\.google\.com/')
+    $candUrlCheck = if ($alreadyResolved) { [string]$cachedItem.url } else { [string]$it.url }
+    if (Is-MatchSheetOrArchivedUrl -Url $candUrlCheck) { continue }
     $hasBody = (-not [string]::IsNullOrWhiteSpace([string]$it.body)) -or ($cachedItem -and -not [string]::IsNullOrWhiteSpace([string]$cachedItem.body))
     if ($hasBody -and ($alreadyResolved -or $it.url -notmatch '^https?://news\.google\.com/')) { continue }
-    if ($TargetsToFetch.Count -lt 120) {
-        $fetchUrl = if ($alreadyResolved) { [string]$cachedItem.url } else { [string]$it.url }
-        $TargetsToFetch.Add([PSCustomObject]@{ idx = $i; url = $fetchUrl })
+    if ($TargetsToFetch.Count -lt 180) {
+        $TargetsToFetch.Add([PSCustomObject]@{ idx = $i; url = $candUrlCheck })
     }
 }
 
@@ -525,7 +539,7 @@ if ($TargetsToFetch.Count -gt 0) {
         [void]$ps.AddScript({
             param($helperSrc, $articleUrl, $articleIdx)
             Invoke-Expression $helperSrc
-            $res = Fetch-ArticleDetails -Url $articleUrl -TimeoutMs 4500
+            $res = Fetch-ArticleDetails -Url $articleUrl -TimeoutMs 6000
             return [PSCustomObject]@{ idx = $articleIdx; details = $res }
         }).AddArgument($HelperCode).AddArgument($t.url).AddArgument($t.idx)
         $jobs.Add([PSCustomObject]@{ ps = $ps; handle = $ps.BeginInvoke() })
@@ -639,10 +653,12 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
     })
 }
 
-# Deduplicate resolved publisher URLs while keeping official videos guaranteed in the output
+# Deduplicate resolved publisher URLs and keep ONLY articles with full body text (Solution 1 + 3)
 $FinalUniqueArticles = New-Object System.Collections.Generic.List[object]
 $SeenResolved = @{}
 foreach ($sa in ($ScoredArticles | Sort-Object @{Expression="publishedAt";Descending=$true}, @{Expression="score";Descending=$true})) {
+    if (Is-MatchSheetOrArchivedUrl -Url ([string]$sa.url)) { continue }
+    if ([string]::IsNullOrWhiteSpace([string]$sa.body) -or ([string]$sa.body).Trim().Length -lt 120) { continue }
     $dedupeKey = if ($sa.url) { [string]$sa.url } else { [string]$sa.id }
     if ($SeenResolved.ContainsKey($dedupeKey)) { continue }
     $SeenResolved[$dedupeKey] = $true
@@ -650,6 +666,12 @@ foreach ($sa in ($ScoredArticles | Sort-Object @{Expression="publishedAt";Descen
 }
 
 $SortedArticles = @($FinalUniqueArticles | Where-Object { -not $_.isVideo } | Select-Object -First 120 | Sort-Object @{Expression="publishedAt";Descending=$true}, @{Expression="score";Descending=$true})
+
+$SourceArticleCounts = @{}
+foreach ($sa in $SortedArticles) {
+    if (-not $SourceArticleCounts.ContainsKey($sa.sourceId)) { $SourceArticleCounts[$sa.sourceId] = 0 }
+    $SourceArticleCounts[$sa.sourceId]++
+}
 
 $EnrichedSources = foreach ($s in $Config.sources) {
     $cnt = if ($SourceArticleCounts.ContainsKey($s.id)) { $SourceArticleCounts[$s.id] } else { 0 }

@@ -73,6 +73,62 @@
       "url": "https://news.google.com/rss/search?q=%22%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%22&hl=ar&gl=TN&ceid=TN:ar",
       "sourceId": "google_news_ar",
       "filterRequired": true
+    },
+    {
+      "id": "lapresse_sport_fr",
+      "type": "rss",
+      "lang": "fr",
+      "url": "https://www.lapresse.tn/category/sport/feed/",
+      "sourceId": "lapresse",
+      "filterRequired": true
+    },
+    {
+      "id": "kapitalis_fr",
+      "type": "rss",
+      "lang": "fr",
+      "url": "https://kapitalis.com/tunisie/feed/",
+      "sourceId": "kapitalis",
+      "filterRequired": true
+    },
+    {
+      "id": "webdo_fr",
+      "type": "rss",
+      "lang": "fr",
+      "url": "https://www.webdo.tn/fr/feed/",
+      "sourceId": "webdo",
+      "filterRequired": true
+    },
+    {
+      "id": "realites_fr",
+      "type": "rss",
+      "lang": "fr",
+      "url": "https://www.realites.com.tn/feed/",
+      "sourceId": "realites",
+      "filterRequired": true
+    },
+    {
+      "id": "businessnews_fr",
+      "type": "rss",
+      "lang": "fr",
+      "url": "https://www.businessnews.com.tn/feed",
+      "sourceId": "businessnews",
+      "filterRequired": true
+    },
+    {
+      "id": "gnews_tn_press_fr",
+      "type": "google_news_rss",
+      "lang": "fr",
+      "url": "https://news.google.com/rss/search?q=%22Club+Africain%22+site:lapresse.tn+OR+site:kapitalis.com+OR+site:webdo.tn+OR+site:realites.com.tn+OR+site:businessnews.com.tn&hl=fr&gl=TN&ceid=TN:fr",
+      "sourceId": "google_news_fr",
+      "filterRequired": true
+    },
+    {
+      "id": "gnews_tn_press_ar",
+      "type": "google_news_rss",
+      "lang": "ar",
+      "url": "https://news.google.com/rss/search?q=%22%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%22+site:diwanfm.net+OR+site:jawharafm.net+OR+site:foot24.tn+OR+site:babnet.net&hl=ar&gl=TN&ceid=TN:ar",
+      "sourceId": "google_news_ar",
+      "filterRequired": true
     }
   ],
   "sources": [
@@ -228,9 +284,57 @@
       "url": "https://lapresse.tn",
       "category": "tunisian_press",
       "lang": "FR",
-      "accessMode": "Agrégation Google News RSS gratuite",
-      "accessModeAr": "تجميع مجاني عبر أخبار جوجل",
+      "accessMode": "Flux RSS Sport + Google News RSS",
+      "accessModeAr": "خلاصة RSS الرياضية + أخبار جوجل",
       "F": 88, "R": 78, "C": 80, "D": 82, "B": 92, "baseScore": 84
+    },
+    {
+      "id": "kapitalis",
+      "name": "Kapitalis",
+      "nameAr": "كابيتاليس",
+      "domain": "kapitalis.com",
+      "url": "https://kapitalis.com",
+      "category": "tunisian_press",
+      "lang": "FR",
+      "accessMode": "Flux RSS gratuit (article complet)",
+      "accessModeAr": "خلاصة RSS مجانية (مقال كامل)",
+      "F": 86, "R": 80, "C": 76, "D": 90, "B": 88, "baseScore": 84
+    },
+    {
+      "id": "webdo",
+      "name": "Webdo.tn",
+      "nameAr": "ويبدو تونس",
+      "domain": "webdo.tn",
+      "url": "https://www.webdo.tn",
+      "category": "tunisian_press",
+      "lang": "FR",
+      "accessMode": "Flux RSS gratuit (article complet)",
+      "accessModeAr": "خلاصة RSS مجانية (مقال كامل)",
+      "F": 84, "R": 82, "C": 78, "D": 88, "B": 86, "baseScore": 83
+    },
+    {
+      "id": "realites",
+      "name": "Réalités Online",
+      "nameAr": "حقائق أونلاين",
+      "domain": "realites.com.tn",
+      "url": "https://www.realites.com.tn",
+      "category": "tunisian_press",
+      "lang": "FR",
+      "accessMode": "Flux RSS gratuit (article complet)",
+      "accessModeAr": "خلاصة RSS مجانية (مقال كامل)",
+      "F": 85, "R": 80, "C": 76, "D": 88, "B": 86, "baseScore": 83
+    },
+    {
+      "id": "businessnews",
+      "name": "Business News Sport",
+      "nameAr": "بزنس نيوز رياضة",
+      "domain": "businessnews.com.tn",
+      "url": "https://www.businessnews.com.tn",
+      "category": "tunisian_press",
+      "lang": "FR",
+      "accessMode": "Flux RSS gratuit (article complet)",
+      "accessModeAr": "خلاصة RSS مجانية (مقال كامل)",
+      "F": 86, "R": 80, "C": 75, "D": 86, "B": 88, "baseScore": 83
     },
     {
       "id": "foot24",

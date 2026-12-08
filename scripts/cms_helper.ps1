@@ -654,6 +654,26 @@ function Extract-JsonLdArticleBody {
     }
 }
 
+function Collect-ParagraphsFromHtml {
+    param([string]$HtmlSnippet)
+    $paras = New-Object System.Collections.Generic.List[string]
+    if ([string]::IsNullOrWhiteSpace($HtmlSnippet)) { return "" }
+    $seen = @{}
+    foreach ($m in [regex]::Matches($HtmlSnippet, '(?is)<(?:p|h2|h3)\b[^>]*>(.*?)</(?:p|h2|h3)>')) {
+        $txt = [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value)
+        $txt = [regex]::Replace($txt, '<[^>]+>', ' ')
+        $txt = [regex]::Replace($txt, '\s+', ' ').Trim()
+        if ($txt.Length -lt 20) { continue }
+        if ($txt -match '(?i)il n''y a pas encore de commentaires|tous droits r[eé]serv[eé]s|cookies?|abonnez-vous|politique de confidentialit|lire aussi\s*:|partager sur|follow us') { continue }
+        if (-not $seen.ContainsKey($txt)) {
+            $seen[$txt] = $true
+            $paras.Add($txt)
+        }
+        if ($paras.Count -ge 80) { break }
+    }
+    return ($paras -join "`n`n")
+}
+
 function Extract-ArticleContentFromHtml {
     param([string]$Html, [string]$BaseUrl = "")
     if ([string]::IsNullOrWhiteSpace($Html)) {
@@ -701,22 +721,14 @@ function Extract-ArticleContentFromHtml {
         $bodyHtml = $bestContainer
     }
 
-    $paras = New-Object System.Collections.Generic.List[string]
-    $seen = @{}
-    foreach ($m in [regex]::Matches($bodyHtml, '(?is)<(?:p|h2|h3)\b[^>]*>(.*?)</(?:p|h2|h3)>')) {
-        $txt = [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value)
-        $txt = [regex]::Replace($txt, '<[^>]+>', ' ')
-        $txt = [regex]::Replace($txt, '\s+', ' ').Trim()
-        if ($txt.Length -lt 25) { continue }
-        if ($txt -match '(?i)il n''y a pas encore de commentaires|tous droits r[eé]serv[eé]s|cookies?|abonnez-vous|politique de confidentialit|lire aussi\s*:|partager sur|follow us') { continue }
-        if (-not $seen.ContainsKey($txt)) {
-            $seen[$txt] = $true
-            $paras.Add($txt)
+    $bodyText = Collect-ParagraphsFromHtml -HtmlSnippet $bodyHtml
+    if ($bodyText.Length -lt 160 -and $bodyHtml -ne $cleanedHtml) {
+        $fallbackBody = Collect-ParagraphsFromHtml -HtmlSnippet $cleanedHtml
+        if ($fallbackBody.Length -gt $bodyText.Length) {
+            $bodyText = $fallbackBody
         }
-        if ($paras.Count -ge 80) { break }
     }
 
-    $bodyText = ($paras -join "`n`n")
     if ($bodyText.Length -lt 160 -and $ldBody.Length -gt $bodyText.Length) {
         $ldLines = @($ldBody -split "(?:\r?\n)+" | ForEach-Object { [regex]::Replace($_, '\s+', ' ').Trim() } | Where-Object { $_.Length -ge 20 })
         if ($ldLines.Count -gt 0) {
@@ -735,11 +747,12 @@ function Extract-ArticleContentFromHtml {
 }
 
 function Fetch-ArticleDetails {
-    param([string]$Url, [int]$TimeoutMs = 4500)
+    param([string]$Url, [int]$TimeoutMs = 6000)
     if ([string]::IsNullOrWhiteSpace($Url) -or $Url -notmatch '^https?://') {
         return [PSCustomObject]@{ resolvedUrl = $Url; body = ""; thumbnail = ""; images = @(); videos = @() }
     }
-    $targetUrl = Resolve-GoogleNewsUrl -Url $Url -TimeoutMs $TimeoutMs
+    $resolveTimeout = [Math]::Max(8000, $TimeoutMs)
+    $targetUrl = Resolve-GoogleNewsUrl -Url $Url -TimeoutMs $resolveTimeout
     if ([string]::IsNullOrWhiteSpace($targetUrl) -or $targetUrl -match '^https?://news\.google\.com/') {
         return [PSCustomObject]@{ resolvedUrl = $Url; body = ""; thumbnail = ""; images = @(); videos = @() }
     }
