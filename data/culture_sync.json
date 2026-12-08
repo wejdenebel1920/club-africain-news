@@ -1,0 +1,90 @@
+{
+    "generatedAt":  "2026-12-08T16:06:11.7958461+01:00",
+    "facebookConfigured":  false,
+    "totalTifos":  16,
+    "totalSongs":  30,
+    "newTifosAdded":  0,
+    "newSongsAdded":  15,
+    "facebookPages":  [
+                          {
+                              "id":  "CURVANORD.TN.1995",
+                              "name":  "Curva Nord Tunis",
+                              "ok":  false,
+                              "fetched":  0,
+                              "addedTifos":  0,
+                              "addedSongs":  0,
+                              "error":  "Token developers.facebook.com absent (FB_ACCESS_TOKEN ou FB_APP_ID/FB_APP_SECRET)."
+                          },
+                          {
+                              "id":  "African.Winners",
+                              "name":  "African Winners 1995",
+                              "ok":  false,
+                              "fetched":  0,
+                              "addedTifos":  0,
+                              "addedSongs":  0,
+                              "error":  "Token developers.facebook.com absent (FB_ACCESS_TOKEN ou FB_APP_ID/FB_APP_SECRET)."
+                          },
+                          {
+                              "id":  "100063886054025",
+                              "name":  "Leaders Clubistes 2003",
+                              "ok":  false,
+                              "fetched":  0,
+                              "addedTifos":  0,
+                              "addedSongs":  0,
+                              "error":  "Token developers.facebook.com absent (FB_ACCESS_TOKEN ou FB_APP_ID/FB_APP_SECRET)."
+                          },
+                          {
+                              "id":  "100063638947671",
+                              "name":  "North Vandals 2007",
+                              "ok":  false,
+                              "fetched":  0,
+                              "addedTifos":  0,
+                              "addedSongs":  0,
+                              "error":  "Token developers.facebook.com absent (FB_ACCESS_TOKEN ou FB_APP_ID/FB_APP_SECRET)."
+                          },
+                          {
+                              "id":  "dodgers.clubistes.07",
+                              "name":  "Dodgers Clubistes 2007",
+                              "ok":  false,
+                              "fetched":  0,
+                              "addedTifos":  0,
+                              "addedSongs":  0,
+                              "error":  "Token developers.facebook.com absent (FB_ACCESS_TOKEN ou FB_APP_ID/FB_APP_SECRET)."
+                          },
+                          {
+                              "id":  "UltrasWorldOfficial",
+                              "name":  "Ultras World",
+                              "ok":  false,
+                              "fetched":  0,
+                              "addedTifos":  0,
+                              "addedSongs":  0,
+                              "error":  "Token developers.facebook.com absent (FB_ACCESS_TOKEN ou FB_APP_ID/FB_APP_SECRET)."
+                          }
+                      ],
+    "youtubeChannels":  [
+                            {
+                                "id":  "yt_lc03",
+                                "name":  "Leaders Clubistes (YouTube Officiel)",
+                                "ok":  true,
+                                "fetched":  15,
+                                "addedSongs":  15,
+                                "error":  null
+                            },
+                            {
+                                "id":  "yt_aw95",
+                                "name":  "African Winners (YouTube)",
+                                "ok":  true,
+                                "fetched":  1,
+                                "addedSongs":  0,
+                                "error":  null
+                            },
+                            {
+                                "id":  "yt_dc07",
+                                "name":  "Dodgers Clubistes (YouTube)",
+                                "ok":  true,
+                                "fetched":  0,
+                                "addedSongs":  0,
+                                "error":  null
+                            }
+                        ]
+}

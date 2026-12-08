@@ -1,0 +1,90 @@
+{
+  "project": "Club Africain News — Collecteur Culture (Tifos & Chansons)",
+  "graphApiVersion": "v21.0",
+  "maxPostsPerPage": 25,
+  "tifoKeywordsRegex": "(?i)\\b(tifo|dakhla|choreo|chorégraphie|voile|craquage|pyro|fumigène|banderole|virage|curva\\s*nord)\\b|دخلة|تيفو|كوريغرافي|فيراج|الكورفا",
+  "songKeywordsRegex": "(?i)\\b(chanson|chant|album|track|paroles|lyrics|clip|audio|intro|ultras)\\b|أغنية|ألبوم|كلمات|نشيد|فيراج|عاصمة",
+  "caContextRegex": "(?i)club\\s*africain|clubistes|curva\\s*nord|african\\s*winners|leaders\\s*clubistes|north\\s*vandals|dodgers|bab\\s*jedid|rades|radès|النادي\\s*الإفريقي|النادي\\s*الافريقي|الإفريقي|باب\\s*جديد|الكورفا|أفريكان\\s*وينرز|ليدرز|نورث\\s*فاندالز|دودجرز",
+  "facebookPages": [
+    {
+      "id": "CURVANORD.TN.1995",
+      "name": "Curva Nord Tunis",
+      "group": "Curva Nord Tunis",
+      "groupCode": "CN",
+      "requireCaContext": false,
+      "enabled": true
+    },
+    {
+      "id": "African.Winners",
+      "name": "African Winners 1995",
+      "group": "African Winners (AW95)",
+      "groupCode": "AW95",
+      "requireCaContext": false,
+      "enabled": true
+    },
+    {
+      "id": "100063886054025",
+      "name": "Leaders Clubistes 2003",
+      "group": "Leaders Clubistes (LC03)",
+      "groupCode": "LC03",
+      "requireCaContext": false,
+      "enabled": true
+    },
+    {
+      "id": "100063638947671",
+      "name": "North Vandals 2007",
+      "group": "North Vandals (NV07)",
+      "groupCode": "NV07",
+      "requireCaContext": false,
+      "enabled": true
+    },
+    {
+      "id": "dodgers.clubistes.07",
+      "name": "Dodgers Clubistes 2007",
+      "group": "Dodgers Clubistes (DC07)",
+      "groupCode": "DC07",
+      "requireCaContext": false,
+      "enabled": true
+    },
+    {
+      "id": "UltrasWorldOfficial",
+      "name": "Ultras World",
+      "group": "Curva Nord Tunis",
+      "groupCode": "CN",
+      "requireCaContext": true,
+      "enabled": true
+    }
+  ],
+  "youtubeSongChannels": [
+    {
+      "id": "yt_lc03",
+      "channelId": "UCPHnk7hK-LJ3MpmlzvBlHJQ",
+      "name": "Leaders Clubistes (YouTube Officiel)",
+      "group": "Leaders Clubistes (LC03)",
+      "groupCode": "LC03",
+      "minYear": 2024,
+      "defaultTheme": "Curva Nord & Fierté",
+      "enabled": true
+    },
+    {
+      "id": "yt_aw95",
+      "channelId": "UCkqpCitdlyeZXnwPmy6hfZg",
+      "name": "African Winners (YouTube)",
+      "group": "African Winners (AW95)",
+      "groupCode": "AW95",
+      "minYear": 2024,
+      "defaultTheme": "Virage Nord & Passion",
+      "enabled": true
+    },
+    {
+      "id": "yt_dc07",
+      "channelId": "UCLpj8BC3fRjrGU8kQ6F8PSA",
+      "name": "Dodgers Clubistes (YouTube)",
+      "group": "Dodgers Clubistes (DC07)",
+      "groupCode": "DC07",
+      "minYear": 2024,
+      "defaultTheme": "Ferveur & Fraternité",
+      "enabled": true
+    }
+  ]
+}
