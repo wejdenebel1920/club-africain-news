@@ -962,6 +962,20 @@ button, a, [role="button"], .topic-tab, .lang-btn {
   transition: transform 240ms var(--ease-out);
 }
 
+.card-video-badge {
+  position: absolute;
+  bottom: 10px;
+  inset-inline-start: 10px;
+  background: rgba(12, 16, 29, 0.86);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(4px);
+}
+
 .card-content {
   padding: 16px 18px 18px;
   display: flex;
@@ -1473,6 +1487,75 @@ button, a, [role="button"], .topic-tab, .lang-btn {
   line-height: 1.75;
   color: #1c2230;
   margin: 14px 0;
+}
+
+.modal-body-text p {
+  margin: 0 0 12px;
+}
+
+.modal-body-text p:last-child {
+  margin-bottom: 0;
+}
+
+.modal-media-section {
+  margin: 14px 0;
+}
+
+.modal-media-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--fcb-navy);
+  margin-bottom: 8px;
+}
+
+.modal-video-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #090d16;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  margin-bottom: 10px;
+  border: 1px solid var(--border);
+}
+
+.modal-video-box iframe,
+.modal-video-box video {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.modal-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.modal-gallery-item {
+  display: block;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  aspect-ratio: 16 / 10;
+  background: #f4f5f8;
+}
+
+.modal-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tv-card-btn {
+  width: 100%;
+  text-align: inherit;
+  font-family: inherit;
+  cursor: pointer;
 }
 
 /* 9. Deep Navy Footer */

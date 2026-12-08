@@ -119,12 +119,26 @@ try {
                 $payload = Build-PublicPayload -ProjectRoot $ProjectRoot
                 $matchArt = @($payload.articles | Where-Object { [string]$_.id -eq $qId }) | Select-Object -First 1
                 if ($matchArt -and $matchArt.body) {
-                    Send-Json -Response $Res -Data ([PSCustomObject]@{ ok = $true; body = [string]$matchArt.body; thumbnail = [string]$matchArt.thumbnail })
+                    Send-Json -Response $Res -Data ([PSCustomObject]@{
+                        ok = $true
+                        url = [string]$matchArt.url
+                        body = [string]$matchArt.body
+                        thumbnail = [string]$matchArt.thumbnail
+                        images = (To-StrictArray $(if ($matchArt.PSObject.Properties["images"] -and $matchArt.images) { $matchArt.images }))
+                        videos = (To-StrictArray $(if ($matchArt.PSObject.Properties["videos"] -and $matchArt.videos) { $matchArt.videos }))
+                    })
                 } elseif ($matchArt -and $matchArt.url) {
                     $fetched = Fetch-ArticleDetails -Url ([string]$matchArt.url) -TimeoutMs 6000
-                    Send-Json -Response $Res -Data ([PSCustomObject]@{ ok = $true; body = [string]$fetched.body; thumbnail = [string]$fetched.thumbnail })
+                    Send-Json -Response $Res -Data ([PSCustomObject]@{
+                        ok = $true
+                        url = [string]$fetched.resolvedUrl
+                        body = [string]$fetched.body
+                        thumbnail = [string]$fetched.thumbnail
+                        images = (To-StrictArray $fetched.images)
+                        videos = (To-StrictArray $fetched.videos)
+                    })
                 } else {
-                    Send-Json -Response $Res -Data ([PSCustomObject]@{ ok = $false; body = ""; thumbnail = "" })
+                    Send-Json -Response $Res -Data ([PSCustomObject]@{ ok = $false; url = ""; body = ""; thumbnail = ""; images = @(); videos = @() })
                 }
             }
             elseif ($Path -eq "/api/public/matches" -and $Method -eq "GET") {

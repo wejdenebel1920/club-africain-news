@@ -1,5 +1,20 @@
 ﻿$script:Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 
+function To-StrictArray {
+    param($Value)
+    $list = New-Object System.Collections.ArrayList
+    if ($null -ne $Value) {
+        if ($Value -is [string] -or $Value -is [System.Collections.IDictionary] -or -not ($Value -is [System.Collections.IEnumerable])) {
+            [void]$list.Add($Value)
+        } else {
+            foreach ($item in $Value) {
+                if ($null -ne $item) { [void]$list.Add($item) }
+            }
+        }
+    }
+    return ,($list.ToArray())
+}
+
 function Read-Utf8Json {
     param([string]$Path)
     if (-not (Test-Path $Path)) { return $null }
@@ -161,6 +176,8 @@ function Get-MergedArticles {
             body = if ($ov -and $null -ne $ov.body) { [string]$ov.body } else { [string]$m.body }
             url = if ($ov -and $null -ne $ov.url) { [string]$ov.url } else { [string]$m.url }
             thumbnail = if ($ov -and $null -ne $ov.thumbnail) { [string]$ov.thumbnail } else { [string]$m.thumbnail }
+            images = (To-StrictArray $(if ($m.PSObject.Properties["images"] -and $m.images) { $m.images }))
+            videos = (To-StrictArray $(if ($m.PSObject.Properties["videos"] -and $m.videos) { $m.videos }))
             publishedAt = [string]$m.publishedAt
             lang = if ($ov -and $ov.lang) { [string]$ov.lang } else { [string]$m.lang }
             topic = if ($ov -and $ov.topic) { [string]$ov.topic } else { [string]$m.topic }
@@ -209,6 +226,8 @@ function Get-MergedArticles {
                 body = if ($ov -and $null -ne $ov.body) { [string]$ov.body } elseif ($a.body) { [string]$a.body } else { "" }
                 url = if ($ov -and $null -ne $ov.url) { [string]$ov.url } else { [string]$a.url }
                 thumbnail = if ($ov -and $null -ne $ov.thumbnail) { [string]$ov.thumbnail } else { [string]$a.thumbnail }
+                images = (To-StrictArray $(if ($a.PSObject.Properties["images"] -and $a.images) { $a.images }))
+                videos = (To-StrictArray $(if ($a.PSObject.Properties["videos"] -and $a.videos) { $a.videos }))
                 publishedAt = [string]$a.publishedAt
                 lang = if ($ov -and $ov.lang) { [string]$ov.lang } else { [string]$a.lang }
                 topic = if ($ov -and $ov.topic) { [string]$ov.topic } else { [string]$a.topic }
@@ -251,6 +270,8 @@ function Build-PublicPayload {
             body = $_.body
             url = $_.url
             thumbnail = $_.thumbnail
+            images = (To-StrictArray $(if ($_.PSObject.Properties["images"] -and $_.images) { $_.images }))
+            videos = (To-StrictArray $(if ($_.PSObject.Properties["videos"] -and $_.videos) { $_.videos }))
             publishedAt = $_.publishedAt
             lang = $_.lang
             topic = $_.topic
@@ -478,65 +499,402 @@ function Sync-CultureBundles {
     Sync-HistoryBundle -ProjectRoot $ProjectRoot
 }
 
-function Extract-ArticleContentFromHtml {
-    param([string]$Html)
-    if ([string]::IsNullOrWhiteSpace($Html)) {
-        return [PSCustomObject]@{ body = ""; thumbnail = "" }
+function Resolve-AbsoluteUrl {
+    param([string]$RawUrl, [string]$BaseUrl)
+    if ([string]::IsNullOrWhiteSpace($RawUrl)) { return "" }
+    $u = [System.Net.WebUtility]::HtmlDecode($RawUrl).Trim()
+    if ($u -match '^(?:data:|javascript:|#|mailto:|tel:)') { return "" }
+    if ($u.StartsWith("//")) { $u = "https:$u" }
+    if ($u -match '^https?://') { return $u }
+    if (-not [string]::IsNullOrWhiteSpace($BaseUrl)) {
+        try {
+            return ([Uri]::new([Uri]$BaseUrl, $u)).AbsoluteUri
+        } catch {}
     }
-
-    $thumb = ""
-    if ($Html -match '<meta[^>]+(?:property|name)=["''](?:og:image|twitter:image)["''][^>]+content=["'']([^"'']+)["'']' -or
-        $Html -match '<meta[^>]+content=["'']([^"'']+)["''][^>]+(?:property|name)=["''](?:og:image|twitter:image)["'']') {
-        $cand = [System.Net.WebUtility]::HtmlDecode($Matches[1]).Trim()
-        if ($cand -match '^https?://' -and $cand -notmatch '^https?://(?:www\.)?kawarji\.com/') { $thumb = $cand }
-    }
-
-    $bodyHtml = $Html
-    if ($Html -match '(?is)<article\b[^>]*>(.*?)</article>') {
-        $bodyHtml = $Matches[1]
-    }
-    $bodyHtml = [regex]::Replace($bodyHtml, '(?is)<(script|style|noscript|nav|header|footer|aside|form)[^>]*>.*?</\1>', ' ')
-
-    $paras = New-Object System.Collections.Generic.List[string]
-    $seen = @{}
-    foreach ($m in [regex]::Matches($bodyHtml, '(?is)<p[^>]*>(.*?)</p>')) {
-        $txt = [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value)
-        $txt = [regex]::Replace($txt, '<[^>]+>', ' ')
-        $txt = [regex]::Replace($txt, '\s+', ' ').Trim()
-        if ($txt.Length -lt 35) { continue }
-        if ($txt -match '(?i)il n''y a pas encore de commentaires|tous droits r[eé]serv[eé]s|cookies?|abonnez-vous|politique de confidentialit') { continue }
-        if (-not $seen.ContainsKey($txt)) {
-            $seen[$txt] = $true
-            $paras.Add($txt)
-        }
-        if ($paras.Count -ge 18) { break }
-    }
-
-    return [PSCustomObject]@{
-        body = ($paras -join "`n`n")
-        thumbnail = $thumb
-    }
+    return ""
 }
 
-function Fetch-ArticleDetails {
-    param([string]$Url, [int]$TimeoutMs = 5000)
-    if ([string]::IsNullOrWhiteSpace($Url) -or $Url -notmatch '^https?://' -or $Url -match '^https?://news\.google\.com/') {
-        return [PSCustomObject]@{ body = ""; thumbnail = "" }
+function Normalize-VideoEmbed {
+    param([string]$RawUrl, [string]$BaseUrl)
+    $u = Resolve-AbsoluteUrl -RawUrl $RawUrl -BaseUrl $BaseUrl
+    if ([string]::IsNullOrWhiteSpace($u)) { return $null }
+    if ($u -match '(?i)doubleclick|googlesyndication|googletagmanager|recaptcha|gstatic|adsystem|taboola|outbrain|facebook\.com/tr') {
+        return $null
+    }
+
+    if ($u -match '(?i)(?:youtube(?:-nocookie)?\.com/(?:watch\?(?:[^#]*&)?v=|embed/|shorts/|live/)|youtu\.be/)([A-Za-z0-9_-]{11})') {
+        $vid = $Matches[1]
+        return [PSCustomObject]@{
+            type = "youtube"
+            url = "https://www.youtube.com/watch?v=$vid"
+            embedUrl = "https://www.youtube.com/embed/$vid"
+        }
+    }
+    if ($u -match '(?i)dailymotion\.com/(?:embed/)?video/([A-Za-z0-9]+)') {
+        $did = $Matches[1]
+        return [PSCustomObject]@{
+            type = "dailymotion"
+            url = "https://www.dailymotion.com/video/$did"
+            embedUrl = "https://www.dailymotion.com/embed/video/$did"
+        }
+    }
+    if ($u -match '(?i)(?:player\.)?vimeo\.com/(?:video/)?(\d+)') {
+        $vim = $Matches[1]
+        return [PSCustomObject]@{
+            type = "vimeo"
+            url = "https://vimeo.com/$vim"
+            embedUrl = "https://player.vimeo.com/video/$vim"
+        }
+    }
+    if ($u -match '(?i)facebook\.com/plugins/video\.php') {
+        return [PSCustomObject]@{
+            type = "facebook"
+            url = $u
+            embedUrl = $u
+        }
+    }
+    if ($u -match '(?i)\.(?:mp4|webm|m3u8)(?:[?#]|$)') {
+        return [PSCustomObject]@{
+            type = "video"
+            url = $u
+            embedUrl = $u
+        }
+    }
+    return $null
+}
+
+function Resolve-GoogleNewsUrl {
+    param([string]$Url, [int]$TimeoutMs = 4500)
+    if ([string]::IsNullOrWhiteSpace($Url) -or $Url -notmatch '^https?://news\.google\.com/(?:rss/)?articles/') {
+        return $Url
     }
     try {
         $req = [System.Net.HttpWebRequest]::Create($Url)
-        $req.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ClubAfricainNewsBot/1.0"
+        $req.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
         $req.Timeout = $TimeoutMs
         $req.ReadWriteTimeout = $TimeoutMs
         $req.AllowAutoRedirect = $true
         $resp = $req.GetResponse()
-        $stream = $resp.GetResponseStream()
-        $reader = New-Object System.IO.StreamReader($stream, [System.Text.Encoding]::UTF8)
+        $finalUri = $resp.ResponseUri.AbsoluteUri
+        if ($finalUri -and $finalUri -notmatch '^https?://news\.google\.com/') {
+            $resp.Close()
+            return $finalUri
+        }
+        $reader = New-Object System.IO.StreamReader($resp.GetResponseStream(), [System.Text.Encoding]::UTF8)
         $html = $reader.ReadToEnd()
         $reader.Close()
         $resp.Close()
-        return (Extract-ArticleContentFromHtml -Html $html)
+
+        $mSg = [regex]::Match($html, 'data-n-a-sg="([^"]+)"')
+        $mTs = [regex]::Match($html, 'data-n-a-ts="([^"]+)"')
+        $mId = [regex]::Match($html, 'data-n-a-id="([^"]+)"')
+        if ($mSg.Success -and $mTs.Success -and $mId.Success) {
+            $gid = $mId.Groups[1].Value
+            $gts = $mTs.Groups[1].Value
+            $gsg = $mSg.Groups[1].Value
+            $payload = '[[["Fbv4je","[\"garturlreq\",[[\"X\",\"X\",[\"X\",\"X\"],null,null,1,1,\"US:en\",null,1,null,null,null,null,null,0,1],\"X\",\"X\",1,[1,1,1],1,1,null,0,0,null,0],\"' + $gid + '\",' + $gts + ',\"' + $gsg + '\"]"]]]'
+            $postBytes = [System.Text.Encoding]::UTF8.GetBytes("f.req=" + [System.Uri]::EscapeDataString($payload))
+            $req2 = [System.Net.HttpWebRequest]::Create("https://news.google.com/_/DotsSplashUi/data/batchexecute")
+            $req2.Method = "POST"
+            $req2.ContentType = "application/x-www-form-urlencoded;charset=UTF-8"
+            $req2.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+            $req2.Timeout = $TimeoutMs
+            $req2.ReadWriteTimeout = $TimeoutMs
+            $req2.ContentLength = $postBytes.Length
+            $reqStream = $req2.GetRequestStream()
+            $reqStream.Write($postBytes, 0, $postBytes.Length)
+            $reqStream.Close()
+            $resp2 = $req2.GetResponse()
+            $r2 = New-Object System.IO.StreamReader($resp2.GetResponseStream(), [System.Text.Encoding]::UTF8)
+            $batchResp = $r2.ReadToEnd()
+            $r2.Close()
+            $resp2.Close()
+
+            $uMatch = [regex]::Match($batchResp, 'garturlres\\",\\"(https?://[^\\"]+)\\"')
+            if ($uMatch.Success) {
+                $decodedUrl = $uMatch.Groups[1].Value -replace '\\u003d', '=' -replace '\\u0026', '&' -replace '\\/', '/'
+                if ($decodedUrl -match '^https?://') {
+                    return $decodedUrl
+                }
+            }
+        }
+    } catch {}
+    return $Url
+}
+
+function Is-ContentImageUrl {
+    param([string]$ImgUrl)
+    if ([string]::IsNullOrWhiteSpace($ImgUrl)) { return $false }
+    if ($ImgUrl -notmatch '^https?://') { return $false }
+    if ($ImgUrl -match '(?i)(?:gravatar\.com/avatar|facebook\.com/tr|doubleclick|googlesyndication|low-quality-src|/logo[^/]*\.|/icon[^/]*\.|favicon|sprite|spacer|1x1|blank\.gif|\.svg(?:[?#]|$))') {
+        return $false
+    }
+    if ($ImgUrl -match '^https?://(?:www\.)?kawarji\.com/') { return $false }
+    return $true
+}
+
+function Extract-JsonLdArticleFields {
+    param([object]$Node, [ref]$BodyOut, [ref]$ImagesOut, [ref]$VideosOut, [string]$BaseUrl)
+    if ($null -eq $Node) { return }
+    if ($Node -is [System.Collections.IEnumerable] -and -not ($Node -is [string]) -and -not ($Node -is [System.Collections.IDictionary])) {
+        foreach ($el in $Node) {
+            Extract-JsonLdArticleFields -Node $el -BodyOut $BodyOut -ImagesOut $ImagesOut -VideosOut $VideosOut -BaseUrl $BaseUrl
+        }
+        return
+    }
+    $props = $Node.PSObject.Properties
+    if (-not $props) { return }
+    if ($Node.PSObject.Properties["@graph"] -and $Node."@graph") {
+        Extract-JsonLdArticleFields -Node $Node."@graph" -BodyOut $BodyOut -ImagesOut $ImagesOut -VideosOut $VideosOut -BaseUrl $BaseUrl
+    }
+    if ($Node.PSObject.Properties["articleBody"] -and -not [string]::IsNullOrWhiteSpace([string]$Node.articleBody)) {
+        $candBody = [System.Net.WebUtility]::HtmlDecode([string]$Node.articleBody).Trim()
+        if ($candBody.Length -gt $BodyOut.Value.Length) {
+            $BodyOut.Value = $candBody
+        }
+    }
+    if ($Node.PSObject.Properties["image"] -and $Node.image) {
+        $imgs = @($Node.image)
+        foreach ($im in $imgs) {
+            $u = if ($im -is [string]) { $im } elseif ($im.PSObject.Properties["url"]) { [string]$im.url } else { "" }
+            $abs = Resolve-AbsoluteUrl -RawUrl $u -BaseUrl $BaseUrl
+            if (Is-ContentImageUrl $abs) { [void]$ImagesOut.Value.Add($abs) }
+        }
+    }
+    if ($Node.PSObject.Properties["video"] -and $Node.video) {
+        foreach ($v in @($Node.video)) {
+            $vUrl = if ($v -is [string]) { $v } elseif ($v.PSObject.Properties["embedUrl"] -and $v.embedUrl) { [string]$v.embedUrl } elseif ($v.PSObject.Properties["contentUrl"] -and $v.contentUrl) { [string]$v.contentUrl } else { "" }
+            $norm = Normalize-VideoEmbed -RawUrl $vUrl -BaseUrl $BaseUrl
+            if ($norm) { [void]$VideosOut.Value.Add($norm) }
+        }
+    }
+}
+
+function Extract-ArticleContentFromHtml {
+    param([string]$Html, [string]$BaseUrl = "")
+    if ([string]::IsNullOrWhiteSpace($Html)) {
+        return [PSCustomObject]@{ body = ""; thumbnail = ""; images = @(); videos = @() }
+    }
+
+    $ldBody = ""
+    $ldImages = New-Object System.Collections.Generic.List[string]
+    $ldVideos = New-Object System.Collections.Generic.List[object]
+    foreach ($jm in [regex]::Matches($Html, '(?is)<script[^>]+type\s*=\s*["'']application/ld\+json["''][^>]*>(.*?)</script>')) {
+        try {
+            $parsed = $jm.Groups[1].Value.Trim() | ConvertFrom-Json
+            Extract-JsonLdArticleFields -Node $parsed -BodyOut ([ref]$ldBody) -ImagesOut ([ref]$ldImages) -VideosOut ([ref]$ldVideos) -BaseUrl $BaseUrl
+        } catch {}
+    }
+
+    $thumb = ""
+    foreach ($pat in @(
+        '<meta[^>]+(?:property|name)=["''](?:og:image|twitter:image|og:image:secure_url)["''][^>]+content=["'']([^"'']+)["'']',
+        '<meta[^>]+content=["'']([^"'']+)["''][^>]+(?:property|name)=["''](?:og:image|twitter:image|og:image:secure_url)["'']'
+    )) {
+        $mThumb = [regex]::Match($Html, $pat, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+        if ($mThumb.Success) {
+            $cand = Resolve-AbsoluteUrl -RawUrl $mThumb.Groups[1].Value -BaseUrl $BaseUrl
+            if (Is-ContentImageUrl $cand) { $thumb = $cand; break }
+        }
+    }
+
+    # Check meta og:video tags before stripping scripts/head
+    $videoList = New-Object System.Collections.Generic.List[object]
+    $seenVideoUrls = @{}
+    foreach ($v in $ldVideos) {
+        if ($v -and -not $seenVideoUrls.ContainsKey($v.embedUrl)) {
+            $seenVideoUrls[$v.embedUrl] = $true
+            $videoList.Add($v)
+        }
+    }
+    foreach ($vpat in @(
+        '<meta[^>]+(?:property|name)=["'']og:video(?::url|:secure_url)?["''][^>]+content=["'']([^"'']+)["'']',
+        '<meta[^>]+content=["'']([^"'']+)["''][^>]+(?:property|name)=["'']og:video(?::url|:secure_url)?["'']'
+    )) {
+        foreach ($vm in [regex]::Matches($Html, $vpat, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)) {
+            $norm = Normalize-VideoEmbed -RawUrl $vm.Groups[1].Value -BaseUrl $BaseUrl
+            if ($norm -and -not $seenVideoUrls.ContainsKey($norm.embedUrl)) {
+                $seenVideoUrls[$norm.embedUrl] = $true
+                $videoList.Add($norm)
+            }
+        }
+    }
+
+    $cleanedHtml = [regex]::Replace($Html, '(?is)<(script|style|noscript|nav|header|footer|aside|form|svg)[^>]*>.*?</\1>', ' ')
+
+    # Select best article container (longest <article> or semantic articleBody container)
+    $bodyHtml = $cleanedHtml
+    $bestContainer = ""
+    $bestLen = 0
+    foreach ($am in [regex]::Matches($cleanedHtml, '(?is)<article\b[^>]*>(.*?)</article>')) {
+        $raw = $am.Groups[1].Value
+        $plainLen = ([regex]::Replace($raw, '<[^>]+>', ' ')).Trim().Length
+        if ($plainLen -gt $bestLen) {
+            $bestLen = $plainLen
+            $bestContainer = $raw
+        }
+    }
+    if ($bestLen -lt 350) {
+        foreach ($cPat in @(
+            '(?is)<div[^>]+(?:itemprop\s*=\s*["'']articleBody["'']|class\s*=\s*["''][^"'']*(?:entry-content|post-content|article-content|article-body|td-post-content|news-details|story-body|single-content)[^"'']*["''])[^>]*>(.*?)</div>\s*(?:<div|<footer|<section|</article)',
+            '(?is)<main\b[^>]*>(.*?)</main>'
+        )) {
+            $cm = [regex]::Match($cleanedHtml, $cPat)
+            if ($cm.Success) {
+                $plainLen = ([regex]::Replace($cm.Groups[1].Value, '<[^>]+>', ' ')).Trim().Length
+                if ($plainLen -gt $bestLen) {
+                    $bestLen = $plainLen
+                    $bestContainer = $cm.Groups[1].Value
+                }
+            }
+        }
+    }
+    if ($bestLen -ge 250 -and -not [string]::IsNullOrWhiteSpace($bestContainer)) {
+        $bodyHtml = $bestContainer
+    }
+
+    $paras = New-Object System.Collections.Generic.List[string]
+    $seen = @{}
+    foreach ($m in [regex]::Matches($bodyHtml, '(?is)<(?:p|h2|h3)\b[^>]*>(.*?)</(?:p|h2|h3)>')) {
+        $txt = [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value)
+        $txt = [regex]::Replace($txt, '<[^>]+>', ' ')
+        $txt = [regex]::Replace($txt, '\s+', ' ').Trim()
+        if ($txt.Length -lt 25) { continue }
+        if ($txt -match '(?i)il n''y a pas encore de commentaires|tous droits r[eé]serv[eé]s|cookies?|abonnez-vous|politique de confidentialit|lire aussi\s*:|partager sur|follow us') { continue }
+        if (-not $seen.ContainsKey($txt)) {
+            $seen[$txt] = $true
+            $paras.Add($txt)
+        }
+        if ($paras.Count -ge 60) { break }
+    }
+
+    $bodyText = ($paras -join "`n`n")
+    if ($bodyText.Length -lt 160 -and $ldBody.Length -gt $bodyText.Length) {
+        $ldLines = @($ldBody -split "(?:\r?\n)+" | ForEach-Object { [regex]::Replace($_, '\s+', ' ').Trim() } | Where-Object { $_.Length -ge 20 })
+        if ($ldLines.Count -gt 0) {
+            $bodyText = ($ldLines -join "`n`n")
+        } else {
+            $bodyText = $ldBody
+        }
+    }
+
+    # Extract article gallery images
+    $images = New-Object System.Collections.Generic.List[string]
+    $seenImgs = @{}
+    $addImage = {
+        param([string]$CandUrl)
+        $abs = Resolve-AbsoluteUrl -RawUrl $CandUrl -BaseUrl $BaseUrl
+        if ((Is-ContentImageUrl $abs) -and -not $seenImgs.ContainsKey($abs)) {
+            $seenImgs[$abs] = $true
+            $images.Add($abs)
+        }
+    }
+
+    if (-not [string]::IsNullOrWhiteSpace($thumb)) { & $addImage $thumb }
+    foreach ($im in [regex]::Matches($bodyHtml, '(?is)<img\b([^>]+)>')) {
+        $attrs = $im.Groups[1].Value
+        if ($attrs -match '(?i)(?:width|height)\s*=\s*["'']?(?:1|2|16|24|32|48)["'']?\b') { continue }
+        $srcVal = ""
+        foreach ($attrPat in @(
+            'data-lazy-src\s*=\s*["'']([^"'']+)["'']',
+            'data-src\s*=\s*["'']([^"'']+)["'']',
+            'data-original\s*=\s*["'']([^"'']+)["'']',
+            '\bsrc\s*=\s*["'']([^"'']+)["'']'
+        )) {
+            $am = [regex]::Match($attrs, $attrPat, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+            if ($am.Success) {
+                $candSrc = $am.Groups[1].Value.Trim()
+                if ($candSrc -notmatch '^data:|low-quality-src|placeholder') {
+                    $srcVal = $candSrc
+                    break
+                }
+            }
+        }
+        if ($srcVal) {
+            & $addImage $srcVal
+            if ($images.Count -ge 10) { break }
+        }
+    }
+    foreach ($lim in $ldImages) {
+        if ($images.Count -ge 10) { break }
+        & $addImage $lim
+    }
+    if ([string]::IsNullOrWhiteSpace($thumb) -and $images.Count -gt 0) {
+        $thumb = $images[0]
+    }
+
+    # Extract embedded iframes and HTML5 videos from article body (or fallback to full cleanedHtml)
+    $videoScanHtml = $bodyHtml
+    foreach ($scanSource in @($bodyHtml, $cleanedHtml)) {
+        if ($videoList.Count -ge 4) { break }
+        foreach ($fm in [regex]::Matches($scanSource, '(?is)<iframe\b([^>]+)>')) {
+            $fAttrs = $fm.Groups[1].Value
+            $fSrc = ""
+            if ($fAttrs -match '(?i)(?:data-src|src)\s*=\s*["'']([^"'']+)["'']') {
+                $fSrc = $Matches[1]
+            }
+            $norm = Normalize-VideoEmbed -RawUrl $fSrc -BaseUrl $BaseUrl
+            if ($norm -and -not $seenVideoUrls.ContainsKey($norm.embedUrl)) {
+                $seenVideoUrls[$norm.embedUrl] = $true
+                $videoList.Add($norm)
+                if ($videoList.Count -ge 4) { break }
+            }
+        }
+        foreach ($vm in [regex]::Matches($scanSource, '(?is)<(?:video|source)\b[^>]+src\s*=\s*["'']([^"'']+)["'']')) {
+            $norm = Normalize-VideoEmbed -RawUrl $vm.Groups[1].Value -BaseUrl $BaseUrl
+            if ($norm -and -not $seenVideoUrls.ContainsKey($norm.embedUrl)) {
+                $seenVideoUrls[$norm.embedUrl] = $true
+                $videoList.Add($norm)
+                if ($videoList.Count -ge 4) { break }
+            }
+        }
+        if ($videoList.Count -gt 0) { break }
+    }
+
+    return [PSCustomObject]@{
+        body = $bodyText
+        thumbnail = $thumb
+        images = (To-StrictArray $images)
+        videos = (To-StrictArray $videoList)
+    }
+}
+
+function Fetch-ArticleDetails {
+    param([string]$Url, [int]$TimeoutMs = 4500)
+    if ([string]::IsNullOrWhiteSpace($Url) -or $Url -notmatch '^https?://') {
+        return [PSCustomObject]@{ resolvedUrl = $Url; body = ""; thumbnail = ""; images = @(); videos = @() }
+    }
+    $targetUrl = Resolve-GoogleNewsUrl -Url $Url -TimeoutMs $TimeoutMs
+    if ([string]::IsNullOrWhiteSpace($targetUrl) -or $targetUrl -match '^https?://news\.google\.com/') {
+        return [PSCustomObject]@{ resolvedUrl = $Url; body = ""; thumbnail = ""; images = @(); videos = @() }
+    }
+    try {
+        $req = [System.Net.HttpWebRequest]::Create($targetUrl)
+        $req.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+        $req.Accept = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        $req.Timeout = $TimeoutMs
+        $req.ReadWriteTimeout = $TimeoutMs
+        $req.AllowAutoRedirect = $true
+        $resp = $req.GetResponse()
+        $finalUrl = if ($resp.ResponseUri) { $resp.ResponseUri.AbsoluteUri } else { $targetUrl }
+        $enc = [System.Text.Encoding]::UTF8
+        if ($resp.CharacterSet) {
+            try { $enc = [System.Text.Encoding]::GetEncoding($resp.CharacterSet.Trim('"')) } catch { $enc = [System.Text.Encoding]::UTF8 }
+        }
+        $stream = $resp.GetResponseStream()
+        $reader = New-Object System.IO.StreamReader($stream, $enc)
+        $html = $reader.ReadToEnd()
+        $reader.Close()
+        $resp.Close()
+        $parsed = Extract-ArticleContentFromHtml -Html $html -BaseUrl $finalUrl
+        return [PSCustomObject]@{
+            resolvedUrl = $finalUrl
+            body = $parsed.body
+            thumbnail = $parsed.thumbnail
+            images = (To-StrictArray $parsed.images)
+            videos = (To-StrictArray $parsed.videos)
+        }
     } catch {
-        return [PSCustomObject]@{ body = ""; thumbnail = "" }
+        return [PSCustomObject]@{ resolvedUrl = $targetUrl; body = ""; thumbnail = ""; images = @(); videos = @() }
     }
 }

@@ -74,6 +74,7 @@
     const videosEl = document.getElementById("videos-list");
     if (videosEl) {
       const items = pickOfficialItems(currentData.articles);
+      const canOpenModal = typeof window.openArticleReader === "function";
       videosEl.innerHTML = items.length
         ? items
             .map((v) => {
@@ -82,8 +83,7 @@
               const badgeHtml = v.isVideo
                 ? `<span class="tv-play-badge" aria-hidden="true">▶</span>`
                 : `<span class="tv-official-pill">${esc(dict.officialBadge)}</span>`;
-              return `
-                <a class="tv-card" href="${escapeAttr(v.url)}" target="_blank" rel="noopener" dir="${v.lang === "ar" ? "rtl" : "ltr"}">
+              const inner = `
                   <div class="tv-thumb-wrap">
                     <img src="${esc(thumb)}" alt="${esc(v.title)}" loading="lazy" />
                     ${badgeHtml}
@@ -92,11 +92,24 @@
                     <div class="tv-card-title">${esc(v.title)}</div>
                     ${src ? `<div class="tv-card-meta">${esc(src)}</div>` : ""}
                   </div>
-                </a>
               `;
+              if (canOpenModal && v.id) {
+                return `<button type="button" class="tv-card tv-card-btn" data-open-article-id="${escapeAttr(v.id)}" dir="${v.lang === "ar" ? "rtl" : "ltr"}">${inner}</button>`;
+              }
+              return `<a class="tv-card" href="${escapeAttr(v.url)}" target="_blank" rel="noopener" dir="${v.lang === "ar" ? "rtl" : "ltr"}">${inner}</a>`;
             })
             .join("")
         : `<p class="band-sub">—</p>`;
+
+      if (canOpenModal && !videosEl.dataset.boundModal) {
+        videosEl.dataset.boundModal = "1";
+        videosEl.addEventListener("click", (e) => {
+          const btn = e.target.closest(".tv-card-btn[data-open-article-id]");
+          if (btn && typeof window.openArticleReader === "function") {
+            window.openArticleReader(btn.getAttribute("data-open-article-id"));
+          }
+        });
+      }
     }
 
     const linksEl = document.getElementById("official-links-list");

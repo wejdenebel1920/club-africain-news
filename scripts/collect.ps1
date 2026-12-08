@@ -25,8 +25,13 @@ if (Test-Path $ExistingNewsPath) {
         if ($PrevNews -and $PrevNews.articles) {
             $ExistingArticlesList = @($PrevNews.articles)
             foreach ($pa in $ExistingArticlesList) {
-                if ($pa.url -and ($pa.body -or $pa.thumbnail)) {
+                $hasData = ($pa.body -or $pa.thumbnail -or ($pa.PSObject.Properties["images"] -and $pa.images.Count -gt 0) -or ($pa.PSObject.Properties["videos"] -and $pa.videos.Count -gt 0))
+                if (-not $hasData -and -not ($pa.PSObject.Properties["sourceUrl"] -and $pa.sourceUrl -ne $pa.url)) { continue }
+                if ($pa.url) {
                     $ExistingCacheByUrl[[string]$pa.url] = $pa
+                }
+                if ($pa.PSObject.Properties["sourceUrl"] -and $pa.sourceUrl) {
+                    $ExistingCacheByUrl[[string]$pa.sourceUrl] = $pa
                 }
             }
         }
@@ -287,13 +292,22 @@ foreach ($feed in $Config.feeds) {
 
                 $dt = Parse-DateSafe $pub
                 $src = $SourcesById[$feed.sourceId]
+                $vidList = @()
+                if ($feed.type -eq "youtube_atom") {
+                    $vn = Normalize-VideoEmbed -RawUrl $link
+                    if ($vn) { $vidList = @($vn) }
+                }
+                $imgList = if (-not [string]::IsNullOrWhiteSpace($thumb)) { @($thumb) } else { @() }
                 $RawItems.Add([PSCustomObject]@{
                     feedId = $feed.id
                     title = $cleanTitle
                     summary = $summary
                     body = ""
                     url = $link
+                    sourceUrl = $link
                     thumbnail = $thumb
+                    images = (To-StrictArray $imgList)
+                    videos = (To-StrictArray $vidList)
                     publishedAt = $dt.ToString("o")
                     publishedUtc = $dt
                     lang = $feed.lang
@@ -361,13 +375,30 @@ foreach ($feed in $Config.feeds) {
                 $displaySourceName = if ($src.id -like "google_news_*" -and -not [string]::IsNullOrWhiteSpace($publisherLabel)) { $publisherLabel } else { $src.name }
                 $displaySourceNameAr = if ($src.id -like "google_news_*" -and -not [string]::IsNullOrWhiteSpace($publisherLabel)) { $publisherLabel } else { $src.nameAr }
 
+                $rssImgs = New-Object System.Collections.Generic.List[string]
+                $rssVids = @()
+                if (-not [string]::IsNullOrWhiteSpace($rssThumb) -and (Is-ContentImageUrl $rssThumb)) {
+                    $rssImgs.Add($rssThumb)
+                }
+                if ($feed.type -ne "google_news_rss" -and $rawBodySource -match '(?i)<(?:img|iframe|video)') {
+                    $rssMedia = Extract-ArticleContentFromHtml -Html $rawBodySource -BaseUrl $link
+                    foreach ($rim in $rssMedia.images) {
+                        if (-not ($rssImgs -contains $rim)) { $rssImgs.Add($rim) }
+                    }
+                    if ($rssMedia.videos.Count -gt 0) { $rssVids = @($rssMedia.videos) }
+                    if ([string]::IsNullOrWhiteSpace($rssThumb) -and $rssImgs.Count -gt 0) { $rssThumb = $rssImgs[0] }
+                }
+
                 $RawItems.Add([PSCustomObject]@{
                     feedId = $feed.id
                     title = $cleanTitle
                     summary = $desc
                     body = $rssBody
                     url = $link
+                    sourceUrl = $link
                     thumbnail = $rssThumb
+                    images = (To-StrictArray $rssImgs)
+                    videos = (To-StrictArray $rssVids)
                     publishedAt = $dt.ToString("o")
                     publishedUtc = $dt
                     lang = $feed.lang
@@ -395,7 +426,10 @@ foreach ($feed in $Config.feeds) {
                     summary = [string]$ca.summary
                     body = if ($ca.body) { [string]$ca.body } else { "" }
                     url = [string]$ca.url
+                    sourceUrl = if ($ca.PSObject.Properties["sourceUrl"] -and $ca.sourceUrl) { [string]$ca.sourceUrl } else { [string]$ca.url }
                     thumbnail = [string]$ca.thumbnail
+                    images = if ($ca.PSObject.Properties["images"] -and $ca.images) { @($ca.images) } else { @() }
+                    videos = if ($ca.PSObject.Properties["videos"] -and $ca.videos) { @($ca.videos) } else { @() }
                     publishedAt = $dtCached.ToString("o")
                     publishedUtc = $dtCached
                     lang = [string]$ca.lang
@@ -436,7 +470,10 @@ if ($FailedFeeds.Count -gt 0 -and $ExistingArticlesList.Count -gt 0) {
             summary = [string]$pa.summary
             body = if ($pa.body) { [string]$pa.body } else { "" }
             url = [string]$pa.url
+            sourceUrl = if ($pa.PSObject.Properties["sourceUrl"] -and $pa.sourceUrl) { [string]$pa.sourceUrl } else { [string]$pa.url }
             thumbnail = [string]$pa.thumbnail
+            images = if ($pa.PSObject.Properties["images"] -and $pa.images) { @($pa.images) } else { @() }
+            videos = if ($pa.PSObject.Properties["videos"] -and $pa.videos) { @($pa.videos) } else { @() }
             publishedAt = [string]$pa.publishedAt
             publishedUtc = $dtPrev
             lang = [string]$pa.lang
@@ -459,24 +496,86 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
 $ScoredArticles = New-Object System.Collections.Generic.List[object]
 $SourceArticleCounts = @{}
 
-$DetailFetches = 0
+# Batch parallel fetch (up to 120 uncached non-video articles, solving Google News redirects & media)
+$HelperScriptPath = Join-Path $PSScriptRoot "cms_helper.ps1"
+$FetchedByIndex = @{}
+$TargetsToFetch = New-Object System.Collections.Generic.List[object]
+
+for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
+    $it = $UniqueItems[$i]
+    if ($it.isVideo) { continue }
+    $hasCached = $ExistingCacheByUrl.ContainsKey($it.url)
+    $cachedItem = if ($hasCached) { $ExistingCacheByUrl[$it.url] } else { $null }
+    $alreadyResolved = $cachedItem -and $cachedItem.url -and ($cachedItem.url -notmatch '^https?://news\.google\.com/')
+    $hasBody = (-not [string]::IsNullOrWhiteSpace([string]$it.body)) -or ($cachedItem -and -not [string]::IsNullOrWhiteSpace([string]$cachedItem.body))
+    if ($hasBody -and ($alreadyResolved -or $it.url -notmatch '^https?://news\.google\.com/')) { continue }
+    if ($TargetsToFetch.Count -lt 120) {
+        $fetchUrl = if ($alreadyResolved) { [string]$cachedItem.url } else { [string]$it.url }
+        $TargetsToFetch.Add([PSCustomObject]@{ idx = $i; url = $fetchUrl })
+    }
+}
+
+if ($TargetsToFetch.Count -gt 0) {
+    $HelperCode = [System.IO.File]::ReadAllText($HelperScriptPath, [System.Text.Encoding]::UTF8)
+    $pool = [RunspaceFactory]::CreateRunspacePool(1, 6)
+    $pool.Open()
+    $jobs = New-Object System.Collections.Generic.List[object]
+    foreach ($t in $TargetsToFetch) {
+        $ps = [PowerShell]::Create()
+        $ps.RunspacePool = $pool
+        [void]$ps.AddScript({
+            param($helperSrc, $articleUrl, $articleIdx)
+            Invoke-Expression $helperSrc
+            $res = Fetch-ArticleDetails -Url $articleUrl -TimeoutMs 4500
+            return [PSCustomObject]@{ idx = $articleIdx; details = $res }
+        }).AddArgument($HelperCode).AddArgument($t.url).AddArgument($t.idx)
+        $jobs.Add([PSCustomObject]@{ ps = $ps; handle = $ps.BeginInvoke() })
+    }
+    foreach ($j in $jobs) {
+        try {
+            $out = $j.ps.EndInvoke($j.handle)
+            foreach ($row in $out) {
+                if ($null -ne $row -and $null -ne $row.idx) {
+                    $FetchedByIndex[[int]$row.idx] = $row.details
+                }
+            }
+        } catch {} finally {
+            $j.ps.Dispose()
+        }
+    }
+    $pool.Close()
+    $pool.Dispose()
+}
+
 for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
     $it = $UniqueItems[$i]
     $src = $SourcesById[$it.sourceId]
     $baseScore = [int]$src.baseScore
 
+    $artUrl = [string]$it.url
+    $artSourceUrl = if ($it.PSObject.Properties["sourceUrl"] -and $it.sourceUrl) { [string]$it.sourceUrl } else { [string]$it.url }
     $artBody = [string]$it.body
     $artThumb = [string]$it.thumbnail
+    $artImages = if ($it.PSObject.Properties["images"] -and $it.images) { @($it.images) } else { @() }
+    $artVideos = if ($it.PSObject.Properties["videos"] -and $it.videos) { @($it.videos) } else { @() }
+
     if ($ExistingCacheByUrl.ContainsKey($it.url)) {
         $prev = $ExistingCacheByUrl[$it.url]
+        if ($prev.url -and $prev.url -notmatch '^https?://news\.google\.com/') { $artUrl = [string]$prev.url }
         if ([string]::IsNullOrWhiteSpace($artBody) -and $prev.body) { $artBody = [string]$prev.body }
         if ([string]::IsNullOrWhiteSpace($artThumb) -and $prev.thumbnail) { $artThumb = [string]$prev.thumbnail }
+        if ($artImages.Count -eq 0 -and $prev.PSObject.Properties["images"] -and $prev.images) { $artImages = @($prev.images) }
+        if ($artVideos.Count -eq 0 -and $prev.PSObject.Properties["videos"] -and $prev.videos) { $artVideos = @($prev.videos) }
     }
-    if ([string]::IsNullOrWhiteSpace($artBody) -and -not $it.isVideo -and $DetailFetches -lt 25 -and $it.url -notmatch '^https?://news\.google\.com/') {
-        $DetailFetches++
-        $fetched = Fetch-ArticleDetails -Url $it.url -TimeoutMs 4500
-        if ($fetched.body) { $artBody = [string]$fetched.body }
+    if ($FetchedByIndex.ContainsKey($i)) {
+        $fetched = $FetchedByIndex[$i]
+        if ($fetched.resolvedUrl -and $fetched.resolvedUrl -notmatch '^https?://news\.google\.com/') {
+            $artUrl = [string]$fetched.resolvedUrl
+        }
+        if ([string]::IsNullOrWhiteSpace($artBody) -and $fetched.body) { $artBody = [string]$fetched.body }
         if ([string]::IsNullOrWhiteSpace($artThumb) -and $fetched.thumbnail) { $artThumb = [string]$fetched.thumbnail }
+        if ($fetched.images -and $fetched.images.Count -gt 0) { $artImages = @($fetched.images) }
+        if ($fetched.videos -and $fetched.videos.Count -gt 0) { $artVideos = @($fetched.videos) }
     }
 
     $kwA = $KeywordsMap[$i]
@@ -519,13 +618,16 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
     $SourceArticleCounts[$src.id]++
 
     $ScoredArticles.Add([PSCustomObject]@{
-        id = [System.BitConverter]::ToString(([System.Security.Cryptography.MD5]::Create()).ComputeHash([System.Text.Encoding]::UTF8.GetBytes($it.url))).Replace("-", "").Substring(0, 12).ToLowerInvariant()
+        id = [System.BitConverter]::ToString(([System.Security.Cryptography.MD5]::Create()).ComputeHash([System.Text.Encoding]::UTF8.GetBytes($artSourceUrl))).Replace("-", "").Substring(0, 12).ToLowerInvariant()
         feedId = $it.feedId
         title = $it.title
         summary = $it.summary
         body = $artBody
-        url = $it.url
+        url = $artUrl
+        sourceUrl = $artSourceUrl
         thumbnail = $artThumb
+        images = (To-StrictArray $artImages)
+        videos = (To-StrictArray $artVideos)
         publishedAt = $it.publishedAt
         lang = $it.lang
         topic = $it.topic
@@ -547,7 +649,19 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
     })
 }
 
-$SortedArticles = $ScoredArticles | Sort-Object @{Expression="publishedAt";Descending=$true}, @{Expression="score";Descending=$true} | Select-Object -First 120
+# Deduplicate resolved publisher URLs while keeping official videos guaranteed in the output
+$FinalUniqueArticles = New-Object System.Collections.Generic.List[object]
+$SeenResolved = @{}
+foreach ($sa in ($ScoredArticles | Sort-Object @{Expression="publishedAt";Descending=$true}, @{Expression="score";Descending=$true})) {
+    $dedupeKey = if ($sa.url) { [string]$sa.url } else { [string]$sa.id }
+    if ($SeenResolved.ContainsKey($dedupeKey)) { continue }
+    $SeenResolved[$dedupeKey] = $true
+    $FinalUniqueArticles.Add($sa)
+}
+
+$PressArticles = @($FinalUniqueArticles | Where-Object { -not $_.isVideo } | Select-Object -First 120)
+$VideoArticles = @($FinalUniqueArticles | Where-Object { $_.isVideo } | Select-Object -First 15)
+$SortedArticles = @($PressArticles + $VideoArticles | Sort-Object @{Expression="publishedAt";Descending=$true}, @{Expression="score";Descending=$true})
 
 $EnrichedSources = foreach ($s in $Config.sources) {
     $cnt = if ($SourceArticleCounts.ContainsKey($s.id)) { $SourceArticleCounts[$s.id] } else { 0 }
