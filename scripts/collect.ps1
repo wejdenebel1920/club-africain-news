@@ -17,19 +17,22 @@ if (-not (Test-Path $DataDir)) {
 
 $ExistingCacheByUrl = @{}
 $ExistingNewsPath = Join-Path $DataDir "news.json"
+$PrevNews = $null
 $ExistingArticlesList = @()
 if (Test-Path $ExistingNewsPath) {
     try {
-        $prevNews = Read-Utf8Json -Path $ExistingNewsPath
-        if ($prevNews -and $prevNews.articles) {
-            $ExistingArticlesList = @($prevNews.articles)
+        $PrevNews = Read-Utf8Json -Path $ExistingNewsPath
+        if ($PrevNews -and $PrevNews.articles) {
+            $ExistingArticlesList = @($PrevNews.articles)
             foreach ($pa in $ExistingArticlesList) {
                 if ($pa.url -and ($pa.body -or $pa.thumbnail)) {
                     $ExistingCacheByUrl[[string]$pa.url] = $pa
                 }
             }
         }
-    } catch {}
+    } catch {
+        $PrevNews = $null
+    }
 }
 
 function Clean-HtmlFull {
@@ -63,24 +66,68 @@ function Clean-Html {
 function Sanitize-FeedXml {
     param([string]$XmlText)
     if ([string]::IsNullOrWhiteSpace($XmlText)) { return $XmlText }
-    $endFeed = $XmlText.LastIndexOf("</feed>")
-    if ($endFeed -gt 0) {
-        return $XmlText.Substring(0, $endFeed + 7)
+    $cleaned = $XmlText.TrimStart([char]0xFEFF).Trim()
+    $firstTag = $cleaned.IndexOf("<")
+    if ($firstTag -gt 0) {
+        $cleaned = $cleaned.Substring($firstTag)
     }
-    $endRss = $XmlText.LastIndexOf("</rss>")
-    if ($endRss -gt 0) {
-        return $XmlText.Substring(0, $endRss + 6)
+    foreach ($endTag in @("</feed>", "</rss>", "</rdf:RDF>")) {
+        $idx = $cleaned.LastIndexOf($endTag)
+        if ($idx -gt 0) {
+            return $cleaned.Substring(0, $idx + $endTag.Length)
+        }
     }
-    return $XmlText
+    return $cleaned
 }
 
 function Fetch-Utf8Text {
     param([string]$Url)
-    $wc = New-Object System.Net.WebClient
-    $wc.Encoding = [System.Text.Encoding]::UTF8
-    $wc.Headers.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ClubAfricainNewsBot/1.0")
-    $bytes = $wc.DownloadData($Url)
-    return [System.Text.Encoding]::UTF8.GetString($bytes)
+    $attempts = 2
+    for ($try = 1; $try -le $attempts; $try++) {
+        try {
+            $wc = New-Object System.Net.WebClient
+            $wc.Encoding = [System.Text.Encoding]::UTF8
+            $wc.Headers.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ClubAfricainNewsBot/1.0")
+            $wc.Headers.Add("Accept", "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8")
+            $bytes = $wc.DownloadData($Url)
+            return [System.Text.Encoding]::UTF8.GetString($bytes)
+        } catch {
+            if ($try -eq $attempts) { throw }
+            Start-Sleep -Milliseconds 1200
+        }
+    }
+}
+
+function Discover-FeedUrlFromHtml {
+    param([string]$HtmlText, [string]$BaseUrl)
+    if ([string]::IsNullOrWhiteSpace($HtmlText)) { return $null }
+    $linkMatches = [regex]::Matches($HtmlText, "<link\b[^>]*>", [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+    foreach ($m in $linkMatches) {
+        $tag = $m.Value
+        $isAlternate = $tag -match "rel\s*=\s*[`"'][^`"']*alternate[^`"']*[`"']"
+        $isFeedType = $tag -match "type\s*=\s*[`"']application/(rss|atom)\+xml[`"']"
+        if ($isAlternate -and $isFeedType -and ($tag -match "href\s*=\s*[`"']([^`"']+)[`"']")) {
+            $href = [System.Net.WebUtility]::HtmlDecode($Matches[1].Trim())
+            try {
+                return ([Uri]::new([Uri]$BaseUrl, $href)).AbsoluteUri
+            } catch {
+                return $href
+            }
+        }
+    }
+    return $null
+}
+
+function Select-FirstNodeText {
+    param($Parent, [string[]]$XPaths, $NsMgr)
+    foreach ($xp in $XPaths) {
+        $n = if ($NsMgr) { $Parent.SelectSingleNode($xp, $NsMgr) } else { $Parent.SelectSingleNode($xp) }
+        if ($n) {
+            $val = if ($n -is [System.Xml.XmlAttribute]) { $n.Value } else { $n.InnerText }
+            if (-not [string]::IsNullOrWhiteSpace($val)) { return $val.Trim() }
+        }
+    }
+    return ""
 }
 
 function Is-ClubAfricainFootball {
@@ -158,6 +205,24 @@ function Parse-DateSafe {
     }
 }
 
+function Get-CachedArticlesForFeed {
+    param($PrevNews, $Feed)
+    if (-not $PrevNews -or -not $PrevNews.articles) { return @() }
+    $fid = [string]$Feed.id
+    $sid = [string]$Feed.sourceId
+    $flang = [string]$Feed.lang
+
+    return @($PrevNews.articles | Where-Object {
+        if ($_.PSObject.Properties["feedId"] -and -not [string]::IsNullOrWhiteSpace([string]$_.feedId)) {
+            return ([string]$_.feedId -eq $fid)
+        }
+        if ($sid -like "google_news_*") {
+            return ([string]$_.lang -eq $flang -and [string]$_.sourceId -notin @("ca_youtube", "mosaiquefm", "kawarji", "diwanfm"))
+        }
+        return ([string]$_.sourceId -eq $sid -and [string]$_.lang -eq $flang)
+    })
+}
+
 $RawItems = New-Object System.Collections.Generic.List[object]
 $FeedStatuses = New-Object System.Collections.Generic.List[object]
 
@@ -172,10 +237,23 @@ foreach ($feed in $Config.feeds) {
         ok = $false
         fetchedCount = 0
         keptCount = 0
+        usedCache = $false
+        discoveredUrl = $null
         error = $null
     }
     try {
-        $xmlText = Sanitize-FeedXml (Fetch-Utf8Text -Url $feed.url)
+        $rawBody = Fetch-Utf8Text -Url $feed.url
+        $xmlText = Sanitize-FeedXml $rawBody
+
+        # Auto-discover RSS/Atom feed if URL returned an HTML webpage instead of XML
+        if ($xmlText -match "^(?i)\s*(<!doctype\s+html|<html[\s>])") {
+            $discovered = Discover-FeedUrlFromHtml -HtmlText $rawBody -BaseUrl $feed.url
+            if ($discovered) {
+                $status.discoveredUrl = $discovered
+                $xmlText = Sanitize-FeedXml (Fetch-Utf8Text -Url $discovered)
+            }
+        }
+
         [xml]$doc = $xmlText
 
         $isAtom = ($null -ne $doc.DocumentElement -and $doc.DocumentElement.LocalName -eq "feed")
@@ -184,25 +262,25 @@ foreach ($feed in $Config.feeds) {
             $ns = New-Object System.Xml.XmlNamespaceManager($doc.NameTable)
             $ns.AddNamespace("atom", "http://www.w3.org/2005/Atom")
             $ns.AddNamespace("media", "http://search.yahoo.com/mrss/")
+            $ns.AddNamespace("dc", "http://purl.org/dc/elements/1.1/")
             $entries = $doc.SelectNodes("//atom:entry", $ns)
+            if (-not $entries -or $entries.Count -eq 0) {
+                $entries = $doc.SelectNodes("//*[local-name()='entry']")
+            }
             $status.fetchedCount = $entries.Count
             foreach ($entry in $entries) {
-                $titleNode = $entry.SelectSingleNode("atom:title", $ns)
-                $title = if ($titleNode) { $titleNode.InnerText } else { "" }
-                $linkNode = $entry.SelectSingleNode("atom:link[@rel='alternate']", $ns)
-                if (-not $linkNode) { $linkNode = $entry.SelectSingleNode("atom:link", $ns) }
-                $link = if ($linkNode) { $linkNode.GetAttribute("href") } else { "" }
-                $pubNode = $entry.SelectSingleNode("atom:published", $ns)
-                if (-not $pubNode) { $pubNode = $entry.SelectSingleNode("atom:updated", $ns) }
-                $pub = if ($pubNode) { $pubNode.InnerText } else { "" }
+                $title = Select-FirstNodeText -Parent $entry -XPaths @("atom:title", "*[local-name()='title']") -NsMgr $ns
+                $link = Select-FirstNodeText -Parent $entry -XPaths @("atom:link[@rel='alternate']/@href", "atom:link/@href", "*[local-name()='link'][@rel='alternate']/@href", "*[local-name()='link']/@href", "*[local-name()='link']") -NsMgr $ns
+                $pub = Select-FirstNodeText -Parent $entry -XPaths @("atom:published", "atom:updated", "dc:date", "*[local-name()='published']", "*[local-name()='updated']") -NsMgr $ns
 
-                $descNode = $entry.SelectSingleNode("media:group/media:description", $ns)
-                if (-not $descNode) { $descNode = $entry.SelectSingleNode("atom:summary", $ns) }
-                $thumbNode = $entry.SelectSingleNode("media:group/media:thumbnail", $ns)
-                $summary = if ($descNode) { Clean-Html $descNode.InnerText } else { "" }
-                $thumb = if ($thumbNode) { $thumbNode.GetAttribute("url") } else { "" }
+                $rawDesc = Select-FirstNodeText -Parent $entry -XPaths @("media:group/media:description", "atom:summary", "atom:content", "*[local-name()='summary']", "*[local-name()='content']") -NsMgr $ns
+                $thumb = Select-FirstNodeText -Parent $entry -XPaths @("media:group/media:thumbnail/@url", "media:thumbnail/@url", "media:content/@url") -NsMgr $ns
+                $summary = Clean-Html $rawDesc
 
                 $cleanTitle = Clean-Html $title
+                if ([string]::IsNullOrWhiteSpace($cleanTitle) -or [string]::IsNullOrWhiteSpace($link)) {
+                    continue
+                }
                 if ($feed.filterRequired -and -not (Is-ClubAfricainFootball -Title $cleanTitle -Summary $summary)) {
                     continue
                 }
@@ -210,6 +288,7 @@ foreach ($feed in $Config.feeds) {
                 $dt = Parse-DateSafe $pub
                 $src = $SourcesById[$feed.sourceId]
                 $RawItems.Add([PSCustomObject]@{
+                    feedId = $feed.id
                     title = $cleanTitle
                     summary = $summary
                     body = ""
@@ -229,32 +308,30 @@ foreach ($feed in $Config.feeds) {
             }
         } else {
             $rssNs = New-Object System.Xml.XmlNamespaceManager($doc.NameTable)
+            $rssNs.AddNamespace("dc", "http://purl.org/dc/elements/1.1/")
             $rssNs.AddNamespace("content", "http://purl.org/rss/1.0/modules/content/")
             $rssNs.AddNamespace("media", "http://search.yahoo.com/mrss/")
-            $items = $doc.SelectNodes("//item")
+            $items = $doc.SelectNodes("//*[local-name()='item']")
             $status.fetchedCount = $items.Count
             foreach ($item in $items) {
-                $rawTitle = [string]$item.title
-                $link = [string]$item.link
-                $pub = [string]$item.pubDate
-                $rawDesc = [string]$item.description
+                $rawTitle = Select-FirstNodeText -Parent $item -XPaths @("*[local-name()='title']") -NsMgr $rssNs
+                $link = Select-FirstNodeText -Parent $item -XPaths @("*[local-name()='link']", "*[local-name()='guid'][starts-with(.,'http')]") -NsMgr $rssNs
+                $pub = Select-FirstNodeText -Parent $item -XPaths @("*[local-name()='pubDate']", "dc:date", "*[local-name()='published']", "*[local-name()='updated']") -NsMgr $rssNs
+                $rawDesc = Select-FirstNodeText -Parent $item -XPaths @("*[local-name()='description']", "content:encoded", "*[local-name()='summary']") -NsMgr $rssNs
                 $desc = Clean-Html $rawDesc
-                $encodedNode = $item.SelectSingleNode("content:encoded", $rssNs)
-                $rawBodySource = if ($encodedNode -and -not [string]::IsNullOrWhiteSpace($encodedNode.InnerText)) { $encodedNode.InnerText } else { $rawDesc }
+                $encodedBody = Select-FirstNodeText -Parent $item -XPaths @("content:encoded") -NsMgr $rssNs
+                $rawBodySource = if (-not [string]::IsNullOrWhiteSpace($encodedBody)) { $encodedBody } else { $rawDesc }
                 $rssBody = Clean-HtmlFull $rawBodySource
                 if ($rssBody.Length -lt 220) { $rssBody = "" }
 
-                $rssThumb = ""
-                $mThumb = $item.SelectSingleNode("media:content", $rssNs)
-                if ($mThumb -and $mThumb.GetAttribute("url")) { $rssThumb = $mThumb.GetAttribute("url") }
-                if (-not $rssThumb -and $item.enclosure -and $item.enclosure.url) { $rssThumb = [string]$item.enclosure.url }
+                $rssThumb = Select-FirstNodeText -Parent $item -XPaths @("media:content/@url", "media:thumbnail/@url", "*[local-name()='enclosure']/@url") -NsMgr $rssNs
 
                 $resolvedSourceId = $feed.sourceId
                 $cleanTitle = Clean-Html $rawTitle
                 $publisherLabel = ""
 
                 if ($feed.type -eq "google_news_rss") {
-                    $pubNode = $item.SelectSingleNode("source")
+                    $pubNode = $item.SelectSingleNode("*[local-name()='source']")
                     $pubName = if ($pubNode) { $pubNode.InnerText } else { "" }
                     $pubUrl = if ($pubNode) { $pubNode.GetAttribute("url") } else { "" }
                     $publisherLabel = $pubName
@@ -272,6 +349,9 @@ foreach ($feed in $Config.feeds) {
                     $rssBody = ""
                 }
 
+                if ([string]::IsNullOrWhiteSpace($cleanTitle) -or [string]::IsNullOrWhiteSpace($link)) {
+                    continue
+                }
                 if ($feed.filterRequired -and -not (Is-ClubAfricainFootball -Title $cleanTitle -Summary $desc)) {
                     continue
                 }
@@ -282,6 +362,7 @@ foreach ($feed in $Config.feeds) {
                 $displaySourceNameAr = if ($src.id -like "google_news_*" -and -not [string]::IsNullOrWhiteSpace($publisherLabel)) { $publisherLabel } else { $src.nameAr }
 
                 $RawItems.Add([PSCustomObject]@{
+                    feedId = $feed.id
                     title = $cleanTitle
                     summary = $desc
                     body = $rssBody
@@ -303,6 +384,31 @@ foreach ($feed in $Config.feeds) {
         $status.ok = $true
     } catch {
         $status.error = $_.Exception.Message
+        $cached = Get-CachedArticlesForFeed -PrevNews $PrevNews -Feed $feed
+        if ($cached.Count -gt 0) {
+            $status.usedCache = $true
+            foreach ($ca in $cached) {
+                $dtCached = Parse-DateSafe ([string]$ca.publishedAt)
+                $RawItems.Add([PSCustomObject]@{
+                    feedId = $feed.id
+                    title = [string]$ca.title
+                    summary = [string]$ca.summary
+                    body = if ($ca.body) { [string]$ca.body } else { "" }
+                    url = [string]$ca.url
+                    thumbnail = [string]$ca.thumbnail
+                    publishedAt = $dtCached.ToString("o")
+                    publishedUtc = $dtCached
+                    lang = [string]$ca.lang
+                    sourceId = [string]$ca.sourceId
+                    sourceName = [string]$ca.sourceName
+                    sourceNameAr = [string]$ca.sourceNameAr
+                    sourceDomain = [string]$ca.sourceDomain
+                    topic = [string]$ca.topic
+                    isVideo = [bool]$ca.isVideo
+                })
+                $status.keptCount++
+            }
+        }
     }
     $FeedStatuses.Add([PSCustomObject]$status)
 }
@@ -317,14 +423,15 @@ foreach ($it in ($RawItems | Sort-Object publishedUtc -Descending)) {
     $UniqueItems.Add($it)
 }
 
-# Preserve previously cached articles if any feed failed (e.g. HTTP 429 rate-limit)
-$FailedFeeds = @($FeedStatuses | Where-Object { -not $_.ok })
+# Fallback cache already restored per failed feed inside catch; deduplicate and preserve any unmatched legacy items if needed
+$FailedFeeds = @($FeedStatuses | Where-Object { -not $_.ok -and -not $_.usedCache })
 if ($FailedFeeds.Count -gt 0 -and $ExistingArticlesList.Count -gt 0) {
     foreach ($pa in $ExistingArticlesList) {
         if (-not $pa.url -or $SeenUrls.ContainsKey([string]$pa.url)) { continue }
         $dtPrev = Parse-DateSafe ([string]$pa.publishedAt)
         $SeenUrls[[string]$pa.url] = $true
         $UniqueItems.Add([PSCustomObject]@{
+            feedId = if ($pa.PSObject.Properties["feedId"]) { [string]$pa.feedId } else { "" }
             title = [string]$pa.title
             summary = [string]$pa.summary
             body = if ($pa.body) { [string]$pa.body } else { "" }
@@ -413,6 +520,7 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
 
     $ScoredArticles.Add([PSCustomObject]@{
         id = [System.BitConverter]::ToString(([System.Security.Cryptography.MD5]::Create()).ComputeHash([System.Text.Encoding]::UTF8.GetBytes($it.url))).Replace("-", "").Substring(0, 12).ToLowerInvariant()
+        feedId = $it.feedId
         title = $it.title
         summary = $it.summary
         body = $artBody
@@ -482,5 +590,6 @@ Sync-PublicJsBundle -ProjectRoot $ProjectRoot
 
 Write-Host "Collected $($SortedArticles.Count) football articles across $($FeedStatuses.Count) free feeds."
 foreach ($fs in $FeedStatuses) {
-    Write-Host (" - {0}: ok={1}, fetched={2}, kept={3} {4}" -f $fs.id, $fs.ok, $fs.fetchedCount, $fs.keptCount, $fs.error)
+    $extra = if ($fs.usedCache) { " [CACHE]" } elseif ($fs.discoveredUrl) { " [AUTO-URL]" } else { "" }
+    Write-Host (" - {0}: ok={1}, fetched={2}, kept={3}{4} {5}" -f $fs.id, $fs.ok, $fs.fetchedCount, $fs.keptCount, $extra, $fs.error)
 }

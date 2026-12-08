@@ -263,14 +263,19 @@
     const feeds = state.data.feeds || [];
     document.getElementById("dashboard-feeds-grid").innerHTML = feeds
       .map((f) => {
-        const dotCls = f.enabled === false ? "dot-off" : f.ok ? "dot-ok" : "dot-err";
+        const dotCls = f.enabled === false ? "dot-off" : f.ok ? "dot-ok" : f.usedCache ? "dot-off" : "dot-err";
         return `
           <div class="feed-card">
             <div style="display:flex;justify-content:space-between;align-items:center;">
               <strong><span class="dot ${dotCls}"></span>${escapeHtml(f.id)}</strong>
               <span class="muted-text">${f.keptCount || 0}/${f.fetchedCount || 0}</span>
             </div>
-            <div class="muted-text" style="margin-top:4px;">${escapeHtml(f.type)} • ${escapeHtml((f.lang || "").toUpperCase())}</div>
+            <div class="muted-text" style="margin-top:4px;">
+              ${escapeHtml(f.type)} • ${escapeHtml((f.lang || "").toUpperCase())}
+              ${f.usedCache ? `<span class="badge badge-feat" style="margin-left:6px;">Cache</span>` : ""}
+              ${f.discoveredUrl ? `<span class="badge badge-info" style="margin-left:4px;">Auto-URL</span>` : ""}
+            </div>
+            ${f.discoveredUrl ? `<div class="muted-text" style="font-size:0.74rem;margin-top:3px;word-break:break-all;">${escapeHtml(f.discoveredUrl)}</div>` : ""}
             ${f.error ? `<div style="color:var(--ca-red);font-size:0.76rem;margin-top:4px;">${escapeHtml(f.error)}</div>` : ""}
           </div>
         `;
@@ -362,7 +367,7 @@
     document.getElementById("adm-feeds-list").innerHTML = feeds
       .map((f) => {
         const enabled = f.enabled !== false;
-        const dotCls = !enabled ? "dot-off" : f.ok ? "dot-ok" : "dot-err";
+        const dotCls = !enabled ? "dot-off" : f.ok ? "dot-ok" : f.usedCache ? "dot-off" : "dot-err";
         const counts = enabled && f.fetchedCount != null ? ` • ${f.keptCount || 0}/${f.fetchedCount || 0}` : "";
         return `
           <div class="adm-feed-row">
@@ -370,7 +375,10 @@
               <strong><span class="dot ${dotCls}"></span>${escapeHtml(f.id)}</strong>
               <span class="badge badge-info">${escapeHtml(f.type)}</span>
               <span class="badge badge-info">${escapeHtml((f.lang || "").toUpperCase())}${counts}</span>
+              ${f.usedCache ? `<span class="badge badge-feat">Cache</span>` : ""}
+              ${f.discoveredUrl ? `<span class="badge badge-info">Auto-URL</span>` : ""}
               <div class="muted-text">${escapeHtml(f.url)}</div>
+              ${f.discoveredUrl ? `<div class="muted-text" style="font-size:0.76rem;margin-top:2px;">Flux détecté : ${escapeHtml(f.discoveredUrl)}</div>` : ""}
               ${f.error ? `<div style="color:var(--ca-red);font-size:0.78rem;margin-top:3px;">${escapeHtml(f.error)}</div>` : ""}
             </div>
             <div style="display:flex;gap:6px;align-items:center;">

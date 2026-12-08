@@ -362,6 +362,8 @@ function Build-AdminPayload {
             fetchedCount = if ($fs) { [int]$fs.fetchedCount } else { 0 }
             keptCount = if ($fs) { [int]$fs.keptCount } else { 0 }
             error = if ($fs) { $fs.error } else { $null }
+            usedCache = if ($fs -and $null -ne $fs.usedCache) { [bool]$fs.usedCache } else { $false }
+            discoveredUrl = if ($fs) { $fs.discoveredUrl } else { $null }
         }
     })
 
