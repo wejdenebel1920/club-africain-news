@@ -167,18 +167,8 @@ try {
             }
             elseif (($Path -eq "/api/public/songs" -or $Path -eq "/api/public/tifos") -and $Method -eq "GET") {
                 $kind = if ($Path -eq "/api/public/songs") { "songs" } else { "tifos" }
-                $cPath = Join-Path $DataDir "$kind.json"
-                if (Test-Path $cPath) {
-                    $bytes = [System.IO.File]::ReadAllBytes($cPath)
-                    $Res.ContentType = "application/json; charset=utf-8"
-                    $Res.Headers.Add("Cache-Control", "no-store")
-                    $Res.StatusCode = 200
-                    $Res.OutputStream.Write($bytes, 0, $bytes.Length)
-                } else {
-                    $empty = [PSCustomObject]@{}
-                    Add-Member -InputObject $empty -MemberType NoteProperty -Name $kind -Value @() -Force
-                    Send-Json -Response $Res -Data $empty
-                }
+                $culturePayload = Get-CultureData -ProjectRoot $ProjectRoot -Kind $kind
+                Send-Json -Response $Res -Data $culturePayload
             }
 
             # --- ADMIN AUTH ---
@@ -320,6 +310,10 @@ try {
 
                     if ($Method -eq "PUT") {
                         $body = Read-RequestJson -Request $Req
+                        if ($kind -eq "tifos" -and $body.PSObject.Properties["imageUrl"] -and [string]::IsNullOrWhiteSpace([string]$body.imageUrl)) {
+                            Send-Json -Response $Res -Data ([PSCustomObject]@{ error = "Une photo (imageUrl) est requise pour un tifo." }) -StatusCode 400
+                            continue
+                        }
                         $existing = if ($overridesMap.ContainsKey($artId)) { Convert-PropsToHashtable -Obj $overridesMap[$artId] } else { @{} }
                         foreach ($field in @("status", "featured", "title", "summary", "body", "url", "thumbnail", "topic", "verification", "lang")) {
                             if ($null -ne $body.PSObject.Properties[$field]) {
@@ -430,6 +424,10 @@ try {
 
                     if ($Method -eq "PUT") {
                         $body = Read-RequestJson -Request $Req
+                        if ($kind -eq "tifos" -and $body.PSObject.Properties["imageUrl"] -and [string]::IsNullOrWhiteSpace([string]$body.imageUrl)) {
+                            Send-Json -Response $Res -Data ([PSCustomObject]@{ error = "Une photo (imageUrl) est requise pour un tifo." }) -StatusCode 400
+                            continue
+                        }
                         foreach ($f in $feedList) {
                             if ([string]$f.id -eq $feedId) {
                                 foreach ($field in @("type", "lang", "url", "sourceId", "filterRequired", "enabled")) {
@@ -477,6 +475,10 @@ try {
                             audioUrl = [string]$body.audioUrl
                         }
                     } else {
+                        if ([string]::IsNullOrWhiteSpace([string]$body.imageUrl)) {
+                            Send-Json -Response $Res -Data ([PSCustomObject]@{ error = "Une photo (imageUrl) est requise pour un tifo." }) -StatusCode 400
+                            continue
+                        }
                         $item = [PSCustomObject]@{
                             id = $newId
                             title = [string]$body.title
@@ -508,6 +510,10 @@ try {
 
                     if ($Method -eq "PUT") {
                         $body = Read-RequestJson -Request $Req
+                        if ($kind -eq "tifos" -and $body.PSObject.Properties["imageUrl"] -and [string]::IsNullOrWhiteSpace([string]$body.imageUrl)) {
+                            Send-Json -Response $Res -Data ([PSCustomObject]@{ error = "Une photo (imageUrl) est requise pour un tifo." }) -StatusCode 400
+                            continue
+                        }
                         foreach ($it in $list) {
                             if ([string]$it.id -eq $itemId) {
                                 foreach ($p in $body.PSObject.Properties) {

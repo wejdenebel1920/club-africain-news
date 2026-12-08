@@ -3,40 +3,6 @@
   "notice": "Archives visuelles et historiques des tifos (dakhlas) du Club Africain. Photos vérifiées issues des pages Facebook ultras (Ultras World, Ultras Clips, Clash Ultras, Ultras Spirit, North Vandals Official), de la presse tunisienne et de Wikimedia Commons.",
   "tifos": [
     {
-      "id": "tifo_aw95_naissance_1995",
-      "title": "Les premières chorégraphies d'El Menzah",
-      "titleAr": "بدايات التيفو والأعلام في المنزه",
-      "group": "African Winners (AW95)",
-      "groupCode": "AW95",
-      "creator": "African Winners",
-      "date": "1995-10-04",
-      "year": 1995,
-      "match": "Club Africain — Championnat de Tunisie",
-      "competition": "Championnat / El Menzah",
-      "stadium": "Stade Olympique d'El Menzah",
-      "bannerText": "AFRICAN WINNERS 1995 • BAB JEDID",
-      "story": "Fondés en 1995, les African Winners posent les bases du mouvement ultra en Tunisie au Virage Nord d'El Menzah. Les premiers étendards, rouleaux de papier, banderoles peintes à la main et craquages coordonnés transforment durablement l'esthétique des tribunes tunisiennes.",
-      "imageUrl": "",
-      "sourceUrl": "https://www.facebook.com/African.Winners"
-    },
-    {
-      "id": "tifo_lc03_faites_gaffe_2003",
-      "title": "Dakhla « Faites Gaffe » — L'entrée des Leaders",
-      "titleAr": "دخلة « Faites Gaffe » — انطلاقة ليدرز كلوبست",
-      "group": "Leaders Clubistes (LC03)",
-      "groupCode": "LC03",
-      "creator": "Leaders Clubistes",
-      "date": "2003-11-02",
-      "year": 2003,
-      "match": "Derby de Tunis — Club Africain vs Espérance ST",
-      "competition": "Derby de Tunis",
-      "stadium": "Stade Olympique de Radès",
-      "bannerText": "FAITES GAFFE • LEADERS CLUBISTES 2003",
-      "story": "Créés en 2003, les Leaders Clubistes s'imposent dès leurs premiers grands rendez-vous par la précision géométrique de leurs feuilles (sheets) et la puissance de leurs messages adressés au rival lors du Derby de Tunis à Radès.",
-      "imageUrl": "",
-      "sourceUrl": "https://www.facebook.com/profile.php?id=100063886054025"
-    },
-    {
       "id": "tifo_aw95_sacre_2008",
       "title": "Sacre 2007/2008 — Banderoles de la Curva Nord à Radès",
       "titleAr": "تتويج البطولة 2008 — لافتات الكورفا نورد برادس",
@@ -135,8 +101,8 @@
       "stadium": "Bab Jedid & Tunis",
       "bannerText": "100 ANS DE PASSION • 1920 – 2020",
       "story": "En pleine période de huis clos sanitaire en 2020, les groupes ultras adaptent leur art hors du stade : banderoles déployées dans les quartiers historiques de Bab Jedid, fresques murales monumentales et spectacles pyrotechniques nocturnes pour saluer le centenaire du club.",
-      "imageUrl": "",
-      "sourceUrl": "https://www.facebook.com/CURVANORD.TN.1995"
+      "imageUrl": "assets/tifos/ca-centenaire-2020.jpg",
+      "sourceUrl": "https://kapitalis.com/tunisie/2020/10/03/inconscience-et-irresponsabilite-grand-rassemblement-pour-le-centenaire-du-ca-en-pleine-vague-de-la-covid-19-video/"
     },
     {
       "id": "tifo_cn_derby_endless_grace_2023",

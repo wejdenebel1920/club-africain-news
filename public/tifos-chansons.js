@@ -236,24 +236,11 @@
   function renderTifoVisual(tf, displayTitle) {
     const badge = esc(tf.groupCode || "CA");
     const yr = esc(tf.date || itemYear(tf) || "");
-    if (tf.imageUrl) {
-      return `
-        <div class="tifo-visual">
-          <img src="${esc(tf.imageUrl)}" alt="${esc(displayTitle)}" loading="lazy" onerror="this.closest('.tifo-visual').classList.add('is-fallback');this.remove();" />
-          <div class="tifo-visual-overlay">
-            <span class="ultras-badge">${badge}</span>
-            <span class="tifo-year-pill">${yr}</span>
-          </div>
-        </div>
-      `;
-    }
+    const imgSrc = String(tf.imageUrl || "").trim();
+    if (!imgSrc) return "";
     return `
-      <div class="tifo-visual tifo-archive-art">
-        <div class="tifo-archive-center">
-          <span class="tifo-archive-crest">${badge}</span>
-          <span class="tifo-archive-slogan">${esc(tf.bannerText || displayTitle)}</span>
-          <small>${esc(t("archiveBannerNote"))}</small>
-        </div>
+      <div class="tifo-visual">
+        <img src="${esc(imgSrc)}" alt="${esc(displayTitle)}" loading="lazy" onerror="window.__caDropBrokenTifo && window.__caDropBrokenTifo(this)" />
         <div class="tifo-visual-overlay">
           <span class="ultras-badge">${badge}</span>
           <span class="tifo-year-pill">${yr}</span>
@@ -262,13 +249,30 @@
     `;
   }
 
+  window.__caDropBrokenTifo = function (imgEl) {
+    const card = imgEl && imgEl.closest ? imgEl.closest(".tifo-card") : null;
+    const tifoId = card ? card.getAttribute("data-tifo-id") : "";
+    if (card) card.remove();
+    if (tifoId) {
+      state.tifos = state.tifos.filter((tf) => tf.id !== tifoId);
+      const countEl = document.getElementById("tifos-section-count");
+      const kpiEl = document.getElementById("kpi-tifos-count");
+      const remainingCards = document.querySelectorAll("#tifos-grid .tifo-card").length;
+      if (countEl) countEl.textContent = `${remainingCards} ${t("tifosUnit")}`;
+      if (kpiEl) kpiEl.textContent = String(state.tifos.length);
+      const tifosSec = document.getElementById("tifos-section");
+      if (remainingCards === 0 && tifosSec) tifosSec.classList.add("hidden");
+    }
+  };
+
   function renderTifoCards(tifos) {
     return tifos
+      .filter((tf) => tf && String(tf.imageUrl || "").trim().length > 0)
       .map((tf) => {
         const displayTitle = state.uiLang === "ar" && tf.titleAr ? tf.titleAr : tf.title;
         const secondaryTitle = state.uiLang === "ar" ? tf.title : tf.titleAr;
         return `
-          <article class="culture-card tifo-card">
+          <article class="culture-card tifo-card" data-tifo-id="${esc(tf.id)}">
             ${renderTifoVisual(tf, displayTitle)}
             <div class="tifo-card-body">
               <div class="culture-group-label">${esc(tf.group || tf.creator || "")}</div>
@@ -480,7 +484,8 @@
       fetchKind("/api/public/songs", "data/songs.json", window.__CA_SONGS_DATA__, "songs")
     ]);
 
-    state.tifos = Array.isArray(tifosData?.tifos) ? tifosData.tifos : [];
+    const rawTifos = Array.isArray(tifosData?.tifos) ? tifosData.tifos : [];
+    state.tifos = rawTifos.filter((tf) => tf && String(tf.imageUrl || "").trim().length > 0);
     state.songs = Array.isArray(songsData?.songs) ? songsData.songs : [];
     state.notice = tifosData?.notice || songsData?.notice || "";
     state.loaded = true;

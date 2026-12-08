@@ -452,6 +452,18 @@ function Sync-MatchesBundle {
     Sync-DataJsonBundle -ProjectRoot $ProjectRoot -BaseName "matches" -GlobalVarName "__CA_MATCHES_DATA__"
 }
 
+function Test-TifoHasValidPhoto {
+    param([string]$ProjectRoot, $TifoItem)
+    if ($null -eq $TifoItem) { return $false }
+    $img = if ($TifoItem.PSObject.Properties["imageUrl"]) { [string]$TifoItem.imageUrl } else { "" }
+    if ([string]::IsNullOrWhiteSpace($img)) { return $false }
+    if ($img -notmatch '^https?://') {
+        $localPath = [System.IO.Path]::Combine($ProjectRoot, "public", ($img.TrimStart('/') -replace '/', [System.IO.Path]::DirectorySeparatorChar))
+        return (Test-Path $localPath)
+    }
+    return $true
+}
+
 function Get-CultureData {
     param([string]$ProjectRoot, [ValidateSet("songs", "tifos")][string]$Kind)
     $path = [System.IO.Path]::Combine($ProjectRoot, "data", "$Kind.json")
@@ -465,6 +477,10 @@ function Get-CultureData {
         Write-Utf8Json -Path $path -Object $obj -Depth 10
         return $obj
     }
+    if ($Kind -eq "tifos" -and $data.PSObject.Properties["tifos"] -and $data.tifos) {
+        $validTifos = To-StrictArray @($data.tifos | Where-Object { Test-TifoHasValidPhoto -ProjectRoot $ProjectRoot -TifoItem $_ })
+        Add-Member -InputObject $data -MemberType NoteProperty -Name "tifos" -Value $validTifos -Force
+    }
     return $data
 }
 
@@ -475,7 +491,9 @@ function Save-CultureData {
     $finalNotice = if ($Notice) { $Notice } else { [string]$existing.notice }
     $list = New-Object System.Collections.ArrayList
     foreach ($it in @($ItemsList)) {
-        if ($null -ne $it) { [void]$list.Add($it) }
+        if ($null -eq $it) { continue }
+        if ($Kind -eq "tifos" -and -not (Test-TifoHasValidPhoto -ProjectRoot $ProjectRoot -TifoItem $it)) { continue }
+        [void]$list.Add($it)
     }
     $obj = [PSCustomObject]@{
         generatedAt = (Get-Date).ToString("o")

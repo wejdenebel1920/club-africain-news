@@ -942,6 +942,10 @@
       imageUrl: document.getElementById("edit-tifo-img").value.trim(),
       sourceUrl: document.getElementById("edit-tifo-src").value.trim()
     };
+    if (!payload.imageUrl) {
+      showToast("Une photo (URL ou assets/tifos/...) est obligatoire pour un tifo.", true);
+      return;
+    }
     try {
       state.data = await api(id ? `/api/admin/tifos/${encodeURIComponent(id)}` : "/api/admin/tifos", {
         method: id ? "PUT" : "POST",
