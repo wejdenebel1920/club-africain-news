@@ -25,8 +25,8 @@ if (Test-Path $ExistingNewsPath) {
         if ($PrevNews -and $PrevNews.articles) {
             $ExistingArticlesList = @($PrevNews.articles)
             foreach ($pa in $ExistingArticlesList) {
-                $hasData = ($pa.body -or $pa.thumbnail -or ($pa.PSObject.Properties["images"] -and $pa.images.Count -gt 0) -or ($pa.PSObject.Properties["videos"] -and $pa.videos.Count -gt 0))
-                if (-not $hasData -and -not ($pa.PSObject.Properties["sourceUrl"] -and $pa.sourceUrl -ne $pa.url)) { continue }
+                $hasData = ($pa.body -or ($pa.PSObject.Properties["sourceUrl"] -and $pa.sourceUrl -ne $pa.url))
+                if (-not $hasData) { continue }
                 if ($pa.url) {
                     $ExistingCacheByUrl[[string]$pa.url] = $pa
                 }
@@ -137,9 +137,23 @@ function Select-FirstNodeText {
 
 function Is-ClubAfricainFootball {
     param([string]$Title, [string]$Summary)
-    $text = ($Title + " " + $Summary).ToLowerInvariant()
-    $hasCA = $text -match "club africain|clubistes|bab jedid|النادي الإفريقي|النادي الافريقي|الإفريقي|الافريقي|باب جديد"
-    if (-not $hasCA) { return $false }
+    $raw = ($Title + " " + $Summary).ToLowerInvariant()
+    # Strip Arabic tatweel and diacritics so e.g. الاتّحاد / الافـريقي match cleanly
+    $text = [regex]::Replace($raw, "[\u0640\u064B-\u065F\u0670]", "")
+
+    $explicitCA = $text -match "club africain|clubistes|bab jedid|النادي الإفريقي|النادي الافريقي|فريق باب جديد|قلعة باب جديد|نادي باب جديد|باب جديد|الإفريقي التونسي|الافريقي التونسي"
+    if (-not $explicitCA) {
+        # Reject African Union / women / financial / general continental news matching "الإفريقي" / "الإفريقية"
+        if ($text -match "الاتحاد الإفريقي|الاتحاد الافريقي|المفوضية الإفريقية|البنك الإفريقي|المسابقات الإفريقية|القارة الإفريقية|دول إفريقية|دول افريقية|الإدماج المالي|الإدماج الاقتصادي|حماية النساء|حماية المرأة|شؤون المرأة|التجارب العربية والإفريقية|الإفريقية|الافريقية") {
+            return $false
+        }
+        $hasStandaloneMascCA = $text -match "(?:^|[\s،,:;\-\(\)""«»])(?:ال)?[إا]فريقي(?:$|[\s،,:;\-\(\)""«»\.])"
+        $hasFootballCtx = $text -match "كرة القدم|الرابطة المحترفة|البطولة|كأس تونس|دربي|رادس|الحديقة|الكنزاري|الزعلوني|تشكيلة|مباراة|انتداب|ميركاتو|فوز|هزيمة|تعادل|مرمى|مدرب|لاعب|ملاعب|الترجي|النجم|الصفاقسي|المنستيري|يانغ أفريكانز|يونغ أفريكانز"
+        if (-not ($hasStandaloneMascCA -and $hasFootballCtx)) {
+            return $false
+        }
+    }
+
     if ($text -match "meilleur club africain|best african club|trophée.*club africain" -and $text -notmatch "tunisie|tunis|bab jedid|kanzari|zamalek|radès|ligue 1") {
         return $false
     }
@@ -218,13 +232,18 @@ function Get-CachedArticlesForFeed {
     $flang = [string]$Feed.lang
 
     return @($PrevNews.articles | Where-Object {
-        if ($_.PSObject.Properties["feedId"] -and -not [string]::IsNullOrWhiteSpace([string]$_.feedId)) {
-            return ([string]$_.feedId -eq $fid)
+        $matchesFeed = if ($_.PSObject.Properties["feedId"] -and -not [string]::IsNullOrWhiteSpace([string]$_.feedId)) {
+            ([string]$_.feedId -eq $fid)
+        } elseif ($sid -like "google_news_*") {
+            ([string]$_.lang -eq $flang -and [string]$_.sourceId -notin @("ca_youtube", "mosaiquefm", "kawarji", "diwanfm"))
+        } else {
+            ([string]$_.sourceId -eq $sid -and [string]$_.lang -eq $flang)
         }
-        if ($sid -like "google_news_*") {
-            return ([string]$_.lang -eq $flang -and [string]$_.sourceId -notin @("ca_youtube", "mosaiquefm", "kawarji", "diwanfm"))
+        if (-not $matchesFeed) { return $false }
+        if ($Feed.filterRequired -and -not (Is-ClubAfricainFootball -Title ([string]$_.title) -Summary ([string]$_.summary))) {
+            return $false
         }
-        return ([string]$_.sourceId -eq $sid -and [string]$_.lang -eq $flang)
+        return $true
     })
 }
 
@@ -292,12 +311,6 @@ foreach ($feed in $Config.feeds) {
 
                 $dt = Parse-DateSafe $pub
                 $src = $SourcesById[$feed.sourceId]
-                $vidList = @()
-                if ($feed.type -eq "youtube_atom") {
-                    $vn = Normalize-VideoEmbed -RawUrl $link
-                    if ($vn) { $vidList = @($vn) }
-                }
-                $imgList = if (-not [string]::IsNullOrWhiteSpace($thumb)) { @($thumb) } else { @() }
                 $RawItems.Add([PSCustomObject]@{
                     feedId = $feed.id
                     title = $cleanTitle
@@ -305,9 +318,9 @@ foreach ($feed in $Config.feeds) {
                     body = ""
                     url = $link
                     sourceUrl = $link
-                    thumbnail = $thumb
-                    images = (To-StrictArray $imgList)
-                    videos = (To-StrictArray $vidList)
+                    thumbnail = ""
+                    images = @()
+                    videos = @()
                     publishedAt = $dt.ToString("o")
                     publishedUtc = $dt
                     lang = $feed.lang
@@ -316,7 +329,7 @@ foreach ($feed in $Config.feeds) {
                     sourceNameAr = $src.nameAr
                     sourceDomain = $src.domain
                     topic = (Classify-Topic -Title $cleanTitle -Summary $summary -SourceId $feed.sourceId)
-                    isVideo = ($feed.type -eq "youtube_atom")
+                    isVideo = $false
                 })
                 $status.keptCount++
             }
@@ -375,20 +388,6 @@ foreach ($feed in $Config.feeds) {
                 $displaySourceName = if ($src.id -like "google_news_*" -and -not [string]::IsNullOrWhiteSpace($publisherLabel)) { $publisherLabel } else { $src.name }
                 $displaySourceNameAr = if ($src.id -like "google_news_*" -and -not [string]::IsNullOrWhiteSpace($publisherLabel)) { $publisherLabel } else { $src.nameAr }
 
-                $rssImgs = New-Object System.Collections.Generic.List[string]
-                $rssVids = @()
-                if (-not [string]::IsNullOrWhiteSpace($rssThumb) -and (Is-ContentImageUrl $rssThumb)) {
-                    $rssImgs.Add($rssThumb)
-                }
-                if ($feed.type -ne "google_news_rss" -and $rawBodySource -match '(?i)<(?:img|iframe|video)') {
-                    $rssMedia = Extract-ArticleContentFromHtml -Html $rawBodySource -BaseUrl $link
-                    foreach ($rim in $rssMedia.images) {
-                        if (-not ($rssImgs -contains $rim)) { $rssImgs.Add($rim) }
-                    }
-                    if ($rssMedia.videos.Count -gt 0) { $rssVids = @($rssMedia.videos) }
-                    if ([string]::IsNullOrWhiteSpace($rssThumb) -and $rssImgs.Count -gt 0) { $rssThumb = $rssImgs[0] }
-                }
-
                 $RawItems.Add([PSCustomObject]@{
                     feedId = $feed.id
                     title = $cleanTitle
@@ -396,9 +395,9 @@ foreach ($feed in $Config.feeds) {
                     body = $rssBody
                     url = $link
                     sourceUrl = $link
-                    thumbnail = $rssThumb
-                    images = (To-StrictArray $rssImgs)
-                    videos = (To-StrictArray $rssVids)
+                    thumbnail = ""
+                    images = @()
+                    videos = @()
                     publishedAt = $dt.ToString("o")
                     publishedUtc = $dt
                     lang = $feed.lang
@@ -427,9 +426,9 @@ foreach ($feed in $Config.feeds) {
                     body = if ($ca.body) { [string]$ca.body } else { "" }
                     url = [string]$ca.url
                     sourceUrl = if ($ca.PSObject.Properties["sourceUrl"] -and $ca.sourceUrl) { [string]$ca.sourceUrl } else { [string]$ca.url }
-                    thumbnail = [string]$ca.thumbnail
-                    images = if ($ca.PSObject.Properties["images"] -and $ca.images) { @($ca.images) } else { @() }
-                    videos = if ($ca.PSObject.Properties["videos"] -and $ca.videos) { @($ca.videos) } else { @() }
+                    thumbnail = ""
+                    images = @()
+                    videos = @()
                     publishedAt = $dtCached.ToString("o")
                     publishedUtc = $dtCached
                     lang = [string]$ca.lang
@@ -438,7 +437,7 @@ foreach ($feed in $Config.feeds) {
                     sourceNameAr = [string]$ca.sourceNameAr
                     sourceDomain = [string]$ca.sourceDomain
                     topic = [string]$ca.topic
-                    isVideo = [bool]$ca.isVideo
+                    isVideo = $false
                 })
                 $status.keptCount++
             }
@@ -471,9 +470,9 @@ if ($FailedFeeds.Count -gt 0 -and $ExistingArticlesList.Count -gt 0) {
             body = if ($pa.body) { [string]$pa.body } else { "" }
             url = [string]$pa.url
             sourceUrl = if ($pa.PSObject.Properties["sourceUrl"] -and $pa.sourceUrl) { [string]$pa.sourceUrl } else { [string]$pa.url }
-            thumbnail = [string]$pa.thumbnail
-            images = if ($pa.PSObject.Properties["images"] -and $pa.images) { @($pa.images) } else { @() }
-            videos = if ($pa.PSObject.Properties["videos"] -and $pa.videos) { @($pa.videos) } else { @() }
+            thumbnail = ""
+            images = @()
+            videos = @()
             publishedAt = [string]$pa.publishedAt
             publishedUtc = $dtPrev
             lang = [string]$pa.lang
@@ -482,7 +481,7 @@ if ($FailedFeeds.Count -gt 0 -and $ExistingArticlesList.Count -gt 0) {
             sourceNameAr = [string]$pa.sourceNameAr
             sourceDomain = [string]$pa.sourceDomain
             topic = [string]$pa.topic
-            isVideo = [bool]$pa.isVideo
+            isVideo = $false
         })
     }
 }
@@ -555,17 +554,11 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
     $artUrl = [string]$it.url
     $artSourceUrl = if ($it.PSObject.Properties["sourceUrl"] -and $it.sourceUrl) { [string]$it.sourceUrl } else { [string]$it.url }
     $artBody = [string]$it.body
-    $artThumb = [string]$it.thumbnail
-    $artImages = if ($it.PSObject.Properties["images"] -and $it.images) { @($it.images) } else { @() }
-    $artVideos = if ($it.PSObject.Properties["videos"] -and $it.videos) { @($it.videos) } else { @() }
 
     if ($ExistingCacheByUrl.ContainsKey($it.url)) {
         $prev = $ExistingCacheByUrl[$it.url]
         if ($prev.url -and $prev.url -notmatch '^https?://news\.google\.com/') { $artUrl = [string]$prev.url }
         if ([string]::IsNullOrWhiteSpace($artBody) -and $prev.body) { $artBody = [string]$prev.body }
-        if ([string]::IsNullOrWhiteSpace($artThumb) -and $prev.thumbnail) { $artThumb = [string]$prev.thumbnail }
-        if ($artImages.Count -eq 0 -and $prev.PSObject.Properties["images"] -and $prev.images) { $artImages = @($prev.images) }
-        if ($artVideos.Count -eq 0 -and $prev.PSObject.Properties["videos"] -and $prev.videos) { $artVideos = @($prev.videos) }
     }
     if ($FetchedByIndex.ContainsKey($i)) {
         $fetched = $FetchedByIndex[$i]
@@ -573,9 +566,6 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
             $artUrl = [string]$fetched.resolvedUrl
         }
         if ([string]::IsNullOrWhiteSpace($artBody) -and $fetched.body) { $artBody = [string]$fetched.body }
-        if ([string]::IsNullOrWhiteSpace($artThumb) -and $fetched.thumbnail) { $artThumb = [string]$fetched.thumbnail }
-        if ($fetched.images -and $fetched.images.Count -gt 0) { $artImages = @($fetched.images) }
-        if ($fetched.videos -and $fetched.videos.Count -gt 0) { $artVideos = @($fetched.videos) }
     }
 
     $kwA = $KeywordsMap[$i]
@@ -625,13 +615,13 @@ for ($i = 0; $i -lt $UniqueItems.Count; $i++) {
         body = $artBody
         url = $artUrl
         sourceUrl = $artSourceUrl
-        thumbnail = $artThumb
-        images = (To-StrictArray $artImages)
-        videos = (To-StrictArray $artVideos)
+        thumbnail = ""
+        images = @()
+        videos = @()
         publishedAt = $it.publishedAt
         lang = $it.lang
         topic = $it.topic
-        isVideo = $it.isVideo
+        isVideo = $false
         sourceId = $src.id
         sourceName = $it.sourceName
         sourceNameAr = $it.sourceNameAr
@@ -659,9 +649,7 @@ foreach ($sa in ($ScoredArticles | Sort-Object @{Expression="publishedAt";Descen
     $FinalUniqueArticles.Add($sa)
 }
 
-$PressArticles = @($FinalUniqueArticles | Where-Object { -not $_.isVideo } | Select-Object -First 120)
-$VideoArticles = @($FinalUniqueArticles | Where-Object { $_.isVideo } | Select-Object -First 15)
-$SortedArticles = @($PressArticles + $VideoArticles | Sort-Object @{Expression="publishedAt";Descending=$true}, @{Expression="score";Descending=$true})
+$SortedArticles = @($FinalUniqueArticles | Where-Object { -not $_.isVideo } | Select-Object -First 120 | Sort-Object @{Expression="publishedAt";Descending=$true}, @{Expression="score";Descending=$true})
 
 $EnrichedSources = foreach ($s in $Config.sources) {
     $cnt = if ($SourceArticleCounts.ContainsKey($s.id)) { $SourceArticleCounts[$s.id] } else { 0 }

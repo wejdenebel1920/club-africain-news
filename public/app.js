@@ -32,9 +32,6 @@
       officialHubDesc: "Accès direct aux plateformes officielles du Club Africain et aux données en direct.",
       footerNote: "Club Africain News — Portail d'actualités football et archives statistiques (FR / عربي).",
       featuredBadge: "À la Une",
-      videoBadge: "Vidéo",
-      videosLabel: "Vidéos de l'article",
-      photosLabel: "Galerie photos",
       readArticle: "Lire l'article",
       openSource: "Lire sur la source ↗",
       loadingArticle: "Chargement du texte complet…",
@@ -90,9 +87,6 @@
       officialHubDesc: "روابط مباشرة للصفحات الرسمية للنادي ومنصات الإحصائيات.",
       footerNote: "أخبار النادي الإفريقي — بوابة أخبار كرة القدم والأرشيف الإحصائي (عربي / FR).",
       featuredBadge: "خبر رئيسي",
-      videoBadge: "فيديو",
-      videosLabel: "فيديو المقال",
-      photosLabel: "صور المقال",
       readArticle: "قراءة المقال",
       openSource: "قراءة من المصدر ↗",
       loadingArticle: "جاري تحميل النص الكامل للمقال…",
@@ -118,7 +112,7 @@
     }
   };
 
-  const PAGE_SIZE = 18;
+  const PAGE_SIZE = 150;
 
   const state = {
     uiLang: localStorage.getItem("ca_ui_lang") === "ar" ? "ar" : "fr",
@@ -308,7 +302,7 @@
         const src = state.uiLang === "ar" ? (a.sourceNameAr || a.sourceName) : a.sourceName;
         const verif = I18N[state.uiLang].verif[a.verification] || a.verification;
         const topic = I18N[state.uiLang].topics[a.topic] || a.topic;
-        const cover = a.thumbnail || "assets/bg-tifo.jpg";
+        const cover = "assets/bg-tifo.jpg";
         return `
           <div class="hero-carousel-slide">
             <article class="hero-lead-card hero-carousel-card" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
@@ -441,21 +435,15 @@
         const topicLabel = I18N[state.uiLang].topics[a.topic] || a.topic;
         const srcName = state.uiLang === "ar" ? (a.sourceNameAr || a.sourceName) : a.sourceName;
 
-        const mediaHtml = a.thumbnail
-          ? `<div class="card-media"><img src="${escapeHtml(a.thumbnail)}" alt="${escapeHtml(a.title)}" loading="lazy" onerror="const m=this.closest('.card-media');if(m)m.remove();" />${(a.isVideo || (Array.isArray(a.videos) && a.videos.length)) ? `<span class="card-video-badge">▶ ${escapeHtml(t("videoBadge"))}</span>` : ""}</div>`
-          : "";
-
         const actionBtn = `<button type="button" class="read-more-link open-reader-btn" data-id="${escapeHtml(a.id)}">${escapeHtml(t("readArticle"))} →</button>`;
 
         return `
           <article class="fcb-news-card ${a.featured ? "is-featured" : ""}" dir="${a.lang === "ar" ? "rtl" : "ltr"}">
-            ${mediaHtml}
             <div class="card-content">
               <div class="article-meta">
                 ${a.featured ? `<span class="badge badge-featured">${escapeHtml(t("featuredBadge"))}</span>` : ""}
                 <span class="badge badge-${escapeHtml(a.verification)}">${escapeHtml(verifLabel)}</span>
                 <span class="badge badge-topic">${escapeHtml(topicLabel)}</span>
-                ${(!a.thumbnail && (a.isVideo || (Array.isArray(a.videos) && a.videos.length))) ? `<span class="badge badge-featured">▶ ${escapeHtml(t("videoBadge"))}</span>` : ""}
                 <span class="badge badge-lang">${escapeHtml((a.lang || "").toUpperCase())}</span>
               </div>
               <h3>${renderArticleTitleAction(a)}</h3>
@@ -472,51 +460,6 @@
         `;
       })
       .join("");
-  }
-
-  function buildArticleVideosList(article) {
-    const raw = Array.isArray(article.videos)
-      ? [...article.videos]
-      : (article.videos && typeof article.videos === "object" ? [article.videos] : []);
-    if (article.isVideo && !raw.length && article.url) {
-      const m = String(article.url).match(/(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/i);
-      if (m) {
-        raw.push({
-          type: "youtube",
-          url: article.url,
-          embedUrl: `https://www.youtube.com/embed/${m[1]}`
-        });
-      }
-    }
-    return raw.filter((v) => v && /^https:\/\//i.test(String(v.embedUrl || v.url || "")));
-  }
-
-  function renderModalVideosHtml(article) {
-    const videos = buildArticleVideosList(article);
-    if (!videos.length) return "";
-    const items = videos
-      .map((v) => {
-        const src = String(v.embedUrl || v.url || "");
-        if (v.type === "video") {
-          return `<div class="modal-video-box"><video controls preload="metadata" playsinline src="${escapeHtml(src)}"></video></div>`;
-        }
-        return `<div class="modal-video-box"><iframe src="${escapeHtml(src)}" title="${escapeHtml(article.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
-      })
-      .join("");
-    return `<div class="modal-media-section"><div class="modal-media-label">▶ ${escapeHtml(t("videosLabel"))}</div>${items}</div>`;
-  }
-
-  function renderModalGalleryHtml(article) {
-    const imgs = Array.isArray(article.images)
-      ? article.images
-      : (typeof article.images === "string" && article.images ? [article.images] : []);
-    const extra = imgs.filter((u) => u && /^https?:\/\//i.test(u) && u !== article.thumbnail);
-    if (!extra.length) return "";
-    const grid = extra
-      .slice(0, 8)
-      .map((u) => `<a class="modal-gallery-item" href="${escapeHtml(u)}" target="_blank" rel="noopener"><img src="${escapeHtml(u)}" alt="${escapeHtml(article.title)}" loading="lazy" onerror="const p=this.closest('.modal-gallery-item');if(p)p.remove();" /></a>`)
-      .join("");
-    return `<div class="modal-media-section"><div class="modal-media-label">${escapeHtml(t("photosLabel"))}</div><div class="modal-gallery-grid">${grid}</div></div>`;
   }
 
   function renderModalBodyHtml(bodyText) {
@@ -537,8 +480,6 @@
     const srcName = state.uiLang === "ar" ? (article.sourceNameAr || article.sourceName) : article.sourceName;
     const hasBody = Boolean(article.body && article.body.trim().length > 0);
     const isLocalServer = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
-    const videosHtml = renderModalVideosHtml(article);
-    const galleryHtml = renderModalGalleryHtml(article);
 
     document.getElementById("modal-content").innerHTML = `
       <div dir="${article.lang === "ar" ? "rtl" : "ltr"}">
@@ -551,19 +492,14 @@
         <div style="font-size: 0.84rem; color: var(--muted); margin-bottom: 10px;">
           <strong>${escapeHtml(srcName)}</strong> • ${escapeHtml(formatDate(article.publishedAt))}
         </div>
-        <div id="modal-video-slot">${videosHtml}</div>
-        <div id="modal-thumb-slot">
-          ${(!videosHtml && article.thumbnail) ? `<img class="modal-thumb" src="${escapeHtml(article.thumbnail)}" alt="${escapeHtml(article.title)}" onerror="this.remove();" />` : ""}
-        </div>
         ${article.summary ? `<p style="font-weight: 600; color: var(--ink);">${escapeHtml(article.summary)}</p>` : ""}
         <div id="modal-body-slot">
           ${hasBody
             ? renderModalBodyHtml(article.body)
             : (isLocalServer && article.url
                 ? `<div class="modal-loading-note">${escapeHtml(t("loadingArticle"))}</div>`
-                : (!videosHtml ? `<div class="modal-source-hint">${escapeHtml(t("sourceOnlyHint"))}</div>` : ""))}
+                : `<div class="modal-source-hint">${escapeHtml(t("sourceOnlyHint"))}</div>`)}
         </div>
-        <div id="modal-gallery-slot">${galleryHtml}</div>
         ${article.url ? `<div id="modal-source-actions" class="modal-source-actions"><a class="btn-fcb btn-fcb-red" href="${escapeHtml(article.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a></div>` : ""}
       </div>
     `;
@@ -575,9 +511,6 @@
         if (res.ok) {
           const payload = await res.json();
           const bodySlot = document.getElementById("modal-body-slot");
-          const thumbSlot = document.getElementById("modal-thumb-slot");
-          const videoSlot = document.getElementById("modal-video-slot");
-          const gallerySlot = document.getElementById("modal-gallery-slot");
           const actionsSlot = document.getElementById("modal-source-actions");
           if (payload.url && !/^https?:\/\/news\.google\.com\//i.test(payload.url)) {
             article.url = payload.url;
@@ -585,27 +518,11 @@
               actionsSlot.innerHTML = `<a class="btn-fcb btn-fcb-red" href="${escapeHtml(payload.url)}" target="_blank" rel="noopener">${escapeHtml(t("openSource"))}</a>`;
             }
           }
-          if (Array.isArray(payload.videos) && payload.videos.length) {
-            article.videos = payload.videos;
-            if (videoSlot) videoSlot.innerHTML = renderModalVideosHtml(article);
-          }
-          if (payload.thumbnail && !article.thumbnail) {
-            article.thumbnail = payload.thumbnail;
-            if (thumbSlot && !(videoSlot && videoSlot.innerHTML.trim())) {
-              thumbSlot.innerHTML = `<img class="modal-thumb" src="${escapeHtml(payload.thumbnail)}" alt="${escapeHtml(article.title)}" onerror="this.remove();" />`;
-            }
-          }
-          if (Array.isArray(payload.images) && payload.images.length) {
-            article.images = payload.images;
-            if (gallerySlot) gallerySlot.innerHTML = renderModalGalleryHtml(article);
-          }
           if (payload.body && payload.body.trim().length > 0 && bodySlot) {
             article.body = payload.body;
             bodySlot.innerHTML = renderModalBodyHtml(payload.body);
-          } else if (bodySlot && !(videoSlot && videoSlot.innerHTML.trim())) {
-            bodySlot.innerHTML = `<div class="modal-source-hint">${escapeHtml(t("sourceOnlyHint"))}</div>`;
           } else if (bodySlot) {
-            bodySlot.innerHTML = "";
+            bodySlot.innerHTML = `<div class="modal-source-hint">${escapeHtml(t("sourceOnlyHint"))}</div>`;
           }
         }
       } catch {

@@ -123,9 +123,9 @@ try {
                         ok = $true
                         url = [string]$matchArt.url
                         body = [string]$matchArt.body
-                        thumbnail = [string]$matchArt.thumbnail
-                        images = (To-StrictArray $(if ($matchArt.PSObject.Properties["images"] -and $matchArt.images) { $matchArt.images }))
-                        videos = (To-StrictArray $(if ($matchArt.PSObject.Properties["videos"] -and $matchArt.videos) { $matchArt.videos }))
+                        thumbnail = ""
+                        images = @()
+                        videos = @()
                     })
                 } elseif ($matchArt -and $matchArt.url) {
                     $fetched = Fetch-ArticleDetails -Url ([string]$matchArt.url) -TimeoutMs 6000
@@ -133,9 +133,9 @@ try {
                         ok = $true
                         url = [string]$fetched.resolvedUrl
                         body = [string]$fetched.body
-                        thumbnail = [string]$fetched.thumbnail
-                        images = (To-StrictArray $fetched.images)
-                        videos = (To-StrictArray $fetched.videos)
+                        thumbnail = ""
+                        images = @()
+                        videos = @()
                     })
                 } else {
                     Send-Json -Response $Res -Data ([PSCustomObject]@{ ok = $false; url = ""; body = ""; thumbnail = ""; images = @(); videos = @() })

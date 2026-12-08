@@ -175,13 +175,13 @@ function Get-MergedArticles {
             summary = if ($ov -and $null -ne $ov.summary) { [string]$ov.summary } else { [string]$m.summary }
             body = if ($ov -and $null -ne $ov.body) { [string]$ov.body } else { [string]$m.body }
             url = if ($ov -and $null -ne $ov.url) { [string]$ov.url } else { [string]$m.url }
-            thumbnail = if ($ov -and $null -ne $ov.thumbnail) { [string]$ov.thumbnail } else { [string]$m.thumbnail }
-            images = (To-StrictArray $(if ($m.PSObject.Properties["images"] -and $m.images) { $m.images }))
-            videos = (To-StrictArray $(if ($m.PSObject.Properties["videos"] -and $m.videos) { $m.videos }))
+            thumbnail = ""
+            images = @()
+            videos = @()
             publishedAt = [string]$m.publishedAt
             lang = if ($ov -and $ov.lang) { [string]$ov.lang } else { [string]$m.lang }
             topic = if ($ov -and $ov.topic) { [string]$ov.topic } else { [string]$m.topic }
-            isVideo = [bool]$m.isVideo
+            isVideo = $false
             sourceId = if ($m.sourceId) { [string]$m.sourceId } else { "ca_editorial" }
             sourceName = if ($m.sourceName) { [string]$m.sourceName } else { "Rédaction Club Africain News" }
             sourceNameAr = if ($m.sourceNameAr) { [string]$m.sourceNameAr } else { "تحرير أخبار النادي الإفريقي" }
@@ -225,13 +225,13 @@ function Get-MergedArticles {
                 summary = if ($ov -and $null -ne $ov.summary) { [string]$ov.summary } else { [string]$a.summary }
                 body = if ($ov -and $null -ne $ov.body) { [string]$ov.body } elseif ($a.body) { [string]$a.body } else { "" }
                 url = if ($ov -and $null -ne $ov.url) { [string]$ov.url } else { [string]$a.url }
-                thumbnail = if ($ov -and $null -ne $ov.thumbnail) { [string]$ov.thumbnail } else { [string]$a.thumbnail }
-                images = (To-StrictArray $(if ($a.PSObject.Properties["images"] -and $a.images) { $a.images }))
-                videos = (To-StrictArray $(if ($a.PSObject.Properties["videos"] -and $a.videos) { $a.videos }))
+                thumbnail = ""
+                images = @()
+                videos = @()
                 publishedAt = [string]$a.publishedAt
                 lang = if ($ov -and $ov.lang) { [string]$ov.lang } else { [string]$a.lang }
                 topic = if ($ov -and $ov.topic) { [string]$ov.topic } else { [string]$a.topic }
-                isVideo = [bool]$a.isVideo
+                isVideo = $false
                 sourceId = [string]$a.sourceId
                 sourceName = [string]$a.sourceName
                 sourceNameAr = [string]$a.sourceNameAr
@@ -269,13 +269,13 @@ function Build-PublicPayload {
             summary = $_.summary
             body = $_.body
             url = $_.url
-            thumbnail = $_.thumbnail
-            images = (To-StrictArray $(if ($_.PSObject.Properties["images"] -and $_.images) { $_.images }))
-            videos = (To-StrictArray $(if ($_.PSObject.Properties["videos"] -and $_.videos) { $_.videos }))
+            thumbnail = ""
+            images = @()
+            videos = @()
             publishedAt = $_.publishedAt
             lang = $_.lang
             topic = $_.topic
-            isVideo = $_.isVideo
+            isVideo = $false
             sourceId = $_.sourceId
             sourceName = $_.sourceName
             sourceNameAr = $_.sourceNameAr
@@ -633,39 +633,23 @@ function Is-ContentImageUrl {
     return $true
 }
 
-function Extract-JsonLdArticleFields {
-    param([object]$Node, [ref]$BodyOut, [ref]$ImagesOut, [ref]$VideosOut, [string]$BaseUrl)
+function Extract-JsonLdArticleBody {
+    param([object]$Node, [ref]$BodyOut)
     if ($null -eq $Node) { return }
     if ($Node -is [System.Collections.IEnumerable] -and -not ($Node -is [string]) -and -not ($Node -is [System.Collections.IDictionary])) {
         foreach ($el in $Node) {
-            Extract-JsonLdArticleFields -Node $el -BodyOut $BodyOut -ImagesOut $ImagesOut -VideosOut $VideosOut -BaseUrl $BaseUrl
+            Extract-JsonLdArticleBody -Node $el -BodyOut $BodyOut
         }
         return
     }
-    $props = $Node.PSObject.Properties
-    if (-not $props) { return }
+    if (-not $Node.PSObject.Properties) { return }
     if ($Node.PSObject.Properties["@graph"] -and $Node."@graph") {
-        Extract-JsonLdArticleFields -Node $Node."@graph" -BodyOut $BodyOut -ImagesOut $ImagesOut -VideosOut $VideosOut -BaseUrl $BaseUrl
+        Extract-JsonLdArticleBody -Node $Node."@graph" -BodyOut $BodyOut
     }
     if ($Node.PSObject.Properties["articleBody"] -and -not [string]::IsNullOrWhiteSpace([string]$Node.articleBody)) {
         $candBody = [System.Net.WebUtility]::HtmlDecode([string]$Node.articleBody).Trim()
         if ($candBody.Length -gt $BodyOut.Value.Length) {
             $BodyOut.Value = $candBody
-        }
-    }
-    if ($Node.PSObject.Properties["image"] -and $Node.image) {
-        $imgs = @($Node.image)
-        foreach ($im in $imgs) {
-            $u = if ($im -is [string]) { $im } elseif ($im.PSObject.Properties["url"]) { [string]$im.url } else { "" }
-            $abs = Resolve-AbsoluteUrl -RawUrl $u -BaseUrl $BaseUrl
-            if (Is-ContentImageUrl $abs) { [void]$ImagesOut.Value.Add($abs) }
-        }
-    }
-    if ($Node.PSObject.Properties["video"] -and $Node.video) {
-        foreach ($v in @($Node.video)) {
-            $vUrl = if ($v -is [string]) { $v } elseif ($v.PSObject.Properties["embedUrl"] -and $v.embedUrl) { [string]$v.embedUrl } elseif ($v.PSObject.Properties["contentUrl"] -and $v.contentUrl) { [string]$v.contentUrl } else { "" }
-            $norm = Normalize-VideoEmbed -RawUrl $vUrl -BaseUrl $BaseUrl
-            if ($norm) { [void]$VideosOut.Value.Add($norm) }
         }
     }
 }
@@ -677,47 +661,11 @@ function Extract-ArticleContentFromHtml {
     }
 
     $ldBody = ""
-    $ldImages = New-Object System.Collections.Generic.List[string]
-    $ldVideos = New-Object System.Collections.Generic.List[object]
     foreach ($jm in [regex]::Matches($Html, '(?is)<script[^>]+type\s*=\s*["'']application/ld\+json["''][^>]*>(.*?)</script>')) {
         try {
             $parsed = $jm.Groups[1].Value.Trim() | ConvertFrom-Json
-            Extract-JsonLdArticleFields -Node $parsed -BodyOut ([ref]$ldBody) -ImagesOut ([ref]$ldImages) -VideosOut ([ref]$ldVideos) -BaseUrl $BaseUrl
+            Extract-JsonLdArticleBody -Node $parsed -BodyOut ([ref]$ldBody)
         } catch {}
-    }
-
-    $thumb = ""
-    foreach ($pat in @(
-        '<meta[^>]+(?:property|name)=["''](?:og:image|twitter:image|og:image:secure_url)["''][^>]+content=["'']([^"'']+)["'']',
-        '<meta[^>]+content=["'']([^"'']+)["''][^>]+(?:property|name)=["''](?:og:image|twitter:image|og:image:secure_url)["'']'
-    )) {
-        $mThumb = [regex]::Match($Html, $pat, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
-        if ($mThumb.Success) {
-            $cand = Resolve-AbsoluteUrl -RawUrl $mThumb.Groups[1].Value -BaseUrl $BaseUrl
-            if (Is-ContentImageUrl $cand) { $thumb = $cand; break }
-        }
-    }
-
-    # Check meta og:video tags before stripping scripts/head
-    $videoList = New-Object System.Collections.Generic.List[object]
-    $seenVideoUrls = @{}
-    foreach ($v in $ldVideos) {
-        if ($v -and -not $seenVideoUrls.ContainsKey($v.embedUrl)) {
-            $seenVideoUrls[$v.embedUrl] = $true
-            $videoList.Add($v)
-        }
-    }
-    foreach ($vpat in @(
-        '<meta[^>]+(?:property|name)=["'']og:video(?::url|:secure_url)?["''][^>]+content=["'']([^"'']+)["'']',
-        '<meta[^>]+content=["'']([^"'']+)["''][^>]+(?:property|name)=["'']og:video(?::url|:secure_url)?["'']'
-    )) {
-        foreach ($vm in [regex]::Matches($Html, $vpat, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)) {
-            $norm = Normalize-VideoEmbed -RawUrl $vm.Groups[1].Value -BaseUrl $BaseUrl
-            if ($norm -and -not $seenVideoUrls.ContainsKey($norm.embedUrl)) {
-                $seenVideoUrls[$norm.embedUrl] = $true
-                $videoList.Add($norm)
-            }
-        }
     }
 
     $cleanedHtml = [regex]::Replace($Html, '(?is)<(script|style|noscript|nav|header|footer|aside|form|svg)[^>]*>.*?</\1>', ' ')
@@ -765,7 +713,7 @@ function Extract-ArticleContentFromHtml {
             $seen[$txt] = $true
             $paras.Add($txt)
         }
-        if ($paras.Count -ge 60) { break }
+        if ($paras.Count -ge 80) { break }
     }
 
     $bodyText = ($paras -join "`n`n")
@@ -778,84 +726,11 @@ function Extract-ArticleContentFromHtml {
         }
     }
 
-    # Extract article gallery images
-    $images = New-Object System.Collections.Generic.List[string]
-    $seenImgs = @{}
-    $addImage = {
-        param([string]$CandUrl)
-        $abs = Resolve-AbsoluteUrl -RawUrl $CandUrl -BaseUrl $BaseUrl
-        if ((Is-ContentImageUrl $abs) -and -not $seenImgs.ContainsKey($abs)) {
-            $seenImgs[$abs] = $true
-            $images.Add($abs)
-        }
-    }
-
-    if (-not [string]::IsNullOrWhiteSpace($thumb)) { & $addImage $thumb }
-    foreach ($im in [regex]::Matches($bodyHtml, '(?is)<img\b([^>]+)>')) {
-        $attrs = $im.Groups[1].Value
-        if ($attrs -match '(?i)(?:width|height)\s*=\s*["'']?(?:1|2|16|24|32|48)["'']?\b') { continue }
-        $srcVal = ""
-        foreach ($attrPat in @(
-            'data-lazy-src\s*=\s*["'']([^"'']+)["'']',
-            'data-src\s*=\s*["'']([^"'']+)["'']',
-            'data-original\s*=\s*["'']([^"'']+)["'']',
-            '\bsrc\s*=\s*["'']([^"'']+)["'']'
-        )) {
-            $am = [regex]::Match($attrs, $attrPat, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
-            if ($am.Success) {
-                $candSrc = $am.Groups[1].Value.Trim()
-                if ($candSrc -notmatch '^data:|low-quality-src|placeholder') {
-                    $srcVal = $candSrc
-                    break
-                }
-            }
-        }
-        if ($srcVal) {
-            & $addImage $srcVal
-            if ($images.Count -ge 10) { break }
-        }
-    }
-    foreach ($lim in $ldImages) {
-        if ($images.Count -ge 10) { break }
-        & $addImage $lim
-    }
-    if ([string]::IsNullOrWhiteSpace($thumb) -and $images.Count -gt 0) {
-        $thumb = $images[0]
-    }
-
-    # Extract embedded iframes and HTML5 videos from article body (or fallback to full cleanedHtml)
-    $videoScanHtml = $bodyHtml
-    foreach ($scanSource in @($bodyHtml, $cleanedHtml)) {
-        if ($videoList.Count -ge 4) { break }
-        foreach ($fm in [regex]::Matches($scanSource, '(?is)<iframe\b([^>]+)>')) {
-            $fAttrs = $fm.Groups[1].Value
-            $fSrc = ""
-            if ($fAttrs -match '(?i)(?:data-src|src)\s*=\s*["'']([^"'']+)["'']') {
-                $fSrc = $Matches[1]
-            }
-            $norm = Normalize-VideoEmbed -RawUrl $fSrc -BaseUrl $BaseUrl
-            if ($norm -and -not $seenVideoUrls.ContainsKey($norm.embedUrl)) {
-                $seenVideoUrls[$norm.embedUrl] = $true
-                $videoList.Add($norm)
-                if ($videoList.Count -ge 4) { break }
-            }
-        }
-        foreach ($vm in [regex]::Matches($scanSource, '(?is)<(?:video|source)\b[^>]+src\s*=\s*["'']([^"'']+)["'']')) {
-            $norm = Normalize-VideoEmbed -RawUrl $vm.Groups[1].Value -BaseUrl $BaseUrl
-            if ($norm -and -not $seenVideoUrls.ContainsKey($norm.embedUrl)) {
-                $seenVideoUrls[$norm.embedUrl] = $true
-                $videoList.Add($norm)
-                if ($videoList.Count -ge 4) { break }
-            }
-        }
-        if ($videoList.Count -gt 0) { break }
-    }
-
     return [PSCustomObject]@{
         body = $bodyText
-        thumbnail = $thumb
-        images = (To-StrictArray $images)
-        videos = (To-StrictArray $videoList)
+        thumbnail = ""
+        images = @()
+        videos = @()
     }
 }
 
@@ -890,9 +765,9 @@ function Fetch-ArticleDetails {
         return [PSCustomObject]@{
             resolvedUrl = $finalUrl
             body = $parsed.body
-            thumbnail = $parsed.thumbnail
-            images = (To-StrictArray $parsed.images)
-            videos = (To-StrictArray $parsed.videos)
+            thumbnail = ""
+            images = @()
+            videos = @()
         }
     } catch {
         return [PSCustomObject]@{ resolvedUrl = $targetUrl; body = ""; thumbnail = ""; images = @(); videos = @() }

@@ -78,11 +78,9 @@
       videosEl.innerHTML = items.length
         ? items
             .map((v) => {
-              const thumb = v.thumbnail || "assets/bg-tifo.jpg";
+              const thumb = "assets/bg-tifo.jpg";
               const src = currentLang === "ar" ? (v.sourceNameAr || v.sourceName) : v.sourceName;
-              const badgeHtml = v.isVideo
-                ? `<span class="tv-play-badge" aria-hidden="true">▶</span>`
-                : `<span class="tv-official-pill">${esc(dict.officialBadge)}</span>`;
+              const badgeHtml = `<span class="tv-official-pill">${esc(dict.officialBadge)}</span>`;
               const inner = `
                   <div class="tv-thumb-wrap">
                     <img src="${esc(thumb)}" alt="${esc(v.title)}" loading="lazy" />

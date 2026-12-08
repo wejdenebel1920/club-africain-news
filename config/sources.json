@@ -23,7 +23,8 @@
       "lang": "ar",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEDXR5aarXwt-3kdKbpmASw",
       "sourceId": "ca_youtube",
-      "filterRequired": false
+      "filterRequired": false,
+      "enabled": false
     },
     {
       "id": "mosaique_fr",
