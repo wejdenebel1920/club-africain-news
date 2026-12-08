@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:00:04.7764306+00:00",
+  "generatedAt": "2026-12-08T14:06:13.6368334+00:00",
   "scope": "football-v1",
   "totalArticles": 135,
   "feeds": [
@@ -53,7 +53,7 @@
       "lang": "ar",
       "ok": true,
       "fetchedCount": 99,
-      "keptCount": 3,
+      "keptCount": 2,
       "usedCache": false,
       "discoveredUrl": null,
       "error": null
@@ -260,7 +260,7 @@
       "D": 78,
       "B": 84,
       "baseScore": 85,
-      "articleCount": 3
+      "articleCount": 2
     },
     {
       "id": "beinsports",
@@ -296,7 +296,7 @@
       "D": 88,
       "B": 82,
       "baseScore": 85,
-      "articleCount": 26
+      "articleCount": 25
     },
     {
       "id": "lapresse",
@@ -476,7 +476,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 37
+      "articleCount": 38
     },
     {
       "id": "x_twitter",
@@ -499,38 +499,6 @@
   ],
   "articles": [
     {
-      "id": "ee78c90ac04f",
-      "feedId": "diwan_ar",
-      "title": "المسابقات الإفريقية: برنامج مقابلات الجولة الثالثة للأندية التونسية",
-      "summary": "تستعد الأندية التونسية المشاركة في دوري ابطال إفريقيا وكأس الكونفدرالية الأفريقية لخوض مبارياتها ضمن الجولة الثالثة والتي ستقام ايام 18 و19 و20 ديسمبر...",
-      "body": "وفي دوري ابطال إفريقيا سيستقبل الترجي الرياضي التونسي نادي بيترو اتليتيكو لحساب الجولة الثالثة في ملعب حمادي العڨربي برادس يوم الجمعة 18 ديسمبر 2026 بداية من الساعة الثامنة ليلا\n\nوضمن نفس المسابقة يواجه النادي الإفريقي فريق مولودية العاصمة الجزائري يوم الأحد 20 ديسمبر 2026 بداية من الساعة الخامسة مساء في ملعب حمادي العقربي برادس\n\nوفي كأس الكنفدرالية الإفريقية سيتحوّل النادي الرياضي الصفاقسي إلى الجزائر لملاقاة نادي إتحاد العاصمة يوم الأحد 20 ديسمبر 2026 في مواجهة ستقام في ملعب 5 جويلية بداية من الساعة الثامنة ليلا\n\nوفي ما يلي ترتيب مجموعة الترجي والنادي الإفريقي والنادي الصفاقسي\n\n1 الترجي 6 ن 2 ـ بيترو لواندا 4 ن 3ـ ويليتي 0ن 4ـ نواذيبو 0 ن\n\n1ـ الزمالك المصري 6ن 2ـ النادي الإفريقي 3ن 3ـ مولودية الجزائر 3ن 4ـ يونغ افريكانز 0 ن\n\nالنادي الصفاقسي 6ن إتحاد العاصمة 6ن ريال باماكو 0ن بلاك بولز 0ن",
-      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9%3A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9",
-      "sourceUrl": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9%3A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9",
-      "thumbnail": "//diwanfm.net/photos/posts/300x169-6b1693d6e15976b1693d6e1599.png",
-      "images": [
-        "https://diwanfm.net/photos/posts/300x169-6b1693d6e15976b1693d6e1599.png"
-      ],
-      "videos": [],
-      "publishedAt": "2026-12-08T13:59:51.6355343Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 89,
-      "verification": "verified",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 0,
-        "freshnessDelta": 4,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "7c857bdac8ef",
       "feedId": "diwan_ar",
       "title": "الرابطة المحترفة الأولى: انطلاق بيع تذاكر مواجهة النجم الساحلي والنادي الإفريقي",
@@ -543,7 +511,7 @@
         "https://diwanfm.net/photos/posts/300x169-6b16b3e495a6c6b16b3e495a6d.jpg"
       ],
       "videos": [],
-      "publishedAt": "2026-12-08T13:59:51.6293667Z",
+      "publishedAt": "2026-12-08T14:06:00.8764467Z",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -575,7 +543,7 @@
         "https://diwanfm.net/photos/posts/300x169-6b17fa220270d6b17fa220270e.png"
       ],
       "videos": [],
-      "publishedAt": "2026-12-08T13:59:51.5680133Z",
+      "publishedAt": "2026-12-08T14:06:00.7695320Z",
       "lang": "ar",
       "topic": "caf",
       "isVideo": false,
@@ -688,6 +656,36 @@
         "baseScore": 84,
         "corroborationBonus": 0,
         "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "13094af08315",
+      "feedId": "gnews_ca_fr",
+      "title": "Espérance de Tunis - Club Africain Statistiques: Football Scores & Résultats",
+      "summary": "",
+      "body": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUEh2S2Zmd1hXakhzU185SDluTWduTzIwcXNtRUNuMmxjZGVfSXFncmtfSk0wamNRSnFQRERqZVBPMl9vUWRXZmo3bTlJaU5HUlRwRHhHWjlZUkpuTHpvRzBPOV9MQW9PRjNLVU9JYmlZU0xpVnluQkVBZnlZM0t1NzhTODU5MUt3RkJ4RGJ2bl9LSHhQYkNEa1BKT3JBaDkzd0ZZazY1ek02NC0yNno5NWdJd1N5U2VzQ0tNOTBWUi0?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUEh2S2Zmd1hXakhzU185SDluTWduTzIwcXNtRUNuMmxjZGVfSXFncmtfSk0wamNRSnFQRERqZVBPMl9vUWRXZmo3bTlJaU5HUlRwRHhHWjlZUkpuTHpvRzBPOV9MQW9PRjNLVU9JYmlZU0xpVnluQkVBZnlZM0t1NzhTODU5MUt3RkJ4RGJ2bl9LSHhQYkNEa1BKT3JBaDkzd0ZZazY1ek02NC0yNno5NWdJd1N5U2VzQ0tNOTBWUi0?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-12-07T23:47:30.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Eurosport",
+      "sourceNameAr": "Eurosport",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 78,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1014,6 +1012,47 @@
         "baseScore": 78,
         "corroborationBonus": 12,
         "freshnessDelta": 0,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "e31d0610e2a5",
+      "feedId": "gnews_ca_ar",
+      "title": "الحكم الألماني فيليكس زفاير يدير دربي العاصمة بين النادي الإفريقي والترجي الرياضي",
+      "summary": "",
+      "body": "الحكم الألماني فيليكس زفاير يدير دربي العاصمة بين النادي الإفريقي والترجي الرياضي\n\n0 de 0 commentaires pour l'article 340058\n\nالأكثر قراءة آخر 7 أيام >>\n\nالأكثر قراءة في 30 يوم الأخيرة >>",
+      "url": "https://www.babnet.net/cadredetail-340058.asp",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fQjBlejJSYVphQjFDa0N5SURaTlBJSUh0SUhzUktxQkpVT3l0aEowTWxHOUtobkp4ZXdvYzFONUVwWFZ5SDdWTXNza1daMFdjZVBYZjI0cGI?oc=5",
+      "thumbnail": "https://www.babnet.net/images/2b/645d0d5a510af3.98002028_hfglkpjonemiq.jpg",
+      "images": [
+        "https://www.babnet.net/images/2b/645d0d5a510af3.98002028_hfglkpjonemiq.jpg",
+        "https://www.babnet.net/cache/cacheimages/e03bc8e1f8587cf3f952178c696bb7cf_w775.jpg",
+        "https://www.babnet.net/images/3b/signet15x20.webp",
+        "https://www.babnet.net/images/3b/machrou39anoun2027.webp",
+        "https://www.babnet.net/images/3b/bbcheaderside.webp",
+        "https://www.babnet.net/images/3b/bbcfooterside.webp",
+        "https://www.babnet.net/images/2b/liasses2022.webp",
+        "https://www.babnet.net/cache/cacheimages/a862fe291ac979fe0f9a6fca8760ccae_w150_h75_sc.webp",
+        "https://www.babnet.net/cache/cacheimages/26661de8634c48a6653cf1c9deba4c74_w150_h75_sc.webp",
+        "https://www.babnet.net/cache/cacheimages/6fb4ae7f13b33de193052fd6524d987e_w150_h75_sc.webp"
+      ],
+      "videos": [],
+      "publishedAt": "2026-12-07T11:18:16.0000000Z",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "Babnet",
+      "sourceNameAr": "Babnet",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 74,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -4019,42 +4058,6 @@
       }
     },
     {
-      "id": "f00a2d6c80d5",
-      "feedId": "gnews_ca_ar",
-      "title": "التردد متاح.. قناة مجانية تنقل مباراة الزمالك والإفريقي التونسي في دوري أبطال إفريقيا",
-      "summary": "",
-      "body": "تترقب جماهير نادي الزمالك مواجهة الفريق أمام النادي الإفريقي التونسي، مساء اليوم السبت، في افتتاح مشوار الفريق الأبيض بدور المجموعات لبطولة دوري أبطال إفريقيا موسم 2026-2027، وسط بحث المشجعين عن القنوات المجانية التي تتيح متابعة اللقاء دون اشتراك.\n\nوتحصل جماهير الزمالك داخل مصر على فرصة مشاهدة المباراة مجانًا عبر البث الأرضي لقناة «أون سبورت»، دون الحاجة إلى الاشتراك في القنوات المشفرة، إلى جانب نقل المواجهة عبر قناة beIN Sports HD 2.\n\nموعد مباراة الزمالك والإفريقي التونسي\n\nويستضيف استاد القاهرة الدولي مباراة الزمالك والنادي الإفريقي، في تمام السادسة مساءً بتوقيت القاهرة، ضمن منافسات الجولة الأولى من دور المجموعات، حيث يسعى الفريق الأبيض إلى تحقيق الفوز وحصد أول ثلاث نقاط في مشواره القاري.\n\nويتواجد الزمالك في المجموعة الثانية إلى جانب النادي الإفريقي التونسي ومولودية الجزائر ويانج أفريكانز التنزاني.\n\nالسيد أسامة: الزمالك يستهدف الفوز على الأفريقي التونسي لمواصلة المنافسة على لقب دوري أبطال أفريقيا\n\nمجموعة الزمالك.. مولودية الجزائر يخطف فوزا دراماتيكيا من يانج أفريكانز 1-0 في تنزانيا\n\nدوري أبطال أفريقيا| شيكو بانزا والدباغ يقودان الزمالك أمام الأفريقي التونسي\n\nجماهير الزمالك ترتدي اللون الأسود حدادًا على ضحايا حادث الطريق الدائري\n\nتردد قناة أون سبورت الأرضية الناقلة لمباراة الزمالك والإفريقي\n\nيمكن للجماهير استقبال قناة أون سبورت عبر البث الأرضي الرقمي باستخدام التردد الأرضي التالي:\n\n- البث الأرضي الرقمي: UHF 32. - البث الأرضي التماثلي: UHF 9.\n\nويجب الانتباه إلى أن هذه الترددات خاصة بالبث الأرضي داخل مصر، وليست ترددات فضائية يمكن استقبالها عبر القمر الصناعي نايل سات.\n\nخطوات استقبال قناة أون سبورت الأرضية\n\nلمشاهدة المباراة مجانًا، يحتاج المشاهد إلى توصيل هوائي استقبال أرضي «إريال» بالتلفزيون، ثم اتباع الخطوات التالية:\n\n1. الدخول إلى قائمة الإعدادات من جهاز التحكم. 2. اختيار إعدادات القنوات أو البحث عن القنوات. 3. تحديد خيار البحث الرقمي الأرضي. 4. إدخال التردد الأرضي UHF 32 أو إجراء البحث التلقائي. 5. الانتظار حتى انتهاء البحث وحفظ القنوات التي تم استقبالها.\n\nوفي حالة عدم دعم شاشة التلفزيون استقبال البث الرقمي الأرضي، يمكن استخدام جهاز استقبال خارجي متوافق مع نظام البث الأرضي، لضمان مشاهدة المباراة.",
-      "url": "https://www.elbalad.news/7197733",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1uQmpfaEI5THFjWVcweTUxeGhLTDNTYTRPTUIwZ2ZTaWk2cW5oS2s2OFdQMUxJQVd5QVVnNGJTai1NaG5UQlJ3?oc=5",
-      "thumbnail": "https://media.elbalad.news/2026/11/large/7051757668595202611280538273827.jpg",
-      "images": [
-        "https://media.elbalad.news/2026/11/large/7051757668595202611280538273827.jpg",
-        "https://media.elbalad.news/2026/10/large/815393872654202610141248404840.jpg",
-        "https://media.elbalad.news/2024/10/large/861/9/601.jpg",
-        "https://media.elbalad.news/2026/10/large/18251426276835202610171213261326.jpg",
-        "https://media.elbalad.news/2026/11/large/705175766859520261128045608568.jpg"
-      ],
-      "videos": [],
-      "publishedAt": "2026-11-28T08:00:00.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "صدى البلد",
-      "sourceNameAr": "صدى البلد",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 66,
-      "verification": "rumor",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "b70e2a237f49",
       "feedId": "gnews_ca_fr",
       "title": "Club Africain, Espérance et CS Sfaxien : Horaires et chaînes TV des matches africains",
@@ -4082,6 +4085,42 @@
       "sourceId": "google_news_fr",
       "sourceName": "webdo",
       "sourceNameAr": "webdo",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "f00a2d6c80d5",
+      "feedId": "gnews_ca_ar",
+      "title": "التردد متاح.. قناة مجانية تنقل مباراة الزمالك والإفريقي التونسي في دوري أبطال إفريقيا",
+      "summary": "",
+      "body": "تترقب جماهير نادي الزمالك مواجهة الفريق أمام النادي الإفريقي التونسي، مساء اليوم السبت، في افتتاح مشوار الفريق الأبيض بدور المجموعات لبطولة دوري أبطال إفريقيا موسم 2026-2027، وسط بحث المشجعين عن القنوات المجانية التي تتيح متابعة اللقاء دون اشتراك.\n\nوتحصل جماهير الزمالك داخل مصر على فرصة مشاهدة المباراة مجانًا عبر البث الأرضي لقناة «أون سبورت»، دون الحاجة إلى الاشتراك في القنوات المشفرة، إلى جانب نقل المواجهة عبر قناة beIN Sports HD 2.\n\nموعد مباراة الزمالك والإفريقي التونسي\n\nويستضيف استاد القاهرة الدولي مباراة الزمالك والنادي الإفريقي، في تمام السادسة مساءً بتوقيت القاهرة، ضمن منافسات الجولة الأولى من دور المجموعات، حيث يسعى الفريق الأبيض إلى تحقيق الفوز وحصد أول ثلاث نقاط في مشواره القاري.\n\nويتواجد الزمالك في المجموعة الثانية إلى جانب النادي الإفريقي التونسي ومولودية الجزائر ويانج أفريكانز التنزاني.\n\nالسيد أسامة: الزمالك يستهدف الفوز على الأفريقي التونسي لمواصلة المنافسة على لقب دوري أبطال أفريقيا\n\nمجموعة الزمالك.. مولودية الجزائر يخطف فوزا دراماتيكيا من يانج أفريكانز 1-0 في تنزانيا\n\nدوري أبطال أفريقيا| شيكو بانزا والدباغ يقودان الزمالك أمام الأفريقي التونسي\n\nجماهير الزمالك ترتدي اللون الأسود حدادًا على ضحايا حادث الطريق الدائري\n\nتردد قناة أون سبورت الأرضية الناقلة لمباراة الزمالك والإفريقي\n\nيمكن للجماهير استقبال قناة أون سبورت عبر البث الأرضي الرقمي باستخدام التردد الأرضي التالي:\n\n- البث الأرضي الرقمي: UHF 32. - البث الأرضي التماثلي: UHF 9.\n\nويجب الانتباه إلى أن هذه الترددات خاصة بالبث الأرضي داخل مصر، وليست ترددات فضائية يمكن استقبالها عبر القمر الصناعي نايل سات.\n\nخطوات استقبال قناة أون سبورت الأرضية\n\nلمشاهدة المباراة مجانًا، يحتاج المشاهد إلى توصيل هوائي استقبال أرضي «إريال» بالتلفزيون، ثم اتباع الخطوات التالية:\n\n1. الدخول إلى قائمة الإعدادات من جهاز التحكم. 2. اختيار إعدادات القنوات أو البحث عن القنوات. 3. تحديد خيار البحث الرقمي الأرضي. 4. إدخال التردد الأرضي UHF 32 أو إجراء البحث التلقائي. 5. الانتظار حتى انتهاء البحث وحفظ القنوات التي تم استقبالها.\n\nوفي حالة عدم دعم شاشة التلفزيون استقبال البث الرقمي الأرضي، يمكن استخدام جهاز استقبال خارجي متوافق مع نظام البث الأرضي، لضمان مشاهدة المباراة.",
+      "url": "https://www.elbalad.news/7197733",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1uQmpfaEI5THFjWVcweTUxeGhLTDNTYTRPTUIwZ2ZTaWk2cW5oS2s2OFdQMUxJQVd5QVVnNGJTai1NaG5UQlJ3?oc=5",
+      "thumbnail": "https://media.elbalad.news/2026/11/large/7051757668595202611280538273827.jpg",
+      "images": [
+        "https://media.elbalad.news/2026/11/large/7051757668595202611280538273827.jpg",
+        "https://media.elbalad.news/2026/10/large/815393872654202610141248404840.jpg",
+        "https://media.elbalad.news/2024/10/large/861/9/601.jpg",
+        "https://media.elbalad.news/2026/10/large/18251426276835202610171213261326.jpg",
+        "https://media.elbalad.news/2026/11/large/705175766859520261128045608568.jpg"
+      ],
+      "videos": [],
+      "publishedAt": "2026-11-28T08:00:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "صدى البلد",
+      "sourceNameAr": "صدى البلد",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "score": 66,
@@ -4436,47 +4475,6 @@
       "sourceId": "google_news_ar",
       "sourceName": "المصري اليوم",
       "sourceNameAr": "المصري اليوم",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 66,
-      "verification": "rumor",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "f60e71ee7335",
-      "feedId": "gnews_ca_fr",
-      "title": "Ligue 1 (J-8) : Un petit Derby… Club Africain & Espérance se neutralisent (0-0), Duel fermé par trop de calculs",
-      "summary": "",
-      "body": "TUNISIE-TRIBUNE.COM (CA-ESTt, un petit Derby) – Le grand derby tant attendu, de la 8e journée de Ligue Pro-1 n’a pas tenu ses promesses sur le plan du spectacle. Disputé dans une enceinte de Radès acquise à la cause des supporters du Club Africain et sous la direction de l’arbitre allemand Felix Zwayer, ce 145e face-à-face historique en championnat s’est soldé par un match nul vierge ( 0-0 ), reflet fidèle de la physionomie d’une rencontre où la prudence a pris le pas sur l’audace offensive.\n\nUne bataille tactique au détriment des occasions franches\n\nPénalisés chacun par des absences notables dans leurs rangs — à l’instar de Mamadou Diatta, Ammar Abdelhak et Franck Alain Kanté côté clubiste, ou encore de Mael Fernandez et Mohamed Haj Mahmoud côté espérantiste —, les deux staffs techniques ont privilégié l’équilibre défensif. Si l’engagement physique et la densité dans l’entrejeu ont marqué les débats tout au long des quatre-vingt-dix minutes, les opportunités nettes devant les cages sont restées rares, aucune des deux formations ne parvenant à trouver la faille dans le dernier geste.\n\nUn partage des points aux conséquences contrastées au classement\n\nSur le plan comptable, ce score de parité constitue un 53e match nul dans l’histoire des confrontations entre les deux géants de la capitale en championnat, mais produit des effets différents dans la course au haut du tableau :\n\nL’Espérance Sportive de Tunis porte son total à 17 points (après les 16 unités affichées avant cette journée) et reste solidement installée dans le peloton de tête.\n\nLe Club Africain , qui comptait 13 points au coup d’envoi , passe à 14 unités mais laisse filer l’occasion de réaliser un rapproché décisif sur le podium devant son public.\n\n#Tunisie #DerbyDeTunis #CAEST #ClubAfricain #EST #EspéranceDeTunis #Ligue1Tunisie #FootballTunisien #Radès #FTF #TunisieTribune #SportTunisie #ActualitéSportive #Petit Derb #Club_Africain #Espérance_de_Tunis\n\nJournée nationale des archives : Le ministère de l’Equipement organise un colloque sur l’évolution du système des marchés publics\n\nAriana : Publication de la liste des bénéficiaires de licences de louage\n\nLigue 1 : Programme des matches en retard des 9ème et 10ème journées\n\nRecord du monde Guinness pour le JAECOO 7 SHS-P : 756 km parcourus avec seulement 4,11 L/100 km !\n\nLigue des Champions UEFA : Classement général de la phase de Ligue avant la 6ème journée\n\nProgramme des retransmissions TV des matches prévus ce mardi\n\nBizerte : le gouverneur veut une gouvernance renforcée de la filière du corail\n\nBourses universitaires : deux organisations estudiantines contre le retrait d’une proposition d’élargissement des bénéficiaires\n\nRésultats des matches européens de lundi\n\nAriana : Publication de la liste des bénéficiaires de licences de...\n\nLigue 1 : Programme des matches en retard des 9ème et...\n\nRecord du monde Guinness pour le JAECOO 7 SHS-P : 756...\n\nLigue des Champions UEFA : Classement général de la phase de...\n\nBizerte : le gouverneur veut une gouvernance renforcée de la filière...\n\nBourses universitaires : deux organisations estudiantines contre le retrait d’une proposition...\n\nTürkiye : 14 mineurs blessés et 46 autres secourus in extremis...\n\nPrévisions Météo détaillées pour ce mardi 8 décembre 2026\n\nJournée mondiale du café turc à Tunis : un pont culturel...\n\nPadel : la discipline joyeuse qui bouscule les codes et séduit...\n\nVisa pour la France à la veille des fêtes… Vigilance et...\n\nProgramme des principaux rendez-vous sportifs de la semaine\n\nHandball : Programme des matches de la 13ème journée\n\nLancement des consultations relatives à l’élaboration de la stratégie nationale du...\n\nL’encours des crédits aux ménages dépasse 31 milliards de dinars à...\n\nProgramme des retransmissions TV des matches prévus ce lundi\n\nL’ONH entame ses achats auprès des huileries et des petits producteurs...\n\nEau potable: Une perturbation de la distribution dans certaines localités à...\n\nProgramme des matches européens de lundi\n\nLa phase d’exploitation de la station de dessalement d’eau de mer...\n\nLigue 1 : Programme des matches en retard de la 9ème...\n\nLe Conseil national des régions et des districts adopte le projet...\n\nLes jeunes médecins dénoncent l’ingérence du ministère de la Santé dans...\n\nLigue des Champions CAF : Résultats de dimanche à la deuxième...\n\nPrévisions Météo pour ce dimanche 6 décembre 2026\n\nOMODA & JAECOO bouscule le marché mondial avec plus de 1,4...\n\nDrame à Soliman : Les corps des 3 chercheurs d’or désensevelis...\n\nPrévisions Météo détaillées pour ce samedi 5 décembre 2026\n\nTunisie- FAO : Signature d’un projet de coopération technique\n\nCession du palais de Sakher El Materi : Prison pour Maher...\n\nProgramme des principaux rendez-vous sportifs du weekend\n\nDémantèlement d’un réseau de trafic de drogue entre Kairouan et le...\n\nDettes non fiscales : l’ARP offre une « dernière chance »...\n\nProgramme des retransmissions TV des matches prévus ce vendredi\n\nL’ARP adopte 13 articles additionnels sur 61 soumis au vote\n\nHuile d’olive de Lâas : le gouvernorat du Kef lance la...\n\nProgramme des principaux rendez-vous sportifs de ce vendredi 4 décembre 2026\n\nBayer Crop Science Tunisie renforce son engagement en faveur de l’utilisation...\n\nMondial U17: Résultats de jeudi en 16èmes de finale\n\nPrévisions Météo de ce vendredi 4 décembre 2026\n\nTransport aérien : Air France-KLM change d’identité et devient le « Groupe...\n\nAéronautique : face au défi de la montée en cadence, Cisco...\n\nLigue des Champions CAF: Programme des matches de la deuxième journée...",
-      "url": "https://www.tunisie-tribune.com/2026/11/23/ligue-1-j-8-un-petit-derby-club-africain-esperance-se-neutralisent-0-0-duel-ferme-par-trop-de-calculs/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdV9uRTFNQjNfWUFEbmhZTTlBZnZ2cnByVWRtRnpnU3NZOV9zSEdsa1dTTnZhRDZ1dEVmRUhFWmlTSUFfVWVDaEl4ZFdidzNBUXh5YXJpWG1Sc2JabFVxdWNNcXAweFhNUnNzU0ZHSVp1eWVySDQyME1WZWxGYXo4Qno5b0dsZHU4cTVQai1xTHA4TTlnQTFxbUNTQlVhd1hzSTUwa1RVX09jWkM3TEp5UVBIbHZqQnlXTE5UM3pDMVVOckVSb0hKUThFeUtzdXliM1RjYml2ZFB2ejB5THc?oc=5",
-      "thumbnail": "https://www.tunisie-tribune.com/wp-content/uploads/2026/11/ligue-1-8e-journee-un-petit-derby-le-club-africain-et-lesperance-se-neutralisent-0-0-au-terme-dun-duel-ferme-par-trop-de-calculs.jpg",
-      "images": [
-        "https://www.tunisie-tribune.com/wp-content/uploads/2026/11/ligue-1-8e-journee-un-petit-derby-le-club-africain-et-lesperance-se-neutralisent-0-0-au-terme-dun-duel-ferme-par-trop-de-calculs.jpg",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2026/11/ligue-1-8e-journee-un-petit-derby-le-club-africain-et-lesperance-se-neutralisent-0-0-au-terme-dun-duel-ferme-par-trop-de-calculs-1068x599.jpg",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2026/12/Journee-nationale-des-archives-Le-ministere-de-lEquipement-organise-un-colloque-sur-levolution-du-systeme-des-marches-publics-218x150.png",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2019/03/pas-de-greve-dans-les-secteurs-des-louages-218x150.png",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2020/09/ligue-1-le-programme-de-la-24e-journee-218x150.jpg",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2026/12/record-guinness-pour-le-jaecoo-7-shs-p-OTO-News-Tunisie-Tribune-218x150.jpg",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2026/01/Ligue-des-Champions-CAF03-218x150.png",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2025/08/Programme-des-Retransmissions-TV-des-matches-internationaux-png-218x150.png",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2026/12/Bizerte-le-gouverneur-veut-une-gouvernance-renforcee-de-la-filiere-du-corail-218x150.png",
-        "https://www.tunisie-tribune.com/wp-content/uploads/2025/05/bourse-detudes-218x150.png"
-      ],
-      "videos": [],
-      "publishedAt": "2026-11-23T08:00:00.0000000Z",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Tunisie-Tribune",
-      "sourceNameAr": "Tunisie-Tribune",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "score": 66,
