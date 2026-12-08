@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:43:30.6043405+00:00",
+  "generatedAt": "2026-12-08T15:08:39.4508561+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -20,7 +20,7 @@
       "lang": "ar",
       "ok": true,
       "fetchedCount": 40,
-      "keptCount": 0,
+      "keptCount": 1,
       "usedCache": false,
       "discoveredUrl": null,
       "error": null
@@ -362,7 +362,7 @@
       "D": 88,
       "B": 82,
       "baseScore": 85,
-      "articleCount": 17
+      "articleCount": 18
     },
     {
       "id": "lapresse",
@@ -416,7 +416,7 @@
       "D": 88,
       "B": 86,
       "baseScore": 83,
-      "articleCount": 10
+      "articleCount": 9
     },
     {
       "id": "realites",
@@ -647,7 +647,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-08T14:42:41.6096636Z",
+      "publishedAt": "2026-12-08T15:07:55.3141384Z",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -656,12 +656,12 @@
       "sourceNameAr": "ديوان أف أم",
       "sourceDomain": "diwanfm.net",
       "sourceCategory": "tunisian_sports",
-      "score": 97,
+      "score": 93,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 85,
-        "corroborationBonus": 8,
+        "corroborationBonus": 4,
         "freshnessDelta": 4,
         "rumorPenalty": 0
       }
@@ -722,36 +722,6 @@
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
-        "freshnessDelta": 0,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "8eaa28ca62e8",
-      "feedId": "gnews_ca_ar",
-      "title": "مواجهة مولودية الجزائر والنادي الإفريقي تتجه نحو التأجيل !",
-      "summary": "",
-      "body": "تتجه المواجهة التي ستجمع مولودية الجزائر بمضيفه النادي الإفريقي التونسي لحساب الجولة الثالثة من دور مجموعات دوري أبطال إفريقيا نحو التأجيل إلى يوم الأحد 20 ديسمبر 2026، بعدما كانت مبرمجة يوم السبت 19 ديسمبر.\n\nمن المنتظر أن تجرى المباراة بداية من الساعة الخامسة مساءً بتوقيت تونس، على أرضية الملعب الأولمبي حمادي العقربي برادس، وذلك لأسباب تنظيمية، حسب ما أوردته صحيفة الشروق التونسية.\n\nوبذلك، قد يجد ممثل الكرة الجزائرية نفسه أمام تعديل جديد في برنامجه القاري في انتظار التأكيد الرسمي للموعد الجديد.",
-      "url": "https://www.ennaharonline.com/%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQdHlUalNGX081SHNuUXljVHl6LUwyaml6Nmg1YVBScmhPUTZKVjktWmVSYWduQ2tmelFIVVdtYlFHZlBoUHVhS1g2QkNMLUlIbXBpQmpLbFRVMlUzLVdoQlhqcGFZd1hJRDdIaHZqOW5TTEl3Q1IyUWtJMEROWEZLOGlRaVRwdEprQzczcjQwNGRLdmlKWnZnRU1kdVpBa2NuSWZBS3R3amNNd0MyTUtieG81ZTltM1Utb3VvZ2ZPZndSaHo3N3NRbm12ZFN4bkZRXzQ3WnYxS3IzWTlJWXo5RkpwenQxcUFwd0lsS3gxQ3R4cDJfWmxtdmJBcmZiWDN2T1VLckhvbmVSdTFYMTVlak1OM2ZsWVBZUVJJVnBkRGtFNDI2cXkwRGN6WEpNV1drN08yaTlObG01bU1TdUN4M0xCckFXNmtEajNJ?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-07T21:43:39.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "النهار أونلاين",
-      "sourceNameAr": "النهار أونلاين",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 86,
-      "verification": "verified",
-      "corroborationCount": 2,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 8,
         "freshnessDelta": 0,
         "rumorPenalty": 0
       }
@@ -818,7 +788,7 @@
     },
     {
       "id": "e8d57a735233",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Ligue des champions : le rendez-vous entre le Club Africain et le MC Alger décalé à cette date",
       "summary": "",
       "body": "Le Club Africain et le MC Alger devront patienter 24 heures supplémentaires avant de croiser le fer. Initialement programmée le samedi 19 décembre, cette confrontation comptant pour la troisième journée de la phase de groupes de la Ligue des champions est finalement reportée au dimanche 20 décembre.\n\nLa rencontre se disputera au stade olympique de Radès, avec un coup d’envoi fixé à 17h00.",
@@ -896,13 +866,13 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 90,
+      "score": 86,
       "verification": "verified",
       "corroborationCount": 3,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -1097,7 +1067,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-06T13:39:25.0000000Z",
+      "publishedAt": "2026-12-06T13:40:30.0000000Z",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -1208,7 +1178,7 @@
     },
     {
       "id": "4357d02c9236",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Ligue des champions : Le Club Africain relance sa campagne",
       "summary": "",
       "body": "<!-- wp:paragraph -->\n\n<p><strong>Longtemps mis sous pression par les Tanzaniens, le Club Africain a arraché une victoire précieuse (1-0), samedi à Radès, grâce à un penalty de Ghaith Zaalouni. Un succès qui permet aux Clubistes de rejoindre provisoirement le MC Alger au classement du groupe B.</strong></p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Le Club Africain a décroché sa première victoire dans la phase de groupes de la Ligue des champions africaine en venant à bout de Young Africans (1-0), samedi 5 décembre, au stade Hamadi Agrebi de Radès. Un résultat important pour les hommes de Maher Kanzari, qui ont dû s'employer pour préserver leur avantage face à une formation tanzanienne particulièrement dangereuse.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>La première période a été globalement à l'avantage des visiteurs. Plus entreprenants, les joueurs de Young Africans ont multiplié les offensives et se sont procuré plusieurs situations intéressantes, sans toutefois parvenir à tromper la vigilance du gardien clubiste Chamekh.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>En face, le Club Africain a éprouvé des difficultés à construire ses offensives. Les tentatives de Ghaith Zaalouni et de Kanté n'ont pas véritablement inquiété la défense adverse. Les deux équipes ont regagné les vestiaires sur un score nul et vierge.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"anchor\":\"h-le-poteau-sauve-les-clubistes-a-deux-reprises\"} -->\n\n<h2 id=\"h-le-poteau-sauve-les-clubistes-a-deux-reprises\" class=\"wp-block-heading\">Le poteau sauve les Clubistes à deux reprises</h2>\n\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n\n<p>Au retour de la pause, les Tanzaniens ont poursuivi sur le même rythme et ont frôlé l'ouverture du score à deux reprises. Le montant des cages clubistes s'est interposé aux 50e et 63e minutes, évitant au représentant tunisien de se retrouver en difficulté.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Young Africans a également manqué une occasion sur une tête qui n'a pas trouvé le cadre à la 56e minute. À ce moment de la rencontre, les visiteurs semblaient avoir les arguments pour faire basculer le match.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Mais le scénario a changé à la suite d'une intervention de la VAR. Après examen d'une main dans la surface tanzanienne, l'arbitre a désigné le point de penalty en faveur du Club Africain.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Ghaith Zaalouni s'est présenté devant le ballon et a transformé la sanction, donnant l'avantage aux siens à la 72e minute (1-0).</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"anchor\":\"h-une-victoire-a-preserver-jusqu-au-bout\"} -->\n\n<h2 id=\"h-une-victoire-a-preserver-jusqu-au-bout\" class=\"wp-block-heading\">Une victoire à préserver jusqu'au bout</h2>\n\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n\n<p>Mené au score, Young Africans a tenté de réagir et de revenir dans la partie. Les Tanzaniens ont notamment obtenu une nouvelle situation dangereuse à la 81e minute, sans parvenir à concrétiser.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>La fin de rencontre a également été marquée par l'expulsion du gardien de Young Africans, Djigui Diarra, dans le temps additionnel (90e+6).</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Malgré les difficultés rencontrées durant une bonne partie du match, le Club Africain a conservé son avantage jusqu'au coup de sifflet final. Trois points précieux qui lui permettent de rester dans la course à la qualification.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Au classement du groupe B, le Zamalek occupe la première place avec six points. Le Club Africain rejoint le MC Alger avec trois points, tandis que Young Africans ferme la marche sans la moindre unité.</p>\n\n<!-- /wp:paragraph -->\n\n<blockquote class=\"wp-block-quote\"><!-- wp:quote -->\n\n<blockquote class=\"wp-block-quote\"><!-- wp:paragraph -->\n\n<p><strong>Lire aussi :</strong></p>\n\n<!-- /wp:paragraph -->\n\n<ul class=\"wp-block-list\"><!-- wp:list-item {\"fontSize\":\"medium\"} -->\n\n<li class=\"has-medium-font-size\"><a href=\"https://www.webdo.tn/fr/actualite/sport/club-africain-young-africans-kanzari-reclame-un-sans-faute-a-domicile/408173/\">Club Africain – Young Africans : Kanzari réclame un sans-faute à domicile</a></li>\n\n<!-- /wp:list-item --></ul>\n\n<!-- /wp:list --></blockquote>\n\n<!-- /wp:quote --></blockquote>",
@@ -1238,7 +1208,7 @@
     },
     {
       "id": "646ad6be2480",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Ligue des champions : le Club Africain domine Young Africans et signe sa première victoire",
       "summary": "",
       "body": "Le Club Africain a signé sa première victoire en phase de groupes de la Ligue des champions d’Afrique en s’imposant face aux Tanzaniens de Young Africans (1-0), samedi soir, au stade Hamadi-Agrebi de Radès, dans le cadre de la deuxième journée du groupe B.\n\nL’unique but de la rencontre a été inscrit par Ghaith Zaalouni sur penalty à la 72e minute, permettant aux clubistes de décrocher trois précieux points devant leur public.\n\nGrâce à ce succès, le représentant tunisien porte son total à trois points et rejoint le MC Alger à la deuxième place du groupe B. Le Zamalek égyptien occupe la tête du classement avec six points, tandis que Young Africans ferme la marche sans aucun point.",
@@ -1958,7 +1928,7 @@
     },
     {
       "id": "c7b0129eed1c",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Où voir le match Club Africain – Young Africans en direct ce samedi ?",
       "summary": "",
       "body": "Le Club Africain retrouve la scène continentale ce samedi 5 décembre 2026 avec la réception des Tanzaniens de Young Africans, pour le compte de la deuxième journée de la phase de groupes de la Ligue des champions de la CAF. La rencontre, prévue à 17h00 au stade Hamadi-Agrebi de Radès, sera retransmise en direct sur beIN Sports 2 ainsi que sur Nessma El Jadida, sur son réseau terrestre. Après une entrée en matière difficile face au Zamalek égyptien, le club de Bab Jedid aborde ce deuxième rendez-vous avec l’ambition de décrocher ses premiers points dans cette phase de groupes. Un résultat positif serait important pour relancer sa campagne africaine et préserver ses chances dans la course à la qualification. En face, Young Africans se présente également avec la volonté de se reprendre après sa défaite lors de la première journée face au MC Alger. Les deux formations sont donc à la recherche de leur première victoire dans le groupe B, ce qui confère à cette confrontation un intérêt particulier. Les supporters pourront suivre la rencontre sur beIN Sports 2, qui assurera la retransmission télévisée. Nessma El Jadida proposera également le match en direct sur son réseau terrestre, avec un dispositif spécial comprenant un plateau d’avant-match, des analyses, des interviews et des séquences en coulisses. Le coup d’envoi est fixé à 17h00, heure tunisienne, au stade Hamadi-Agrebi de Radès. C’est donc un rendez-vous important pour le Club Africain, appelé à profiter de l’avantage du terrain et du soutien de son public pour renouer avec la victoire sur la scène africaine.",
@@ -2246,12 +2216,12 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 81,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 77,
+      "verification": "press",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 85,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2347,6 +2317,36 @@
       }
     },
     {
+      "id": "f364f1d90b8d",
+      "feedId": "gnews_ca_ar",
+      "title": "النادي الإفريقي ويانغ أفريكانز.. التشكيلة المحتملة للكنزاري وتغييرات منتظرة",
+      "summary": "",
+      "body": "يستعد النادي الإفريقي التونسي لخوض مواجهة مهمة أمام يانغ أفريكانز التنزاني، يوم السبت 5 ديسمبر/كانون الأول 2026، ضمن منافسات الجولة الثانية من دور المجموعات لمسابقة دوري أبطال أفريقيا ، في مباراة يبحث خلالها فريق المدرب ماهر الكنزاري عن تحقيق انتصاره الأول، بعد خسارته أمام الزمالك المصري بهدف من دون رد في الجولة الافتتاحية.\n\nويستضيف ملعب حمادي العقربي برادس المواجهة، انطلاقًا من الساعة الخامسة مساءً بتوقيت تونس، وسط تطلعات جماهير الأحمر والأبيض إلى مشاهدة ردة فعل قوية من فريقها، خاصة أن أي تعثر جديد سيزيد من صعوبة حساباته في المجموعة.\n\nالتشكيلة المحتملة للنادي الإفريقي أمام يانغ أفريكانز\n\nومن المنتظر أن يعتمد ماهر الكنزاري على الرسم التكتيكي 4-3-3، مع إمكانية إجراء بعض التعديلات على مستوى الخط الأمامي، في محاولة لتحسين النجاعة الهجومية ومنح الفريق حلولًا إضافية في الثلث الأخير من الملعب. وقد تشهد التشكيلة المحتملة حضور الأسماء التالية:\n\nخيارات هجومية متعددة أمام الكنزاري\n\nويملك المدرب ماهر الكنزاري أكثر من خيار على مستوى الخط الأمامي، في ظل حاجته إلى إيجاد التركيبة الأكثر قدرة على اختراق دفاع الفريق التنزاني، وتحقيق الفاعلية المطلوبة أمام المرمى.\n\nكما تبقى بعض الاختيارات مرتبطة بالجاهزية البدنية للاعبين، والتصور التكتيكي الذي سيعتمده الإطار الفني، في مواجهة تتطلب تركيزًا كبيرًا واستغلالًا جيدًا للفرص المتاحة.\n\nالكنزاري يبحث عن رد فعل أمام جماهير الإفريقي\n\nويدخل النادي الإفريقي المواجهة تحت ضغط ضرورة تحقيق الفوز، بعد تعثره في الجولة الأولى، في وقت يطمح فيه يانغ أفريكانز بدوره إلى العودة بنتيجة إيجابية من تونس، بعدما استهل مشواره بالخسارة أمام مولودية الجزائر بهدف من دون رد.\n\nالكاف يوافق على خطوة النادي الإفريقي والأهلي طرابلس\n\nميركاتو ساخن في تونس.. الإفريقي والصفاقسي يتنافسان على صفقة واحدة\n\nويُدرك الكنزاري أن مواجهة السبت، تمثل اختبارًا مهمًا لقدرته على تصحيح الأخطاء التي ظهرت في المباراة السابقة، خصوصًا على المستوى الهجومي، واستعادة ثقة الجماهير التي تنتظر ظهورًا مختلفًا للفريق في أول اختبار قاري على أرضه ضمن دور المجموعات .",
+      "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%88%D9%8A%D8%A7%D9%86%D8%BA-%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D8%B2-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9-%D9%84%D9%84%D9%83%D9%86%D8%B2%D8%A7%D8%B1%D9%8A",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilARBVV95cUxQN1hXY2p3bGN1RVNmMGZOWEZfY3BOMFdRQ2QzckhxRTdtSnAwdnNteTdva3hWZHBFMk1KYkZzTnZiZVFqTm5lNkZ6S0Z5aHFFNmJFWE5ZeXlUV01leVdsRW5pNk1CdklBMlVURWIwN3d4eXN2UHQ2TVJSLUF5Q1pYYjNDTU1EbHFVZVc5ZGJDdkt2bWthVk40dmwydjlPdGlEMGRvTExCdk0yd2tNaFVhNW9hdENUMDBBUWhQcWU2OE1VV25RdDVlOVVQeWc2U3RwTFh1NlBCU2k0aW9xSTg3eUw3SUIwSlBWckh6NU43ZEF4Vm1Xc0VTSmViMTJQeEdjanlVWFNteHE2RGtRbWZqQm9VY25SRk1OU25QbER4S045clZ1cEV6Nk14ZDQyMlo0ak9EOThQaEtDTk0zVXlEM2x5cjBVN0FYa1o4eEFGbkFzWWZuNHNBaFlERnpBS0JNelczRHNubXdRRjBSdzBzWE9DZVo0MVFqQ1R6WkRXbUZERVVQdVpCTURCTkg2aFdod0dmcFpRdDZjNkVTazQzTWdkX29YU2N4c1EwZ3I3QWJ5SC15dHlpclF5cklaZGRkMW43OXJUZnMtYVRPc0RvbW1DbFhhLW1fbW5UOE93MGduaDNCV1RLNW9iRVd1QnFmZk0zaENYYUFrQzYxV29TRG56dUp6WDhHWVJkQUpZS041VmpS?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-12-04T18:17:50.0000000Z",
+      "lang": "ar",
+      "topic": "squad",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 81,
+      "verification": "verified",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 4,
+        "freshnessDelta": -8,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "b682f75d88ea",
       "feedId": "gnews_ca_ar",
       "title": "القنوات الناقلة لمباراة الإفريقي ويانغ أفريكانز فضائيًا وأرضيًا",
@@ -2408,7 +2408,7 @@
     },
     {
       "id": "28dad5c0ab2a",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Club Africain – Young Africans : Kanzari réclame un sans-faute à domicile",
       "summary": "",
       "body": "Crédit : clubafricain.com\n\nA la veille de la réception de Young Africans, samedi à Radès, Maher Kanzari a rappelé l’importance de prendre les trois points après la défaite concédée face au Zamalek. L’entraîneur du Club Africain mise notamment sur l’avantage du terrain et le soutien du public pour relancer son équipe dans la course aux quarts de finale.\n\nLe Club Africain n’a déjà plus beaucoup de marge de manœuvre. Battus par le Zamalek lors de la première journée de la phase de groupes de la Ligue des champions, les Clubistes doivent réagir face à Young Africans, samedi 5 décembre à 17 heures, au stade Hamadi Agrebi de Radès.\n\nLors de la conférence de presse organisée vendredi, Maher Kanzari a insisté sur l’importance de cette deuxième sortie dans le groupe B. Pour le technicien, les trois points sont indispensables afin de préserver les chances de qualification de son équipe pour les quarts de finale.\n\nIl a également fixé une exigence claire pour les rencontres disputées à domicile : le Club Africain devra viser la victoire à chaque fois. Les cinq matches encore au programme seront abordés avec la même détermination, a-t-il assuré, chacun pouvant peser dans le classement final du groupe.\n\nKanzari veut tourner la page du Zamalek\n\nAprès le revers concédé au Caire, l’entraîneur affirme que son groupe a déjà dépassé cette déception. Il assure que l’ambiance reste positive et que les joueurs comme le staff technique sont mobilisés autour de l’objectif de qualification.\n\nKanzari estime que le faux pas initial n’a pas affecté son équipe. Il rappelle aussi que Young Africans a, lui aussi, commencé cette phase de groupes par une défaite. Les deux formations abordent donc ce rendez-vous avec la même nécessité de prendre leurs premiers points.\n\nLe technicien entend surtout exploiter l’avantage du terrain et l’appui des supporters. Il a évoqué le rôle joué par le public clubiste lors des précédentes rencontres continentales à Radès, notamment face à Djoliba et au TP Mazembe, lors des tours préliminaires.\n\nKhadhraoui reste un élément important\n\nInterrogé sur la situation de Hamza Khadhraoui, Kanzari a reconnu que le joueur avait connu une baisse de régime ces derniers temps, qu’il a liée à l’enchaînement des rencontres. Il a toutefois tenu à souligner son influence et son importance au sein de l’effectif, le considérant toujours comme un élément capable de faire la différence.\n\nL’entraîneur a également tenu à relativiser la pression autour de cette confrontation. « Je ne considère pas le match de demain comme celui de la saison, mais simplement comme une rencontre de football importante, ni plus ni moins », a-t-il déclaré.\n\nPrésent à ses côtés lors de la conférence de presse, le Camerounais Ryan Teteguo a partagé le même objectif : obtenir les trois points et offrir une satisfaction aux supporters de Bab Jedid. Ces derniers sont appelés à jouer pleinement leur rôle dans les tribunes du stade de Radès.\n\nKairouan : En vidéo, que devient le gigantesque chantier de l’hôpital Roi Salman ?\n\nVignettes impayées : Comment bénéficier de l’amnistie fiscale ?\n\nAssurances en Tunisie : Les bénéfices bondissent de 26,67% en 2025\n\nTunisie : L’expertise du FBI contre le trafic d’antiquités\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
@@ -2798,7 +2798,7 @@
     },
     {
       "id": "1815d1f9a34b",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Ligue des champions : l’Espérance réussit son entrée, le Club Africain tombe face au Zamalek",
       "summary": "",
       "body": "Les deux représentants tunisiens ont connu des fortunes différentes samedi 28 novembre 2026, à l’occasion de la première journée de la phase de groupes de la Ligue des champions africaine. L’Espérance sportive de Tunis a largement dominé les Angolais de Wiliete FC (3-0) à Radès, tandis que le Club Africain s’est incliné face au Zamalek (1-0) au Caire.\n\nL’Espérance a parfaitement lancé sa campagne continentale devant son public au stade olympique Hammadi-Agrebi de Radès. Les Sang et Or ont pris l’avantage dès la 20e minute grâce à Lucas Ribeiro Costa, qui a transformé un penalty. Youssef Belaïli a ensuite doublé la mise à la 39e minute, permettant aux Tunisiens de rejoindre les vestiaires avec deux buts d’avance.\n\nEn seconde période, les hommes de l’Espérance ont conservé leur maîtrise de la rencontre. Entré en cours de jeu, Chiheb Jebali a finalement inscrit le troisième but dans le temps additionnel (90e+6), scellant une victoire nette pour les représentants tunisiens.\n\nCe succès permet à l’Espérance de prendre provisoirement la tête du groupe A avec trois points, en attendant la rencontre entre le Petro Atlético et le FC Nouadhibou. Les Tunisiens se déplaceront en Mauritanie lors de la deuxième journée pour affronter le FC Nouadhibou.\n\nLe Club Africain piégé dès les premières minutes\n\nLe scénario a été tout autre pour le Club Africain, qui effectuait son retour en phase de groupes de la Ligue des champions après avoir éliminé le TP Mazembe lors du tour précédent.\n\nEn déplacement au Caire, les Clubistes ont été battus par le Zamalek sur le score de 1-0. Les Égyptiens ont fait la différence très tôt dans la rencontre grâce à Chico Banza, auteur de l’unique but du match dès la 5e minute.\n\nMalgré leurs tentatives pour revenir au score, les joueurs du Club Africain n’ont pas réussi à trouver la faille dans la défense adverse. Le Zamalek a ainsi conservé son avantage jusqu’au coup de sifflet final.\n\nSituation moins favorable dans le groupe B\n\nCette défaite place le Club Africain dans une situation moins favorable dans le groupe B, où il ne compte aucun point après cette première journée. Le club tunisien devra réagir lors de ses prochaines sorties pour préserver ses chances de qualification.\n\nPour rappel, la phase de groupes réunit 16 équipes réparties en quatre groupes de quatre. À l’issue des six journées, les deux premiers de chaque groupe accéderont aux quarts de finale.\n\nTunisie : 1,2 million de jeunes sans emploi, ni études, ni formation\n\nDjerba transforme ses déchets en électricité : une unité pilote entre en service\n\nDeux Tunisiens expulsés de Libye : La publication de leurs photos interroge !\n\nKairouan : En vidéo, que devient le gigantesque chantier de l’hôpital Roi Salman ?\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
@@ -3157,6 +3157,36 @@
       }
     },
     {
+      "id": "b27bcebe6c3b",
+      "feedId": "gnews_ca_ar",
+      "title": "رابطة الأندية التونسية تغرم النادي الإفريقي قبل مواجهة الزمالك في دوري أبطال إفريقيا",
+      "summary": "",
+      "body": "فرضت رابطة الأندية التونسية عقوبة مالية على النادي الإفريقي بلغت قيمتها 12 ألف دينار تونسي، وذلك على خلفية أحداث شهدتها مدرجات الفريق خلال مواجهة «الديربي» أمام الترجي في منافسات الدوري المحلي.\n\nوأوضحت مصادر أن العقوبة جاءت بسبب إلقاء جماهير النادي الإفريقي مقذوفات إلى أرضية الملعب في المباراة التي انتهت بالتعادل السلبي ضمن الجولة الثامنة، مشيرة إلى أن هذه المخالفة هي الثالثة من نوعها التي يرتكبها جمهور الفريق خلال الموسم الجاري.\n\nوتزامن صدور هذا القرار مع استعدادات النادي الإفريقي لخوض مواجهة قوية أمام الزمالك المصري، والمقرر إقامتها غداً السبت على استاد القاهرة الدولي، في افتتاح مباريات دور المجموعات لبطولة دوري أبطال إفريقيا.\n\nويتطلع الفريق التونسي لتجاوز تداعيات العقوبة المحلية وتحقيق انطلاقة إيجابية في المجموعة الثانية، التي تشهد تنافساً محتدماً بوجود فريقي مولودية الجزائر ويانغ أفريكانز التنزاني إلى جانب الزمالك والإفريقي.",
+      "url": "https://alquds.com/ar/posts/279167-club-africain-fined-before-zamakel-clash",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3RjYmtPaklWUDgzdXJ3cDVudTNEeUl4MFpnTkdyMHZneWI3MHRGdnExR3BlU1d4dkk4cHd3bUQ5djI2eURNZ2ctRnVHWUZyVWRNLThlUXBOejVSQTRBSzlvYWpnRXdZYUl3OFNyZnd3T2NubHB3WDUxdmlZd3VKcw?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-27T10:51:12.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "جريدة القدس",
+      "sourceNameAr": "جريدة القدس",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 70,
+      "verification": "verified",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 4,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "49f1d9ae2bef",
       "feedId": "gnews_ca_ar",
       "title": "عقوبة قوية على الإفريقي التونسي تربك حساباته قبل صدام الزمالك في دوري الأبطال",
@@ -3187,13 +3217,13 @@
       }
     },
     {
-      "id": "7514bd779a36",
-      "feedId": "gnews_tn_press_fr",
+      "id": "85d87b91616c",
+      "feedId": "gnews_ca_fr",
       "title": "Club Africain-Zamalek : les Tunisiens sont arrivés au Caire",
       "summary": "",
-      "body": "Le Club Africain est arrivé au Caire, jeudi 26 novembre 2026, en prévision de son match face au Zamalek, prévu samedi 28 novembre, dans le cadre de la première journée de la phase de groupes de la Ligue des champions africaine.\n\nLa délégation tunisienne a atterri en Égypte vers 15 heures, heure tunisienne. Elle comprend l’ensemble de l’effectif, à l’exception des défenseurs Mamadou Diatta et Ammar Abdelhaq.\n\nLe programme prévoit une séance d’entraînement légère après l’arrivée, suivie d’une deuxième séance vendredi à 17 heures, au stade international du Caire, qui accueillera la rencontre.\n\nSur un autre plan, le Zamalek a sollicité la Confédération africaine de football (CAF) pour observer une minute de silence avant le coup d’envoi, en hommage aux victimes de l’incendie survenu mercredi sur le périphérique de Gizeh, en Égypte.\n\nLa Fédération tunisienne de football a, de son côté, exprimé sa solidarité avec le peuple égyptien. Elle a également salué le geste des supporters du Club Africain, qui ont manifesté leur soutien aux victimes de cet accident.\n\nLa rencontre entre le Zamalek et le Club Africain se disputera samedi 28 novembre, à 17 heures, heure tunisienne, au stade international du Caire, pour le compte de la première journée du groupe B.\n\nMétéo : ciel nuageux et pluies éparses attendus dans la...\n\nSousse : mandat de dépôt contre le suspect du meurtre...\n\nUne soirée d’hommage à Mohamed Lakhdar Ellala ce vendredi à...\n\nPharmacies d’officine : le SPOT annonce une série d’actions protestataires...\n\nForum économique mondial (WEF) : 217 millions d’emplois créés contre...\n\nThe Fed’s U-turn: tightening returns as inflation broadens\n\nLa Banque de Tunisie réalise un triplé historique en remportant...\n\n3e Biennale de l’Art à Tunis : 260 œuvres exposées...\n\nLe Mövenpick Hotel du Lac Tunis lance les festivités de...",
-      "url": "https://realites.com.tn/fr/club-africain-zamalek-les-tunisiens-sont-arrives-au-caire/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXJ0U3dpSzlwU0ZYelpWSklDMXNPYlVSWE00TmRrSmtSekhjYUdPMW1MNTNEeWlxOEE0Sm9ia25leTYtbkM0djVHbDBsc0lFT0ZOUi04VkFkb3ZYR2NXcDZ3TXI0ZHVRNk10ajFia2xiYVBsVFZQR1ZWZkIzeWpIRm1pQmowV2IyZnR4TjZ3?oc=5",
+      "body": "Le Club Africain est arrivé au Caire, jeudi 26 novembre 2026, en prévision de son match face au Zamalek, prévu samedi 28 novembre, dans le cadre de la première journée de la phase de groupes de la Ligue des champions africaine.\n\nLa délégation tunisienne a atterri en Égypte vers 15 heures, heure tunisienne. Elle comprend l’ensemble de l’effectif, à l’exception des défenseurs Mamadou Diatta et Ammar Abdelhaq.\n\nLe programme prévoit une séance d’entraînement légère après l’arrivée, suivie d’une deuxième séance vendredi à 17 heures, au stade international du Caire, qui accueillera la rencontre.\n\nSur un autre plan, le Zamalek a sollicité la Confédération africaine de football (CAF) pour observer une minute de silence avant le coup d’envoi, en hommage aux victimes de l’incendie survenu mercredi sur le périphérique de Gizeh, en Égypte.\n\nLa Fédération tunisienne de football a, de son côté, exprimé sa solidarité avec le peuple égyptien. Elle a également salué le geste des supporters du Club Africain, qui ont manifesté leur soutien aux victimes de cet accident.\n\nLa rencontre entre le Zamalek et le Club Africain se disputera samedi 28 novembre, à 17 heures, heure tunisienne, au stade international du Caire, pour le compte de la première journée du groupe B.",
+      "url": "https://realites.com.tn/fr/club-africain-zamalek-les-tunisiens-sont-arrives-au-caire/amp/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0pZOTRRV0YxZEQxQnU0SERlSTdjNXMzajJzZXY1MEFESDFmQjlTaUJsVkhMeTN0Y3czSlBIeElGelVtSHdndGpsc0pWTHZGTTUwN25uek5WRGRXSkRrLWFzZmRraldxWjNjdVdhWldGQ2V3eEV2SGpUQ0tZb2VEeFZNcTl6NnBXRE5GMWQzT19LRUE?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -3217,13 +3247,13 @@
       }
     },
     {
-      "id": "85d87b91616c",
-      "feedId": "gnews_ca_fr",
+      "id": "7514bd779a36",
+      "feedId": "gnews_tn_press_fr",
       "title": "Club Africain-Zamalek : les Tunisiens sont arrivés au Caire",
       "summary": "",
-      "body": "Le Club Africain est arrivé au Caire, jeudi 26 novembre 2026, en prévision de son match face au Zamalek, prévu samedi 28 novembre, dans le cadre de la première journée de la phase de groupes de la Ligue des champions africaine.\n\nLa délégation tunisienne a atterri en Égypte vers 15 heures, heure tunisienne. Elle comprend l’ensemble de l’effectif, à l’exception des défenseurs Mamadou Diatta et Ammar Abdelhaq.\n\nLe programme prévoit une séance d’entraînement légère après l’arrivée, suivie d’une deuxième séance vendredi à 17 heures, au stade international du Caire, qui accueillera la rencontre.\n\nSur un autre plan, le Zamalek a sollicité la Confédération africaine de football (CAF) pour observer une minute de silence avant le coup d’envoi, en hommage aux victimes de l’incendie survenu mercredi sur le périphérique de Gizeh, en Égypte.\n\nLa Fédération tunisienne de football a, de son côté, exprimé sa solidarité avec le peuple égyptien. Elle a également salué le geste des supporters du Club Africain, qui ont manifesté leur soutien aux victimes de cet accident.\n\nLa rencontre entre le Zamalek et le Club Africain se disputera samedi 28 novembre, à 17 heures, heure tunisienne, au stade international du Caire, pour le compte de la première journée du groupe B.",
-      "url": "https://realites.com.tn/fr/club-africain-zamalek-les-tunisiens-sont-arrives-au-caire/amp/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0pZOTRRV0YxZEQxQnU0SERlSTdjNXMzajJzZXY1MEFESDFmQjlTaUJsVkhMeTN0Y3czSlBIeElGelVtSHdndGpsc0pWTHZGTTUwN25uek5WRGRXSkRrLWFzZmRraldxWjNjdVdhWldGQ2V3eEV2SGpUQ0tZb2VEeFZNcTl6NnBXRE5GMWQzT19LRUE?oc=5",
+      "body": "Le Club Africain est arrivé au Caire, jeudi 26 novembre 2026, en prévision de son match face au Zamalek, prévu samedi 28 novembre, dans le cadre de la première journée de la phase de groupes de la Ligue des champions africaine.\n\nLa délégation tunisienne a atterri en Égypte vers 15 heures, heure tunisienne. Elle comprend l’ensemble de l’effectif, à l’exception des défenseurs Mamadou Diatta et Ammar Abdelhaq.\n\nLe programme prévoit une séance d’entraînement légère après l’arrivée, suivie d’une deuxième séance vendredi à 17 heures, au stade international du Caire, qui accueillera la rencontre.\n\nSur un autre plan, le Zamalek a sollicité la Confédération africaine de football (CAF) pour observer une minute de silence avant le coup d’envoi, en hommage aux victimes de l’incendie survenu mercredi sur le périphérique de Gizeh, en Égypte.\n\nLa Fédération tunisienne de football a, de son côté, exprimé sa solidarité avec le peuple égyptien. Elle a également salué le geste des supporters du Club Africain, qui ont manifesté leur soutien aux victimes de cet accident.\n\nLa rencontre entre le Zamalek et le Club Africain se disputera samedi 28 novembre, à 17 heures, heure tunisienne, au stade international du Caire, pour le compte de la première journée du groupe B.\n\nMétéo : ciel nuageux et pluies éparses attendus dans la...\n\nSousse : mandat de dépôt contre le suspect du meurtre...\n\nUne soirée d’hommage à Mohamed Lakhdar Ellala ce vendredi à...\n\nPharmacies d’officine : le SPOT annonce une série d’actions protestataires...\n\nForum économique mondial (WEF) : 217 millions d’emplois créés contre...\n\nThe Fed’s U-turn: tightening returns as inflation broadens\n\nLa Banque de Tunisie réalise un triplé historique en remportant...\n\n3e Biennale de l’Art à Tunis : 260 œuvres exposées...\n\nLe Mövenpick Hotel du Lac Tunis lance les festivités de...",
+      "url": "https://realites.com.tn/fr/club-africain-zamalek-les-tunisiens-sont-arrives-au-caire/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXJ0U3dpSzlwU0ZYelpWSklDMXNPYlVSWE00TmRrSmtSekhjYUdPMW1MNTNEeWlxOEE0Sm9ia25leTYtbkM0djVHbDBsc0lFT0ZOUi04VkFkb3ZYR2NXcDZ3TXI0ZHVRNk10ajFia2xiYVBsVFZQR1ZWZkIzeWpIRm1pQmowV2IyZnR4TjZ3?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -3488,7 +3518,7 @@
     },
     {
       "id": "6a7fbb334d57",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Supercoupe de Tunisie : le derby entre le Club Africain et l’Espérance de Tunis fixé au 31 janvier 2027",
       "summary": "",
       "body": "La Fédération Tunisienne de Football (FTF) a annoncé, ce dimanche, que la Supercoupe de Tunisie, qui opposera le Club Africain à l’Espérance Sportive de Tunis, se déroulera le 31 janvier 2027.\n\nCette rencontre mettra aux prises le Club Africain, champion de la saison 2025-2026, et l’Espérance sportive de Tunis, vainqueur de la Coupe de Tunisie lors de la même saison.\n\nPar ailleurs, la FTF a dévoilé le calendrier des rencontres du championnat de Ligue professionnelle 1 jusqu’à la 21e journée.\n\nLa 9e journée est programmée les 28 et 29 novembre 2026.",
@@ -3517,13 +3547,13 @@
       }
     },
     {
-      "id": "f3753765a06a",
+      "id": "c3a14a2c6013",
       "feedId": "gnews_tn_press_fr",
-      "title": "Club Africain-Espérance de Tunis: une immense « dakhla» prévue dans tout le stade de Radès",
+      "title": "Club Africain – Espérance de Tunis : où regarder le derby en direct ce dimanche ?",
       "summary": "",
-      "body": "Les supporters du Club Africain s’apprêtent à marquer le derby de la capitale face à l’Espérance sportive de Tunis par une animation spectaculaire dans les gradins du stade Hamadi-Agrebi de Radès. Une « dakhla » géante, conçue pour couvrir l’ensemble du stade, est annoncée à l’occasion de cette affiche très attendue.\n\nCette animation devrait constituer l’un des temps forts de la rencontre, prévue ce dimanche 22 novembre 2026 à 14h30, pour le compte de la huitième journée aller du championnat de Ligue 1.\n\nSelon les informations relayées avant le match, les supporters clubistes préparent cette mise en scène d’envergure en coordination avec les parties concernées, afin d’en assurer le bon déroulement.\n\nLe derby se disputera au stade Hamadi Agrebi de Radès, où les autorités ont annoncé des mesures particulières pour encadrer l’accès des supporters et fluidifier la circulation aux abords de l’enceinte.",
-      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-une-immense-dakhla-prevue-dans-tout-le-stade-de-rades/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTdIWTEyS1FULWhmczMyQkZ3YzVaUHh3NHE3Y3JpcmFMbUIxWEhlcllRSG5Hd3pPRGlOQXg4Tklzdi1fUE1XbDc0OS1GamlEaFBRRG9JZkJoOEJ6b3JDWHBNSVMwSjEtSVNWZVBXNXNIb0hWRnlUaGloakw2anRheEFqLWZ0ZmhTQXd2RlR2ZW1uSmQtNnR0MDZkTTZ0UW8ydTkwUTNzNEd4aVc2cU1BTEZqSmFVQkIwdXR5dkpFaw?oc=5",
+      "body": "Le derby de la capitale, bien plus qu’un match : l’Espérance et le Club Africain au rendez-vous\n\nKaraté : la Tunisie décroche une médaille d’argent historique à la Coupe du monde par équipes féminines\n\nUne jeune championne d’athlétisme retrouvée morte en\n\nLe monde de l’athlétisme éthiopien est en deuil après la mort de la jeune coureuse\n\nArbitrage : l’Espérance conteste les désignations pour\n\nL’Espérance Sportive de Tunis aurait exprimé des réserves concernant les désignations arbitrales pour sa rencontre\n\nNabil Maâloul : un départ bloqué par\n\nLa décision de se séparer de Nabil Maâloul serait déjà prise, mais les négociations autour\n\nUS Monastir : une campagne solidaire pour\n\nL’Union sportive monastirienne a annoncé le lancement d’une nouvelle campagne solidaire baptisée « PUZZLE 1923\n\nYou cannot copy content of this page",
+      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-ou-regarder-le-derby-en-direct-ce-dimanche/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXR6T2EwTGFOclpZOFpzRTBHZzJHRVRway1BQXMzd1ZBYlVZczkxNElqbUNxRGRQNlA1UjhvdkVVQndKMXZSVmhPcDZub3RxTGhXb3pmWkppaEdFRUVWdHdFNUlrQzdYcXp1bkQwRmo2VWZNTEpud2NzSnRZandVQzAwWTZtRWluVjdlSVRZdmtvdHdld3owOUplZDQwM1F6TTIydlVBVzVENnctM2FjdA?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -3577,13 +3607,13 @@
       }
     },
     {
-      "id": "c3a14a2c6013",
+      "id": "f3753765a06a",
       "feedId": "gnews_tn_press_fr",
-      "title": "Club Africain – Espérance de Tunis : où regarder le derby en direct ce dimanche ?",
+      "title": "Club Africain-Espérance de Tunis: une immense « dakhla» prévue dans tout le stade de Radès",
       "summary": "",
-      "body": "Le derby de la capitale, bien plus qu’un match : l’Espérance et le Club Africain au rendez-vous\n\nKaraté : la Tunisie décroche une médaille d’argent historique à la Coupe du monde par équipes féminines\n\nUne jeune championne d’athlétisme retrouvée morte en\n\nLe monde de l’athlétisme éthiopien est en deuil après la mort de la jeune coureuse\n\nArbitrage : l’Espérance conteste les désignations pour\n\nL’Espérance Sportive de Tunis aurait exprimé des réserves concernant les désignations arbitrales pour sa rencontre\n\nNabil Maâloul : un départ bloqué par\n\nLa décision de se séparer de Nabil Maâloul serait déjà prise, mais les négociations autour\n\nUS Monastir : une campagne solidaire pour\n\nL’Union sportive monastirienne a annoncé le lancement d’une nouvelle campagne solidaire baptisée « PUZZLE 1923\n\nYou cannot copy content of this page",
-      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-ou-regarder-le-derby-en-direct-ce-dimanche/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXR6T2EwTGFOclpZOFpzRTBHZzJHRVRway1BQXMzd1ZBYlVZczkxNElqbUNxRGRQNlA1UjhvdkVVQndKMXZSVmhPcDZub3RxTGhXb3pmWkppaEdFRUVWdHdFNUlrQzdYcXp1bkQwRmo2VWZNTEpud2NzSnRZandVQzAwWTZtRWluVjdlSVRZdmtvdHdld3owOUplZDQwM1F6TTIydlVBVzVENnctM2FjdA?oc=5",
+      "body": "Les supporters du Club Africain s’apprêtent à marquer le derby de la capitale face à l’Espérance sportive de Tunis par une animation spectaculaire dans les gradins du stade Hamadi-Agrebi de Radès. Une « dakhla » géante, conçue pour couvrir l’ensemble du stade, est annoncée à l’occasion de cette affiche très attendue.\n\nCette animation devrait constituer l’un des temps forts de la rencontre, prévue ce dimanche 22 novembre 2026 à 14h30, pour le compte de la huitième journée aller du championnat de Ligue 1.\n\nSelon les informations relayées avant le match, les supporters clubistes préparent cette mise en scène d’envergure en coordination avec les parties concernées, afin d’en assurer le bon déroulement.\n\nLe derby se disputera au stade Hamadi Agrebi de Radès, où les autorités ont annoncé des mesures particulières pour encadrer l’accès des supporters et fluidifier la circulation aux abords de l’enceinte.",
+      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-une-immense-dakhla-prevue-dans-tout-le-stade-de-rades/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTdIWTEyS1FULWhmczMyQkZ3YzVaUHh3NHE3Y3JpcmFMbUIxWEhlcllRSG5Hd3pPRGlOQXg4Tklzdi1fUE1XbDc0OS1GamlEaFBRRG9JZkJoOEJ6b3JDWHBNSVMwSjEtSVNWZVBXNXNIb0hWRnlUaGloakw2anRheEFqLWZ0ZmhTQXd2RlR2ZW1uSmQtNnR0MDZkTTZ0UW8ydTkwUTNzNEd4aVc2cU1BTEZqSmFVQkIwdXR5dkpFaw?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -3848,7 +3878,7 @@
     },
     {
       "id": "511e2b4f7986",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Ligue des champions : Le Club Africain attendu au Caire pour défier le Zamalek",
       "summary": "",
       "body": "Club africainLe Club Africain entamera son parcours en Ligue des champions par un déplacement de taille en Égypte. Les hommes de Bab Jedid se rendront au Caire, le samedi 28 novembre, pour affronter le Zamalek au stade international du Caire, à l’occasion de la première journée de la compétition.\n\nCette affiche inaugurale mettra d’emblée les Clubistes face à un adversaire de premier plan sur la scène africaine. Un premier rendez-vous important pour le représentant tunisien, qui aura à cœur de réussir son entrée en matière et de négocier au mieux ce déplacement face à l’un des poids lourds du football égyptien.",
@@ -3878,7 +3908,7 @@
     },
     {
       "id": "3d8e6d4eeaa8",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Ligue des champions : le Club Africain convié au congrès de la CAF à Abuja",
       "summary": "",
       "body": "Le Club Africain franchit une nouvelle étape sur la scène continentale. La Confédération africaine de football (CAF) a adressé une invitation au président du club de Bab Jedid ,Mohsen Trabelsi, pour prendre part à son congrès, prévu du 19 au 21 novembre à Abuja, au Nigeria.\n\nCette invitation s’inscrit dans le contexte de la participation du Club Africain aux tours qualificatifs de la Ligue des champions, le club figurant parmi les équipes susceptibles de rallier la phase de groupes de la compétition.\n\nUne présence qui témoigne de la place du représentant tunisien dans le paysage continental, alors que les regards clubistes sont désormais tournés vers l’objectif d’une qualification pour la prestigieuse phase de groupes.",
@@ -3901,36 +3931,6 @@
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 0,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "227d7a1934cb",
-      "feedId": "gnews_ca_fr",
-      "title": "Club Africain-Espérance : Après cinq communiqués, la FTF appelle à mettre fin à l’escalade",
-      "summary": "",
-      "body": "La Fédération tunisienne de football est sortie de son silence dimanche 8 novembre, en appelant les clubs à la responsabilité et à l’apaisement. Cette intervention intervient après une succession de prises de position entre l’Espérance Sportive de Tunis et le Club Africain, sur fond de contestation des désignations arbitrales, de critiques de la VAR et d’accusations réciproques. Un différend dont le point de départ remonte à une intervention de l’Espérance concernant l’arbitrage d’un match du Club Africain contre le CA Bizertin.\n\nUne désignation qui ne concernait pas l’Espérance\n\nÀ l’origine de la polémique, les réserves exprimées par l’Espérance auprès de la Direction nationale de l’arbitrage (DNA) au sujet de la désignation de Hosni Naïli pour diriger la rencontre entre le Club Africain et le CA Bizertin (3-2) pour le compte de la 6 ème journée du championnat de Ligue 1. Le club avait également contesté le choix d’Aymen Nasri comme arbitre assistant vidéo (VAR), avant son remplacement par Mohamed Ali Kouria.\n\nPour justifier son intervention, l’Espérance avait invoqué la prestation de ces arbitres lors de son match contre le CS Hammam-Lif, remporté 1-0, estimant que des décisions arbitrales erronées avaient alors été prises à son encontre.\n\nCette démarche a soulevé une question de fond : la désignation concernait une rencontre entre le Club Africain et le CA Bizertin, et relevait des prérogatives de la DNA. Mais l’Espérance, qui n’était pas partie prenante, a néanmoins publiquement exprimé ses réserves sur les choix de l’instance chargée des désignations tout en citant le Club Africain.\n\nLe Club Africain dénonce les pressions sur l’arbitrage\n\nDans son communiqué du 5 novembre, le Club Africain a dénoncé la répétition des erreurs arbitrales lors de plusieurs rencontres , notamment face à l’Union sportive de Ben Guerdane, au CA Bizertin et au Stade Tunisien. Il a estimé que ces décisions avaient affecté ses résultats, son parcours en championnat et le principe d’égalité des chances.\n\nLe club a également mis en garde contre les prises de position publiques de certains clubs au sujet des désignations arbitrales de ses rencontres, considérant qu’elles pouvaient créer des pressions préalables et peser sur l’environnement dans lequel les arbitres sont appelés à officier.\n\nLe comité directeur a demandé à la Fédération et à la DNA de publier la liste des arbitres répondant aux exigences techniques et physiques pour diriger les rencontres de Ligue 1, de clarifier les suites données à ses précédentes réclamations et de procéder à une évaluation des décisions contestées.\n\nDans une nouvelle prise de position publiée le 8 novembre, le Club Africain a estimé que ses protestations n’avaient produit aucun effet tangible . Il a élargi ses critiques à la gestion de la VAR, aux différences de traitement qu’il dit constater entre les clubs et au rôle de certains médias, mettant en cause l’influence de réseaux et de groupes de pression sur le déroulement du championnat.\n\nLe club a notamment évoqué les communiqués répétés de l’Espérance, qu’il a rapprochés de décisions arbitrales controversées ayant, selon lui, pénalisé plusieurs équipes concurrentes.\n\nL’Espérance répond et ressort les dossiers du passé\n\nLa réaction de l’Espérance ne s’est pas fait attendre. Dans son communiqué du 8 novembre, le club s’est dit surpris d’avoir été directement cité par le Club Africain . Il a dénoncé une dégradation du discours sportif et reproché à son voisin de recourir à des insinuations relatives à la sécurité publique et à l’incitation, ainsi qu’à des accusations qu’il juge infondées.\n\nL’Espérance a ensuite remis sur la table plusieurs épisodes controversés de la saison précédente, en évoquant notamment les séquences de VAR désignées par les expressions « Confirmé ya Faraj » et « yeddih wara dhahrou ya Faraj ». Elle a également soulevé des interrogations sur des mouvements financiers, des interventions de la Fédération durant une semaine de derby et des démarches de responsables de l’État en faveur d’un club, selon les termes de son communiqué.\n\nLe club sang et or a aussi contesté les accusations relatives au soutien médiatique dont il bénéficierait, rappelant que certains médias mis en cause avaient également ouvert leurs antennes à des campagnes de collecte de fonds en faveur du Club Africain. Il a enfin interprété la prise de position de son rival comme une possible préparation à de futures contestations autour du calendrier des rencontres, tout en affirmant être habitué aux contraintes liées à ses engagements continentaux.\n\nL’Espérance a conclu en prévenant qu’elle se réservait le droit d’engager des procédures judiciaires contre toute personne diffusant, selon elle, de fausses accusations ou des informations portant atteinte à sa réputation.\n\nLe Club Africain maintient ses accusations\n\nDans sa dernière mise au point, publiée après la réponse de l’Espérance, le Club Africain a considéré que son rival avait évité de répondre aux questions de fond soulevées dans ses précédents communiqués . Il a notamment dénoncé ce qu’il considère comme une prise de position coordonnée de certains médias et pages contre ses intérêts.\n\nLe club a également défendu la légitimité de son titre de champion de la saison précédente, après les insinuations de l’Espérance sur certaines de ses performances passées. Il a appelé les autorités de tutelle et les instances sportives à assumer leurs responsabilités face aux tensions, aux conflits d’intérêts et aux erreurs arbitrales qu’il dénonce.\n\nLa FTF appelle au retour aux instances sportives\n\nC’est dans ce climat que la Fédération tunisienne de football a publié, dimanche soir, un communiqué appelant l’ensemble des clubs affiliés à faire preuve de responsabilité et de retenue . Sans citer nommément l’Espérance ou le Club Africain, elle a invité les équipes à éviter tout ce qui pourrait aggraver les tensions et à privilégier le dialogue.\n\nLa FTF a reconnu le droit des clubs à exprimer leurs positions et à défendre leurs intérêts, mais a insisté sur la nécessité de traiter les différends dans le cadre des institutions et des structures sportives compétentes, conformément aux règlements en vigueur, plutôt que par une multiplication des communiqués et des déclarations médiatiques.\n\nElle a également appelé les dirigeants, joueurs, supporters et journalistes à préserver l’image du football tunisien, avant de réaffirmer qu’elle se tenait à égale distance de tous les clubs et qu’elle entendait garantir l’application de la loi et l’égalité des chances.\n\nUn appel à l’apaisement qui intervient après une séquence de confrontations publiques ayant largement dépassé la seule question des désignations arbitrales. Reste que le communiqué fédéral ne comporte ni annonce de mesure concrète ni réponse aux griefs soulevés par les deux clubs.\n\nDeux Tunisiens expulsés de Libye : La publication de leurs photos interroge !\n\nKairouan : En vidéo, que devient le gigantesque chantier de l’hôpital Roi Salman ?\n\nVignettes impayées : Comment bénéficier de l’amnistie fiscale ?\n\nAssurances en Tunisie : Les bénéfices bondissent de 26,67% en 2025\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
-      "url": "https://www.webdo.tn/fr/actualite/sport/club-africain-esperance-apres-cinq-communiques-la-ftf-appelle-a-mettre-fin-a-lescalade/406852/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1VMOThDTWVHRmtnd3J3QUcxOURWX3Y3aExsd2tTMDZKYjdxUWtPR0tjaS1qUm9kc1VTTkxhSFNpQUdpbUkzTHdlcWFWV25peUJ5blRYeFB1NkpJZE1hYWlvd1BKak1jVFZKQjR5LWEzTS1YME1hVWtfS1FjdDVuUk5kVEdmaDc2ckk0X0FzQVF0UDVfbG9lUDhEX1BWc243dXR3Zzl3VFM4Vmw4UE9TaVhmQ2JZS1Y4MFVqX09QX05QWEgzbjA1T1lNM21maTg?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-11-09T08:00:00.0000000Z",
-      "lang": "fr",
-      "topic": "official",
-      "isVideo": false,
-      "sourceId": "webdo",
-      "sourceName": "Webdo.tn",
-      "sourceNameAr": "ويبدو تونس",
-      "sourceDomain": "webdo.tn",
-      "sourceCategory": "tunisian_press",
-      "score": 71,
-      "verification": "official",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 83,
         "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
@@ -4147,13 +4147,13 @@
       }
     },
     {
-      "id": "9166cb1264f1",
+      "id": "7581c567da05",
       "feedId": "gnews_tn_press_fr",
-      "title": "Le Club Africain retrouve le Stade Tunisien le 3 novembre",
+      "title": "Le report du match Club Africain – PS Sakiet Eddaier en suspens",
       "summary": "",
-      "body": "Le Club Africain affrontera le Stade Tunisien, mardi 3 novembre 2026, à 14h30 , au stade Hédi Enneifer, au Bardo, dans le cadre de la troisième journée de championnat.\n\nInitialement reportée en raison des fortes précipitations qui avaient rendu les conditions de jeu défavorables, cette rencontre a tardé à trouver une nouvelle date en raison du calendrier chargé du Club Africain, engagé parallèlement dans les compétitions continentales.",
-      "url": "https://www.lapresse.tn/2026/10/30/le-club-africain-retrouve-le-stade-tunisien-le-3-novembre/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEdIX0ExY0ZtREhxTHVlbkZsZXVRZ1dObzRidjhKN2VWZXdnSEw4UXFTdGs4dGxwT2NaMmE3X19xQWVQUi1LWGJ3b2I0ZVJ3S3RZSGd3Z2lkRjJPSHg2Yko5a1B0RUtlVjJMS1lmRlB4UkV4eEtfMU9LYUFDLU82Mmc5Y3hrMnpxaC1lbFpkTEM5NjA2bkk4TA?oc=5",
+      "body": "La direction du Club Africain a adressé une demande à la Ligue afin de reporter son match face à la PS Sakiet Eddaier , initialement prévu samedi, à dimanche au stade Taieb Mehiri de sfax.\n\nUne requête qui ne trouve pas, pour le moment, un écho favorable auprès de la direction de la SAK, laquelle refuse ce changement et insiste sur le maintien de la rencontre à sa date initiale.",
+      "url": "https://www.lapresse.tn/2026/10/30/le-report-du-match-club-africain-ps-sakiet-eddaier-en-suspens/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTW15NG9LZ0pHenYtb1lKTnRkSHJzQVRrV3BHTWlsTDk4S3h4eURBdldYOWJ4OUpEQU5QSVdFZVVYb2YwUEZCbDFYS3l1M2R6ellmbkl5d0F5SERzMjBiZmhENEZOUDZlRjNZdWlldkxaUkVGYjdhR25iX1oxWEk5MV9qa1ZaakdnaEZDWEkteHM4R0ZVV2lOZFF5ZjJFQQ?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -4177,13 +4177,13 @@
       }
     },
     {
-      "id": "7581c567da05",
+      "id": "9166cb1264f1",
       "feedId": "gnews_tn_press_fr",
-      "title": "Le report du match Club Africain – PS Sakiet Eddaier en suspens",
+      "title": "Le Club Africain retrouve le Stade Tunisien le 3 novembre",
       "summary": "",
-      "body": "La direction du Club Africain a adressé une demande à la Ligue afin de reporter son match face à la PS Sakiet Eddaier , initialement prévu samedi, à dimanche au stade Taieb Mehiri de sfax.\n\nUne requête qui ne trouve pas, pour le moment, un écho favorable auprès de la direction de la SAK, laquelle refuse ce changement et insiste sur le maintien de la rencontre à sa date initiale.",
-      "url": "https://www.lapresse.tn/2026/10/30/le-report-du-match-club-africain-ps-sakiet-eddaier-en-suspens/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTW15NG9LZ0pHenYtb1lKTnRkSHJzQVRrV3BHTWlsTDk4S3h4eURBdldYOWJ4OUpEQU5QSVdFZVVYb2YwUEZCbDFYS3l1M2R6ellmbkl5d0F5SERzMjBiZmhENEZOUDZlRjNZdWlldkxaUkVGYjdhR25iX1oxWEk5MV9qa1ZaakdnaEZDWEkteHM4R0ZVV2lOZFF5ZjJFQQ?oc=5",
+      "body": "Le Club Africain affrontera le Stade Tunisien, mardi 3 novembre 2026, à 14h30 , au stade Hédi Enneifer, au Bardo, dans le cadre de la troisième journée de championnat.\n\nInitialement reportée en raison des fortes précipitations qui avaient rendu les conditions de jeu défavorables, cette rencontre a tardé à trouver une nouvelle date en raison du calendrier chargé du Club Africain, engagé parallèlement dans les compétitions continentales.",
+      "url": "https://www.lapresse.tn/2026/10/30/le-club-africain-retrouve-le-stade-tunisien-le-3-novembre/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEdIX0ExY0ZtREhxTHVlbkZsZXVRZ1dObzRidjhKN2VWZXdnSEw4UXFTdGs4dGxwT2NaMmE3X19xQWVQUi1LWGJ3b2I0ZVJ3S3RZSGd3Z2lkRjJPSHg2Yko5a1B0RUtlVjJMS1lmRlB4UkV4eEtfMU9LYUFDLU82Mmc5Y3hrMnpxaC1lbFpkTEM5NjA2bkk4TA?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
