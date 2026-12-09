@@ -1,5 +1,5 @@
 window.__CA_NEWS_DATA__ = {
-  "generatedAt": "12/09/2026 18:48:28",
+  "generatedAt": "12/09/2026 20:01:20",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -102,7 +102,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 18:47:44",
+      "publishedAt": "12/09/2026 20:00:26",
       "lang": "ar",
       "topic": "squad",
       "isVideo": false,
@@ -125,7 +125,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 18:47:44",
+      "publishedAt": "12/09/2026 20:00:26",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -148,7 +148,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 18:47:44",
+      "publishedAt": "12/09/2026 20:00:26",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -171,7 +171,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 18:47:44",
+      "publishedAt": "12/09/2026 20:00:26",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -184,6 +184,29 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 100
+    },
+    {
+      "id": "eedc1d049e3a",
+      "title": "Le report du match face à la JS Omrane demandé par le Club Africain",
+      "summary": "",
+      "body": "Le Club Africain a adressé une demande à la commission des compétitions afin de reporter sa rencontre face à la Jeunesse Sportive d’El Omrane, initialement programmée samedi, au dimanche.\n\nCette requête devrait être examinée lors de la réunion du Bureau de la Ligue prévue demain. Toutefois, selon une source proche de la Ligue, une réponse favorable à la demande clubiste paraît peu probable.\n\nSauf changement de dernière minute, la rencontre devrait ainsi être maintenue à sa date initiale, soit le samedi à 14h00.",
+      "url": "https://www.lapresse.tn/2026/12/09/le-report-du-match-face-a-la-js-omrane-demande-par-le-club-africain/",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/09/2026 19:48:00",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "lapresse",
+      "sourceName": "La Presse de Tunisie",
+      "sourceNameAr": "لا بريس التونسية",
+      "sourceDomain": "lapresse.tn",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 92
     },
     {
       "id": "78bcaddad63f",
@@ -413,7 +436,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "d1d6557c4bc4",
@@ -529,29 +552,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 90
-    },
-    {
-      "id": "fbf89de40786",
-      "title": "Ligue 1-J9 : Composition rentrante du Club Africain face à l'Etoile du Sahel",
-      "summary": "Voici la composition rentrante du Club Africain qui affrontera cet après midi l'Etoile du Sahel pour le compte de la 9ème journée de Ligue 1 :...",
-      "body": "Voici la composition rentrante du Club Africain qui affrontera cet après midi l'Etoile du Sahel pour le compte de la 9ème journée de Ligue 1 :\n\nGhaith Yefreni, Houssem Ben Ali, Yassine Bouabid, Ismaila Simpara, Ghaith Zaalouni, Rayane Jebali, Moataz Zaddem, Osama Elsharimi, Philippe Kinzumbi, Rayen Tetego, Sadok Kadida.\n\nCe match aura lieu au stade olympique de Sousse et débutera à 14h00.\n\nInscrivez-vous à notre newsletter",
-      "url": "https://www.kawarji.com/actu-104539-ligue-1-j9-composition-rentrante-du-club-africain-face-a-l-etoile-du-sahel.html",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/09/2026 12:01:00",
-      "lang": "fr",
-      "topic": "squad",
-      "isVideo": false,
-      "sourceId": "kawarji",
-      "sourceName": "Kawarji",
-      "sourceNameAr": "كوارجي",
-      "sourceDomain": "kawarji.com",
-      "sourceCategory": "tunisian_sports",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 99
     },
     {
       "id": "bf9750616789",
@@ -827,7 +827,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 74
     },
     {
       "id": "fdc1b0c1a864",
@@ -1448,7 +1448,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 87
+      "score": 83
     },
     {
       "id": "d09bfd58a8b7",
@@ -1471,7 +1471,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "29f1594b4c5c",
@@ -1494,7 +1494,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "official",
       "featured": false,
       "isManual": false,
-      "score": 94
+      "score": 90
     },
     {
       "id": "a8567c813cd2",
@@ -1517,7 +1517,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 80
+      "score": 76
     },
     {
       "id": "67161b5d5631",
@@ -1540,7 +1540,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 77
+      "score": 73
     },
     {
       "id": "ed8f75459755",
@@ -1819,6 +1819,29 @@ window.__CA_NEWS_DATA__ = {
       "score": 84
     },
     {
+      "id": "9a6fa9c5276a",
+      "title": "Ligue des champions : la composition probable du Club Africain face aux Young Africans",
+      "summary": "",
+      "body": "Le Club Africain devrait procéder à quelques ajustements dans son onze de départ à l’occasion de la réception des Tanzaniens des Young Africans, prévue à 17h00 au stade Hamadi-Agrebi de Radès, pour le compte de la deuxième journée de la phase de groupes de la Ligue des champions africaine.\n\nPar rapport à la précédente rencontre face au Zamalek égyptien, les changements attendus concerneraient principalement le milieu de terrain et le compartiment offensif. Le secteur défensif devrait, en revanche, conserver la même configuration, avec le maintien du dispositif tactique en 4-3-3.\n\nYassine Bouabid devrait ainsi être reconduit dans l’axe de la défense aux côtés d’Ismaïla Simbara. Gaïth Zaalouni conserverait le brassard de capitaine, tandis que Houssem Ben Ali occuperait de nouveau le poste de latéral gauche. Les choix techniques devraient donc porter essentiellement sur l’animation du milieu et de l’attaque, avec notamment une incertitude concernant le poste d’Alain Kanté, susceptible d’être remplacé par Rayane Jebali.\n\nLa composition probable du Club Africain :\n\nMouhib Chemmakh – Houssem Ben Ali – Gaïth Zaalouni – Yassine Bouabid – Ismaïla Simbara – Saïdou Khan – Oussama Chreïmi – Alain Kanté (ou Rayane Jebali) – Philippe Kinzoubi – Titogo – Sadok Guedida.",
+      "url": "https://www.lapresse.tn/2026/12/05/ligue-des-champions-la-composition-probable-du-club-africain-face-aux-young-africans/",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/05/2026 09:37:06",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "lapresse",
+      "sourceName": "La Presse de Tunisie",
+      "sourceNameAr": "لا بريس التونسية",
+      "sourceDomain": "lapresse.tn",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 84
+    },
+    {
       "id": "34d3ecb05574",
       "title": "Club Africain – Young Africans : Nessma et beIN Sports 2 au rendez-vous",
       "summary": "",
@@ -1840,6 +1863,29 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 84
+    },
+    {
+      "id": "69d7b4412fec",
+      "title": "Résultat U.S.Monastir vs Club Africain (4-0) : compositions, classement et statistiques – Ligue 1 tunisienne | All Football",
+      "summary": "",
+      "body": "U.S.Monastir a dominé Club Africain 4-0 au Stade Mustapha Ben Jannet le vendredi 10 mai 2024. Compétition : Ligue 1 tunisienne 2023/24, journée 7.\n\nU.S.Monastir menait 2-0 à la pause.\n\nConditions météo : partiellement nuageux, 21°C.\n\nL'arbitre a distribué 5 cartons jaunes. Avertis : Faissal Mannai (U.S.Monastir) ; Federico Bikoro, Noureddine Farhati, Hamdi Labidi et Ghaith Zaalouni (Club Africain).\n\nStatistiques du match\n\nU.S.Monastir a eu 53 % de possession contre 47 % pour Club Africain, tirs 7-3 (6-0 cadrés), corners 4-2.\n\nCompositions et remplacements\n\nOnze de départ d'U.S.Monastir – Gardien : Bechir Ben Said ; Défenseurs : Mohamed Ali Ben Salem, Hichem Baccar, Fourat Soltani, Naude Zeguei ; Milieux : Moses Orkuma, Faissal Mannai ; Attaquants : Bilel Aït Malek, Ahmed Jafeli, Chiheb Jebali, Louay Trayi.\n\nOnze de départ de Club Africain – Gardien : Noureddine Farhati ; Défenseurs : Adem Taous, Toufik Cherifi, Ghaith Zaalouni ; Milieux : A. Khalil, Rached Arfaoui, Federico Bikoro, Houssem Eddine Souissi, Ghaith Sghaier ; Attaquants : Kingsley Eduwo, Hamdi Labidi.\n\nU.S.Monastir : 10 victoires, 6 nuls et 3 défaites en 19 matchs de Ligue 1 tunisienne 2023/24 jusqu'ici (buts 28-11).\n\nClub Africain : 8 victoires, 6 nuls et 5 défaites en 19 matchs de Ligue 1 tunisienne 2023/24 jusqu'ici (buts 16-15).\n\nConfrontations directes\n\nLors des 5 dernières confrontations avant ce match, U.S.Monastir compte 2 victoires, 1 nul et 2 défaites.\n\nForme avant le match\n\nU.S.Monastir abordait ce match avec 2 victoires et 3 nuls lors de ses 5 derniers matchs (du plus récent au plus ancien : N N V N V).\n\nClub Africain abordait ce match avec 1 victoire, 2 nuls et 2 défaites lors de ses 5 derniers matchs (du plus récent au plus ancien : D N V N D).\n\nQuestions fréquentes\n\nQuel est le score du match U.S.Monastir vs Club Africain ?\n\nU.S.Monastir 4-0 Club Africain, match disputé le 10 mai 2024 (Ligue 1 tunisienne 2023/24, journée 7). Score à la mi-temps : 2-0.\n\nOù s'est joué le match U.S.Monastir vs Club Africain ?\n\nLe match s'est joué au Stade Mustapha Ben Jannet, coup d'envoi à 16h30 GMT.\n\nQuel est le bilan des confrontations entre U.S.Monastir et Club Africain ?\n\nOù voir les temps forts et toutes les statistiques du match U.S.Monastir vs Club Africain ?\n\nL'application All Football propose les buts en vidéo, les notes des joueurs, le direct commenté et toutes les statistiques de ce match, ainsi que les scores en direct de tous les championnats.",
+      "url": "https://m.dongqiudi.com/fr/match/53849988",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/04/2026 18:41:08",
+      "lang": "fr",
+      "topic": "squad",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "懂球帝",
+      "sourceNameAr": "懂球帝",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "rumor",
+      "featured": false,
+      "isManual": false,
+      "score": 66
     },
     {
       "id": "f364f1d90b8d",
@@ -2118,6 +2164,29 @@ window.__CA_NEWS_DATA__ = {
       "score": 78
     },
     {
+      "id": "2d546d263e89",
+      "title": "Club Africain vs Young Africans : compositions probables et dernières nouvelles",
+      "summary": "",
+      "body": "Club Africain reçoit Young Africans au Stade Olympique Hammadi Agrebi pour la 2e journée de la phase de groupes de la CAF Champions League. Les deux équipes se retrouvent déjà sous pression dans le Groupe B : Club Africain est 3e avec 0 point et une différence de buts de -1 (0–1), tandis que Young Africans est 4e avec également 0 point et -1 (1–2). Dans ce contexte, cette affiche ressemble à un premier tournant pour la qualification, et les predicted lineups prennent une importance particulière pour anticiper les rapports de force.\n\n🔥🏆 Quick Bonus for Readers : Mettez votre intellect sportif à profit ! Utilisez le code promo PINBET2026 sur Pin-Up au moment de placer un pari. Les conditions sont simples : placez 1 bet = get 1 Free Bet (up to $10) . Ne manquez pas l’occasion de booster votre bankroll pour le prochain match ! 🎁 👉 Claim Your Free Bet Now ➔\n\nLes dynamiques récentes en compétition domestique et continentale donnent un léger avantage à Young Africans. Leur forme en championnat est solide, avec une série récente « DWWWL » et une attaque prolifique (11 buts marqués sur les 5 derniers matches, soit 2,2 buts par rencontre). Club Africain affiche un bilan plus mitigé (« WDDWL »), avec 5 buts marqués et 4 encaissés sur la même période. Pourtant, les bookmakers penchent nettement pour Club Africain à domicile : une cote de 1.59 pour la victoire à domicile implique une probabilité d’environ 62,8 %, contre 18,6 % pour le nul (3.38) et 18,6 % pour un succès de Young Africans (5.38).\n\nLe modèle de prédiction donne toutefois un scénario bien plus équilibré : 10 % de chances de victoire pour Club Africain, 45 % pour le nul et 45 % pour Young Africans, avec Young Africans désigné comme vainqueur potentiel. Cette divergence entre marché et indices statistiques rend l’analyse des compositions probables et de l’expected starting lineup particulièrement intéressante pour ce match.\n\nClub Africain : dernières nouvelles et expected lineups today\n\nAucun joueur n’est officiellement signalé blessé ou suspendu pour cette rencontre, ce qui signifie que l’entraîneur de Club Africain devrait disposer de l’intégralité de son effectif. No significant absences reported. Le club tunisien reste sur une défaite 0–1 lors de la première journée de groupe, mais sa forme globale récente (séquence « WDDWL ») montre une équipe difficile à battre, souvent solide défensivement (2 clean sheets sur les 5 derniers matches de championnat).\n\nEn phase de groupes, Club Africain a déjà utilisé un dispositif en 4-4-2, et l’on peut s’attendre à une approche similaire : bloc relativement compact, importance des couloirs et d’un double pivot au milieu pour contrôler le rythme. À domicile, avec la pression du résultat et des odds favorables, l’expected lineup devrait être offensif sur les ailes, tout en conservant une base défensive robuste autour de cadres comme Y. Bouabid, déjà très sollicité derrière.\n\nClub Africain : predicted lineups & starting lineup\n\nPredicted Starting XI : GK : C. Abdelmouhib DF : H. Ben Ali, Y. Bouabid, Y. Meriah, G. Mahersi MF : H. Chikhaoui, S. Khan, M. Zaddem, S. Mahmoud FW : B. Srarfi, O. Bouguerra (4-4-2)\n\nDans cette predicted lineup, la présence de Y. Bouabid en défense centrale apparaît incontournable. Son activité défensive (tacles, interceptions, duels gagnés) et son impact dans les duels illustrent son rôle de patron de la ligne arrière, malgré un carton jaune déjà reçu en CAF Champions League. Autour de lui, des profils comme H. Ben Ali et G. Mahersi peuvent apporter à la fois couverture défensive et largeur dans les couloirs.\n\nAu milieu, S. Khan et M. Zaddem offrent un bon compromis entre volume de course et capacité à ressortir proprement le ballon, tandis que S. Mahmoud peut se projeter entre les lignes pour connecter avec le duo offensif. Devant, B. Srarfi et O. Bouguerra représentent une paire complémentaire : l’un capable de décrocher pour participer au jeu, l’autre plus axial pour attaquer la surface. Sans buteur clairement identifié dans les stats de la compétition, Club Africain devra s’appuyer sur la variété de ses milieux et attaquants pour trouver la faille.\n\nYoung Africans : dernières nouvelles et expected lineups today\n\nLà aussi, aucun joueur n’est officiellement listé comme indisponible ou incertain. No significant absences reported. C’est une excellente nouvelle pour Young Africans, qui peut aligner ses meilleurs éléments offensifs après une première journée de groupe décevante (défaite 1–2). Leur forme générale reste toutefois très positive : 3 victoires, 1 nul et 1 défaite sur les 5 derniers matches de championnat, avec une attaque particulièrement dangereuse après la pause (45,45 % des buts marqués entre la 46e et la 60e minute).\n\nLes lineups today côté Young Africans devraient donc refléter cette identité offensive. Le staff dispose de plusieurs atouts mis en lumière par les statistiques : S. Ki et M. Yahya, moteurs du milieu, ainsi que des profils offensifs comme C. Touré et S. Mwalimu, déjà apparus dans les données de buteurs/passeurs. On peut s’attendre à une équipe portée vers l’avant, capable d’augmenter l’intensité en seconde période, tout en restant vigilante sur la transition défensive.\n\nYoung Africans : predicted lineups & starting lineup\n\nPredicted Starting XI : GK : D. Diarra DF : B. Mwamnyeto, M. Hussein, O. Comara, K. Shomari MF : M. Yahya, S. Ki, P. Zouzoua, F. Ngoma FW : P. Shalulile, C. Touré\n\nCette predicted lineup met en avant un socle défensif expérimenté avec B. Mwamnyeto et M. Hussein dans l’axe, épaulés par O. Comara et K. Shomari sur les côtés. L’objectif sera de contenir les courses des ailiers de Club Africain tout en offrant des solutions de relance pour lancer rapidement les transitions.\n\nLe cœur du jeu est le vrai point fort de Young Africans. S. Ki se distingue par sa qualité de passe (34 passes réussies avec une précision très élevée et plusieurs passes clés) et sa capacité à se projeter. À ses côtés, M. Yahya apporte volume, pressing et agressivité, même si cela se traduit déjà par un carton jaune en compétition. Devant, C. Touré, malgré l’absence de but pour l’instant, reste un attaquant de référence, capable de peser sur la défense et de convertir les occasions. P. Shalulile complète le duo en offrant des appels dans la profondeur. En sortie de banc, des profils comme S. Mwalimu ou E. John peuvent dynamiter la fin de match.\n\nImpact des blessés et suspendus\n\nLes deux équipes abordent ce rendez-vous crucial avec un effectif au complet, ce qui renforce l’idée d’un duel tactique à armes égales sur le plan numérique. L’absence de suspensions ou de blessures majeures signifie que les entraîneurs peuvent aligner leur meilleur starting lineup, ajuster leurs predicted lineups en fonction du plan de jeu, et gérer les remplaçants pour influencer le match en seconde période.\n\nClub Africain – Absences :\n\nYoung Africans – Absences :\n\nAnalyse tactique : comment les lineups se répondent\n\nSur le papier, le duel oppose une équipe de Club Africain plutôt prudente, structurée autour d’une base défensive solide et d’un milieu travailleur, à une formation de Young Africans plus expansive, portée par une attaque très efficace dans les dernières rencontres. Les indices de comparaison offensifs sont parlants : l’attaque de Young Africans domine nettement (indice d’attaque 69 contre 31 pour Club Africain), alors que la défense est évaluée à un niveau similaire pour les deux camps.\n\nLa clé résidera dans la capacité de Club Africain à contrôler le tempo et à couper les liaisons entre le milieu créatif de Young Africans (S. Ki, M. Yahya, P. Zouzoua) et le duo offensif. Les Tunisiens devront exploiter les couloirs, où des joueurs comme B. Srarfi et O. Bouguerra peuvent mettre sous pression les latéraux adverses. En face, Young Africans cherchera à hausser le rythme après la pause, zone horaire où ils marquent le plus, en profitant de la moindre baisse physique de la ligne médiane tunisienne. Les transitions rapides, avec C. Touré et éventuellement S. Mwalimu en sortie de banc, pourraient faire très mal à une défense de Club Africain qui a parfois souffert à l’extérieur, même si elle reste globalement solide.\n\nPronostic du match et verdict\n\nLes signaux sont contradictoires : les bookmakers donnent un avantage clair à Club Africain à domicile, avec une probabilité implicite de victoire autour de 63 %. Pourtant, les indices statistiques penchent plutôt vers Young Africans, désigné comme favori par le modèle de prédiction, avec 45 % de chances de victoire contre seulement 10 % pour Club Africain et 45 % pour le nul. La forme récente, la puissance offensive et les données de comparaison globale (indice global 63,8 pour Young Africans contre 36,3 pour Club Africain) renforcent l’idée que l’équipe tanzanienne peut au minimum repartir avec un résultat positif.\n\nDans ce contexte, le scénario le plus plausible semble être un partage des points ou une courte victoire de Young Africans dans un match fermé, avec peu de buts, comme le suggère le conseil « Young Africans et moins de 3,5 buts ». En tenant compte de l’équilibre des forces, de la solidité défensive des deux côtés et de la prudence attendue dans un match déjà décisif pour la qualification, un match nul paraît légèrement sous-estimé par le marché.\n\nRésultat prédit : Club Africain 1–1 Young Africans\n\nComment regarder Club Africain vs Young Africans dans le monde\n\nVoici comment suivre la rencontre et découvrir les official lineups today en direct :\n\nÇa pourrait vous intéresser\n\nES Tunis domine Nouadhibou en CAF Champions League",
+      "url": "https://rdcsport.cd/news/club-africain-vs-young-africans-compositions-probables",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/03/2026 16:01:00",
+      "lang": "fr",
+      "topic": "squad",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "rdcsport.cd",
+      "sourceNameAr": "rdcsport.cd",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 78
+    },
+    {
       "id": "8cdfef936d97",
       "title": "اتفاق تلفزيوني جديد.. الكاف يوافق على خطوة النادي الإفريقي والأهلي طرابلس",
       "summary": "",
@@ -2139,29 +2208,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 73
-    },
-    {
-      "id": "fbda8a9b08d6",
-      "title": "Club Africain vs Young Africans : Analyse et Pronostic pour le Match",
-      "summary": "",
-      "body": "Club Africain reçoit Young Africans au Stade Olympique Hammadi Agrebi le 5 décembre 2026 pour la 2e journée de la phase de groupes de la CAF Champions League. Les deux équipes sont déjà sous pression dans ce Groupe B après avoir perdu leur premier match, et ce duel peut rapidement peser lourd dans la course à la qualification.\n\nAu classement, Club Africain est 3e du Groupe B avec 0 point et une différence de buts de -1 (0 buts marqués, 1 encaissé en 1 match), tandis que Young Africans est 4e, également à 0 point et -1 de différence (1 but marqué, 2 encaissés). Dans ce contexte, ce Club Africain vs Young Africans en CAF Champions League s’annonce comme un véritable match à six points pour relancer leur campagne continentale.\n\n🔥🏆 Quick Bonus for Readers : Mettez votre intellect sportif à profit ! Utilisez le code promo PINBET2026 sur Pin-Up lors de vos paris. Les conditions sont simples : placez 1 bet = get 1 Free Bet (up to $10) . Ne manquez pas l'occasion de booster votre bankroll pour le prochain match ! 🎁 👉 Claim Your Free Bet Now ➔\n\nLes confrontations récentes entre les deux clubs en compétition africaine donnent un léger avantage psychologique à Young Africans, déjà vainqueur à Radès en 2022. Mais les statistiques récentes de forme et les cotes des bookmakers dessinent un scénario plus nuancé, où Club Africain reste favori à domicile, même si les modèles de prédiction penchent plutôt vers Young Africans.\n\nClub Africain vs Young Africans Statistiques clés\n\nClub Africain vs Young Africans — Duel statistique\n\nAprès une journée, la marge est infime entre les deux équipes au classement, mais le détail des chiffres est parlant : Club Africain n’a toujours pas trouvé le chemin des filets dans cette phase de groupes, tandis que Young Africans a au moins ouvert son compteur buts, malgré la défaite inaugurale. Les deux formations ont commencé par un revers, ce qui rend cette deuxième journée déjà décisive pour rester au contact dans ce Groupe B de la CAF Champions League.\n\nSi l’on élargit à leurs 5 derniers matchs de compétition, Young Africans se distingue nettement : 3 victoires, 1 nul, 1 défaite, 11 buts marqués et seulement 4 encaissés, avec une attaque notée à 100 dans les indices comparatifs et une forme globale à 67. Club Africain reste plus irrégulier (forme 53, attaque 50, défense 60), avec 5 buts marqués et 4 concédés. Les Tunisiens compensent toutefois par une meilleure solidité défensive récente à domicile, avec 2 clean sheets recensés dans cette période.\n\nClub Africain vs Young Africans Duels clés\n\nLe duel individuel le plus intéressant oppose deux joueurs offensifs de Young Africans, régulièrement utilisés comme jokers de fin de match : Cheikh Ibrahima C. Touré et S. Mwalimu. Touré a disputé 10 minutes lors du précédent match de CAF Champions League 2026, avec 3 passes réussies (66 % de précision), 3 duels dont 1 gagné, 1 dribble tenté et une note de 6.3. Mwalimu, également entré en jeu pour 10 minutes, a été légèrement plus en vue avec une note de 6.6, 1 tir cadré, 7 passes (57 % de précision) et une présence offensive directe.\n\nCes chiffres montrent que Young Africans dispose de profondeur offensive sur son banc, capable d’apporter du dynamisme dans le dernier quart d’heure. Dans un match qui pourrait se jouer sur des détails et une marge étroite, l’impact de ces remplaçants offensifs pourrait peser face à une équipe de Club Africain qui a parfois du mal à convertir ses temps forts (moyenne de 1 but par match seulement sur les 5 dernières rencontres de compétition).\n\nConfrontations directes : dernières rencontres\n\nLes deux équipes se connaissent bien pour s’être croisées récemment en CAF Confederation Cup. L’historique récent tourne légèrement à l’avantage de Young Africans, qui a su voyager à Radès et tenir le choc à domicile.\n\nClub Africain vs Young Africans Pronostic\n\nLes indicateurs sont partagés. Les pourcentages de probabilité donnent 10 % de chances de victoire à Club Africain, 45 % pour le nul et 45 % pour une victoire de Young Africans. Les indices comparatifs penchent également en faveur des Tanzaniens, avec un total de 63,8 contre 36,3 pour les Tunisiens, et un net avantage offensif (69 contre 31). Pourtant, le marché des paris voit Club Africain favori à domicile, avec une cote de 1.59 pour la victoire, contre 5.38 pour Young Africans et 3.38 pour le nul.\n\nLa dynamique offensive de Young Africans (2,2 buts par match sur les 5 dernières rencontres) et son historique positif face à Club Africain plaident pour un résultat favorable aux visiteurs, mais la prudence s’impose compte tenu de la solidité défensive récente des Tunisiens (2 clean sheets sur cette même période) et de l’enjeu de ce match à Radès. On peut s’attendre à une rencontre fermée, où Young Africans cherchera à frapper en transition, tandis que Club Africain tentera de contrôler le rythme pour enfin lancer sa campagne.\n\nScore prédit : Club Africain 0-1 Young Africans\n\nClub Africain Forme récente\n\nYoung Africans Forme récente\n\nClub Africain Composition probable\n\nAucune composition détaillée n’est disponible, mais les données récentes indiquent que Club Africain a évolué en 4-4-2 sur son dernier match de compétition, avec ce système utilisé une fois. On peut donc s’attendre à une base similaire : un gardien soutenu par une ligne de quatre défenseurs, deux milieux excentrés capables de travailler dans les deux sens et un duo d’attaquants chargé de peser sur la charnière de Young Africans.\n\nCe 4-4-2 offre à Club Africain une bonne couverture défensive — en témoigne le faible nombre de buts encaissés récemment (0,8 par match sur les 5 dernières rencontres) — mais la principale question sera la capacité du duo offensif à convertir les occasions. Avec une moyenne de seulement 1 but marqué par match sur la série récente, l’efficacité devant le but devra clairement s’améliorer pour espérer faire plier la défense tanzanienne.\n\nYoung Africans Composition probable\n\nAucune composition type complète n’est fournie, mais l’utilisation de joueurs offensifs comme C. Touré (attaquant, numéro 9) et S. Mwalimu (attaquant, numéro 30) en sortie de banc laisse penser à une approche flexible, avec la possibilité de renforcer l’attaque en cours de match. Young Africans a déjà montré sa capacité à marquer en rafale entre la 46e et la 60e minute sur ses 5 derniers matchs (forte concentration de buts dans ce créneau).\n\nOn peut donc imaginer une structure initiale prudente, destinée à contenir Club Africain en première période, avant de libérer davantage de forces offensives après la pause. Avec 11 buts marqués sur les 5 derniers matchs et une moyenne de 2,5 buts à l’extérieur sur cette période récente de compétition, Young Africans possède des arguments pour faire mal en transition et sur les phases rapides.\n\nClub Africain Infos équipe\n\nAucune absence significative n’est officiellement rapportée avant cette rencontre. L’entraîneur de Club Africain devrait donc pouvoir s’appuyer sur un groupe au complet pour tenter de renverser la dynamique face à un adversaire qui l’a déjà battu à Radès en 2022.\n\nYoung Africans Infos équipe\n\nLà aussi, aucune indisponibilité majeure n’est signalée. Young Africans arrive avec un effectif a priori au complet, ce qui lui permet de conserver ses options offensives variées, notamment avec des remplaçants capables de faire la différence dans le dernier quart d’heure.\n\nConseils de paris : Club Africain vs Young Africans\n\nTrois angles de mise se dégagent à partir des statistiques, des probabilités et des cotes disponibles.\n\nComment regarder Club Africain vs Young Africans\n\nLa couverture télévisée varie selon les régions. Guide général :\n\nLes cotes sont exactes au moment de la rédaction et peuvent évoluer. Pariez de manière responsable.\n\nÇa pourrait vous intéresser\n\nCAF Champions League : Maghreb Fès et Al Hilal Omdurman font match nul",
-      "url": "https://rdcsport.cd/news/club-africain-vs-young-africans-analyse-pronostic",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/02/2026 16:00:53",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "rdcsport.cd",
-      "sourceNameAr": "rdcsport.cd",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 78
     },
     {
       "id": "2a7b76d8336d",
@@ -2806,52 +2852,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 76
-    },
-    {
-      "id": "60dbd9b96046",
-      "title": "لاعبان تحت المجهر.. الديربي يفتح ملفاً ساخناً في الإفريقي",
-      "summary": "",
-      "body": "لم تمر مواجهة الديربي أمام الترجي الرياضي التونسي مرور الكرام على بعض لاعبي النادي الإفريقي، بعدما أثارت تفاصيل المباراة وأرقام الموسم الحالي تساؤلات بشأن مردود عدد من العناصر، رغم نجاح فريق باب الجديد في الخروج بنقطة التعادل من ملعب غريمه التقليدي.\n\nويبرز اسما أسامة بوقرة وحمزة الخضراوي ضمن اللاعبين الذين سلطت عليهم الأضواء بعد القمة التي انتهت بالتعادل السلبي (0-0)، لكن لأسباب مختلفة، بين الجانب الانضباطي والفاعلية الهجومية.\n\nوتصدر أسامة بوقرة أبرز العناوين المثيرة للجدل، بعدما تعرض للطرد في الدقيقة 70، إثر تدخله على أحد لاعبي الترجي ، ليضطر النادي الإفريقي إلى استكمال الدقائق المتبقية بعشرة لاعبين.\n\nوتكتسب هذه البطاقة الحمراء أهمية إضافية عند النظر إلى أرقام اللاعب قبل الديربي، إذ خاض 3 مباريات في الدوري بمجموع 32 دقيقة، دون تسجيل أي هدف أو تقديم تمريرة حاسمة، وفق البيانات الإحصائية المتاحة.\n\nلاعبا الإفريقي يثيران الجدل بعد الديربي\n\nمن جهته، وجد حمزة الخضراوي نفسه أمام تساؤلات تتعلق بقدرته على مواصلة تقديم الإضافة الهجومية، بعدما توقف رصيده التهديفي عند هدفين في الدوري التونسي ، دون تقديم أي تمريرة حاسمة خلال 339 دقيقة لعب قبل مواجهة الترجي.\n\nواللافت أن هدفي الخضراوي جاءا في مباراة واحدة أمام النادي البنزرتي يوم 29 أكتوبر/تشرين الأول، حين سجل ثنائية خلال 57 دقيقة، في مواجهة انتهت بفوز الإفريقي بنتيجة 3-2.\n\nومنذ تلك الثنائية، لم يتمكن اللاعب من التسجيل خلال مواجهتي الملعب التونسي وساقية الداير، اللتين خاض خلالهما 151 دقيقة دون هز الشباك قبل الديربي.\n\nوبين الطرد الذي تعرض له بوقرة والبحث عن استعادة الفاعلية التهديفية بالنسبة إلى الخضراوي، يجد النادي الإفريقي نفسه مطالباً بمعالجة بعض التفاصيل الفردية، في وقت تتواصل فيه المنافسة على المراكز المتقدمة في الدوري التونسي الممتاز.\n\nوكان التعادل السلبي قد رفع رصيد النادي الإفريقي إلى 14 نقطة، مقابل 17 نقطة للترجي الرياضي التونسي، ليخرج الفريقان بنقطة لكل منهما من قمة العاصمة.",
-      "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D8%A7%D8%B9%D8%A8%D8%A7%D9%86-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D9%85%D9%84%D9%81%D8%A7%D9%8B-%D8%B3%D8%A7%D8%AE%D9%86%D8%A7%D9%8B-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/22/2026 08:00:00",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "verification": "press",
-      "featured": false,
-      "isManual": false,
-      "score": 73
-    },
-    {
-      "id": "ed14bf9c551b",
-      "title": "بيان رسمي من الإفريقي التونسي بشأن تذاكر مباراته مع الزمالك",
-      "summary": "",
-      "body": "أصدر نادي الإفريقي التونسي ، بيانًا رسميًا، لجماهيره، بشأن تذاكر مباراة فريقه الكروي الأول، ضد نادي الزمالك في الجولة الأولى من دور المجموعات لدوري أبطال إفريقيا.\n\nوذكر الإفريقي التونسي في بيانه: \"يُعلم النادي الإفريقي جماهيره الوفية أنّه لم يتلقّ إلى حدّ الآن أيّ معطيات رسمية بخصوص عدد التذاكر المخصّصة لجماهيره، بمناسبة مباراة فريقنا أمام الزمالك المصري، لحساب الجولة الأولى من دور مجموعات دوري أبطال إفريقيا\".\n\nوأضاف البيان: \"في هذا الإطار، يؤكّد النادي أنّه ليس طرفًا، لا من قريب ولا من بعيد، في أيّ ترتيبات أو إجراءات تتعلّق بهذا الموضوع، كما أنّ كلّ ما يتمّ تداوله من أخبار ومعطيات بخصوص التذاكر لا يمثّل موقفًا رسميًا للنادي ولا يصدر عنه\".\n\nواختتم: \"كما يشدّد النادي على أنّ عملية بيع التذاكر وتنظيمها لا تندرج ضمن مشمولاته، باعتباره الفريق الضيف، وهي من اختصاص الفريق المنظّم للمباراة\".\n\nمحمود بسيوني حكما لمباراة الزمالك والجونة في الدوري\n\nعبد الناصر زيدان: الزمالك يخسر قضيته أمام زيزو.. والبيانات تثير الجدل\n\nأحمد موسى: بيراميدز والزمالك قادران على حصد دوري أبطال أفريقيا.. ويطالب بحكام مصريين للقمة",
-      "url": "https://www.elbalad.news/7190785",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/22/2026 08:00:00",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "صدى البلد",
-      "sourceNameAr": "صدى البلد",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
     }
   ]
 };
