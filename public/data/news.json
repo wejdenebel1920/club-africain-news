@@ -1,5 +1,5 @@
 {
-  "generatedAt": "12/09/2026 17:57:11",
+  "generatedAt": "12/09/2026 18:48:28",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -102,7 +102,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 17:56:16",
+      "publishedAt": "12/09/2026 18:47:44",
       "lang": "ar",
       "topic": "squad",
       "isVideo": false,
@@ -125,7 +125,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 17:56:16",
+      "publishedAt": "12/09/2026 18:47:44",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -148,7 +148,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 17:56:16",
+      "publishedAt": "12/09/2026 18:47:44",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -171,7 +171,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 17:56:16",
+      "publishedAt": "12/09/2026 18:47:44",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -347,6 +347,29 @@
       "score": 94
     },
     {
+      "id": "fe90c1413f69",
+      "title": "التعادل الإيجابي يحسم كلاسيكو النجم الساحلي والنادي الافريقي",
+      "summary": "",
+      "body": "حسم التعادل الايجابي قمة مباريات الجولة التاسعة من الرابطة الأولى بين النجم الساحلي وضيفه النادي الافريقي بهدف لمثله.\n\nوافتتح النجم النتيجة عند الدقيقة 20 عبر المهاجم اشرف بن ضياف قبل أن يهدر أسامة عبيد ركلة جزاء للنجم الساحلي في الدقيقة 45.\n\nوقبل نهاية الشوط الاول تمكن النادي الافريقي من تعديل الكفة عبر القائد غيث الزعلوني في الدقيقة 45+3.\n\nيشار الى ان النادي الافريقي منقوص من لقاء ضد شبيبة العمران نهاية هذا الأسبوع بملعب حمادي العقربي برادس.\n\nبعد شهر ونصف من الصيانة..ملعب حمدة العواني يفتح أبوابه من ...\n\nالترجي التونسي يفوز على أمل حمام سوسة ويصعد إلى المركز ...\n\nكريستيان إريكسن يعتزل كرة القدم\n\nالرابطة الأولى: تشكيلة النادي الإفريقي في مواجهة النجم ...\n\nالتشكيلتان الأساسيتان للترجي التونسي وأمل حمام سوسة\n\nحاولا الدخول برفقة 12 امرأة.. الشرطة تتدخل لإخراج نجمي ...\n\nساعات قبل قمّة رابطة الأبطال.. حقيقة حادث حافلة ريال مدريد\n\nدوري أبطال أوروبا: برشلونة يُطيح بالسيتي ويصعد إلى الصدارة ...",
+      "url": "https://www.mosaiquefm.net/amp/ar/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/1539844/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%A8%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/09/2026 15:03:00",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "mosaiquefm",
+      "sourceName": "Mosaïque FM",
+      "sourceNameAr": "موزاييك أف أم",
+      "sourceDomain": "mosaiquefm.net",
+      "sourceCategory": "tunisian_sports",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 100
+    },
+    {
       "id": "bfecf6a784ce",
       "title": "Formation rentrante de l’ES Sahel face au Club Africain",
       "summary": "",
@@ -413,7 +436,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 88
+      "score": 84
     },
     {
       "id": "f0f9ef5b9851",
@@ -436,7 +459,7 @@
       "verification": "official",
       "featured": false,
       "isManual": false,
-      "score": 88
+      "score": 84
     },
     {
       "id": "cfa88eb4e2c6",
@@ -459,7 +482,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 86
+      "score": 82
     },
     {
       "id": "0a1dd04db175",
@@ -482,7 +505,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 86
+      "score": 82
     },
     {
       "id": "11b50c428542",
@@ -505,7 +528,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 94
+      "score": 90
     },
     {
       "id": "fbf89de40786",
@@ -528,7 +551,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 100
+      "score": 99
     },
     {
       "id": "bf9750616789",
@@ -1540,7 +1563,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 81
+      "score": 77
     },
     {
       "id": "9ad4ecaeff8e",
@@ -1563,7 +1586,7 @@
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "85df2cb482d7",
@@ -1586,7 +1609,7 @@
       "verification": "rumor",
       "featured": false,
       "isManual": false,
-      "score": 70
+      "score": 66
     },
     {
       "id": "62e51fa9dfa1",
@@ -1784,29 +1807,6 @@
       "publishedAt": "12/05/2026 09:43:08",
       "lang": "fr",
       "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "lapresse",
-      "sourceName": "La Presse de Tunisie",
-      "sourceNameAr": "لا بريس التونسية",
-      "sourceDomain": "lapresse.tn",
-      "sourceCategory": "tunisian_press",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 84
-    },
-    {
-      "id": "9a6fa9c5276a",
-      "title": "Ligue des champions : la composition probable du Club Africain face aux Young Africans",
-      "summary": "",
-      "body": "Le Club Africain devrait procéder à quelques ajustements dans son onze de départ à l’occasion de la réception des Tanzaniens des Young Africans, prévue à 17h00 au stade Hamadi-Agrebi de Radès, pour le compte de la deuxième journée de la phase de groupes de la Ligue des champions africaine.\n\nPar rapport à la précédente rencontre face au Zamalek égyptien, les changements attendus concerneraient principalement le milieu de terrain et le compartiment offensif. Le secteur défensif devrait, en revanche, conserver la même configuration, avec le maintien du dispositif tactique en 4-3-3.\n\nYassine Bouabid devrait ainsi être reconduit dans l’axe de la défense aux côtés d’Ismaïla Simbara. Gaïth Zaalouni conserverait le brassard de capitaine, tandis que Houssem Ben Ali occuperait de nouveau le poste de latéral gauche. Les choix techniques devraient donc porter essentiellement sur l’animation du milieu et de l’attaque, avec notamment une incertitude concernant le poste d’Alain Kanté, susceptible d’être remplacé par Rayane Jebali.\n\nLa composition probable du Club Africain :\n\nMouhib Chemmakh – Houssem Ben Ali – Gaïth Zaalouni – Yassine Bouabid – Ismaïla Simbara – Saïdou Khan – Oussama Chreïmi – Alain Kanté (ou Rayane Jebali) – Philippe Kinzoubi – Titogo – Sadok Guedida.",
-      "url": "https://www.lapresse.tn/2026/12/05/ligue-des-champions-la-composition-probable-du-club-africain-face-aux-young-africans/",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/05/2026 09:37:06",
-      "lang": "fr",
-      "topic": "caf",
       "isVideo": false,
       "sourceId": "lapresse",
       "sourceName": "La Presse de Tunisie",
@@ -2093,6 +2093,29 @@
       "featured": false,
       "isManual": false,
       "score": 83
+    },
+    {
+      "id": "3d501c252ad1",
+      "title": "Ligue des champions : le Club Africain dos au mur, l’Espérance vise une deuxième victoire",
+      "summary": "",
+      "body": "Battu lors de son entrÃ©e en lice, le Club Africain sera dans l’obligation de rÃ©agir samedi Ã RadÃ¨s face aux Tanzaniens de Young Africans (17h00), tandis que l’EspÃ©rance, forte de son succÃ¨s inaugural face aux Angolais de Wiliete SC (3-0), tentera d’enchaÃ®ner dimanche Ã Nouakchott face au FC Nouadhibou (20h00), Ã l’occasion de la deuxiÃ¨me journÃ©e de la phase de groupes de la Ligue des champions d’Afrique de football.\n\nDans le groupe B, les hommes de Maher Kanzari n’auront d’autre choix que de s’imposer pour effacer leur dÃ©faite face au Zamalek Ã©gyptien (0-1), concÃ©dÃ©e au Caire lors de la premiÃ¨re journÃ©e, et prÃ©server leurs chances de qualification pour les quarts de finale.\n\nLes coÃ©quipiers de Ghaith ZaÃ¢louni pourront compter sur l’avantage du terrain et le soutien de leur public pour renouer avec la victoire, dans la continuitÃ© de leurs performances lors des tours prÃ©liminaires, oÃ¹ ils avaient Ã©liminÃ© les Maliens de Djoliba et les Congolais du TP Mazembe sur le mÃªme score (1-0).\n\nLa mission s’annonce toutefois dÃ©licate face Ã une formation tanzanienne Ã©galement en quÃªte de rachat aprÃ¨s sa dÃ©faite Ã domicile devant le MC Alger (0-1).\n\nSur le plan tactique, le staff technique clubiste devrait privilÃ©gier la maÃ®trise de l’entrejeu, le pressing et la variation du jeu offensif pour parvenir Ã dÃ©stabiliser le bloc adverse. Quelques changements pourraient Ã©galement Ãªtre apportÃ©s au onze de dÃ©part afin de renforcer l’efficacitÃ© offensive. Sadok Kaddida est notamment pressenti pour occuper la pointe de l’attaque Ã la place du Camerounais Tadeos Nkang, tandis que Hamza Khadhraoui et le Congolais Philippe Kinzumbi devraient complÃ©ter le secteur offensif.\n\nLa formation de Bab Jedi, qui reste sur trois rencontres sans inscrire le moindre but, devra Ã©galement retrouver son efficacitÃ© devant les filets pour espÃ©rer dÃ©crocher ses premiers points dans cette phase de groupes.\n\nLa rencontre sera dirigÃ©e par un trio arbitral congolais conduit par Messi Jesse Ovid Nkounkou Mfoutou, assistÃ© de Stephen Dank Stephen Moutsassi Mouyo et Maloundi Chani Yanis. Le Mauritanien Babacar Sarr sera chargÃ© de l’assistance vidÃ©o Ã l’arbitrage (VAR), avec le Marocain Lahcen Azgaou.\n\nDans le groupe A, l’EspÃ©rance abordera son dÃ©placement en Mauritanie avec l’ambition de confirmer son bon dÃ©part et de consolider son leadership. Les hommes de l’Espagnol Pablo Franco chercheront Ã signer une deuxiÃ¨me victoire consÃ©cutive aprÃ¨s leur large succÃ¨s face Ã Wiliete SC (3-0).\n\nLe staff technique devrait miser sur la stabilitÃ© de l’effectif, sans procÃ©der Ã des changements majeurs dans une formation qui a convaincu lors de sa derniÃ¨re sortie continentale. Le technicien espagnol espÃ¨re Ã©galement dÃ©crocher son premier succÃ¨s Ã l’extÃ©rieur depuis sa prise de fonctions, aprÃ¨s deux matches nuls en championnat face au CS Sfaxien et au Club Africain (0-0), ainsi qu’une dÃ©faite devant les Libyens d’Al-Swehly (0-1), en match aller du premier tour prÃ©liminaire de la compÃ©tition.\n\nLes Sang et Or pourront notamment compter sur l’apport de leurs joueurs Ã©trangers, Ã l’image de l’AlgÃ©rien Adam Alilat en dÃ©fense, du PÃ©ruvien Jesus Castillo et de l’Ivoirien Abderrahmane KonatÃ© au milieu de terrain, ainsi que du Marocain Imad Farraj, du BrÃ©silien Lucas Ribeiro et de l’AlgÃ©rien Youssef BelaÃ¯li en attaque. Le milieu tunisien Mohamed Belhaj Mahmoud figure Ã©galement parmi les Ã©lÃ©ments appelÃ©s Ã jouer un rÃ´le important.\n\nL’EspÃ©rance devra nÃ©anmoins faire preuve de vigilance face Ã un adversaire qui a rÃ©ussi Ã tenir en Ã©chec le Petro AtlÃ©tico (0-0) Ã Luanda lors de la premiÃ¨re journÃ©e. Le FC Nouadhibou pourrait notamment s’appuyer sur ses qualitÃ©s athlÃ©tiques et sa rapiditÃ© en contre-attaque, avec des joueurs tels que Yassine Cheikh El Wely, Abdallah Mahmoud et Moustapha Diaw.\n\nLes coÃ©quipiers de Youssef BelaÃ¯li devront ainsi Ã©viter tout relÃ¢chement et afficher le mÃªme engagement que lors de leur prÃ©cÃ©dente sortie pour conforter leur position en tÃªte du groupe. Une nouvelle victoire permettrait Ã©galement Ã l’EspÃ©rance de porter Ã 74 son record de succÃ¨s en phase de groupes de la Ligue des champions.\n\nLa rencontre sera dirigÃ©e par un corps arbitral ivoirien conduit par ClÃ©ment Franklin Kpan, assistÃ© d’Adou Hermann DÃ©sirÃ© N’Goh et de Kouabinan Prosper Adioman. Le Soudanais Abdelaziz Yasser Ahmed Abdelaziz officiera Ã la VAR, avec l’assistance du Libyen Abdelrazak Ahmed.",
+      "url": "https://directinfo.webmanagercenter.com/2026/12/04/ligue-des-champions-le-club-africain-dos-au-mur-lesperance-vise-une-deuxieme-victoire/",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/04/2026 10:01:14",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Webmanagercenter",
+      "sourceNameAr": "Webmanagercenter",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 78
     },
     {
       "id": "8cdfef936d97",
@@ -2578,29 +2601,6 @@
       "score": 71
     },
     {
-      "id": "19dccec11606",
-      "title": "النادي الإفريقي يستعيد ورقة مهمة قبل مواجهة الزمالك",
-      "summary": "",
-      "body": "تلقى النادي الإفريقي التونسي أخبارا سارة قبل أن يطير إلى العاصمة المصرية القاهرة لمواجهة الزمالك، يوم السبت 28 نوفمبر/ تشرين الثاني 2026، ضمن الجولة الأولى من دور المجموعات لمسابقة دوري أبطال أفريقيا .\n\nوتأكد تعافي لاعب خط الوسط البوركيني آلان كانتي من الإصابة العضلية التي حرمته من المشاركة في ديربي العاصمة أمام الترجي الرياضي في التعادل السلبي مؤخرا في الدوري التونسي.\n\nوأصبح كانتي جاهزا للعودة إلى حسابات الجهاز الفني بقيادة المدرب ماهر الكنزاري، بعد تعافيه من الإصابة العضلية التي أبعدته عن مواجهة الترجي ضد الإفريقي، يوم الأحد الماضي.\n\nوكان غياب اللاعب مؤثرا في حسابات الجهاز الفني، بالنظر إلى دوره في وسط الملعب، وحاجة الفريق إلى خيارات إضافية في مرحلة مهمة من الموسم، تجمع بين المنافسات المحلية والقارية.\n\nكانتي يمنح الكنزاري خيارا إضافيا\n\nتمثل عودة ألان كانتي إضافة مهمة للنادي الإفريقي، بالنظر إلى حاجة الفريق إلى امتلاك خيارات متعددة في خط الوسط، خصوصا أمام منافس يمتلك خبرة كبيرة في المسابقات القارية بحجم الزمالك بطل مصر.\n\nويمنح تعافي اللاعب مدربه ماهر الكنزاري إمكانية الاستفادة من خدماته في ضبط التوازن بين الواجبات الدفاعية وبناء الهجمات، في انتظار تحديد مدى جاهزيته البدنية والفنية للمشاركة أساسيا أو الاحتفاظ به ضمن البدلاء.\n\nوتأتي عودته في توقيت يحتاج فيه الفريق التونسي إلى أفضل عناصره قبل بداية مشواره في مجموعة قوية تضم أيضا مولودية الجزائر ويانغ أفريكانز التنزاني.\n\nالإفريقي يضبط رحلة القاهرة\n\nمن المنتظر أن يسافر وفد النادي الإفريقي إلى القاهرة يوم الخميس المقبل 26 نوفمبر؛ استعدادا لمواجهة الزمالك المقررة يوم السبت على ملعب القاهرة الدولي.\n\nوتنطلق المباراة في الساعة 5.00 مساء بتوقيت تونس، 6.00 مساء بتوقيت القاهرة، 7.00 بتوقيت مكة المكرمة، في مواجهة تمثل اختبارا مهما لطموحات ممثل كرة القدم التونسية في بداية مشواره بدور المجموعات.\n\nويسعى النادي الإفريقي إلى تحقيق بداية إيجابية خارج قواعده، في مجموعة لن تكون مهمتها سهلة، خصوصا مع وجود الزمالك ومولودية الجزائر ويانغ أفريكانز، ما يجعل حصد النقاط منذ الجولات الأولى عاملا مهما في حسابات التأهل.",
-      "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%88%D8%B1%D9%82%D8%A9-%D9%85%D9%87%D9%85%D8%A9-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/24/2026 17:31:36",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 77
-    },
-    {
       "id": "6e506acba142",
       "title": "Zamalek – Club Africain : 2 000 billets pour les supporters clubistes au Caire",
       "summary": "",
@@ -2641,10 +2641,10 @@
       "sourceNameAr": "365Scores",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "verified",
+      "verification": "rumor",
       "featured": false,
       "isManual": false,
-      "score": 70
+      "score": 66
     },
     {
       "id": "bfcca4b590a6",
@@ -2739,11 +2739,11 @@
       "score": 76
     },
     {
-      "id": "c3a14a2c6013",
-      "title": "Club Africain – Espérance de Tunis : où regarder le derby en direct ce dimanche ?",
+      "id": "f3753765a06a",
+      "title": "Club Africain-Espérance de Tunis: une immense « dakhla» prévue dans tout le stade de Radès",
       "summary": "",
-      "body": "Le derby de la capitale, bien plus qu’un match : l’Espérance et le Club Africain au rendez-vous\n\nKaraté : la Tunisie décroche une médaille d’argent historique à la Coupe du monde par équipes féminines\n\nConférence de presse de la 37e édition\n\nÀ quatre jours du coup d’envoi, la conférence de presse de la 37e édition des\n\nLa BIAT organise une série d’évènements pour\n\nDans le cadre de son engagement en faveur du développement durable, la BIAT a organisé\n\nL’étoile face au champion en titre :\n\nA l’heure d’affronter le Club Africain, l’Etoile Sportive du Sahel se présente avec un moral\n\nLe CA à l’assaut de l’ESS :\n\nEntre la gestion de la fatigue post-compétition continentale et la nécessité de prendre des points\n\nYou cannot copy content of this page",
-      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-ou-regarder-le-derby-en-direct-ce-dimanche/",
+      "body": "Les supporters du Club Africain s’apprêtent à marquer le derby de la capitale face à l’Espérance sportive de Tunis par une animation spectaculaire dans les gradins du stade Hamadi-Agrebi de Radès. Une « dakhla » géante, conçue pour couvrir l’ensemble du stade, est annoncée à l’occasion de cette affiche très attendue.\n\nCette animation devrait constituer l’un des temps forts de la rencontre, prévue ce dimanche 22 novembre 2026 à 14h30, pour le compte de la huitième journée aller du championnat de Ligue 1.\n\nSelon les informations relayées avant le match, les supporters clubistes préparent cette mise en scène d’envergure en coordination avec les parties concernées, afin d’en assurer le bon déroulement.\n\nLe derby se disputera au stade Hamadi Agrebi de Radès, où les autorités ont annoncé des mesures particulières pour encadrer l’accès des supporters et fluidifier la circulation aux abords de l’enceinte.",
+      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-une-immense-dakhla-prevue-dans-tout-le-stade-de-rades/",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -2762,11 +2762,11 @@
       "score": 80
     },
     {
-      "id": "f3753765a06a",
-      "title": "Club Africain-Espérance de Tunis: une immense « dakhla» prévue dans tout le stade de Radès",
+      "id": "c3a14a2c6013",
+      "title": "Club Africain – Espérance de Tunis : où regarder le derby en direct ce dimanche ?",
       "summary": "",
-      "body": "Les supporters du Club Africain s’apprêtent à marquer le derby de la capitale face à l’Espérance sportive de Tunis par une animation spectaculaire dans les gradins du stade Hamadi-Agrebi de Radès. Une « dakhla » géante, conçue pour couvrir l’ensemble du stade, est annoncée à l’occasion de cette affiche très attendue.\n\nCette animation devrait constituer l’un des temps forts de la rencontre, prévue ce dimanche 22 novembre 2026 à 14h30, pour le compte de la huitième journée aller du championnat de Ligue 1.\n\nSelon les informations relayées avant le match, les supporters clubistes préparent cette mise en scène d’envergure en coordination avec les parties concernées, afin d’en assurer le bon déroulement.\n\nLe derby se disputera au stade Hamadi Agrebi de Radès, où les autorités ont annoncé des mesures particulières pour encadrer l’accès des supporters et fluidifier la circulation aux abords de l’enceinte.",
-      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-une-immense-dakhla-prevue-dans-tout-le-stade-de-rades/",
+      "body": "Le derby de la capitale, bien plus qu’un match : l’Espérance et le Club Africain au rendez-vous\n\nKaraté : la Tunisie décroche une médaille d’argent historique à la Coupe du monde par équipes féminines\n\nConférence de presse de la 37e édition\n\nÀ quatre jours du coup d’envoi, la conférence de presse de la 37e édition des\n\nLa BIAT organise une série d’évènements pour\n\nDans le cadre de son engagement en faveur du développement durable, la BIAT a organisé\n\nL’étoile face au champion en titre :\n\nA l’heure d’affronter le Club Africain, l’Etoile Sportive du Sahel se présente avec un moral\n\nLe CA à l’assaut de l’ESS :\n\nEntre la gestion de la fatigue post-compétition continentale et la nécessité de prendre des points\n\nYou cannot copy content of this page",
+      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-ou-regarder-le-derby-en-direct-ce-dimanche/",
       "thumbnail": "",
       "images": [],
       "videos": [],

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:57:11.9740472+00:00",
+  "generatedAt": "2026-12-09T18:48:28.4285064+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -64,7 +64,7 @@
       "lang": "ar",
       "ok": true,
       "fetchedCount": 100,
-      "keptCount": 74,
+      "keptCount": 76,
       "usedCache": false,
       "discoveredUrl": null,
       "error": null
@@ -272,7 +272,7 @@
       "D": 80,
       "B": 85,
       "baseScore": 89,
-      "articleCount": 0
+      "articleCount": 1
     },
     {
       "id": "kawarji",
@@ -362,7 +362,7 @@
       "D": 88,
       "B": 82,
       "baseScore": 85,
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "lapresse",
@@ -380,7 +380,7 @@
       "D": 82,
       "B": 92,
       "baseScore": 84,
-      "articleCount": 26
+      "articleCount": 25
     },
     {
       "id": "kapitalis",
@@ -596,7 +596,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 16
+      "articleCount": 17
     },
     {
       "id": "google_news_ar",
@@ -647,7 +647,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-09T17:56:16.2243700Z",
+      "publishedAt": "2026-12-09T18:47:44.4102016Z",
       "lang": "ar",
       "topic": "squad",
       "isVideo": false,
@@ -677,7 +677,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-09T17:56:16.2051176Z",
+      "publishedAt": "2026-12-09T18:47:44.3803256Z",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -707,7 +707,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-09T17:56:16.1936653Z",
+      "publishedAt": "2026-12-09T18:47:44.3665632Z",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -737,7 +737,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-09T17:56:16.1784429Z",
+      "publishedAt": "2026-12-09T18:47:44.3440280Z",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -967,6 +967,36 @@
       }
     },
     {
+      "id": "fe90c1413f69",
+      "feedId": "gnews_ca_ar",
+      "title": "التعادل الإيجابي يحسم كلاسيكو النجم الساحلي والنادي الافريقي",
+      "summary": "",
+      "body": "حسم التعادل الايجابي قمة مباريات الجولة التاسعة من الرابطة الأولى بين النجم الساحلي وضيفه النادي الافريقي بهدف لمثله.\n\nوافتتح النجم النتيجة عند الدقيقة 20 عبر المهاجم اشرف بن ضياف قبل أن يهدر أسامة عبيد ركلة جزاء للنجم الساحلي في الدقيقة 45.\n\nوقبل نهاية الشوط الاول تمكن النادي الافريقي من تعديل الكفة عبر القائد غيث الزعلوني في الدقيقة 45+3.\n\nيشار الى ان النادي الافريقي منقوص من لقاء ضد شبيبة العمران نهاية هذا الأسبوع بملعب حمادي العقربي برادس.\n\nبعد شهر ونصف من الصيانة..ملعب حمدة العواني يفتح أبوابه من ...\n\nالترجي التونسي يفوز على أمل حمام سوسة ويصعد إلى المركز ...\n\nكريستيان إريكسن يعتزل كرة القدم\n\nالرابطة الأولى: تشكيلة النادي الإفريقي في مواجهة النجم ...\n\nالتشكيلتان الأساسيتان للترجي التونسي وأمل حمام سوسة\n\nحاولا الدخول برفقة 12 امرأة.. الشرطة تتدخل لإخراج نجمي ...\n\nساعات قبل قمّة رابطة الأبطال.. حقيقة حادث حافلة ريال مدريد\n\nدوري أبطال أوروبا: برشلونة يُطيح بالسيتي ويصعد إلى الصدارة ...",
+      "url": "https://www.mosaiquefm.net/amp/ar/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/1539844/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%A8%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyARBVV95cUxNQ3FDSklBaU15MHNMT1ZqcnRnTzFOaXJBTTdUZGl4eU04OVlKdkwxclQzMXEwbGpyWjFjUGs1aG9FQTdtc2g3XzV6TGFVWEhNRHBmSmdtT2swSmExTERjX3pwTlNqR1RrNVdRQVVjOU9oTjd0RHpRYW9yQzRZcVNBcUZDcklhT1RiQXFTWWdEdWJJZnJHSDlGR0ExczAxUFlPVlIyZ2hrOXE5dENkZTZoc2NRZzE0aDAtbDhqOFgyUmlWUnlENHhLdUxEMW43SWJFbjdrYTUwNDR0QXBHR2U2Q0I3YnVJNkJZYjlkWGpTZ1JhR24xSURYMEpmT1drLUY2SlRqbV90ekV1YUt5cW91S2lldnpVVC1Yd3RDTEJkdFRxNlktUHlXaGtUWmhZS2V0cVFfbExCU1NJd0Rpa3B6VHEwbFR3cHlyMFd4UEtFdFM1YkdRMHJEcTN0dC12OFNYN1p3dnVzYTN4akJWd1pIVEhuMjJkVERIeDZWNHRxenB0RFFGRUlYZEpVSFpwY20zYVF0NG1QTGdNaWpBOF9qYlFkMzhib2lGZzMyaTlrYW9RdWMwTlVGYV83a0J4eUpPRXBmdGZ6TjFjaWd4OGtCUk54bDBVZHRIOXBxR2pfYjJqdlZ3bFBOUEc4Y1lCM2ZrVV9wR3IzdTdIU1hIZ1R1UWg3UFFwYkNfalZUVVJvV1BoSnhJNlRHWXUzem9QT2ZaaXE5bldQRTJKSXZwWFVmZ0JxN2E5Q3ZMb3BDOTUtbU9hRW5feVU3aw?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-12-09T15:03:00.0000000Z",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "mosaiquefm",
+      "sourceName": "Mosaïque FM",
+      "sourceNameAr": "موزاييك أف أم",
+      "sourceDomain": "mosaiquefm.net",
+      "sourceCategory": "tunisian_sports",
+      "score": 100,
+      "verification": "verified",
+      "corroborationCount": 4,
+      "scoreBreakdown": {
+        "baseScore": 89,
+        "corroborationBonus": 12,
+        "freshnessDelta": 4,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "bfecf6a784ce",
       "feedId": "gnews_ca_fr",
       "title": "Formation rentrante de l’ES Sahel face au Club Africain",
@@ -1028,7 +1058,7 @@
     },
     {
       "id": "d1d6557c4bc4",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Étoile du Sahel – Club Africain : où suivre le classique en direct aujourd’hui ?",
       "summary": "",
       "body": "La chaîne qatarie Al Kass a annoncé la retransmission du classique opposant l’Étoile Sportive du Sahel au Club Africain, une affiche très attendue du championnat tunisien.\n\nCe duel entre deux grandes formations du football national s’annonce particulièrement disputé, les deux équipes étant déterminées à décrocher la victoire et à s’imposer dans ce nouveau chapitre de leur rivalité historique.\n\nLes supporters des deux clubs pourront suivre cette rencontre en direct sur les chaînes qataries Al Kass, qui assureront sa retransmission télévisée.",
@@ -1046,13 +1076,13 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 88,
+      "score": 84,
       "verification": "verified",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 0,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1076,13 +1106,13 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 88,
+      "score": 84,
       "verification": "official",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 0,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1106,13 +1136,13 @@
       "sourceNameAr": "Webmanagercenter",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 86,
+      "score": 82,
       "verification": "verified",
       "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 4,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1136,13 +1166,13 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 86,
+      "score": 82,
       "verification": "verified",
       "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 4,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1166,13 +1196,13 @@
       "sourceNameAr": "Tunisie Telegraph",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 94,
+      "score": 90,
       "verification": "verified",
       "corroborationCount": 4,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1196,13 +1226,13 @@
       "sourceNameAr": "كوارجي",
       "sourceDomain": "kawarji.com",
       "sourceCategory": "tunisian_sports",
-      "score": 100,
+      "score": 99,
       "verification": "verified",
       "corroborationCount": 3,
       "scoreBreakdown": {
         "baseScore": 87,
         "corroborationBonus": 12,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -2108,7 +2138,7 @@
     },
     {
       "id": "4357d02c9236",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Ligue des champions : Le Club Africain relance sa campagne",
       "summary": "",
       "body": "<!-- wp:paragraph -->\n\n<p><strong>Longtemps mis sous pression par les Tanzaniens, le Club Africain a arraché une victoire précieuse (1-0), samedi à Radès, grâce à un penalty de Ghaith Zaalouni. Un succès qui permet aux Clubistes de rejoindre provisoirement le MC Alger au classement du groupe B.</strong></p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Le Club Africain a décroché sa première victoire dans la phase de groupes de la Ligue des champions africaine en venant à bout de Young Africans (1-0), samedi 5 décembre, au stade Hamadi Agrebi de Radès. Un résultat important pour les hommes de Maher Kanzari, qui ont dû s'employer pour préserver leur avantage face à une formation tanzanienne particulièrement dangereuse.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>La première période a été globalement à l'avantage des visiteurs. Plus entreprenants, les joueurs de Young Africans ont multiplié les offensives et se sont procuré plusieurs situations intéressantes, sans toutefois parvenir à tromper la vigilance du gardien clubiste Chamekh.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>En face, le Club Africain a éprouvé des difficultés à construire ses offensives. Les tentatives de Ghaith Zaalouni et de Kanté n'ont pas véritablement inquiété la défense adverse. Les deux équipes ont regagné les vestiaires sur un score nul et vierge.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"anchor\":\"h-le-poteau-sauve-les-clubistes-a-deux-reprises\"} -->\n\n<h2 id=\"h-le-poteau-sauve-les-clubistes-a-deux-reprises\" class=\"wp-block-heading\">Le poteau sauve les Clubistes à deux reprises</h2>\n\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n\n<p>Au retour de la pause, les Tanzaniens ont poursuivi sur le même rythme et ont frôlé l'ouverture du score à deux reprises. Le montant des cages clubistes s'est interposé aux 50e et 63e minutes, évitant au représentant tunisien de se retrouver en difficulté.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Young Africans a également manqué une occasion sur une tête qui n'a pas trouvé le cadre à la 56e minute. À ce moment de la rencontre, les visiteurs semblaient avoir les arguments pour faire basculer le match.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Mais le scénario a changé à la suite d'une intervention de la VAR. Après examen d'une main dans la surface tanzanienne, l'arbitre a désigné le point de penalty en faveur du Club Africain.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Ghaith Zaalouni s'est présenté devant le ballon et a transformé la sanction, donnant l'avantage aux siens à la 72e minute (1-0).</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"anchor\":\"h-une-victoire-a-preserver-jusqu-au-bout\"} -->\n\n<h2 id=\"h-une-victoire-a-preserver-jusqu-au-bout\" class=\"wp-block-heading\">Une victoire à préserver jusqu'au bout</h2>\n\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n\n<p>Mené au score, Young Africans a tenté de réagir et de revenir dans la partie. Les Tanzaniens ont notamment obtenu une nouvelle situation dangereuse à la 81e minute, sans parvenir à concrétiser.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>La fin de rencontre a également été marquée par l'expulsion du gardien de Young Africans, Djigui Diarra, dans le temps additionnel (90e+6).</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Malgré les difficultés rencontrées durant une bonne partie du match, le Club Africain a conservé son avantage jusqu'au coup de sifflet final. Trois points précieux qui lui permettent de rester dans la course à la qualification.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Au classement du groupe B, le Zamalek occupe la première place avec six points. Le Club Africain rejoint le MC Alger avec trois points, tandis que Young Africans ferme la marche sans la moindre unité.</p>\n\n<!-- /wp:paragraph -->\n\n<blockquote class=\"wp-block-quote\"><!-- wp:quote -->\n\n<blockquote class=\"wp-block-quote\"><!-- wp:paragraph -->\n\n<p><strong>Lire aussi :</strong></p>\n\n<!-- /wp:paragraph -->\n\n<ul class=\"wp-block-list\"><!-- wp:list-item {\"fontSize\":\"medium\"} -->\n\n<li class=\"has-medium-font-size\"><a href=\"https://www.webdo.tn/fr/actualite/sport/club-africain-young-africans-kanzari-reclame-un-sans-faute-a-domicile/408173/\">Club Africain – Young Africans : Kanzari réclame un sans-faute à domicile</a></li>\n\n<!-- /wp:list-item --></ul>\n\n<!-- /wp:list --></blockquote>\n\n<!-- /wp:quote --></blockquote>",
@@ -2258,7 +2288,7 @@
     },
     {
       "id": "c492cb4c7a01",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Club Africain – Young Africans : les deux équipes se neutralisent à la pause",
       "summary": "",
       "body": "Le Club Africain et Young Africans se sont quittés sur un score vierge (0-0) à l’issue de la première période, au stade olympique de Radès, pour le compte de leur confrontation continentale.\n\nAu terme de 45 premières minutes, aucune des deux formations n’est parvenue à prendre l’avantage. Tout reste donc à faire en seconde période pour les Clubistes, appelés à trouver les solutions nécessaires afin de faire la différence et décrocher un résultat positif.",
@@ -2348,7 +2378,7 @@
     },
     {
       "id": "33f651b524e3",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Ligue des champions : le Club Africain fait plier Young Africans sur penalty",
       "summary": "",
       "body": "Longtemps bousculé, le Club Africain a décroché un succès précieux face aux Tanzaniens de Young Africans (1-0), ce samedi au stade Hamadi-Agrebi de Radès, pour le compte de la 2e journée de la phase de groupes de la Ligue des champions africaine.\n\nLa première période a été largement à l’avantage des visiteurs, qui se sont créé plusieurs situations dangereuses sans parvenir à cadrer avec précision les buts gardés par Chamekh. De leur côté, les Clubistes, peu entreprenants, n’ont guère inquiété l’adversaire malgré les tentatives de Ghaith Zaalouni et de Kanté. À la pause, le tableau d’affichage restait vierge.\n\nÀ la reprise, les Tanzaniens ont accentué leur pression. Le poteau a sauvé par deux fois le club de Bab Jedid, aux 50e et 63e minutes, tandis qu’une tête non cadrée à la 56e a privé les visiteurs d’une autre belle occasion.\n\nAlors que l’ouverture du score semblait leur tendre les bras, la rencontre a basculé. À la 68e minute, après consultation de la VAR, l’arbitre a accordé un penalty au Club Africain pour une main dans la surface. Ghaith Zaalouni ne s’est pas fait prier et l’a transformé à la 71e.\n\nYoung Africans a tenté de réagir, se montrant encore menaçant à la 81e minute, mais sans réussir à trouver la faille. Les Clubistes ont tenu bon jusqu’au coup de sifflet final et empoché trois points importants dans la course à la qualification.\n\nDans le groupe B, le Zamalek reste en tête avec six points. Le Club Africain rejoint provisoirement le MC Alger avec trois unités, alors que Young Africans ne compte encore aucun point.",
@@ -2516,13 +2546,13 @@
       "sourceNameAr": "بي إن سبورتس",
       "sourceDomain": "beinsports.com",
       "sourceCategory": "international",
-      "score": 81,
+      "score": 77,
       "verification": "verified",
       "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 85,
         "corroborationBonus": 4,
-        "freshnessDelta": -8,
+        "freshnessDelta": -12,
         "rumorPenalty": 0
       }
     },
@@ -2546,13 +2576,13 @@
       "sourceNameAr": "Webmanagercenter",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 82,
+      "score": 78,
       "verification": "verified",
       "corroborationCount": 8,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
-        "freshnessDelta": -8,
+        "freshnessDelta": -12,
         "rumorPenalty": 0
       }
     },
@@ -2576,13 +2606,13 @@
       "sourceNameAr": "اليوم السابع",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
+      "score": 66,
       "verification": "rumor",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": -8,
+        "freshnessDelta": -12,
         "rumorPenalty": 0
       }
     },
@@ -2678,7 +2708,7 @@
     },
     {
       "id": "c7b0129eed1c",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Où voir le match Club Africain – Young Africans en direct ce samedi ?",
       "summary": "",
       "body": "Le Club Africain retrouve la scène continentale ce samedi 5 décembre 2026 avec la réception des Tanzaniens de Young Africans, pour le compte de la deuxième journée de la phase de groupes de la Ligue des champions de la CAF. La rencontre, prévue à 17h00 au stade Hamadi-Agrebi de Radès, sera retransmise en direct sur beIN Sports 2 ainsi que sur Nessma El Jadida, sur son réseau terrestre. Après une entrée en matière difficile face au Zamalek égyptien, le club de Bab Jedid aborde ce deuxième rendez-vous avec l’ambition de décrocher ses premiers points dans cette phase de groupes. Un résultat positif serait important pour relancer sa campagne africaine et préserver ses chances dans la course à la qualification. En face, Young Africans se présente également avec la volonté de se reprendre après sa défaite lors de la première journée face au MC Alger. Les deux formations sont donc à la recherche de leur première victoire dans le groupe B, ce qui confère à cette confrontation un intérêt particulier. Les supporters pourront suivre la rencontre sur beIN Sports 2, qui assurera la retransmission télévisée. Nessma El Jadida proposera également le match en direct sur son réseau terrestre, avec un dispositif spécial comprenant un plateau d’avant-match, des analyses, des interviews et des séquences en coulisses. Le coup d’envoi est fixé à 17h00, heure tunisienne, au stade Hamadi-Agrebi de Radès. C’est donc un rendez-vous important pour le Club Africain, appelé à profiter de l’avantage du terrain et du soutien de son public pour renouer avec la victoire sur la scène africaine.",
@@ -2857,36 +2887,6 @@
       }
     },
     {
-      "id": "9a6fa9c5276a",
-      "feedId": "gnews_tn_press_fr",
-      "title": "Ligue des champions : la composition probable du Club Africain face aux Young Africans",
-      "summary": "",
-      "body": "Le Club Africain devrait procéder à quelques ajustements dans son onze de départ à l’occasion de la réception des Tanzaniens des Young Africans, prévue à 17h00 au stade Hamadi-Agrebi de Radès, pour le compte de la deuxième journée de la phase de groupes de la Ligue des champions africaine.\n\nPar rapport à la précédente rencontre face au Zamalek égyptien, les changements attendus concerneraient principalement le milieu de terrain et le compartiment offensif. Le secteur défensif devrait, en revanche, conserver la même configuration, avec le maintien du dispositif tactique en 4-3-3.\n\nYassine Bouabid devrait ainsi être reconduit dans l’axe de la défense aux côtés d’Ismaïla Simbara. Gaïth Zaalouni conserverait le brassard de capitaine, tandis que Houssem Ben Ali occuperait de nouveau le poste de latéral gauche. Les choix techniques devraient donc porter essentiellement sur l’animation du milieu et de l’attaque, avec notamment une incertitude concernant le poste d’Alain Kanté, susceptible d’être remplacé par Rayane Jebali.\n\nLa composition probable du Club Africain :\n\nMouhib Chemmakh – Houssem Ben Ali – Gaïth Zaalouni – Yassine Bouabid – Ismaïla Simbara – Saïdou Khan – Oussama Chreïmi – Alain Kanté (ou Rayane Jebali) – Philippe Kinzoubi – Titogo – Sadok Guedida.",
-      "url": "https://www.lapresse.tn/2026/12/05/ligue-des-champions-la-composition-probable-du-club-africain-face-aux-young-africans/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbE40b0dtVlNOWTRrM0Q1R0V1MDdHR2N0ZkVrNjl2UERlOUZKUUNodkJHeWQ1U0pkRDROQ3hMTEc0Tkc0eHFhenNtN1dXWGhON3Bkc2FVcUpnNFZkZ2Vtc1FuMVFZVVhPUDI4SFp4alF1SmlyTVlQbTY1LWZXVDFKcXlWMGItbzN5aXN4cHJCbk02UldpOG8wS1hrWkVOenA3clZld3JHTlBqa2hTYzZ2VzRJT0I1aEphbjFqaA?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-05T09:37:06.0000000Z",
-      "lang": "fr",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "lapresse",
-      "sourceName": "La Presse de Tunisie",
-      "sourceNameAr": "لا بريس التونسية",
-      "sourceDomain": "lapresse.tn",
-      "sourceCategory": "tunisian_press",
-      "score": 84,
-      "verification": "verified",
-      "corroborationCount": 8,
-      "scoreBreakdown": {
-        "baseScore": 84,
-        "corroborationBonus": 12,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "34d3ecb05574",
       "feedId": "gnews_tn_press_fr",
       "title": "Club Africain – Young Africans : Nessma et beIN Sports 2 au rendez-vous",
@@ -2978,7 +2978,7 @@
     },
     {
       "id": "ebe12289bc3b",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Club Africain – Young Africans : Circulation interdite sur une partie de la RN1",
       "summary": "",
       "body": "A l’occasion du match entre le Club Africain et Young Africans, prévu samedi 5 décembre à 17 heures au stade Hamadi Agrebi de Radès, le ministère de l’Intérieur a annoncé plusieurs mesures de circulation et de stationnement. Des restrictions seront appliquées sur la route nationale n°1 dès 12h30, tandis que les portes du stade ouvriront à 13h30.\n\nLes supporters qui se rendront samedi au stade Hamadi Agrebi de Radès devront prendre leurs dispositions. Le ministère de l’Intérieur a annoncé, vendredi 4 décembre, un dispositif spécial de circulation à l’occasion de la rencontre entre le Club Africain et les Tanzaniens de Young Africans, comptant pour la deuxième journée de la phase de groupes de la Ligue des champions africaine.\n\nLa principale mesure concerne la route nationale n°1. La circulation et le stationnement y seront interdits, de 12h30 à 21 heures, entre le carrefour de Chouchet Radès et celui de Borj Louzir, à Ezzahra. Une dérogation est toutefois prévue pour les véhicules transportant des personnes munies de billets ou d’abonnements pour le match.\n\nLes portes du stade ouvriront dès 13h30. Le ministère recommande aux supporters d’arriver suffisamment tôt afin de faciliter les contrôles et d’éviter les encombrements à proximité de l’enceinte.\n\nBillets et abonnements contrôlés avant l’entrée\n\nLes détenteurs de billets et d’abonnements devront les présenter aux différents points de contrôle avancés. Ces vérifications seront effectuées notamment à l’entrée du stade du côté de la voie rapide, au carrefour d’Oued Méliane, au carrefour BSB et au carrefour Noubou.\n\nL’accès aux parkings et aux espaces d’honneur se fera exclusivement par l’entrée principale pour les détenteurs de billets Tribune et Loges, les journalistes ainsi que les personnes munies d’invitations destinées à l’équipe visiteuse.\n\nLe ministère a également précisé la répartition des espaces de stationnement afin de mieux organiser l’arrivée des supporters.\n\nDeux parkings avec des itinéraires distincts\n\nLe parking nord sera réservé aux détenteurs des abonnements VIRAGE et PELOUSE. Deux itinéraires sont prévus pour y accéder : le premier passe par l’échangeur du stade, puis par l’entrée principale, avant de tourner à gauche vers le parking nord. Le second emprunte le carrefour Noubou, puis celui du Village méditerranéen, avant de tourner à droite.\n\nLe parking sud sera, pour sa part, destiné aux détenteurs d’invitations ainsi qu’aux titulaires des abonnements et billets ENCEINTE et PELOUSE. Trois accès sont indiqués par les autorités :\n\nLe ministère appelle les supporters à utiliser exclusivement les parkings aménagés, afin de préserver la fluidité de la circulation et d’assurer la sécurité de tous à la sortie du stade.\n\nKairouan : En vidéo, que devient le gigantesque chantier de l’hôpital Roi Salman ?\n\nVignettes impayées : Comment bénéficier de l’amnistie fiscale ?\n\nAssurances en Tunisie : Les bénéfices bondissent de 26,67% en 2025\n\nTunisie : L’expertise du FBI contre le trafic d’antiquités\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
@@ -3241,6 +3241,36 @@
       "corroborationCount": 5,
       "scoreBreakdown": {
         "baseScore": 83,
+        "corroborationBonus": 12,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "3d501c252ad1",
+      "feedId": "gnews_ca_fr",
+      "title": "Ligue des champions : le Club Africain dos au mur, l’Espérance vise une deuxième victoire",
+      "summary": "",
+      "body": "Battu lors de son entrÃ©e en lice, le Club Africain sera dans l’obligation de rÃ©agir samedi Ã RadÃ¨s face aux Tanzaniens de Young Africans (17h00), tandis que l’EspÃ©rance, forte de son succÃ¨s inaugural face aux Angolais de Wiliete SC (3-0), tentera d’enchaÃ®ner dimanche Ã Nouakchott face au FC Nouadhibou (20h00), Ã l’occasion de la deuxiÃ¨me journÃ©e de la phase de groupes de la Ligue des champions d’Afrique de football.\n\nDans le groupe B, les hommes de Maher Kanzari n’auront d’autre choix que de s’imposer pour effacer leur dÃ©faite face au Zamalek Ã©gyptien (0-1), concÃ©dÃ©e au Caire lors de la premiÃ¨re journÃ©e, et prÃ©server leurs chances de qualification pour les quarts de finale.\n\nLes coÃ©quipiers de Ghaith ZaÃ¢louni pourront compter sur l’avantage du terrain et le soutien de leur public pour renouer avec la victoire, dans la continuitÃ© de leurs performances lors des tours prÃ©liminaires, oÃ¹ ils avaient Ã©liminÃ© les Maliens de Djoliba et les Congolais du TP Mazembe sur le mÃªme score (1-0).\n\nLa mission s’annonce toutefois dÃ©licate face Ã une formation tanzanienne Ã©galement en quÃªte de rachat aprÃ¨s sa dÃ©faite Ã domicile devant le MC Alger (0-1).\n\nSur le plan tactique, le staff technique clubiste devrait privilÃ©gier la maÃ®trise de l’entrejeu, le pressing et la variation du jeu offensif pour parvenir Ã dÃ©stabiliser le bloc adverse. Quelques changements pourraient Ã©galement Ãªtre apportÃ©s au onze de dÃ©part afin de renforcer l’efficacitÃ© offensive. Sadok Kaddida est notamment pressenti pour occuper la pointe de l’attaque Ã la place du Camerounais Tadeos Nkang, tandis que Hamza Khadhraoui et le Congolais Philippe Kinzumbi devraient complÃ©ter le secteur offensif.\n\nLa formation de Bab Jedi, qui reste sur trois rencontres sans inscrire le moindre but, devra Ã©galement retrouver son efficacitÃ© devant les filets pour espÃ©rer dÃ©crocher ses premiers points dans cette phase de groupes.\n\nLa rencontre sera dirigÃ©e par un trio arbitral congolais conduit par Messi Jesse Ovid Nkounkou Mfoutou, assistÃ© de Stephen Dank Stephen Moutsassi Mouyo et Maloundi Chani Yanis. Le Mauritanien Babacar Sarr sera chargÃ© de l’assistance vidÃ©o Ã l’arbitrage (VAR), avec le Marocain Lahcen Azgaou.\n\nDans le groupe A, l’EspÃ©rance abordera son dÃ©placement en Mauritanie avec l’ambition de confirmer son bon dÃ©part et de consolider son leadership. Les hommes de l’Espagnol Pablo Franco chercheront Ã signer une deuxiÃ¨me victoire consÃ©cutive aprÃ¨s leur large succÃ¨s face Ã Wiliete SC (3-0).\n\nLe staff technique devrait miser sur la stabilitÃ© de l’effectif, sans procÃ©der Ã des changements majeurs dans une formation qui a convaincu lors de sa derniÃ¨re sortie continentale. Le technicien espagnol espÃ¨re Ã©galement dÃ©crocher son premier succÃ¨s Ã l’extÃ©rieur depuis sa prise de fonctions, aprÃ¨s deux matches nuls en championnat face au CS Sfaxien et au Club Africain (0-0), ainsi qu’une dÃ©faite devant les Libyens d’Al-Swehly (0-1), en match aller du premier tour prÃ©liminaire de la compÃ©tition.\n\nLes Sang et Or pourront notamment compter sur l’apport de leurs joueurs Ã©trangers, Ã l’image de l’AlgÃ©rien Adam Alilat en dÃ©fense, du PÃ©ruvien Jesus Castillo et de l’Ivoirien Abderrahmane KonatÃ© au milieu de terrain, ainsi que du Marocain Imad Farraj, du BrÃ©silien Lucas Ribeiro et de l’AlgÃ©rien Youssef BelaÃ¯li en attaque. Le milieu tunisien Mohamed Belhaj Mahmoud figure Ã©galement parmi les Ã©lÃ©ments appelÃ©s Ã jouer un rÃ´le important.\n\nL’EspÃ©rance devra nÃ©anmoins faire preuve de vigilance face Ã un adversaire qui a rÃ©ussi Ã tenir en Ã©chec le Petro AtlÃ©tico (0-0) Ã Luanda lors de la premiÃ¨re journÃ©e. Le FC Nouadhibou pourrait notamment s’appuyer sur ses qualitÃ©s athlÃ©tiques et sa rapiditÃ© en contre-attaque, avec des joueurs tels que Yassine Cheikh El Wely, Abdallah Mahmoud et Moustapha Diaw.\n\nLes coÃ©quipiers de Youssef BelaÃ¯li devront ainsi Ã©viter tout relÃ¢chement et afficher le mÃªme engagement que lors de leur prÃ©cÃ©dente sortie pour conforter leur position en tÃªte du groupe. Une nouvelle victoire permettrait Ã©galement Ã l’EspÃ©rance de porter Ã 74 son record de succÃ¨s en phase de groupes de la Ligue des champions.\n\nLa rencontre sera dirigÃ©e par un corps arbitral ivoirien conduit par ClÃ©ment Franklin Kpan, assistÃ© d’Adou Hermann DÃ©sirÃ© N’Goh et de Kouabinan Prosper Adioman. Le Soudanais Abdelaziz Yasser Ahmed Abdelaziz officiera Ã la VAR, avec l’assistance du Libyen Abdelrazak Ahmed.",
+      "url": "https://directinfo.webmanagercenter.com/2026/12/04/ligue-des-champions-le-club-africain-dos-au-mur-lesperance-vise-une-deuxieme-victoire/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1F4OU51SXk4TTdfNEFqTUZJcDN6Sm01VEk3Yk9ueTVYd1JWUjlpTDQxVldYUFFCUVVTQkNVMHRSTVFLeHBtUmhOVlphSUU4NkxrblpIcTdJeDhTaUxNTk8xUHF0OUExMkw0LWNIRUV3elduS29xX3NCRWRaRG9RSXp1UklPRWM3WjVKbGxxMW1oUThFdk1uMmUwMjE4XzRTTElPalFmSG9ZczRidVFUU1RRLVlLSnB1b2ljTmVSazFMdmV5NE1BcXljeVdTazJHamNj?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-12-04T10:01:14.0000000Z",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Webmanagercenter",
+      "sourceNameAr": "Webmanagercenter",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 78,
+      "verification": "verified",
+      "corroborationCount": 5,
+      "scoreBreakdown": {
+        "baseScore": 78,
         "corroborationBonus": 12,
         "freshnessDelta": -12,
         "rumorPenalty": 0
@@ -3608,7 +3638,7 @@
     },
     {
       "id": "b70e2a237f49",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Club Africain, Espérance et CS Sfaxien : Horaires et chaînes TV des matches africains",
       "summary": "",
       "body": "Trois clubs tunisiens seront engagés ce week-end dans les compétitions interclubs de la CAF. Le Club Africain et l’Espérance de Tunis disputeront samedi 28 novembre la première journée de la phase de groupes de la Ligue des champions, tandis que le Club Sportif Sfaxien entrera en lice dimanche en Coupe de la Confédération. Voici le programme des retransmissions télévisées.\n\nLe football tunisien sera à l’honneur ce week-end sur la scène continentale avec trois représentants engagés dans les compétitions africaines. Deux rencontres sont programmées samedi 28 novembre en Ligue des champions, tandis que le troisième rendez-vous aura lieu dimanche 29 novembre en Coupe de la Confédération.\n\nLes supporters pourront suivre les trois affiches sur les chaînes annoncées dans les programmes de retransmission.\n\nLigue des champions : deux rendez-vous samedi à 17h\n\nLe Club Africain ouvrira le programme tunisien avec un déplacement en Égypte pour affronter le Zamalek. La rencontre se disputera samedi 28 novembre, à 17h, au Stade international du Caire.\n\nLa retransmission est annoncée sur beIN Sports arabe 2 et beIN Sports France Max 8.\n\nÀ la même heure, l’Espérance Sportive de Tunis accueillera le club angolais de Wiliete SC au stade Hamadi Agrebi de Radès. Le coup d’envoi de cette confrontation est également fixé à 17h.\n\nLe match sera retransmis sur la chaîne nationale Watania 1, en diffusion terrestre, ainsi que sur beIN Sports arabe 4.\n\nCoupe de la Confédération : le CSS dimanche\n\nLe troisième représentant tunisien, le Club Sportif Sfaxien, disputera son premier match de la phase de groupes de la Coupe de la Confédération dimanche 29 novembre.\n\nLes Clubistes sfaxiens recevront les Mozambicains de Black Bulls au stade Taïeb Mehiri de Sfax. Le coup d’envoi est prévu à 17h.\n\nCette rencontre sera retransmise sur Watania 1, en diffusion terrestre, et beIN Sports Xtra 1.\n\nDeux Tunisiens expulsés de Libye : La publication de leurs photos interroge !\n\nKairouan : En vidéo, que devient le gigantesque chantier de l’hôpital Roi Salman ?\n\nVignettes impayées : Comment bénéficier de l’amnistie fiscale ?\n\nAssurances en Tunisie : Les bénéfices bondissent de 26,67% en 2025\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
@@ -3877,36 +3907,6 @@
       }
     },
     {
-      "id": "19dccec11606",
-      "feedId": "gnews_ca_ar",
-      "title": "النادي الإفريقي يستعيد ورقة مهمة قبل مواجهة الزمالك",
-      "summary": "",
-      "body": "تلقى النادي الإفريقي التونسي أخبارا سارة قبل أن يطير إلى العاصمة المصرية القاهرة لمواجهة الزمالك، يوم السبت 28 نوفمبر/ تشرين الثاني 2026، ضمن الجولة الأولى من دور المجموعات لمسابقة دوري أبطال أفريقيا .\n\nوتأكد تعافي لاعب خط الوسط البوركيني آلان كانتي من الإصابة العضلية التي حرمته من المشاركة في ديربي العاصمة أمام الترجي الرياضي في التعادل السلبي مؤخرا في الدوري التونسي.\n\nوأصبح كانتي جاهزا للعودة إلى حسابات الجهاز الفني بقيادة المدرب ماهر الكنزاري، بعد تعافيه من الإصابة العضلية التي أبعدته عن مواجهة الترجي ضد الإفريقي، يوم الأحد الماضي.\n\nوكان غياب اللاعب مؤثرا في حسابات الجهاز الفني، بالنظر إلى دوره في وسط الملعب، وحاجة الفريق إلى خيارات إضافية في مرحلة مهمة من الموسم، تجمع بين المنافسات المحلية والقارية.\n\nكانتي يمنح الكنزاري خيارا إضافيا\n\nتمثل عودة ألان كانتي إضافة مهمة للنادي الإفريقي، بالنظر إلى حاجة الفريق إلى امتلاك خيارات متعددة في خط الوسط، خصوصا أمام منافس يمتلك خبرة كبيرة في المسابقات القارية بحجم الزمالك بطل مصر.\n\nويمنح تعافي اللاعب مدربه ماهر الكنزاري إمكانية الاستفادة من خدماته في ضبط التوازن بين الواجبات الدفاعية وبناء الهجمات، في انتظار تحديد مدى جاهزيته البدنية والفنية للمشاركة أساسيا أو الاحتفاظ به ضمن البدلاء.\n\nوتأتي عودته في توقيت يحتاج فيه الفريق التونسي إلى أفضل عناصره قبل بداية مشواره في مجموعة قوية تضم أيضا مولودية الجزائر ويانغ أفريكانز التنزاني.\n\nالإفريقي يضبط رحلة القاهرة\n\nمن المنتظر أن يسافر وفد النادي الإفريقي إلى القاهرة يوم الخميس المقبل 26 نوفمبر؛ استعدادا لمواجهة الزمالك المقررة يوم السبت على ملعب القاهرة الدولي.\n\nوتنطلق المباراة في الساعة 5.00 مساء بتوقيت تونس، 6.00 مساء بتوقيت القاهرة، 7.00 بتوقيت مكة المكرمة، في مواجهة تمثل اختبارا مهما لطموحات ممثل كرة القدم التونسية في بداية مشواره بدور المجموعات.\n\nويسعى النادي الإفريقي إلى تحقيق بداية إيجابية خارج قواعده، في مجموعة لن تكون مهمتها سهلة، خصوصا مع وجود الزمالك ومولودية الجزائر ويانغ أفريكانز، ما يجعل حصد النقاط منذ الجولات الأولى عاملا مهما في حسابات التأهل.",
-      "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%88%D8%B1%D9%82%D8%A9-%D9%85%D9%87%D9%85%D8%A9-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOSkV3T2FreDNHaDBQNHpjcDBZV3BNbGczeU1rNENYS1YwbkFNOEtWQTRTU2V1QnQxQ1hycm5YRG5LVU11RXpJRDdBVWd3NVVsdGUzb2J1akFYN1lsQ1ZqQVYtZ29PR1Azc1ktaGZhcEtGTjFiMmdEMTFhdEZ5czRYZGNrQm9XSTJhLThIZ01fRnhNbXljOFUyTjEzTFRiRlNqTjlrb29taXFDYmQ5b0FacmtvVklyYjJPQmoyTzZVWEdQZmdoY0trWlVDN3V4MlFrVWdjM2pGRGl4Tzhyd2RZSGJYWmhMZ25QQ290M1ZaaG1maUhqaDdJVzZHY3lnX24tMDZKbi1DRE9ZaGhqQno3bkJTOWtuN2E5emVaNmF3OURncHhoRVd5ZHAtdF9WOXNUSWRGUGgzZ1Y5NDlmTmlIWVhTTmVIRzBjTFNmZFlfcHFGazZxNWhnWU1fUEYzM29lSW43VmJvZl9EMl9KVVA2blNiOURFU01uYnpGTDlxNTlwUUZaTmQ1YWdSVVVKZmp1ZllPTTdmQ09ZaUhJN29iU2NSX2RWUTJvR3dCOUR5NElBSDF5NjBwVmZ5a21YazdXRWVfQWtVSjRkc3RyR1E1a05PbFdYcmNwZDBmYjFR?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-11-24T17:31:36.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "score": 77,
-      "verification": "verified",
-      "corroborationCount": 1,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 4,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "6e506acba142",
       "feedId": "gnews_tn_press_fr",
       "title": "Zamalek – Club Africain : 2 000 billets pour les supporters clubistes au Caire",
@@ -3956,12 +3956,12 @@
       "sourceNameAr": "365Scores",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -4087,13 +4087,13 @@
       }
     },
     {
-      "id": "c3a14a2c6013",
+      "id": "f3753765a06a",
       "feedId": "gnews_tn_press_fr",
-      "title": "Club Africain – Espérance de Tunis : où regarder le derby en direct ce dimanche ?",
+      "title": "Club Africain-Espérance de Tunis: une immense « dakhla» prévue dans tout le stade de Radès",
       "summary": "",
-      "body": "Le derby de la capitale, bien plus qu’un match : l’Espérance et le Club Africain au rendez-vous\n\nKaraté : la Tunisie décroche une médaille d’argent historique à la Coupe du monde par équipes féminines\n\nConférence de presse de la 37e édition\n\nÀ quatre jours du coup d’envoi, la conférence de presse de la 37e édition des\n\nLa BIAT organise une série d’évènements pour\n\nDans le cadre de son engagement en faveur du développement durable, la BIAT a organisé\n\nL’étoile face au champion en titre :\n\nA l’heure d’affronter le Club Africain, l’Etoile Sportive du Sahel se présente avec un moral\n\nLe CA à l’assaut de l’ESS :\n\nEntre la gestion de la fatigue post-compétition continentale et la nécessité de prendre des points\n\nYou cannot copy content of this page",
-      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-ou-regarder-le-derby-en-direct-ce-dimanche/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXR6T2EwTGFOclpZOFpzRTBHZzJHRVRway1BQXMzd1ZBYlVZczkxNElqbUNxRGRQNlA1UjhvdkVVQndKMXZSVmhPcDZub3RxTGhXb3pmWkppaEdFRUVWdHdFNUlrQzdYcXp1bkQwRmo2VWZNTEpud2NzSnRZandVQzAwWTZtRWluVjdlSVRZdmtvdHdld3owOUplZDQwM1F6TTIydlVBVzVENnctM2FjdA?oc=5",
+      "body": "Les supporters du Club Africain s’apprêtent à marquer le derby de la capitale face à l’Espérance sportive de Tunis par une animation spectaculaire dans les gradins du stade Hamadi-Agrebi de Radès. Une « dakhla » géante, conçue pour couvrir l’ensemble du stade, est annoncée à l’occasion de cette affiche très attendue.\n\nCette animation devrait constituer l’un des temps forts de la rencontre, prévue ce dimanche 22 novembre 2026 à 14h30, pour le compte de la huitième journée aller du championnat de Ligue 1.\n\nSelon les informations relayées avant le match, les supporters clubistes préparent cette mise en scène d’envergure en coordination avec les parties concernées, afin d’en assurer le bon déroulement.\n\nLe derby se disputera au stade Hamadi Agrebi de Radès, où les autorités ont annoncé des mesures particulières pour encadrer l’accès des supporters et fluidifier la circulation aux abords de l’enceinte.",
+      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-une-immense-dakhla-prevue-dans-tout-le-stade-de-rades/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTdIWTEyS1FULWhmczMyQkZ3YzVaUHh3NHE3Y3JpcmFMbUIxWEhlcllRSG5Hd3pPRGlOQXg4Tklzdi1fUE1XbDc0OS1GamlEaFBRRG9JZkJoOEJ6b3JDWHBNSVMwSjEtSVNWZVBXNXNIb0hWRnlUaGloakw2anRheEFqLWZ0ZmhTQXd2RlR2ZW1uSmQtNnR0MDZkTTZ0UW8ydTkwUTNzNEd4aVc2cU1BTEZqSmFVQkIwdXR5dkpFaw?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -4117,13 +4117,13 @@
       }
     },
     {
-      "id": "f3753765a06a",
+      "id": "c3a14a2c6013",
       "feedId": "gnews_tn_press_fr",
-      "title": "Club Africain-Espérance de Tunis: une immense « dakhla» prévue dans tout le stade de Radès",
+      "title": "Club Africain – Espérance de Tunis : où regarder le derby en direct ce dimanche ?",
       "summary": "",
-      "body": "Les supporters du Club Africain s’apprêtent à marquer le derby de la capitale face à l’Espérance sportive de Tunis par une animation spectaculaire dans les gradins du stade Hamadi-Agrebi de Radès. Une « dakhla » géante, conçue pour couvrir l’ensemble du stade, est annoncée à l’occasion de cette affiche très attendue.\n\nCette animation devrait constituer l’un des temps forts de la rencontre, prévue ce dimanche 22 novembre 2026 à 14h30, pour le compte de la huitième journée aller du championnat de Ligue 1.\n\nSelon les informations relayées avant le match, les supporters clubistes préparent cette mise en scène d’envergure en coordination avec les parties concernées, afin d’en assurer le bon déroulement.\n\nLe derby se disputera au stade Hamadi Agrebi de Radès, où les autorités ont annoncé des mesures particulières pour encadrer l’accès des supporters et fluidifier la circulation aux abords de l’enceinte.",
-      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-une-immense-dakhla-prevue-dans-tout-le-stade-de-rades/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTdIWTEyS1FULWhmczMyQkZ3YzVaUHh3NHE3Y3JpcmFMbUIxWEhlcllRSG5Hd3pPRGlOQXg4Tklzdi1fUE1XbDc0OS1GamlEaFBRRG9JZkJoOEJ6b3JDWHBNSVMwSjEtSVNWZVBXNXNIb0hWRnlUaGloakw2anRheEFqLWZ0ZmhTQXd2RlR2ZW1uSmQtNnR0MDZkTTZ0UW8ydTkwUTNzNEd4aVc2cU1BTEZqSmFVQkIwdXR5dkpFaw?oc=5",
+      "body": "Le derby de la capitale, bien plus qu’un match : l’Espérance et le Club Africain au rendez-vous\n\nKaraté : la Tunisie décroche une médaille d’argent historique à la Coupe du monde par équipes féminines\n\nConférence de presse de la 37e édition\n\nÀ quatre jours du coup d’envoi, la conférence de presse de la 37e édition des\n\nLa BIAT organise une série d’évènements pour\n\nDans le cadre de son engagement en faveur du développement durable, la BIAT a organisé\n\nL’étoile face au champion en titre :\n\nA l’heure d’affronter le Club Africain, l’Etoile Sportive du Sahel se présente avec un moral\n\nLe CA à l’assaut de l’ESS :\n\nEntre la gestion de la fatigue post-compétition continentale et la nécessité de prendre des points\n\nYou cannot copy content of this page",
+      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-ou-regarder-le-derby-en-direct-ce-dimanche/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXR6T2EwTGFOclpZOFpzRTBHZzJHRVRway1BQXMzd1ZBYlVZczkxNElqbUNxRGRQNlA1UjhvdkVVQndKMXZSVmhPcDZub3RxTGhXb3pmWkppaEdFRUVWdHdFNUlrQzdYcXp1bkQwRmo2VWZNTEpud2NzSnRZandVQzAwWTZtRWluVjdlSVRZdmtvdHdld3owOUplZDQwM1F6TTIydlVBVzVENnctM2FjdA?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
