@@ -1,5 +1,5 @@
 window.__CA_NEWS_DATA__ = {
-  "generatedAt": "12/08/2026 23:47:43",
+  "generatedAt": "12/09/2026 00:50:54",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -102,7 +102,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/08/2026 23:46:48",
+      "publishedAt": "12/09/2026 00:50:06",
       "lang": "ar",
       "topic": "squad",
       "isVideo": false,
@@ -209,6 +209,29 @@ window.__CA_NEWS_DATA__ = {
       "score": 82
     },
     {
+      "id": "a6784772d3e8",
+      "title": "الرابطة المحترفة الأولى: انطلاق بيع تذاكر مواجهة النجم الساحلي والنادي الإفريقي",
+      "summary": "",
+      "body": "وحدّدت إدارة النجم أسعار التذاكر بـ15 ديناراً لمدارج «الشينواز» و30 ديناراً لمدارج «الغرادان»، فيما سيكون الدخول إلى مدارج «الفيراج» مخصصاً للمشتركين فقط.\n\nوتنطلق عملية بيع التذاكر عبر الموقع الرسمي للنجم الساحلي ( billetterie.etoile-du-sahel.com )، إضافة إلى نقاط البيع المعتمدة، بداية من يوم الاثنين على الساعة الثانية بعد الظهر، مع التأكيد على إجبارية طباعة التذكرة قبل دخول الملعب.\n\nوفي ما يتعلق بشروط الدخول، لن يُسمح لمن هم دون 18 سنة بدخول مدارج الفيراج، فيما يُشترط على من هم دون هذا السن والراغبين في دخول بقية المدارج أن يكونوا مصحوبين بمرافق، مع ضرورة امتلاك كل منهما تذكرة خاصة بالمباراة.\n\nكما أعلنت إدارة النجم عن تواصل تسويق الاشتراكات والقميص الرسمي للفريق للموسم الرياضي 2026-2027 عبر منصتها الإلكترونية .\n\nكاتب المقال La rédaction",
+      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89%3A-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D9%8A%D8%B9-%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/08/2026 18:53:26",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "diwanfm",
+      "sourceName": "Diwan FM",
+      "sourceNameAr": "ديوان أف أم",
+      "sourceDomain": "diwanfm.net",
+      "sourceCategory": "tunisian_sports",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 100
+    },
+    {
       "id": "a1d56a7f932a",
       "title": "النادي الافريقي يطالب بتأخير مباراة شبيبة العمران",
       "summary": "",
@@ -229,7 +252,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 86
+      "score": 82
     },
     {
       "id": "fdc1b0c1a864",
@@ -325,7 +348,7 @@ window.__CA_NEWS_DATA__ = {
     },
     {
       "id": "fcdee69701b8",
-      "title": "لقطة النادي الإفريقي ويانغ أفريكانز تصل إلى الكاف.. ماذا حدث؟",
+      "title": "لقطة الإفريقي ويانغ أفريكانز تصل إلى الكاف.. ماذا حدث؟",
       "summary": "",
       "body": "خطف مشهد غريب من مواجهة النادي الإفريقي ويانغ أفريكانز التنزاني، ضمن الجولة الثانية من دور مجموعات دوري أبطال أفريقيا ، اهتمام الاتحاد الأفريقي لكرة القدم \"الكاف\"، بعدما شهدت المباراة واحدة من أكثر اللقطات إثارة للدهشة، إثر ضياع هدف محقق بطريقة غير مألوفة للفريق الضيف.\n\nوتعود تفاصيل الواقعة إلى الدقيقة 63، عندما قاد يانغ أفريكانز هجمة من الجهة اليمنى، انتهت بكرة عرضية حاول مدافع النادي الإفريقي حسام بوعبيد إبعادها، لكنها ارتطمت به وغيرت اتجاهها نحو مرمى الحارس مهيب الشامخ.\n\nوبدا أن الكرة في طريقها إلى الشباك، لكنها اصطدمت بالقائم الأيمن، قبل أن ترتد وتسقط بمحاذاة خط المرمى، ثم تعود لتصطدم بالقائم نفسه مجدداً، في مشهد نادر حرم الفريق التنزاني من افتتاح النتيجة.\n\nوزادت اللقطة غرابة بعدما اعتقد مهاجم يانغ أفريكانز أن الكرة تجاوزت خط المرمى، فشرع في الاحتفال بتسجيل الهدف، قبل أن يكتشف أن الكرة لم تدخل الشباك، وأن الحارس مهيب الشامخ تمكن من الإمساك بها ومواصلة اللعب.\n\nالكاف يعلق بطريقة ساخرة\n\nولم تمر اللقطة مرور الكرام، إذ تفاعل معها الحساب الرسمي لمسابقات الأندية التابع للاتحاد الأفريقي لكرة القدم عبر منصة فيسبوك، بعدما أعاد نشر مقطع الفيديو، مرفقاً إياه بتعليق طريف جاء فيه: \"لا تحتفل أبداً قبل الأوان.. فمن يدري، ربما تغير الكرة مسارها فجأة\".\n\nوحظي المنشور باهتمام المتابعين، بالنظر إلى غرابة المشهد، الذي جمع بين اصطدام الكرة بالقائم مرتين واحتفال مهاجم يانغ أفريكانز بهدف لم يتحقق، ليكون من أبرز المشاهد التي رافقت الجولة الثانية من المسابقة القارية.\n\nوهكذا نجا النادي الإفريقي من هدف كان سيغير مجريات المباراة، قبل أن ينجح في حسم المواجهة بهدف دون رد، سجله قائده غيث الزعلوني من ركلة جزاء في الدقيقة 72، ليحقق فريق باب الجديد انتصاره الأول في دور المجموعات.",
       "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%82%D8%B7%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%88%D9%8A%D8%A7%D9%86%D8%BA-%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D8%B2-%D8%AA%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%83%D8%A7%D9%81-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB%D8%9F",
@@ -460,52 +483,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 86
-    },
-    {
-      "id": "bee030fd365e",
-      "title": "أبطال إفريقيا: لاعب النادي الإفريقي يتألق .. ويقتحم قائمة الأفضل",
-      "summary": "",
-      "body": "واصل حارس النادي الإفريقي، مهيب الشامخ، تقديم مستويات مميزة في منافسات دوري أبطال إفريقيا، بعدما نجح في فرض اسمه ضمن قائمة أبرز حراس المرمى في المسابقة، وفق الإحصائيات الخاصة بعدد التصديات.\n\nوحسب الأرقام المنشورة، تمكن الشامخ من إيقاف 7 محاولات خلال المباراتين اللتين خاضهما فريقه في البطولة، بمعدل 3.5 تصديات في كل مواجهة، ليحتل بذلك المركز الثاني في ترتيب الحراس الأكثر تصدياً للكرات.\n\nوجاء حارس النادي الإفريقي خلف الجزائري عبد اللطيف رمضان، الذي يتصدر القائمة بمعدل 4.5 تصديات في المباراة، فيما تقاسم الشامخ المركز الثاني مع المصري محمد عواد، الذي سجل المعدل ذاته، أي 3.5 تصديات في اللقاء الواحد.\n\nوتعكس هذه الأرقام الحضور اللافت لمهيب الشامخ في بداية مشوار النادي الإفريقي القاري، في انتظار مواصلة تألقه خلال بقية مباريات دور المجموعات.",
-      "url": "https://www.alchourouk.com/article/%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%AA%D8%A3%D9%84%D9%82-%D9%88%D9%8A%D9%82%D8%AA%D8%AD%D9%85-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/07/2026 13:57:00",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "| جريدة الشروق التونسية",
-      "sourceNameAr": "| جريدة الشروق التونسية",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "press",
-      "featured": false,
-      "isManual": false,
-      "score": 74
-    },
-    {
-      "id": "d5807ddeebff",
-      "title": "النادي الإفريقي: الكنزاري يضبط برنامج التحضيرات إستعدادا لكلاسيكو سوسة",
-      "summary": "",
-      "body": "بعد يوم من الراحة منحه المدرب ماهر الكنزاري للاعبيه، يوم الأحد، يستأنف النادي الإفريقي تدريباته مساء اليوم الإثنين، وذلك في إطار التحضيرات للمواجهة المرتقبة أمام النجم الرياضي الساحلي.\n\nومن المنتظر أن تدخل المجموعة، بداية من يوم غد الثلاثاء، في تربص مغلق بمدينة الحمامات، بهدف توفير أفضل الظروف للإعداد لهذه المباراة المهمة، التي يسعى خلالها الفريق إلى تحقيق نتيجة إيجابية.\n\nويحل النادي الإفريقي ضيفاً على النجم الساحلي يوم الأربعاء المقبل، انطلاقاً من الساعة الثانية بعد الظهر، بالملعب الأولمبي بسوسة، في لقاء مؤجل لحساب الجولة التاسعة ذهاباً من بطولة الرابطة المحترفة الأولى لكرة القدم.\n\nحمّل تطبيق آخر خبر لمتابعة آخر الأخبار",
-      "url": "https://a5r5br.net/article/8626137",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/07/2026 12:44:46",
-      "lang": "ar",
-      "topic": "squad",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "آخر خبر",
-      "sourceNameAr": "آخر خبر",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "press",
-      "featured": false,
-      "isManual": false,
-      "score": 74
     },
     {
       "id": "7a575798bb89",
@@ -965,7 +942,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "51b65480f304",
@@ -988,7 +965,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "e00f4a237c61",
@@ -1126,7 +1103,30 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
+    },
+    {
+      "id": "f069fcb88954",
+      "title": "دوري الأبطال: النادي الإفريقي يفوز على يونغ أفريكانز التنزاني",
+      "summary": "",
+      "body": "الاستقبال > أخبار > رياضة\n\nرياضة 2026/12/05 18:59\n\nحقق النادي الإفريقي اليوم 5 ديسمبر 2026 فوزا ثمينا على يونغ افريكانز التنزاني بنتيجة 1-0 لحساب الجولة الثانية من دور مجموعات رابطة الأبطال الافريقية في المباراة التي جمعتهما بملعب حمادي العقربي برادس.\n\nو سجل هدف المبارة الوحيد غيث الزعلوني من ضربة جزاء في الدقيقة 71. الترتيب: 1- الزمالك 6ن 2- النادي الافريقي 3ن مولودية العاصمة 3ن 4- يونغ أفريكانز 0ن\n\nلبنان: إصابة أكثر من 115 عسكريا خلال الاحتجاجات\n\nباحثون: العنف ضد النساء يتخذ أشكالا متعددة في الفضاءات الرقمية والعامة والمهنية\n\nالتنسيق بين الفرق الطبية بقابس وصفاقس وتونس يساهم في إنقاذ مريض من جلطة دماغية حادة\n\nقائم القروض البنكية غير المهنية يتجاوز 31 مليار دينار موفى سبتمبر 2026\n\nجربة: تدشين المحطة النموذجية لتثمين النفايات وإنتاج الطاقة المتجددة\n\nمشروع 'ستيب أول': خبراء إيطاليون في زيارة إلى معاصر زيتون في سوسة\n\nاختتام برنامج COINNOV لدعم المؤسسات التونسية الصغرى والمتوسطة\n\nالذكاء الاصطناعي في خدمة المؤسسات.. نحو إدارة مترابطة دون تكرار الوثائق والمعلومات\n\nأكاديمية معز نوار الدولية: مناقشة مشاريع تخرج في اختصاص تقني سامي في التجميل\n\nمعرض في إطار الاحتفال بالذكرى السبعين لانبعاث الحرس الوطني بمدينة الثقافة",
+      "url": "https://www.jawharafm.net/ar/article/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D9%8A%D8%A7%D9%86%D8%BA-%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D8%B2-%D8%A7%D9%84%D8%AA%D9%86%D8%B2%D8%A7%D9%86%D9%8A-/96/303037",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/05/2026 18:09:17",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "jawharafm",
+      "sourceName": "Jawhara FM",
+      "sourceNameAr": "جوهرة أف أم",
+      "sourceDomain": "jawharafm.net",
+      "sourceCategory": "tunisian_sports",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 86
     },
     {
       "id": "ed8f75459755",
@@ -1198,29 +1198,6 @@ window.__CA_NEWS_DATA__ = {
       "score": 78
     },
     {
-      "id": "2305e5f13390",
-      "title": "مجموعة الزمالك.. النادي الإفريقي يخطف فوزًا بشق الأنفس على حساب يانج أفريكانز",
-      "summary": "",
-      "body": "08:00 م | السبت 05 ديسمبر 2026\n\nمجموعة الزمالك.. النادي الإفريقي يخطف فوزًا بشق الأنفس على حساب يانج أفريكانز\n\nفاز النادي الإفريقي التونسي على نظيره يانج أفريكانز التنزاني، بهدف من دون رد، خلال المباراة التي أقيمات مساء اليوم السبت، على ملعب حماد العقربي، في إطار منافسات المجموعة الثانية من بطولة دوري أبطال أفريقيا.\n\nجاء الشوط الأول متوسطًا المستوى من جانب كلا الفريقين مع أفضلية نسبية نوعا ما لصالح الإفريقي التونسي ، لكنه انتهى بالتعادل السلبي.\n\nوفي الشوط الثاني، تحصل الإفريقي التونسي على ضربة جزاء، سجل منها غيث الزعلوني الهدف الأول في الدقيقة 72 من زمن المباراة.\n\nموقف افلريقين في المجموعة\n\nبهذه النتيجة يتصدر الزمالك جدول ترتيب المجموعة الثانية برصيد 6 نقاط، يليه الإفريقي التونسي في المركز الثاني برصيد 3 نقاط، ثم مولودية الجزائر بـ 3 نقاط، بينما يحتل يانج أفريكانز المركز الرابع دون نقاط.\n\nإشارات استغاثة بصرية أنقذته من الموت.. كواليس إنقاذ بحار عالق في المحيط الأطلسي: بلافتتي «HELP» و«SOS»\n\nفلوسك اتخصمت ولم تصل للمستفيد.. ماذا تفعل عند فشل تحويل إنستاباي؟\n\n400 مليون دولار من «تيك توك» لمشروعات ترامب.. كيف وصلت أموال التسوية إلى واشنطن؟\n\nأسعار الذهب في منتصف تعاملات اليوم الاثنين 7-12-2026.. عيار 21 بكم؟\n\n«الأرصاد» تحذر من ذروة الطقس السيئ في هذا الموعد.. كتل هوائية أوروبية تضرب البلاد\n\nإعلام فلسطيني: اشتباكات بين مقاومين وقوات الاحتلال بمخيم بلاطة شرق نابلس",
-      "url": "https://www.elwatannews.com/news/details/8410720",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/05/2026 18:00:25",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "الوطن",
-      "sourceNameAr": "الوطن",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 70
-    },
-    {
       "id": "85df2cb482d7",
       "title": "الإفريقي التونسي يهزم يانج أفريكانز ويشعل مجموعة الزمالك في دوري الأبطال",
       "summary": "",
@@ -1241,7 +1218,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "62e51fa9dfa1",
@@ -1288,6 +1265,29 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 82
+    },
+    {
+      "id": "654f326216af",
+      "title": "ملخص وهدف ورجل مباراة الإفريقي التونسي ويانغ أفريكانز في دوري أبطال إفريقيا",
+      "summary": "",
+      "body": "يبحث النادي الإفريقي،بطل الدوري التونسي عن أول فوز في دور المجموعات من دوري أبطال إفريقيا عندما يستضيف اليوم السبت يانغ أفريكانز التنزاني على ملعب حمادي العقربي برادس، ضمن الجولة الثانية من المجموعة الثانية.\n\nوبعد خسارته أمام الزمالك المصري (1 ـ 0) السبت الماضي على استاد القاهرة، يبدو الإفريقي أمام خيار وحيد وهو الفوز على أرضه وبين جماهيره لإنعاش حظوظه في بلوغ الأدوار الإقصائية.\n\nوبدوره، يتطلع يانغ أفريكانز إلى تعويض هزيمته (1 ـ0) أمام مولودية الجزائر في دار السلام السبت الماضي، ما يضعه أمام حتمية الخروج بنتيجة إيجابية لتفادي فقدان آماله في التأهل.\n\nالترجي والإفريقي وبركان.. 4 مباريات تثير شغف الجماهير بدوري أبطال إفريقيا\n\nوكان الإفريقي حقق انتصارين متتاليين على أرضه، في ملعب رادس الأولمبي ضمن الدورين التمهيديين وذلك أمام دجوليبا المالي ومازيمبي الكونغولي، وسيبحث عن فوزه الثالث تواليا داخل قواعده.\n\nويحتل النادي الإفريقي المركز الثالث في المجموعة الثانية دون نقاط، متساويا مع خصمه يانغ أفريكانز.\n\nبعد السقوط ضد الزمالك.. جماهير الإفريقي تهاجم الكنزاري وتطلب عودة نجم الفريق\n\nويتصدر نادي الزمالك ترتيب المجموعة برصيد 6 نقاط، بعدما حقق أمس الجمعة فوزا جديدا على حساب مضيفه مولودية الجزائر (1 ـ 0) ليتجمد رصيد الأخير عند 3 نقاط من فوز وخسارة.\n\nتشكيل يانغ أفريكانز:\n\nويقدم \"إرم نيوز\" في ما يلي تغطية مباشرة لأبرز أحداث ولقطات مباراة الجولة الثانية من دوري أبطال إفريقيا بين الإفريقي ويانغ أفريكانز.\n\nالدقيقة 90 +6: نهاية المباراة بفوز النادي الإفريقي 1 ـ 0 على يانغ أفريكانز في الجولة الثانية من المجموعة الثانية.\n\nرجل المباراة: مهيب الشامخ حارس مرمى الإفريقي.\n\nالدقيقة 88: فرصة خطيرة جدا عن طريق ستيفان كي والحارس مهيب الشامخ يتصدى.\n\nالدقيقة 79: هجمة جديدة ليانغ أفريكانز الذي يريد العودة في المباراة والكرة إلى ركلة ركنية رغم محاولة الشيخ توري.\n\nالدقيقة 71: غيث الزعلوني يسجل الهدف الأول من علامة الجزاء.\n\nالنتيجة تصبح 1 ـ 0 للإفريقي.\n\nالدقيقة 68: الحكم يعود إلى غرفة الفيديو للتثبت من لقطة ركلة جزاء طالب بها النادي الإفريقي.\n\nالحكم الكونغولي يعلن ركلة جزاء للنادي الإفريقي.",
+      "url": "https://www.eremnews.com/sports/qaojifr",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/05/2026 15:20:25",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "إرم نيوز",
+      "sourceNameAr": "إرم نيوز",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 78
     },
     {
       "id": "c7b0129eed1c",
@@ -1356,7 +1356,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "cf792f77cf56",
@@ -2118,6 +2118,29 @@ window.__CA_NEWS_DATA__ = {
       "score": 77
     },
     {
+      "id": "f1bfc7d6b863",
+      "title": "Ligue des champions : L'Espérance veut frapper fort, le Club Africain face au défi du Zamalek",
+      "summary": "",
+      "body": "La Ligue des champions africaine reprend ses droits avec une première journée qui place les deux représentants tunisiens devant des défis de nature différente. À Radès, l’Espérance reçoit Wiliete SC, tombeur du tenant du titre Mamelodi Sundowns, avec l’ambition de réussir son entrée en matière. Au Caire, le Club Africain affronte le Zamalek, dans un déplacement qui mettra immédiatement à l’épreuve ses ambitions.\n\nLa phase de groupes de la Ligue des champions africaine débute ce week-end et les deux clubs tunisiens n’auront pas droit à une longue période d’adaptation. Dès samedi, l’Espérance sportive de Tunis et le Club Africain seront appelés à négocier deux rendez-vous importants pour lancer leur campagne continentale. Si les Sang et Or bénéficieront de l’avantage du terrain, les Clubistes devront, eux, affronter l’un des poids lourds du football égyptien dans son antre du stade international du Caire.\n\nAu-delà des trois premiers points en jeu, cette journée inaugurale permettra de mesurer les capacités des deux formations tunisiennes à s’imposer dans des groupes où la concurrence s’annonce particulièrement relevée. Les deux premiers de chaque poule décrocheront leur billet pour les quarts de finale.\n\nL’Espérance face au piège angolais\n\nA Radès, l’Espérance accueillera Wiliete SC avec un objectif clairement identifié : prendre les commandes du groupe A et éviter de laisser des points en route dès le début de la compétition. Sur le papier, le club de Bab Souika dispose d’une expérience continentale et d’un effectif qui lui permettent de revendiquer le statut de favori. Mais le parcours de son adversaire lors des tours préliminaires impose une certaine prudence.\n\nWiliete arrive en effet avec une qualification retentissante. Le club angolais a réussi à éliminer Mamelodi Sundowns, champion en titre, après deux confrontations particulièrement disputées. Cette qualification n’est pas anodine. Elle révèle une équipe capable de résister à la pression, de défendre collectivement et de saisir les occasions qui se présentent.\n\nLes statistiques historiques constituent néanmoins un motif d’encouragement pour les Tunisiens. L’Espérance n’a jamais perdu en neuf confrontations disputées à domicile face à des clubs angolais, avec huit victoires et un match nul.\n\nFace à un adversaire susceptible de privilégier un bloc défensif compact, l’enjeu sera surtout d’éviter une domination territoriale sans véritable danger. L’Espérance devra faire preuve de patience, varier ses circuits offensifs et exploiter les espaces dès que Wiliete sera contraint de sortir de son organisation.\n\nLe Club Africain devant un premier grand test au Caire\n\nLe Club Africain entamera, pour sa part, sa campagne continentale par une affiche autrement plus exigeante. Les hommes de Maher Kanzari seront opposés au Zamalek, samedi au stade international du Caire, dans un groupe B qui comprend également le MC Alger et les Tanzaniens de Young Africans.\n\nDe retour en phase de groupes, les Clubistes abordent cette compétition avec l’ambition de retrouver une place parmi les formations qui comptent sur la scène africaine. Leur qualification, obtenue notamment après avoir éliminé le TP Mazembe lors des tours préliminaires, a confirmé leur capacité à rivaliser avec des adversaires expérimentés.\n\nMais le déplacement au Caire représente un tout autre défi. Le Zamalek, quintuple champion d’Afrique, possède une longue expérience des rendez-vous continentaux et pourra compter sur le soutien de son public.\n\nPour Maher Kanzari, la principale difficulté sera de trouver le juste équilibre entre la rigueur défensive et la capacité à porter le danger dans le camp adverse. Se contenter de subir les initiatives égyptiennes serait risqué, mais chercher à imposer un jeu trop ouvert pourrait également exposer l’arrière-garde clubiste.\n\nEn face, le Zamalek dispose d’un secteur offensif capable de faire la différence à tout moment. Mais pour le Club Africain, la priorité sera donc de rester compact, de limiter les espaces entre les lignes et de ne pas laisser les Égyptiens installer durablement leur jeu.\n\nCAN féminine de handball : Battue par l’Angola, la Tunisie quitte la course au titre\n\nDette extérieure : Comment la Tunisie a honoré ses échéances sans accord avec le FMI\n\nFrederik X en Tunisie : Deux jours de visite officielle et plusieurs rendez-vous à Tunis\n\nLa France rouvre son consulat à Benghazi, fermé depuis 1984\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
+      "url": "https://www.webdo.tn/fr/actualite/sport/ligue-des-champions-lesperance-veut-frapper-fort-le-club-africain-face-au-defi-du-zamalek/407786/",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "11/27/2026 08:43:00",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "webdo",
+      "sourceName": "Webdo.tn",
+      "sourceNameAr": "ويبدو تونس",
+      "sourceDomain": "webdo.tn",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 79
+    },
+    {
       "id": "49f1d9ae2bef",
       "title": "عقوبة قوية على الإفريقي التونسي تربك حساباته قبل صدام الزمالك في دوري الأبطال",
       "summary": "",
@@ -2181,10 +2204,10 @@ window.__CA_NEWS_DATA__ = {
       "sourceNameAr": "Goal.com",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "rumor",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 66
+      "score": 70
     },
     {
       "id": "3c6960f33a66",
@@ -2371,11 +2394,11 @@ window.__CA_NEWS_DATA__ = {
       "score": 76
     },
     {
-      "id": "2602f148fcba",
-      "title": "Club Africain – Espérance : où regarder le derby en direct ce dimanche ?",
+      "id": "f3753765a06a",
+      "title": "Club Africain-Espérance de Tunis: une immense « dakhla» prévue dans tout le stade de Radès",
       "summary": "",
-      "body": "Les supporters du Club Africain et de l’Espérance Sportive de Tunis pourront suivre le derby de la capitale en direct à la télévision ce dimanche 22 novembre 2026. Comptant pour la huitième journée de la Ligue 1 tunisienne, cette rencontre se disputera à partir de 14h30 au stade Hamadi-Agrebi de Radès. Le match sera diffusé en direct sur deux chaînes : Al Kass 4 et Wataniya 1. L’arbitre allemand Felix Zwayer sera chargé de diriger cette affiche entre les deux grands rivaux tunisois.",
-      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-ou-regarder-le-derby-en-direct-ce-dimanche/",
+      "body": "Les supporters du Club Africain s’apprêtent à marquer le derby de la capitale face à l’Espérance sportive de Tunis par une animation spectaculaire dans les gradins du stade Hamadi-Agrebi de Radès. Une « dakhla » géante, conçue pour couvrir l’ensemble du stade, est annoncée à l’occasion de cette affiche très attendue.\n\nCette animation devrait constituer l’un des temps forts de la rencontre, prévue ce dimanche 22 novembre 2026 à 14h30, pour le compte de la huitième journée aller du championnat de Ligue 1.\n\nSelon les informations relayées avant le match, les supporters clubistes préparent cette mise en scène d’envergure en coordination avec les parties concernées, afin d’en assurer le bon déroulement.\n\nLe derby se disputera au stade Hamadi Agrebi de Radès, où les autorités ont annoncé des mesures particulières pour encadrer l’accès des supporters et fluidifier la circulation aux abords de l’enceinte.",
+      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-une-immense-dakhla-prevue-dans-tout-le-stade-de-rades/",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -2417,11 +2440,11 @@ window.__CA_NEWS_DATA__ = {
       "score": 80
     },
     {
-      "id": "f3753765a06a",
-      "title": "Club Africain-Espérance de Tunis: une immense « dakhla» prévue dans tout le stade de Radès",
+      "id": "2602f148fcba",
+      "title": "Club Africain – Espérance : où regarder le derby en direct ce dimanche ?",
       "summary": "",
-      "body": "Les supporters du Club Africain s’apprêtent à marquer le derby de la capitale face à l’Espérance sportive de Tunis par une animation spectaculaire dans les gradins du stade Hamadi-Agrebi de Radès. Une « dakhla » géante, conçue pour couvrir l’ensemble du stade, est annoncée à l’occasion de cette affiche très attendue.\n\nCette animation devrait constituer l’un des temps forts de la rencontre, prévue ce dimanche 22 novembre 2026 à 14h30, pour le compte de la huitième journée aller du championnat de Ligue 1.\n\nSelon les informations relayées avant le match, les supporters clubistes préparent cette mise en scène d’envergure en coordination avec les parties concernées, afin d’en assurer le bon déroulement.\n\nLe derby se disputera au stade Hamadi Agrebi de Radès, où les autorités ont annoncé des mesures particulières pour encadrer l’accès des supporters et fluidifier la circulation aux abords de l’enceinte.",
-      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-de-tunis-une-immense-dakhla-prevue-dans-tout-le-stade-de-rades/",
+      "body": "Les supporters du Club Africain et de l’Espérance Sportive de Tunis pourront suivre le derby de la capitale en direct à la télévision ce dimanche 22 novembre 2026. Comptant pour la huitième journée de la Ligue 1 tunisienne, cette rencontre se disputera à partir de 14h30 au stade Hamadi-Agrebi de Radès. Le match sera diffusé en direct sur deux chaînes : Al Kass 4 et Wataniya 1. L’arbitre allemand Felix Zwayer sera chargé de diriger cette affiche entre les deux grands rivaux tunisois.",
+      "url": "https://www.lapresse.tn/2026/11/22/club-africain-esperance-ou-regarder-le-derby-en-direct-ce-dimanche/",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -2829,29 +2852,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 80
-    },
-    {
-      "id": "0efc3f8a4b21",
-      "title": "Ligue 1 : Où suivre le derby Stade Tunisien-Club Africain ?",
-      "summary": "",
-      "body": "Les supporters du Stade Tunisien et du Club Africain pourront suivre le derby de la capitale sur deux chaînes de télévision. La rencontre, comptant pour la troisième journée en retard de la Ligue 1, sera retransmise en direct sur Watania 1 et Al Kass 3.\n\nLe coup d’envoi est prévu ce mardi 3 novembre 2026 à 14h30 au complexe sportif Hédi Ennaifer, au Bardo. Cette confrontation mettra aux prises deux formations qui se connaissent bien et qui auront à cœur de s’imposer dans un rendez-vous toujours particulier du championnat tunisien.\n\nUn match en retard qui compte pour le classement\n\nCe match en retard offre aux deux équipes l’occasion de compléter leur calendrier et de renforcer leur position au classement.\n\nPour le Stade Tunisien, évoluer à domicile constituera un avantage à exploiter, tandis que le Club Africain cherchera à repartir du Bardo avec un résultat positif. Au-delà de la rivalité entre les deux clubs, les points mis en jeu pourraient peser dans la suite de leur parcours en Ligue 1.\n\nLes téléspectateurs pourront ainsi suivre cette affiche en direct sur Watania 1 et Al Kass 3, à partir de 14h30.\n\nFrederik X en Tunisie : Deux jours de visite officielle et plusieurs rendez-vous à Tunis\n\nLa France rouvre son consulat à Benghazi, fermé depuis 1984\n\nJCC 2026 : 106 films de 44 pays pour célébrer les 60 ans du festival\n\nTunisie : 1,2 million de jeunes sans emploi, ni études, ni formation\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
-      "url": "https://www.webdo.tn/fr/actualite/sport/ligue-1-ou-suivre-le-derby-stade-tunisien-club-africain/406473/",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/02/2026 08:00:00",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "webdo",
-      "sourceName": "Webdo.tn",
-      "sourceNameAr": "ويبدو تونس",
-      "sourceDomain": "webdo.tn",
-      "sourceCategory": "tunisian_press",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 83
     }
   ]
 };
