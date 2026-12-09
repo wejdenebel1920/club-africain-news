@@ -1,5 +1,5 @@
 window.__CA_NEWS_DATA__ = {
-  "generatedAt": "12/09/2026 21:31:14",
+  "generatedAt": "12/09/2026 22:57:16",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -102,7 +102,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 21:30:42",
+      "publishedAt": "12/09/2026 22:55:56",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -125,7 +125,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 21:30:42",
+      "publishedAt": "12/09/2026 22:55:56",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -148,7 +148,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/09/2026 21:30:42",
+      "publishedAt": "12/09/2026 22:55:56",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -229,7 +229,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "02655ec7e176",
@@ -252,7 +252,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "9b71d8aae704",
@@ -804,7 +804,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 88
+      "score": 84
     },
     {
       "id": "2d907e0e2693",
@@ -827,7 +827,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 97
+      "score": 93
     },
     {
       "id": "fdc1b0c1a864",
@@ -1379,7 +1379,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "rumor",
       "featured": false,
       "isManual": false,
-      "score": 70
+      "score": 66
     },
     {
       "id": "c492cb4c7a01",
@@ -1402,7 +1402,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 88
+      "score": 84
     },
     {
       "id": "3b8358963ea5",
@@ -2368,7 +2368,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 79
+      "score": 75
     },
     {
       "id": "3e2c56c3d49c",
@@ -2437,7 +2437,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 70
     },
     {
       "id": "6daba867c832",
@@ -2621,7 +2621,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 79
+      "score": 75
     },
     {
       "id": "49f1d9ae2bef",
@@ -2716,29 +2716,6 @@ window.__CA_NEWS_DATA__ = {
       "score": 76
     },
     {
-      "id": "43df170e92ed",
-      "title": "النادي الإفريقي يستعيد نجمه المصاب قبل مباراة الزمالك في دوري أبطال إفريقيا",
-      "summary": "",
-      "body": "تلقى الجهاز الفني لنادي الإفريقي التونسي دفعة معنوية قوية قبل انطلاق مشواره في دور المجموعات لبطولة دوري أبطال إفريقيا، وذلك بعد تأكيد جاهزية أحد أبرز لاعبيه في خط الوسط.\n\nوذكرت إذاعة “موزاييك” التونسية أن الفحوصات الطبية الإضافية التي خضع لها البوركينابي ألان كانتي، لاعب وسط الإفريقي، أثبتت جاهزيته للمشاركة في مواجهة نادي الزمالك المقبلة.\n\nويحل الفريق التونسي ضيفًا على نظيره الزمالك يوم السبت المقبل، ضمن منافسات الجولة الافتتاحية لمرحلة المجموعات بدوري أبطال إفريقيا، حيث سيكون اللاعب متاحًا أمام الجهاز الفني للإفريقي في هذا اللقاء.\n\n‏‎ تمت مشاركة منشور بواسطة ‏‎Kante-Alla Franck‎‏ (@‏‎kantealla7‎‏) ‎‏\n\nتفاصيل تعافي ألان كانتي قبل مواجهة الزمالك\n\nوأوضح التقرير أن الفحوصات الطبية التي أجراها ألان كانتي أكدت تعافيه تمامًا من الإصابة العضلية التي كان يعاني منها في الفترة الماضية، والتي تسببت في غيابه ومنعته من الظهور مع فريقه في مواجهة الترجي يوم الأحد، ليصبح جاهزًا للعودة إلى صفوف الفريق في اللقاء القاري.\n\nما هو موعد مباراة الزمالك ضد النادي الإفريقي والقنوات الناقلة؟\n\nيستعد نادي الزمالك لخوض أولى مبارياته في دور المجموعات لبطولة دوري أبطال إفريقيا أمام منافسه الإفريقي التونسي يوم السبت الموافق 28 نوفمبر الجاري.\n\nوتقام المباراة في تمام الساعة السادسة مساءً على أرضية استاد القاهرة، ومن المقرر أن تُذاع عبر قنوات “بي إن سبورتس”.",
-      "url": "https://www.365scores.com/ar/news/magazine/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%86%D8%AC%D9%85%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D9%82%D8%A8/",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/24/2026 08:00:00",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "365Scores",
-      "sourceNameAr": "365Scores",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
-    },
-    {
       "id": "bfcca4b590a6",
       "title": "الإفريقي التونسي يطلب زيادة حصته من تذاكر مباراة.. وحسين لبيب يرد: ندرس الموقف (خاص)",
       "summary": "",
@@ -2754,6 +2731,29 @@ window.__CA_NEWS_DATA__ = {
       "sourceId": "google_news_ar",
       "sourceName": "المصري اليوم",
       "sourceNameAr": "المصري اليوم",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "rumor",
+      "featured": false,
+      "isManual": false,
+      "score": 66
+    },
+    {
+      "id": "43df170e92ed",
+      "title": "النادي الإفريقي يستعيد نجمه المصاب قبل مباراة الزمالك في دوري أبطال إفريقيا",
+      "summary": "",
+      "body": "تلقى الجهاز الفني لنادي الإفريقي التونسي دفعة معنوية قوية قبل انطلاق مشواره في دور المجموعات لبطولة دوري أبطال إفريقيا، وذلك بعد تأكيد جاهزية أحد أبرز لاعبيه في خط الوسط.\n\nوذكرت إذاعة “موزاييك” التونسية أن الفحوصات الطبية الإضافية التي خضع لها البوركينابي ألان كانتي، لاعب وسط الإفريقي، أثبتت جاهزيته للمشاركة في مواجهة نادي الزمالك المقبلة.\n\nويحل الفريق التونسي ضيفًا على نظيره الزمالك يوم السبت المقبل، ضمن منافسات الجولة الافتتاحية لمرحلة المجموعات بدوري أبطال إفريقيا، حيث سيكون اللاعب متاحًا أمام الجهاز الفني للإفريقي في هذا اللقاء.\n\n‏‎ تمت مشاركة منشور بواسطة ‏‎Kante-Alla Franck‎‏ (@‏‎kantealla7‎‏) ‎‏\n\nتفاصيل تعافي ألان كانتي قبل مواجهة الزمالك\n\nوأوضح التقرير أن الفحوصات الطبية التي أجراها ألان كانتي أكدت تعافيه تمامًا من الإصابة العضلية التي كان يعاني منها في الفترة الماضية، والتي تسببت في غيابه ومنعته من الظهور مع فريقه في مواجهة الترجي يوم الأحد، ليصبح جاهزًا للعودة إلى صفوف الفريق في اللقاء القاري.\n\nما هو موعد مباراة الزمالك ضد النادي الإفريقي والقنوات الناقلة؟\n\nيستعد نادي الزمالك لخوض أولى مبارياته في دور المجموعات لبطولة دوري أبطال إفريقيا أمام منافسه الإفريقي التونسي يوم السبت الموافق 28 نوفمبر الجاري.\n\nوتقام المباراة في تمام الساعة السادسة مساءً على أرضية استاد القاهرة، ومن المقرر أن تُذاع عبر قنوات “بي إن سبورتس”.",
+      "url": "https://www.365scores.com/ar/news/magazine/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%86%D8%AC%D9%85%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D9%82%D8%A8/",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "11/24/2026 08:00:00",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "365Scores",
+      "sourceNameAr": "365Scores",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "verification": "rumor",
@@ -2825,10 +2825,10 @@ window.__CA_NEWS_DATA__ = {
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "verification": "verified",
+      "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 76
+      "score": 72
     },
     {
       "id": "c3a14a2c6013",
@@ -2848,10 +2848,10 @@ window.__CA_NEWS_DATA__ = {
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "verification": "verified",
+      "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 80
+      "score": 72
     }
   ]
 };

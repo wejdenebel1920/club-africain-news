@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:31:14.0019562+00:00",
+  "generatedAt": "2026-12-09T22:57:16.3321727+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -51,34 +51,34 @@
       "id": "gnews_ca_fr",
       "url": "https://news.google.com/rss/search?q=%22Club+Africain%22+football+OR+Ligue+OR+CAF+OR+mercato&hl=fr&gl=TN&ceid=TN:fr",
       "lang": "fr",
-      "ok": true,
-      "fetchedCount": 100,
-      "keptCount": 96,
-      "usedCache": false,
+      "ok": false,
+      "fetchedCount": 0,
+      "keptCount": 32,
+      "usedCache": true,
       "discoveredUrl": null,
-      "error": null
+      "error": "Exception calling \"DownloadData\" with \"1\" argument(s): \"The remote server returned an error: (503) Service Unavailable.\""
     },
     {
       "id": "gnews_ca_ar",
       "url": "https://news.google.com/rss/search?q=%22%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%22&hl=ar&gl=TN&ceid=TN:ar",
       "lang": "ar",
-      "ok": true,
-      "fetchedCount": 100,
-      "keptCount": 75,
-      "usedCache": false,
+      "ok": false,
+      "fetchedCount": 0,
+      "keptCount": 54,
+      "usedCache": true,
       "discoveredUrl": null,
-      "error": null
+      "error": "Exception calling \"DownloadData\" with \"1\" argument(s): \"The remote server returned an error: (503) Service Unavailable.\""
     },
     {
       "id": "lapresse_sport_fr",
       "url": "https://www.lapresse.tn/category/sport/feed/",
       "lang": "fr",
-      "ok": false,
-      "fetchedCount": 0,
-      "keptCount": 2,
-      "usedCache": true,
+      "ok": true,
+      "fetchedCount": 10,
+      "keptCount": 5,
+      "usedCache": false,
       "discoveredUrl": null,
-      "error": "Exception calling \"DownloadData\" with \"1\" argument(s): \"The remote server returned an error: (415) Unsupported Media Type.\""
+      "error": null
     },
     {
       "id": "kapitalis_fr",
@@ -128,23 +128,23 @@
       "id": "gnews_tn_press_fr",
       "url": "https://news.google.com/rss/search?q=%22Club+Africain%22+site:lapresse.tn+OR+site:kapitalis.com+OR+site:webdo.tn+OR+site:realites.com.tn+OR+site:businessnews.com.tn&hl=fr&gl=TN&ceid=TN:fr",
       "lang": "fr",
-      "ok": true,
-      "fetchedCount": 100,
-      "keptCount": 65,
-      "usedCache": false,
+      "ok": false,
+      "fetchedCount": 0,
+      "keptCount": 26,
+      "usedCache": true,
       "discoveredUrl": null,
-      "error": null
+      "error": "Exception calling \"DownloadData\" with \"1\" argument(s): \"The remote server returned an error: (503) Service Unavailable.\""
     },
     {
       "id": "gnews_tn_press_ar",
       "url": "https://news.google.com/rss/search?q=%22%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%22+site:diwanfm.net+OR+site:jawharafm.net+OR+site:foot24.tn+OR+site:babnet.net&hl=ar&gl=TN&ceid=TN:ar",
       "lang": "ar",
-      "ok": true,
-      "fetchedCount": 100,
-      "keptCount": 95,
+      "ok": false,
+      "fetchedCount": 0,
+      "keptCount": 0,
       "usedCache": false,
       "discoveredUrl": null,
-      "error": null
+      "error": "Exception calling \"DownloadData\" with \"1\" argument(s): \"The remote server returned an error: (503) Service Unavailable.\""
     }
   ],
   "sources": [
@@ -647,7 +647,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-09T21:30:42.1092596Z",
+      "publishedAt": "2026-12-09T22:55:56.3599175Z",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -677,7 +677,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-09T21:30:42.0992877Z",
+      "publishedAt": "2026-12-09T22:55:56.3514915Z",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -707,7 +707,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-09T21:30:42.0462712Z",
+      "publishedAt": "2026-12-09T22:55:56.3368840Z",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -806,13 +806,13 @@
       "sourceNameAr": "Babnet",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 82,
+      "score": 78,
       "verification": "press",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -836,13 +836,13 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 82,
+      "score": 78,
       "verification": "press",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1556,13 +1556,13 @@
       "sourceNameAr": "نسمة / تونيسكوب / جي نت",
       "sourceDomain": "tuniscope.com",
       "sourceCategory": "tunisian_press",
-      "score": 88,
+      "score": 84,
       "verification": "verified",
       "corroborationCount": 5,
       "scoreBreakdown": {
         "baseScore": 76,
         "corroborationBonus": 12,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -1586,13 +1586,13 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 97,
+      "score": 93,
       "verification": "verified",
       "corroborationCount": 4,
       "scoreBreakdown": {
         "baseScore": 85,
         "corroborationBonus": 12,
-        "freshnessDelta": 0,
+        "freshnessDelta": -4,
         "rumorPenalty": 0
       }
     },
@@ -1768,7 +1768,7 @@
       "sourceCategory": "tunisian_press",
       "score": 82,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -2008,7 +2008,7 @@
       "sourceCategory": "tunisian_press",
       "score": 82,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -2128,7 +2128,7 @@
       "sourceCategory": "tunisian_press",
       "score": 82,
       "verification": "verified",
-      "corroborationCount": 8,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -2218,7 +2218,7 @@
       "sourceCategory": "tunisian_press",
       "score": 88,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -2278,7 +2278,7 @@
       "sourceCategory": "official",
       "score": 94,
       "verification": "official",
-      "corroborationCount": 8,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 90,
         "corroborationBonus": 12,
@@ -2306,13 +2306,13 @@
       "sourceNameAr": "懂球帝",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 70,
+      "score": 66,
       "verification": "rumor",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": -8,
+        "freshnessDelta": -12,
         "rumorPenalty": 0
       }
     },
@@ -2336,13 +2336,13 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 88,
+      "score": 84,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
-        "freshnessDelta": -8,
+        "freshnessDelta": -12,
         "rumorPenalty": 0
       }
     },
@@ -2368,7 +2368,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -2488,7 +2488,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -2518,7 +2518,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -2548,7 +2548,7 @@
       "sourceCategory": "official",
       "score": 90,
       "verification": "official",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 90,
         "corroborationBonus": 12,
@@ -2638,7 +2638,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -2758,7 +2758,7 @@
       "sourceCategory": "official",
       "score": 90,
       "verification": "official",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 90,
         "corroborationBonus": 12,
@@ -2818,7 +2818,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -2848,7 +2848,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -2908,7 +2908,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -2938,7 +2938,7 @@
       "sourceCategory": "tunisian_press",
       "score": 81,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 81,
         "corroborationBonus": 12,
@@ -2968,7 +2968,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -2998,7 +2998,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 8,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3028,7 +3028,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3148,7 +3148,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -3178,7 +3178,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -3208,7 +3208,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3238,7 +3238,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -3298,7 +3298,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3328,7 +3328,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -3358,7 +3358,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -3448,7 +3448,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -3596,12 +3596,12 @@
       "sourceNameAr": "ويبدو تونس",
       "sourceDomain": "webdo.tn",
       "sourceCategory": "tunisian_press",
-      "score": 79,
+      "score": 75,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 83,
-        "corroborationBonus": 8,
+        "corroborationBonus": 4,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3686,12 +3686,12 @@
       "sourceNameAr": "Foot Mercato",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 74,
+      "score": 70,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 8,
+        "corroborationBonus": 4,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3926,12 +3926,12 @@
       "sourceNameAr": "ويبدو تونس",
       "sourceDomain": "webdo.tn",
       "sourceCategory": "tunisian_press",
-      "score": 79,
+      "score": 75,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 83,
-        "corroborationBonus": 8,
+        "corroborationBonus": 4,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -4057,36 +4057,6 @@
       }
     },
     {
-      "id": "43df170e92ed",
-      "feedId": "gnews_ca_ar",
-      "title": "النادي الإفريقي يستعيد نجمه المصاب قبل مباراة الزمالك في دوري أبطال إفريقيا",
-      "summary": "",
-      "body": "تلقى الجهاز الفني لنادي الإفريقي التونسي دفعة معنوية قوية قبل انطلاق مشواره في دور المجموعات لبطولة دوري أبطال إفريقيا، وذلك بعد تأكيد جاهزية أحد أبرز لاعبيه في خط الوسط.\n\nوذكرت إذاعة “موزاييك” التونسية أن الفحوصات الطبية الإضافية التي خضع لها البوركينابي ألان كانتي، لاعب وسط الإفريقي، أثبتت جاهزيته للمشاركة في مواجهة نادي الزمالك المقبلة.\n\nويحل الفريق التونسي ضيفًا على نظيره الزمالك يوم السبت المقبل، ضمن منافسات الجولة الافتتاحية لمرحلة المجموعات بدوري أبطال إفريقيا، حيث سيكون اللاعب متاحًا أمام الجهاز الفني للإفريقي في هذا اللقاء.\n\n‏‎ تمت مشاركة منشور بواسطة ‏‎Kante-Alla Franck‎‏ (@‏‎kantealla7‎‏) ‎‏\n\nتفاصيل تعافي ألان كانتي قبل مواجهة الزمالك\n\nوأوضح التقرير أن الفحوصات الطبية التي أجراها ألان كانتي أكدت تعافيه تمامًا من الإصابة العضلية التي كان يعاني منها في الفترة الماضية، والتي تسببت في غيابه ومنعته من الظهور مع فريقه في مواجهة الترجي يوم الأحد، ليصبح جاهزًا للعودة إلى صفوف الفريق في اللقاء القاري.\n\nما هو موعد مباراة الزمالك ضد النادي الإفريقي والقنوات الناقلة؟\n\nيستعد نادي الزمالك لخوض أولى مبارياته في دور المجموعات لبطولة دوري أبطال إفريقيا أمام منافسه الإفريقي التونسي يوم السبت الموافق 28 نوفمبر الجاري.\n\nوتقام المباراة في تمام الساعة السادسة مساءً على أرضية استاد القاهرة، ومن المقرر أن تُذاع عبر قنوات “بي إن سبورتس”.",
-      "url": "https://www.365scores.com/ar/news/magazine/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%86%D8%AC%D9%85%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D9%82%D8%A8/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPSFFKTVAxdVo0azdzbmdWaVU3RXd6VFQza2Y1anBfQi1DWlhqOENRMjFmaGZHbldrWWZMSVdzdV93TzZ0SzNreXA3dHhWbFRkLUNCb0tvUnN4MmZxd0NBUkYzMGxNb2N5SnQ5eVh6VFlkQUNZa2xfOEUzYjBmY0ZaSHh2Y0diV19KcjU1ZnVNZlhsWWJubmRmcUY5UC1aT1Bka3Y1djZLbTVIZjlMY1NaZkEwUmtWSVFGZEt5SE0wZTllV1dGYzBVY2FfWDJFa3B3VE9SWHJiQWJITVVkUnpMcGo0dEpuN0dvcU96TnhUel9BZHdVN3RaM01ZN2l6STVnYUhCX1VmU3RCZ0RyeTJfM01UQ0xJUVNJNHhfYlZ3QWJ2eUM3UlFZX3doQ1A3TnNPQkdoMGg5NnNCb0VLRzZEcDdQRm9MN3owWDJLSmpKbjdTMEFUTzVhRzlYQ0lidw?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-11-24T08:00:00.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "365Scores",
-      "sourceNameAr": "365Scores",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 66,
-      "verification": "rumor",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "bfcca4b590a6",
       "feedId": "gnews_ca_ar",
       "title": "الإفريقي التونسي يطلب زيادة حصته من تذاكر مباراة.. وحسين لبيب يرد: ندرس الموقف (خاص)",
@@ -4104,6 +4074,36 @@
       "sourceId": "google_news_ar",
       "sourceName": "المصري اليوم",
       "sourceNameAr": "المصري اليوم",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "43df170e92ed",
+      "feedId": "gnews_ca_ar",
+      "title": "النادي الإفريقي يستعيد نجمه المصاب قبل مباراة الزمالك في دوري أبطال إفريقيا",
+      "summary": "",
+      "body": "تلقى الجهاز الفني لنادي الإفريقي التونسي دفعة معنوية قوية قبل انطلاق مشواره في دور المجموعات لبطولة دوري أبطال إفريقيا، وذلك بعد تأكيد جاهزية أحد أبرز لاعبيه في خط الوسط.\n\nوذكرت إذاعة “موزاييك” التونسية أن الفحوصات الطبية الإضافية التي خضع لها البوركينابي ألان كانتي، لاعب وسط الإفريقي، أثبتت جاهزيته للمشاركة في مواجهة نادي الزمالك المقبلة.\n\nويحل الفريق التونسي ضيفًا على نظيره الزمالك يوم السبت المقبل، ضمن منافسات الجولة الافتتاحية لمرحلة المجموعات بدوري أبطال إفريقيا، حيث سيكون اللاعب متاحًا أمام الجهاز الفني للإفريقي في هذا اللقاء.\n\n‏‎ تمت مشاركة منشور بواسطة ‏‎Kante-Alla Franck‎‏ (@‏‎kantealla7‎‏) ‎‏\n\nتفاصيل تعافي ألان كانتي قبل مواجهة الزمالك\n\nوأوضح التقرير أن الفحوصات الطبية التي أجراها ألان كانتي أكدت تعافيه تمامًا من الإصابة العضلية التي كان يعاني منها في الفترة الماضية، والتي تسببت في غيابه ومنعته من الظهور مع فريقه في مواجهة الترجي يوم الأحد، ليصبح جاهزًا للعودة إلى صفوف الفريق في اللقاء القاري.\n\nما هو موعد مباراة الزمالك ضد النادي الإفريقي والقنوات الناقلة؟\n\nيستعد نادي الزمالك لخوض أولى مبارياته في دور المجموعات لبطولة دوري أبطال إفريقيا أمام منافسه الإفريقي التونسي يوم السبت الموافق 28 نوفمبر الجاري.\n\nوتقام المباراة في تمام الساعة السادسة مساءً على أرضية استاد القاهرة، ومن المقرر أن تُذاع عبر قنوات “بي إن سبورتس”.",
+      "url": "https://www.365scores.com/ar/news/magazine/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%86%D8%AC%D9%85%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D9%82%D8%A8/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPSFFKTVAxdVo0azdzbmdWaVU3RXd6VFQza2Y1anBfQi1DWlhqOENRMjFmaGZHbldrWWZMSVdzdV93TzZ0SzNreXA3dHhWbFRkLUNCb0tvUnN4MmZxd0NBUkYzMGxNb2N5SnQ5eVh6VFlkQUNZa2xfOEUzYjBmY0ZaSHh2Y0diV19KcjU1ZnVNZlhsWWJubmRmcUY5UC1aT1Bka3Y1djZLbTVIZjlMY1NaZkEwUmtWSVFGZEt5SE0wZTllV1dGYzBVY2FfWDJFa3B3VE9SWHJiQWJITVVkUnpMcGo0dEpuN0dvcU96TnhUel9BZHdVN3RaM01ZN2l6STVnYUhCX1VmU3RCZ0RyeTJfM01UQ0xJUVNJNHhfYlZ3QWJ2eUM3UlFZX3doQ1A3TnNPQkdoMGg5NnNCb0VLRzZEcDdQRm9MN3owWDJLSmpKbjdTMEFUTzVhRzlYQ0lidw?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-24T08:00:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "365Scores",
+      "sourceNameAr": "365Scores",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
       "score": 66,
@@ -4196,12 +4196,12 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 76,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 72,
+      "verification": "press",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 4,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -4226,12 +4226,12 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 80,
-      "verification": "verified",
-      "corroborationCount": 2,
+      "score": 72,
+      "verification": "press",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 8,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
