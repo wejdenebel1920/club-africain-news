@@ -1,0 +1,57 @@
+name: Daily Club Africain Tifos & Chansons Sync
+
+on:
+  schedule:
+    # Tous les jours a 19h30 Africa/Tunis (18h30 UTC)
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-deploy"
+  cancel-in-progress: true
+
+jobs:
+  collect-culture:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Collect Tifos & Chansons (Facebook Graph API + YouTube Atom)
+        shell: pwsh
+        env:
+          FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+          FB_APP_ID: ${{ secrets.FB_APP_ID }}
+          FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
+        run: ./scripts/collect_culture.ps1
+
+      - name: Commit updated culture data if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/tifos.json data/tifos.js data/songs.json data/songs.js data/culture_sync.json public/data/tifos.json public/data/tifos.js public/data/songs.json public/data/songs.js public/assets/tifos/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Club Africain tifos and chansons [skip ci]"
+            git push
+          fi
+
+      - name: Upload static site artifact (public/)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    needs: collect-culture
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
