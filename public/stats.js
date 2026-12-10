@@ -577,7 +577,15 @@
       .map((team) => {
         const rows = (m.player_stats || [])
           .filter((p) => p.team === team)
-          .sort((a, b) => Number(String(b.rating || "0").replace(",", ".")) - Number(String(a.rating || "0").replace(",", ".")))
+          .sort((a, b) => {
+            const ra = Number(String(a.rating || "0").replace(",", "."));
+            const rb = Number(String(b.rating || "0").replace(",", "."));
+            if (rb !== ra) return rb - ra;
+            const sa = a.is_starter ? 1 : 0;
+            const sb = b.is_starter ? 1 : 0;
+            if (sb !== sa) return sb - sa;
+            return (b.minutes_played || 0) - (a.minutes_played || 0);
+          })
           .map((p) => {
             const hasRich = p.minutes_played !== undefined;
             const ga = hasRich ? `${p.goals || 0} / ${p.assists || 0}` : "—";

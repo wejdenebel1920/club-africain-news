@@ -12,6 +12,7 @@ if ($PSVersionTable.PSVersion.Major -lt 6) {
 }
 
 . (Join-Path $PSScriptRoot "cms_helper.ps1")
+. (Join-Path $PSScriptRoot "stats_sources.ps1")
 
 $DataDir = Join-Path $ProjectRoot "data"
 if (-not (Test-Path $DataDir)) {
@@ -32,9 +33,9 @@ if ([string]::IsNullOrWhiteSpace($ApiKey)) {
     }
 }
 
-if ([string]::IsNullOrWhiteSpace($ApiKey) -or $ApiKey -eq "VOTRE_CLE_API_BZZOIRO") {
-    Write-Warning "Bzzoiro API key not configured (set BZZOIRO_API_KEY or config/secrets.json). Skipping stats sync."
-    exit 0
+$HasBzzoiro = (-not [string]::IsNullOrWhiteSpace($ApiKey) -and $ApiKey -ne "VOTRE_CLE_API_BZZOIRO")
+if (-not $HasBzzoiro) {
+    Write-Warning "Bzzoiro API key not configured; running Sofascore + 365Scores sync only."
 }
 
 $script:BaseUrl = "https://sports.bzzoiro.com/api/v2"
@@ -93,23 +94,7 @@ function Resolve-CompetitionName {
 
 function Resolve-TeamLabel {
     param([string]$Name)
-    if ($Name -eq "Espérance Sportive De Tunis") { return "Espérance de Tunis" }
-    if ($Name -eq "Tout Puissant Mazembe") { return "TP Mazembe" }
-    if ($Name -eq "Etoile Sportive Du Sahel") { return "Étoile du Sahel" }
-    return $Name
-}
-
-function Normalize-MatchKey {
-    param([string]$DateStr, [string]$HomeTeam, [string]$AwayTeam)
-    $h = ($HomeTeam -replace "[^a-zA-Z0-9]", "").ToLowerInvariant()
-    $a = ($AwayTeam -replace "[^a-zA-Z0-9]", "").ToLowerInvariant()
-    if ($h -match "esperance") { $h = "esperance" }
-    if ($a -match "esperance") { $a = "esperance" }
-    if ($h -match "mazembe") { $h = "tpmazembe" }
-    if ($a -match "mazembe") { $a = "tpmazembe" }
-    if ($h -match "etoile.*sahel") { $h = "ess" }
-    if ($a -match "etoile.*sahel") { $a = "ess" }
-    return "$DateStr|$h|$a"
+    return (Resolve-DisplayTeamName -Name $Name)
 }
 
 function Get-VenueLabel {
@@ -362,7 +347,7 @@ function Convert-BzzoiroLineupsAndPlayers {
     }
 }
 
-Write-Host "Syncing Club Africain stats from Bzzoiro Sports Data v2..."
+Write-Host "Syncing Club Africain stats (Sofascore -> 365Scores -> Bzzoiro fallback)..."
 
 # 1. Existing matches.json (preserve curated entries & cache)
 $MatchesPath = Join-Path $DataDir "matches.json"
@@ -378,52 +363,305 @@ if ($ExistingData -and $ExistingData.matches) {
         }
         $key = Normalize-MatchKey -DateStr ([string]$em.date) -HomeTeam ([string]$em.home_team) -AwayTeam ([string]$em.away_team)
         $ExistingByKey[$key] = $em
-        if (-not $em.bzzoiro_id -and -not $em.bzzoiro_synced) {
+        if (-not $em.bzzoiro_id -and -not $em.bzzoiro_synced -and -not $em.multi_synced) {
             $CuratedOnly.Add($em)
         }
     }
 }
 
-# 2. Leagues lookup
+# 2. Primary Source: Sofascore
+$SofaResult = Get-SofascoreMatches
+if ($SofaResult.available) {
+    Write-Host "Sofascore: $($SofaResult.byKey.Count) finished matches indexed."
+} else {
+    Write-Host "Sofascore indisponible ($($SofaResult.error)) -> bascule automatique vers 365Scores et Bzzoiro."
+}
+
+# 3. Fallback #1: 365Scores
+$Scores365ByKey = Get-365ScoresCatalog -CompetitorId 8239
+Write-Host "365Scores: $($Scores365ByKey.Count) finished matches indexed."
+
+# 4. Fallback #2: Bzzoiro hub endpoints
 $LeagueMap = @{}
-foreach ($lg in (Get-AllPages -Url "$($script:BaseUrl)/leagues/?limit=100")) {
-    $LeagueMap[[int]$lg.id] = [string]$lg.name
-}
+$FormData = if ($ExistingData) { $ExistingData.form } else { $null }
+$Ligue1Standings = if ($ExistingData -and $ExistingData.standings) { $ExistingData.standings.ligue1 } else { $null }
+$CafClStandings = if ($ExistingData -and $ExistingData.standings) { $ExistingData.standings.cafCl } else { $null }
+$CaScorers = if ($ExistingData -and $ExistingData.leaders) { [PSCustomObject]@{ leaders = $ExistingData.leaders.ca_scorers } } else { $null }
+$CaAssists = if ($ExistingData -and $ExistingData.leaders) { [PSCustomObject]@{ leaders = $ExistingData.leaders.ca_assists } } else { $null }
+$CaYellows = if ($ExistingData -and $ExistingData.leaders) { [PSCustomObject]@{ leaders = $ExistingData.leaders.ca_yellowcards } } else { $null }
+$Ligue1TopScorers = if ($ExistingData -and $ExistingData.leaders) { [PSCustomObject]@{ leaders = $ExistingData.leaders.ligue1_scorers } } else { $null }
+$SquadData = if ($ExistingData) { [PSCustomObject]@{ players = $ExistingData.squad } } else { $null }
+$LiveData = $null
+$CafGroupName = if ($CafClStandings) { $CafClStandings.ca_group } else { $null }
+$AllEvents = @()
 
-# 3. Core Club Africain hub endpoints
-$FormData = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/teams/$TeamId/form/?last=10"
-$Ligue1Standings = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/standings/"
-$CafClStandings = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/29/standings/"
-$CaScorers = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/top/scorers/?team_id=$TeamId&limit=15"
-$CaAssists = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/top/assists/?team_id=$TeamId&limit=15"
-$CaYellows = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/top/yellowcards/?team_id=$TeamId&limit=15"
-$Ligue1TopScorers = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/top/scorers/?limit=10"
-$SquadData = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/teams/$TeamId/squad/"
-$LiveData = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/live/?team_id=$TeamId"
-
-# Identify Club Africain's CAF CL group
-$CafGroupName = $null
-if ($CafClStandings -and $CafClStandings.groups) {
-    foreach ($prop in $CafClStandings.groups.PSObject.Properties) {
-        foreach ($row in @($prop.Value)) {
-            if ([int]$row.team_id -eq $TeamId) {
-                $CafGroupName = $prop.Name
-                break
-            }
-        }
-        if ($CafGroupName) { break }
+if ($HasBzzoiro) {
+    foreach ($lg in (Get-AllPages -Url "$($script:BaseUrl)/leagues/?limit=100")) {
+        $LeagueMap[[int]$lg.id] = [string]$lg.name
     }
-}
+    $FormData = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/teams/$TeamId/form/?last=10"
+    $Ligue1Standings = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/standings/"
+    $CafClStandings = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/29/standings/"
+    $CaScorers = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/top/scorers/?team_id=$TeamId&limit=15"
+    $CaAssists = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/top/assists/?team_id=$TeamId&limit=15"
+    $CaYellows = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/top/yellowcards/?team_id=$TeamId&limit=15"
+    $Ligue1TopScorers = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/leagues/47/top/scorers/?limit=10"
+    $SquadData = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/teams/$TeamId/squad/"
+    $LiveData = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/live/?team_id=$TeamId"
 
-# 4. All CA events since $DateFrom
-$AllEvents = Get-AllPages -Url "$($script:BaseUrl)/events/?team_id=$TeamId&date_from=$DateFrom&limit=100"
-Write-Host "Fetched $($AllEvents.Count) Club Africain events since $DateFrom."
+    $CafGroupName = $null
+    if ($CafClStandings -and $CafClStandings.groups) {
+        foreach ($prop in $CafClStandings.groups.PSObject.Properties) {
+            foreach ($row in @($prop.Value)) {
+                if ([int]$row.team_id -eq $TeamId) {
+                    $CafGroupName = $prop.Name
+                    break
+                }
+            }
+            if ($CafGroupName) { break }
+        }
+    }
+
+    $AllEvents = Get-AllPages -Url "$($script:BaseUrl)/events/?team_id=$TeamId&date_from=$DateFrom&limit=100"
+    Write-Host "Bzzoiro: fetched $($AllEvents.Count) Club Africain events since $DateFrom."
+}
 
 $UpcomingList = New-Object System.Collections.Generic.List[object]
 $FinishedList = New-Object System.Collections.Generic.List[object]
-$MatchedCuratedKeys = @{}
+$MatchedKeys = @{}
 $DetailFetches = 0
 
+function To-JsonArray {
+    param($Items)
+    $list = New-Object System.Collections.ArrayList
+    if ($null -ne $Items) {
+        foreach ($x in @($Items)) {
+            if ($null -ne $x) { [void]$list.Add($x) }
+        }
+    }
+    return ,$list
+}
+
+function Merge-MatchEnrichment {
+    param(
+        [string]$MatchKey,
+        [int]$BzzId = 0,
+        [string]$DateShort,
+        [string]$DateIso,
+        [string]$Status,
+        [string]$CompName,
+        [int]$LeagueId = 0,
+        [string]$RoundLabel = "",
+        [string]$HomeTeam,
+        [string]$AwayTeam,
+        [bool]$IsCaHome,
+        [string]$Opponent,
+        [string]$ScoreStr,
+        $ExistingMatch = $null,
+        $BzzEvent = $null
+    )
+
+    $isManualCurated = ($ExistingMatch -and $ExistingMatch.sources -and @($ExistingMatch.sources).Count -gt 0 -and -not $ExistingMatch.bzzoiro_synced -and -not $ExistingMatch.multi_synced)
+
+    # Check cache if already fully enriched (has stats AND player_stats, or already checked with multi_synced)
+    $existingStatsCount = if ($ExistingMatch -and $ExistingMatch.stats) { ($ExistingMatch.stats.PSObject.Properties | Measure-Object).Count } else { 0 }
+    $existingPlayersCount = if ($ExistingMatch -and $ExistingMatch.player_stats) { @($ExistingMatch.player_stats | Where-Object { $null -ne $_ }).Count } else { 0 }
+    $existingRatedCount = if ($ExistingMatch -and $ExistingMatch.player_stats) { @($ExistingMatch.player_stats | Where-Object { $null -ne $_ -and $null -ne $_.rating }).Count } else { 0 }
+    if (-not $ForceRefresh -and $ExistingMatch -and $ExistingMatch.multi_synced -eq $true -and $Status -eq "finished" -and [string]$ExistingMatch.score -eq $ScoreStr) {
+        if ($existingRatedCount -gt 0 -or ($existingPlayersCount -gt 0 -and -not $SofaResult.byKey.ContainsKey($MatchKey)) -or (-not $SofaResult.byKey.ContainsKey($MatchKey) -and -not $Scores365ByKey.ContainsKey($MatchKey))) {
+            return $ExistingMatch
+        }
+    }
+
+    # --- Step A: Try Sofascore FIRST ---
+    $sofaDetail = $null
+    if ($SofaResult.available -and $SofaResult.byKey.ContainsKey($MatchKey)) {
+        $sofaDetail = Get-SofascoreMatchDetail -Meta $SofaResult.byKey[$MatchKey]
+        $script:DetailFetches++
+    }
+
+    # --- Step B: Fallback to 365Scores if Sofascore not found or incomplete ---
+    $s365Detail = $null
+    $need365 = ($null -eq $sofaDetail) -or (($sofaDetail.stats.Count -eq 0) -or (@($sofaDetail.player_stats).Count -eq 0))
+    if ($need365 -and $Scores365ByKey.ContainsKey($MatchKey)) {
+        $s365Meta = $Scores365ByKey[$MatchKey]
+        if ($s365Meta.has_stats -or $s365Meta.has_lineups) {
+            $s365Detail = Get-365ScoresMatchDetail -Meta $s365Meta
+            $script:DetailFetches++
+        }
+    }
+
+    # --- Step C: Fallback to Bzzoiro if still missing stats/players/lineups ---
+    $bzzStats = [ordered]@{}
+    $bzzInc = @{ events = @(); scorer = "" }
+    $bzzPlayers = @{ lineups = $null; player_stats = @() }
+    $bzzXg = $null
+    $bzzVenue = $null
+
+    $hasEnoughStats = (($sofaDetail -and $sofaDetail.stats.Count -gt 0) -or ($s365Detail -and $s365Detail.stats.Count -gt 0))
+    $hasEnoughPlayers = (($sofaDetail -and @($sofaDetail.player_stats).Count -gt 0) -or ($s365Detail -and @($s365Detail.player_stats).Count -gt 0))
+
+    if ($HasBzzoiro -and $BzzId -gt 0 -and (-not $hasEnoughStats -or -not $hasEnoughPlayers)) {
+        $avail = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/availability/"
+        $script:DetailFetches++
+        $statsPayload = $null; $incPayload = $null; $luPayload = $null; $psPayload = $null
+        if ($avail -and $avail.available) {
+            if ($avail.available.stats) { $statsPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/stats/" }
+            if ($avail.available.incidents) { $incPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/incidents/" }
+            if ($avail.available.lineups) { $luPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/lineups/" }
+            if ($avail.available.player_stats) { $psPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/player-stats/" }
+        } else {
+            $statsPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/stats/"
+            $incPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/incidents/"
+            $luPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/lineups/"
+            $psPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$BzzId/player-stats/"
+        }
+        $bzzStats = Convert-BzzoiroStats -StatsPayload $statsPayload
+        $bzzInc = Convert-BzzoiroIncidents -IncidentsPayload $incPayload -HomeTeam $HomeTeam -AwayTeam $AwayTeam
+        $bzzPlayers = Convert-BzzoiroLineupsAndPlayers -LineupsPayload $luPayload -PlayerStatsPayload $psPayload -HomeTeam $HomeTeam -AwayTeam $AwayTeam
+        if ($statsPayload -and $statsPayload.stats -and $statsPayload.stats.home -and $null -ne $statsPayload.stats.home.expected_goals) {
+            $bzzXg = @([Math]::Round([double]$statsPayload.stats.home.expected_goals, 2), [Math]::Round([double]$statsPayload.stats.away.expected_goals, 2))
+        }
+    }
+    if ($HasBzzoiro -and $BzzEvent -and $BzzEvent.venue_id) {
+        $bzzVenue = Get-VenueLabel -VenueId $BzzEvent.venue_id
+    }
+
+    # --- Combine priority: Sofascore -> 365Scores -> Bzzoiro ---
+    $finalStats = if ($sofaDetail -and $sofaDetail.stats.Count -gt 0) { $sofaDetail.stats }
+                  elseif ($s365Detail -and $s365Detail.stats.Count -gt 0) { $s365Detail.stats }
+                  else { $bzzStats }
+
+    $finalEvents = if ($sofaDetail -and @($sofaDetail.events).Count -gt 0) { $sofaDetail.events }
+                   elseif ($s365Detail -and @($s365Detail.events).Count -gt 0) { $s365Detail.events }
+                   else { $bzzInc.events }
+
+    $finalScorer = if ($sofaDetail -and $sofaDetail.scorer) { $sofaDetail.scorer }
+                   elseif ($s365Detail -and $s365Detail.scorer) { $s365Detail.scorer }
+                   else { $bzzInc.scorer }
+
+    $finalLineups = if ($sofaDetail -and $sofaDetail.lineups) { $sofaDetail.lineups }
+                    elseif ($s365Detail -and $s365Detail.lineups) { $s365Detail.lineups }
+                    else { $bzzPlayers.lineups }
+
+    $finalPlayers = if ($sofaDetail -and @($sofaDetail.player_stats).Count -gt 0) { $sofaDetail.player_stats }
+                    elseif ($s365Detail -and @($s365Detail.player_stats).Count -gt 0) { $s365Detail.player_stats }
+                    else { $bzzPlayers.player_stats }
+
+    # Preserve existing richer stats/ratings if the new source lacks ratings (e.g. Flashscore Ligue 1 derby ratings)
+    $newRatedCount = @($finalPlayers | Where-Object { $null -ne $_ -and $null -ne $_.rating }).Count
+    $keptExistingRatings = $false
+    if ($ExistingMatch -and $existingRatedCount -gt 0 -and $newRatedCount -eq 0) {
+        $finalPlayers = $ExistingMatch.player_stats
+        $keptExistingRatings = $true
+    }
+    if ($ExistingMatch -and $existingStatsCount -gt $finalStats.Count -and $finalStats.Count -eq 0) {
+        $finalStats = $ExistingMatch.stats
+    }
+
+    $finalXg = if ($sofaDetail -and $sofaDetail.xg) { $sofaDetail.xg }
+               elseif ($s365Detail -and $s365Detail.xg) { $s365Detail.xg }
+               else { $bzzXg }
+
+    $finalVenue = if ($s365Detail -and $s365Detail.venue) { $s365Detail.venue }
+                  elseif ($bzzVenue) { $bzzVenue }
+                  elseif ($ExistingMatch -and $ExistingMatch.venue) { [string]$ExistingMatch.venue }
+                  else { $null }
+
+    $finalHt = if ($BzzEvent -and $null -ne $BzzEvent.home_score_ht -and $null -ne $BzzEvent.away_score_ht) { "$($BzzEvent.home_score_ht)–$($BzzEvent.away_score_ht)" }
+               elseif ($s365Detail -and $s365Detail.score_ht) { $s365Detail.score_ht }
+               elseif ($ExistingMatch -and $ExistingMatch.score_ht) { [string]$ExistingMatch.score_ht }
+               else { $null }
+
+    if ($isManualCurated) {
+        $cloned = $ExistingMatch | ConvertTo-Json -Depth 12 | ConvertFrom-Json
+        if ($BzzId -gt 0) { Add-Member -InputObject $cloned -MemberType NoteProperty -Name "bzzoiro_id" -Value $BzzId -Force }
+        Add-Member -InputObject $cloned -MemberType NoteProperty -Name "bzzoiro_synced" -Value $true -Force
+        Add-Member -InputObject $cloned -MemberType NoteProperty -Name "multi_synced" -Value $true -Force
+        if ($RoundLabel) { Add-Member -InputObject $cloned -MemberType NoteProperty -Name "round_label" -Value $RoundLabel -Force }
+        Add-Member -InputObject $cloned -MemberType NoteProperty -Name "status" -Value $Status -Force
+        if ($finalXg -and -not $cloned.xg) { Add-Member -InputObject $cloned -MemberType NoteProperty -Name "xg" -Value $finalXg -Force }
+        if ($finalLineups -and -not $cloned.lineups) { Add-Member -InputObject $cloned -MemberType NoteProperty -Name "lineups" -Value $finalLineups -Force }
+        if ((@($cloned.player_stats).Count -eq 0) -and @($finalPlayers).Count -gt 0) {
+            Add-Member -InputObject $cloned -MemberType NoteProperty -Name "player_stats" -Value $finalPlayers -Force
+            $pSrc = if ($sofaDetail -and @($sofaDetail.player_stats).Count -gt 0) { "Sofascore" } elseif ($s365Detail -and @($s365Detail.player_stats).Count -gt 0) { "365Scores" } else { "Bzzoiro Sports Data" }
+            Add-Member -InputObject $cloned -MemberType NoteProperty -Name "player_stats_note" -Value "Notes et statistiques individuelles synchronisées via $pSrc." -Force
+        }
+        return $cloned
+    }
+
+    $usedSources = New-Object System.Collections.Generic.List[string]
+    $sourceUrls = New-Object System.Collections.Generic.List[string]
+    if ($sofaDetail -and ($sofaDetail.stats.Count -gt 0 -or @($sofaDetail.player_stats).Count -gt 0)) {
+        $usedSources.Add("Sofascore")
+        $sourceUrls.Add($sofaDetail.url)
+    }
+    if ($s365Detail -and ($s365Detail.stats.Count -gt 0 -or @($s365Detail.player_stats).Count -gt 0)) {
+        $usedSources.Add("365Scores")
+        $sourceUrls.Add($s365Detail.url)
+    }
+    if ($HasBzzoiro -and $BzzId -gt 0 -and ($bzzStats.Count -gt 0 -or $usedSources.Count -eq 0)) {
+        $usedSources.Add("Bzzoiro Sports Data (API v2)")
+        $sourceUrls.Add("https://sports.bzzoiro.com/docs/v2/")
+    }
+    if ($usedSources.Count -eq 0) { $usedSources.Add("Archives Club Africain") }
+
+    $hasStats = ($finalStats.Count -gt 0)
+    $cleanPlayersArr = To-JsonArray $finalPlayers
+    $cleanEventsArr = To-JsonArray $finalEvents
+    if ($keptExistingRatings -and $ExistingMatch.source_label) {
+        $usedSources.Insert(0, [string]$ExistingMatch.source_label)
+        foreach ($es in @($ExistingMatch.sources)) {
+            if ($es -and -not ($sourceUrls -contains $es)) { $sourceUrls.Add([string]$es) }
+        }
+    }
+    $cleanSourcesArr = To-JsonArray $sourceUrls
+    $hasPlayers = ($cleanPlayersArr.Count -gt 0)
+    $hasRatedPlayers = (@($cleanPlayersArr | Where-Object { $null -ne $_.rating }).Count -gt 0)
+
+    $statusLabel = if ($Status -ne "finished") {
+        "En direct"
+    } elseif ($hasStats -and $hasRatedPlayers) {
+        "Statistiques & notes disponibles"
+    } elseif ($hasStats -or $hasPlayers -or $cleanEventsArr.Count -gt 0) {
+        "Statistiques disponibles"
+    } else {
+        "Score officiel"
+    }
+
+    return [PSCustomObject]@{
+        bzzoiro_id = if ($BzzId -gt 0) { $BzzId } else { $null }
+        bzzoiro_synced = ($BzzId -gt 0 -and $Status -eq "finished")
+        multi_synced = ($Status -eq "finished")
+        date = $DateShort
+        event_date = $DateIso
+        status = $Status
+        competition = $CompName
+        league_id = $LeagueId
+        round_label = $RoundLabel
+        home_team = $HomeTeam
+        away_team = $AwayTeam
+        is_ca_home = $IsCaHome
+        opponent = $Opponent
+        score = $ScoreStr
+        score_ht = $finalHt
+        xg = $finalXg
+        status_label = $statusLabel
+        verification_status = "api_verified"
+        venue = $finalVenue
+        scorer = $finalScorer
+        stats = $finalStats
+        events = $cleanEventsArr
+        lineups = $finalLineups
+        player_stats = $cleanPlayersArr
+        player_stats_note = if ($keptExistingRatings -and $ExistingMatch.player_stats_note) { [string]$ExistingMatch.player_stats_note } elseif ($hasRatedPlayers) { "Notes et statistiques des joueurs issues de $($usedSources -join ' & ')." } elseif ($hasPlayers) { "Compositions et temps de jeu collectés via $($usedSources -join ' & ') ; notes chiffrées indisponibles pour cette rencontre." } else { "Les statistiques individuelles détaillées ne sont pas disponibles pour cette rencontre." }
+        source_label = ($usedSources -join " ; ")
+        source_note = if ($SofaResult.available) { "Collecte prioritaire depuis Sofascore, complétée au besoin par les autres sources." } else { "Sofascore indisponible automatiquement ; données collectées via $($usedSources -join ' & ')." }
+        sources = $cleanSourcesArr
+    }
+}
+
+# Process Bzzoiro events
 foreach ($ev in $AllEvents) {
     $evId = [int]$ev.id
     $status = [string]$ev.status
@@ -434,20 +672,20 @@ foreach ($ev in $AllEvents) {
     $isCaHome = ([int]$ev.home_team_id -eq $TeamId)
     $opponent = if ($isCaHome) { $awayTeam } else { $homeTeam }
     $compName = Resolve-CompetitionName -LeagueId ([int]$ev.league_id) -LeagueMap $LeagueMap
+    $matchKey = Normalize-MatchKey -DateStr $dateShort -HomeTeam $homeTeam -AwayTeam $awayTeam
 
     if ($status -in @("notstarted", "postponed", "delayed")) {
-        $isRecentPostponed = $false
+        # Skip if already finished in Sofascore or 365Scores!
+        if ($SofaResult.byKey.ContainsKey($matchKey) -or $Scores365ByKey.ContainsKey($matchKey)) {
+            continue
+        }
         if ($status -ne "notstarted" -and $dateShort) {
             try {
                 $dtEv = [DateTime]::Parse($dateShort)
                 if ($dtEv -lt (Get-Date).AddDays(-7)) { continue }
-                $isRecentPostponed = $true
             } catch { continue }
         }
-        $pred = $null
-        if ($status -eq "notstarted") {
-            $pred = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/prediction/"
-        }
+        $pred = if ($status -eq "notstarted") { Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/prediction/" } else { $null }
         $venueName = Get-VenueLabel -VenueId $ev.venue_id
         $UpcomingList.Add([PSCustomObject]@{
             bzzoiro_id = $evId
@@ -474,139 +712,38 @@ foreach ($ev in $AllEvents) {
         continue
     }
 
-    if ($status -eq "cancelled" -or $status -eq "canceled") {
-        continue
-    }
+    if ($status -eq "cancelled" -or $status -eq "canceled") { continue }
 
-    # Finished or Live match
-    $matchKey = Normalize-MatchKey -DateStr $dateShort -HomeTeam $homeTeam -AwayTeam $awayTeam
-    $MatchedCuratedKeys[$matchKey] = $true
-
-    $existing = $null
-    if ($ExistingByBzzId.ContainsKey($evId)) {
-        $existing = $ExistingByBzzId[$evId]
-    } elseif ($ExistingByKey.ContainsKey($matchKey)) {
-        $existing = $ExistingByKey[$matchKey]
-    }
-
+    $MatchedKeys[$matchKey] = $true
+    $existing = if ($ExistingByBzzId.ContainsKey($evId)) { $ExistingByBzzId[$evId] } elseif ($ExistingByKey.ContainsKey($matchKey)) { $ExistingByKey[$matchKey] } else { $null }
     $scoreStr = if ($null -ne $ev.home_score -and $null -ne $ev.away_score) { "$($ev.home_score)–$($ev.away_score)" } else { "—" }
 
-    # Reuse cached finished match if already synced and score unchanged (unless ForceRefresh)
-    if (-not $ForceRefresh -and $existing -and $existing.bzzoiro_synced -eq $true -and $status -eq "finished" -and [string]$existing.score -eq $scoreStr) {
-        $FinishedList.Add($existing)
-        continue
-    }
+    $enriched = Merge-MatchEnrichment -MatchKey $matchKey -BzzId $evId -DateShort $dateShort -DateIso $dateIso -Status $status -CompName $compName -LeagueId ([int]$ev.league_id) -RoundLabel ([string]$ev.round_label) -HomeTeam $homeTeam -AwayTeam $awayTeam -IsCaHome $isCaHome -Opponent $opponent -ScoreStr $scoreStr -ExistingMatch $existing -BzzEvent $ev
+    $FinishedList.Add($enriched)
+}
 
-    # Preserve manually-curated match if it has rich custom sources, while enriching missing fields from Bzzoiro
-    $isManualCurated = ($existing -and -not $existing.bzzoiro_synced -and $existing.sources -and @($existing.sources).Count -gt 0)
-
-    $avail = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/availability/"
-    $DetailFetches++
-
-    $statsPayload = $null
-    $incPayload = $null
-    $luPayload = $null
-    $psPayload = $null
-
-    if ($avail -and $avail.available) {
-        if ($avail.available.stats) { $statsPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/stats/" }
-        if ($avail.available.incidents) { $incPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/incidents/" }
-        if ($avail.available.lineups) { $luPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/lineups/" }
-        if ($avail.available.player_stats) { $psPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/player-stats/" }
-    } else {
-        $statsPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/stats/"
-        $incPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/incidents/"
-        $luPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/lineups/"
-        $psPayload = Invoke-BzzoiroGet -Url "$($script:BaseUrl)/events/$evId/player-stats/"
-    }
-
-    $convStats = Convert-BzzoiroStats -StatsPayload $statsPayload
-    $convInc = Convert-BzzoiroIncidents -IncidentsPayload $incPayload -HomeTeam $homeTeam -AwayTeam $awayTeam
-    $convPlayers = Convert-BzzoiroLineupsAndPlayers -LineupsPayload $luPayload -PlayerStatsPayload $psPayload -HomeTeam $homeTeam -AwayTeam $awayTeam
-    $venueName = Get-VenueLabel -VenueId $ev.venue_id
-
-    $xgPair = $null
-    if ($statsPayload -and $statsPayload.stats -and $statsPayload.stats.home -and $null -ne $statsPayload.stats.home.expected_goals) {
-        $xgPair = @([Math]::Round([double]$statsPayload.stats.home.expected_goals, 2), [Math]::Round([double]$statsPayload.stats.away.expected_goals, 2))
-    }
-
-    if ($isManualCurated) {
-        # Keep curated fields intact and attach Bzzoiro enrichment
-        $cloned = $existing | ConvertTo-Json -Depth 12 | ConvertFrom-Json
-        Add-Member -InputObject $cloned -MemberType NoteProperty -Name "bzzoiro_id" -Value $evId -Force
-        Add-Member -InputObject $cloned -MemberType NoteProperty -Name "bzzoiro_synced" -Value $true -Force
-        Add-Member -InputObject $cloned -MemberType NoteProperty -Name "round_label" -Value ([string]$ev.round_label) -Force
-        Add-Member -InputObject $cloned -MemberType NoteProperty -Name "status" -Value $status -Force
-        if ($xgPair) { Add-Member -InputObject $cloned -MemberType NoteProperty -Name "xg" -Value $xgPair -Force }
-        if ($convPlayers.lineups) { Add-Member -InputObject $cloned -MemberType NoteProperty -Name "lineups" -Value $convPlayers.lineups -Force }
-        if ((@($cloned.player_stats).Count -eq 0) -and $convPlayers.player_stats.Count -gt 0) {
-            Add-Member -InputObject $cloned -MemberType NoteProperty -Name "player_stats" -Value $convPlayers.player_stats -Force
-            Add-Member -InputObject $cloned -MemberType NoteProperty -Name "player_stats_note" -Value "Notes et statistiques individuelles synchronisées via Bzzoiro Sports Data." -Force
-        }
-        $FinishedList.Add($cloned)
-    } else {
-        $hasStats = ($convStats.Count -gt 0)
-        $hasPlayers = ($convPlayers.player_stats.Count -gt 0)
-        $statusLabel = if ($status -ne "finished") {
-            "En direct"
-        } elseif ($hasStats -and $hasPlayers) {
-            "Statistiques & notes disponibles"
-        } elseif ($hasStats -or $convInc.events.Count -gt 0) {
-            "Statistiques disponibles"
-        } else {
-            "Score officiel"
-        }
-
-        $FinishedList.Add([PSCustomObject]@{
-            bzzoiro_id = $evId
-            bzzoiro_synced = ($status -eq "finished")
-            date = $dateShort
-            event_date = $dateIso
-            status = $status
-            competition = $compName
-            league_id = [int]$ev.league_id
-            round_label = [string]$ev.round_label
-            home_team = $homeTeam
-            away_team = $awayTeam
-            is_ca_home = $isCaHome
-            opponent = $opponent
-            score = $scoreStr
-            score_ht = if ($null -ne $ev.home_score_ht -and $null -ne $ev.away_score_ht) { "$($ev.home_score_ht)–$($ev.away_score_ht)" } else { $null }
-            xg = $xgPair
-            status_label = $statusLabel
-            verification_status = "api_verified"
-            venue = $venueName
-            scorer = $convInc.scorer
-            stats = $convStats
-            events = $convInc.events
-            lineups = $convPlayers.lineups
-            player_stats = $convPlayers.player_stats
-            player_stats_note = if ($hasPlayers) { "Notes et statistiques détaillées issues de Bzzoiro Sports Data API v2." } else { "Les notes individuelles détaillées ne sont pas disponibles pour cette rencontre." }
-            source_label = "Bzzoiro Sports Data (API v2)"
-            source_note = if ($hasStats) { "Données synchronisées automatiquement depuis Bzzoiro Sports Data." } else { "Résultat et fiche de match synchronisés via Bzzoiro Sports Data." }
-            sources = @("https://sports.bzzoiro.com/docs/v2/")
-        })
+# Include finished matches from Sofascore or 365Scores not yet marked finished in Bzzoiro (e.g., 2026-12-09 ESS vs CA)
+foreach ($srcMap in @($SofaResult.byKey, $Scores365ByKey)) {
+    foreach ($mk in $srcMap.Keys) {
+        if ($MatchedKeys.ContainsKey($mk)) { continue }
+        $meta = $srcMap[$mk]
+        $MatchedKeys[$mk] = $true
+        $existing = if ($ExistingByKey.ContainsKey($mk)) { $ExistingByKey[$mk] } else { $null }
+        $opp = if ($meta.is_ca_home) { $meta.away_team } else { $meta.home_team }
+        $enriched = Merge-MatchEnrichment -MatchKey $mk -BzzId 0 -DateShort $meta.date -DateIso $meta.event_date -Status "finished" -CompName $meta.competition -LeagueId 0 -RoundLabel $meta.round_label -HomeTeam $meta.home_team -AwayTeam $meta.away_team -IsCaHome ([bool]$meta.is_ca_home) -Opponent $opp -ScoreStr $meta.score -ExistingMatch $existing -BzzEvent $null
+        $FinishedList.Add($enriched)
     }
 }
 
-# Include any purely manual historical matches not matched by Bzzoiro
+# Include any purely manual historical matches not matched
 foreach ($cm in $CuratedOnly) {
     $mk = Normalize-MatchKey -DateStr ([string]$cm.date) -HomeTeam ([string]$cm.home_team) -AwayTeam ([string]$cm.away_team)
-    if (-not $MatchedCuratedKeys.ContainsKey($mk)) {
+    if (-not $MatchedKeys.ContainsKey($mk)) {
         $FinishedList.Add($cm)
     }
 }
 
-function To-JsonArray {
-    param($Items)
-    $list = New-Object System.Collections.ArrayList
-    if ($null -ne $Items) {
-        foreach ($x in @($Items)) {
-            if ($null -ne $x) { [void]$list.Add($x) }
-        }
-    }
-    return ,$list
-}
+# Finished sorting and assembly
 
 $SortedMatches = @($FinishedList | Sort-Object @{Expression="date";Descending=$true})
 $SortedUpcoming = @($UpcomingList | Sort-Object @{Expression="event_date";Descending=$false})
@@ -622,13 +759,13 @@ $staffArr = To-JsonArray $(if (Test-Path $staffPath) { Read-Utf8Json -Path $staf
 
 $Payload = [PSCustomObject]@{
     generatedAt = (Get-Date).ToString("o")
-    source = "Bzzoiro Sports Data API v2"
+    source = "Sofascore (prioritaire) -> 365Scores -> Bzzoiro Sports Data API v2"
     team = [PSCustomObject]@{
         id = $TeamId
         name = "Club Africain"
         country = "Tunisia"
     }
-    notice = "Statistiques, classements, effectif et prédictions synchronisés automatiquement via Bzzoiro Sports Data (API v2) et recoupés avec nos archives."
+    notice = "Statistiques des matchs et des joueurs collectées en priorité sur Sofascore, puis complétées via 365Scores, Bzzoiro Sports Data (API v2) et nos archives."
     live = $liveArr
     form = $FormData
     standings = [PSCustomObject]@{
