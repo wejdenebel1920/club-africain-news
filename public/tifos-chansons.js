@@ -35,7 +35,11 @@
       sourceLink: "Voir source / média ↗",
       archiveBannerNote: "Visuel d'archive Curva Nord",
       readLyrics: "Lire les paroles",
-      listenLink: "Écouter / YouTube ↗",
+      readWatch: "Paroles & Vidéo",
+      videoHeading: "Vidéo / Écoute",
+      songSourceLink: "Voir la source ↗",
+      videoSearchHint: "Ce chant pointe vers une recherche YouTube — utilisez le bouton « Voir la source ↗ » ci-dessous pour l'ouvrir.",
+      externalMediaHint: "Lecteur intégré indisponible pour ce lien — utilisez le bouton « Voir la source ↗ » ci-dessous.",
       copyLyrics: "Copier les paroles",
       copied: "Paroles copiées !",
       albumLabel: "Album / Contexte :",
@@ -83,7 +87,11 @@
       sourceLink: "المصدر / الميديا ↗",
       archiveBannerNote: "بطاقة أرشيف الكورفا نورد",
       readLyrics: "قراءة الكلمات",
-      listenLink: "استماع / يوتيوب ↗",
+      readWatch: "الكلمات والفيديو",
+      videoHeading: "الفيديو / الاستماع",
+      songSourceLink: "فتح المصدر ↗",
+      videoSearchHint: "هذا الرابط يوجه إلى بحث يوتيوب — اضغط على « فتح المصدر ↗ » بالأسفل لفتحه.",
+      externalMediaHint: "المشغل المدمج غير متاح لهذا الرابط — استخدم زر « فتح المصدر ↗ » بالأسفل.",
       copyLyrics: "نسخ الكلمات",
       copied: "تم نسخ الكلمات!",
       albumLabel: "الألبوم / السياق:",
@@ -314,8 +322,7 @@
             ${snippet ? `<pre class="lyrics-preview" dir="${lyrDir}">${esc(snippet)}</pre>` : ""}
             ${s.story ? `<p class="culture-excerpt">${esc(s.story)}</p>` : ""}
             <div class="culture-card-actions">
-              <button type="button" class="btn-fcb btn-fcb-red" data-open-song="${esc(s.id)}">${esc(t("readLyrics"))}</button>
-              ${s.audioUrl ? `<a href="${esc(s.audioUrl)}" target="_blank" rel="noopener" class="btn-fcb btn-fcb-outline-dark">${esc(t("listenLink"))}</a>` : ""}
+              <button type="button" class="btn-fcb btn-fcb-red" data-open-song="${esc(s.id)}">${esc(s.audioUrl ? t("readWatch") : t("readLyrics"))}</button>
             </div>
           </article>
         `;
@@ -423,11 +430,100 @@
     document.getElementById("tifo-modal").classList.remove("hidden");
   }
 
+  function safeHttpUrl(rawUrl) {
+    try {
+      const parsed = new URL(String(rawUrl || "").trim());
+      return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : "";
+    } catch {
+      return "";
+    }
+  }
+
+  function extractYoutubeId(rawUrl) {
+    try {
+      const u = new URL(String(rawUrl || "").trim());
+      const host = u.hostname.replace(/^www\./, "").toLowerCase();
+      let id = "";
+      if (host === "youtu.be") {
+        id = u.pathname.replace(/^\/+/, "").split("/")[0];
+      } else if (host === "youtube.com" || host === "m.youtube.com" || host === "youtube-nocookie.com") {
+        if (u.pathname === "/watch") {
+          id = u.searchParams.get("v") || "";
+        } else {
+          const m = u.pathname.match(/^\/(?:embed|shorts|live)\/([^/?#]+)/);
+          if (m) id = m[1];
+        }
+      }
+      return /^[a-zA-Z0-9_-]{6,20}$/.test(id) ? id : "";
+    } catch {
+      return "";
+    }
+  }
+
+  function renderSongMedia(song, displayTitle) {
+    const safeUrl = safeHttpUrl(song.audioUrl);
+    if (!safeUrl) return "";
+
+    const ytId = extractYoutubeId(safeUrl);
+    if (ytId) {
+      return `
+        <div class="modal-media-section">
+          <div class="modal-media-label">${esc(t("videoHeading"))}</div>
+          <div class="modal-video-box">
+            <iframe
+              src="https://www.youtube.com/embed/${esc(ytId)}?rel=0"
+              title="${esc(displayTitle)}"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+      `;
+    }
+
+    const cleanPath = safeUrl.split(/[?#]/)[0].toLowerCase();
+    if (/\.(mp4|webm|m4v)$/.test(cleanPath)) {
+      return `
+        <div class="modal-media-section">
+          <div class="modal-media-label">${esc(t("videoHeading"))}</div>
+          <div class="modal-video-box">
+            <video controls preload="metadata" src="${esc(safeUrl)}"></video>
+          </div>
+        </div>
+      `;
+    }
+
+    if (/\.(mp3|wav|m4a|aac|ogg)$/.test(cleanPath)) {
+      return `
+        <div class="modal-media-section">
+          <div class="modal-media-label">${esc(t("videoHeading"))}</div>
+          <audio controls preload="metadata" class="modal-audio-player" src="${esc(safeUrl)}"></audio>
+        </div>
+      `;
+    }
+
+    const isYtSearch = /youtube\.com\/results/i.test(safeUrl);
+    return `
+      <div class="modal-media-section">
+        <div class="modal-media-label">${esc(t("videoHeading"))}</div>
+        <div class="modal-source-hint">${esc(t(isYtSearch ? "videoSearchHint" : "externalMediaHint"))}</div>
+      </div>
+    `;
+  }
+
+  function closeLyricsModal() {
+    document.getElementById("lyrics-modal").classList.add("hidden");
+    document.getElementById("lyrics-modal-body").innerHTML = "";
+  }
+
   function openSongModal(songId) {
     const s = state.songs.find((x) => x.id === songId);
     if (!s) return;
     const displayTitle = state.uiLang === "ar" && s.titleAr ? s.titleAr : s.title;
     const lyrDir = isArabicText(s.lyrics) ? "rtl" : "ltr";
+    const safeSourceUrl = safeHttpUrl(s.audioUrl);
 
     document.getElementById("lyrics-modal-body").innerHTML = `
       <div class="culture-modal-badges">
@@ -442,12 +538,13 @@
         ${s.album ? `<strong>${esc(t("albumLabel"))}</strong> ${esc(s.album)}` : ""}
       </div>
       ${s.story ? `<div class="culture-story-box"><strong>${esc(t("storyLabel"))}</strong><p>${esc(s.story)}</p></div>` : ""}
+      ${renderSongMedia(s, displayTitle)}
       <div class="lyrics-full-header">
         <strong>${esc(t("lyricsHeading"))}</strong>
         <button type="button" class="btn-link-muted" id="btn-copy-lyrics">${esc(t("copyLyrics"))}</button>
       </div>
       <pre class="lyrics-full-box" dir="${lyrDir}">${esc(s.lyrics || "—")}</pre>
-      ${s.audioUrl ? `<div style="margin-top:14px;"><a href="${esc(s.audioUrl)}" target="_blank" rel="noopener" class="btn-fcb btn-fcb-red">${esc(t("listenLink"))}</a></div>` : ""}
+      ${safeSourceUrl ? `<div class="modal-source-actions"><a href="${esc(safeSourceUrl)}" target="_blank" rel="noopener" class="btn-fcb btn-fcb-red">${esc(t("songSourceLink"))}</a></div>` : ""}
     `;
     document.getElementById("lyrics-modal").classList.remove("hidden");
 
@@ -564,17 +661,15 @@
     if (e.target.id === "tifo-modal") document.getElementById("tifo-modal").classList.add("hidden");
   });
 
-  document.getElementById("lyrics-modal-close").addEventListener("click", () => {
-    document.getElementById("lyrics-modal").classList.add("hidden");
-  });
+  document.getElementById("lyrics-modal-close").addEventListener("click", closeLyricsModal);
   document.getElementById("lyrics-modal").addEventListener("click", (e) => {
-    if (e.target.id === "lyrics-modal") document.getElementById("lyrics-modal").classList.add("hidden");
+    if (e.target.id === "lyrics-modal") closeLyricsModal();
   });
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       document.getElementById("tifo-modal").classList.add("hidden");
-      document.getElementById("lyrics-modal").classList.add("hidden");
+      closeLyricsModal();
       if (!drawer.classList.contains("hidden")) closeDrawer();
     }
   });
