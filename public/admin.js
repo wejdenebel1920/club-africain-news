@@ -61,6 +61,16 @@
       confirmDeleteFeed: "Supprimer ce flux RSS ?",
       collectDone: "Collecte RSS terminée avec succès.",
       collectStatsDone: "Statistiques Bzzoiro synchronisées avec succès.",
+      collectCultureDone: "Collecte Tifos & Chansons terminée.",
+      cultureSyncTitle: "Collecte automatique (Facebook Graph API & YouTube)",
+      collectCultureBtn: "↻ Synchroniser Tifos & Chansons",
+      fbCredsTitle: "Accès developers.facebook.com (stocké localement dans config/secrets.json)",
+      fbCredsHint: "Renseignez un Token d'accès Graph API (FB_ACCESS_TOKEN) ou votre couple App ID + App Secret (FB_APP_ID / FB_APP_SECRET). Les secrets ne sont jamais renvoyés en clair ni poussés sur Git.",
+      fbSaveBtn: "Enregistrer l'accès Facebook",
+      fbClearBtn: "Effacer les clés FB",
+      fbGhHint: "Pour la collecte quotidienne sur GitHub Actions (.github/workflows/daily-culture.yml), ajoutez aussi ces clés dans GitHub Secrets.",
+      fbConfiguredBadge: "developers.facebook : configuré",
+      fbMissingBadge: "developers.facebook : non configuré",
       savedMsg: "Modifications enregistrées et publiées.",
       lastCollect: "Dernière collecte :"
     },
@@ -123,6 +133,16 @@
       confirmDeleteFeed: "هل تريد حذف هذه الخلاصة؟",
       collectDone: "تم تحديث الخلاصات بنجاح.",
       collectStatsDone: "تم تحديث إحصائيات النادي بنجاح.",
+      collectCultureDone: "تم تحديث التيفوهات والأغاني بنجاح.",
+      cultureSyncTitle: "الجمع التلقائي (Facebook Graph API وYouTube)",
+      collectCultureBtn: "↻ مزامنة التيفوهات والأغاني",
+      fbCredsTitle: "بيانات developers.facebook.com (محفوظة محلياً في config/secrets.json)",
+      fbCredsHint: "أدخل رمز FB_ACCESS_TOKEN أو معرف التطبيق FB_APP_ID والمفتاح السري FB_APP_SECRET. لا يتم إرجاع المفاتيح السرية أبداً إلى المتصفح أو Git.",
+      fbSaveBtn: "حفظ مفاتيح فيسبوك",
+      fbClearBtn: "مسح مفاتيح فيسبوك",
+      fbGhHint: "للتحديث اليومي على GitHub Actions، أضف هذه المفاتيح أيضاً في GitHub Secrets.",
+      fbConfiguredBadge: "developers.facebook : مفعّل",
+      fbMissingBadge: "developers.facebook : غير مضبوط",
       savedMsg: "تم حفظ التغييرات وتحديث الموقع.",
       lastCollect: "آخر تجميع:"
     }
@@ -419,6 +439,65 @@
   function renderCulture() {
     const songs = state.data.songs || [];
     const tifos = state.data.tifos || [];
+    const cs = state.data.cultureSync || null;
+    const fbAuth = state.data.facebookAuth || {};
+
+    const badgeEl = document.getElementById("adm-fb-auth-badge");
+    if (badgeEl) {
+      const okAuth = Boolean(fbAuth.configured);
+      badgeEl.className = `badge ${okAuth ? "badge-pub" : "badge-hid"}`;
+      badgeEl.textContent = okAuth
+        ? `${t("fbConfiguredBadge")}${fbAuth.savedAppIdMasked ? ` (${fbAuth.savedAppIdMasked})` : ""}`
+        : t("fbMissingBadge");
+    }
+
+    const metaEl = document.getElementById("adm-culture-sync-meta");
+    if (metaEl) {
+      metaEl.textContent = cs && cs.generatedAt
+        ? `${t("syncLastLabel")}: ${formatDate(cs.generatedAt)} • ${cs.totalTifos ?? tifos.length} tifos (+${cs.newTifosAdded ?? 0}) • ${cs.totalSongs ?? songs.length} chansons (+${cs.newSongsAdded ?? 0})`
+        : `${songs.length} chansons • ${tifos.length} tifos (${t("notSyncedYet")})`;
+    }
+
+    const srcStatusEl = document.getElementById("adm-culture-sources-status");
+    if (srcStatusEl) {
+      const fbPages = (cs && Array.isArray(cs.facebookPages)) ? cs.facebookPages : [];
+      const ytChs = (cs && Array.isArray(cs.youtubeChannels)) ? cs.youtubeChannels : [];
+      const cards = [
+        ...fbPages.map((p) => {
+          const dotCls = p.ok ? "dot-ok" : "dot-err";
+          return `
+            <div class="feed-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                <strong><span class="dot ${dotCls}"></span>FB • ${escapeHtml(p.name || p.id)}</strong>
+                <span class="muted-text">${p.fetched || 0} posts</span>
+              </div>
+              <div class="muted-text" style="margin-top:4px;">
+                +${p.addedTifos || 0} tifos • +${p.addedSongs || 0} chansons
+              </div>
+              ${p.error ? `<div style="color:var(--ca-red);font-size:0.76rem;margin-top:4px;word-break:break-word;">${escapeHtml(p.error)}</div>` : ""}
+            </div>
+          `;
+        }),
+        ...ytChs.map((y) => {
+          const dotCls = y.ok ? "dot-ok" : "dot-err";
+          return `
+            <div class="feed-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                <strong><span class="dot ${dotCls}"></span>YT • ${escapeHtml(y.name || y.id)}</strong>
+                <span class="muted-text">${y.fetched || 0} vidéos</span>
+              </div>
+              <div class="muted-text" style="margin-top:4px;">
+                +${y.addedTifos || 0} tifos • +${y.addedSongs || 0} chansons
+              </div>
+              ${y.error ? `<div style="color:var(--ca-red);font-size:0.76rem;margin-top:4px;word-break:break-word;">${escapeHtml(y.error)}</div>` : ""}
+            </div>
+          `;
+        })
+      ];
+      srcStatusEl.innerHTML = cards.length
+        ? cards.join("")
+        : `<div class="muted-text">${escapeHtml(t("notSyncedYet"))}</div>`;
+    }
 
     const songsEl = document.getElementById("adm-songs-list");
     if (songsEl) {
@@ -556,6 +635,11 @@
         const ss = state.data.statsSync || {};
         renderAll();
         showToast(`${t("collectStatsDone")} (${ss.matchesCount || 0} matchs, ${ss.upcomingCount || 0} à venir)`);
+      } else if (kind === "culture") {
+        state.data = await api("/api/admin/culture/collect", { method: "POST" });
+        const cs = state.data.cultureSync || {};
+        renderAll();
+        showToast(`${t("collectCultureDone")} (+${cs.newTifosAdded || 0} tifos, +${cs.newSongsAdded || 0} chansons)`);
       } else {
         state.data = await api("/api/admin/collect", { method: "POST" });
         const st = state.data.stats || {};
@@ -855,6 +939,43 @@
     document.getElementById("edit-tifo-src").value = tf ? (tf.sourceUrl || "") : "";
     document.getElementById("tifo-editor-modal").classList.remove("hidden");
   }
+
+  document.getElementById("fb-credentials-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const fbAccessToken = document.getElementById("cfg-fb-token").value.trim();
+    const fbAppId = document.getElementById("cfg-fb-app-id").value.trim();
+    const fbAppSecret = document.getElementById("cfg-fb-app-secret").value.trim();
+    if (!fbAccessToken && !(fbAppId && fbAppSecret)) {
+      showToast("Renseignez un Token ou le couple App ID + App Secret.", true);
+      return;
+    }
+    try {
+      state.data = await api("/api/admin/culture/credentials", {
+        method: "POST",
+        body: JSON.stringify({ fbAccessToken, fbAppId, fbAppSecret })
+      });
+      document.getElementById("cfg-fb-token").value = "";
+      document.getElementById("cfg-fb-app-id").value = "";
+      document.getElementById("cfg-fb-app-secret").value = "";
+      renderAll();
+      showToast(t("savedMsg"));
+    } catch (err) {
+      showToast(err.message, true);
+    }
+  });
+
+  document.getElementById("btn-clear-fb-creds").addEventListener("click", async () => {
+    try {
+      state.data = await api("/api/admin/culture/credentials", {
+        method: "POST",
+        body: JSON.stringify({ clearFb: true })
+      });
+      renderAll();
+      showToast(t("savedMsg"));
+    } catch (err) {
+      showToast(err.message, true);
+    }
+  });
 
   document.getElementById("btn-new-song").addEventListener("click", () => openSongModal(null));
   document.getElementById("btn-new-tifo").addEventListener("click", () => openTifoModal(null));

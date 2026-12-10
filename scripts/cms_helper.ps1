@@ -314,6 +314,40 @@ function Build-PublicPayload {
     }
 }
 
+function Get-CultureAuthStatus {
+    param([string]$ProjectRoot)
+    $isReal = {
+        param([string]$v)
+        return (-not [string]::IsNullOrWhiteSpace($v) -and $v -notmatch '^VOTRE_')
+    }
+    $hasEnvToken = (& $isReal $env:FB_ACCESS_TOKEN)
+    $hasEnvApp = (& $isReal $env:FB_APP_ID) -and (& $isReal $env:FB_APP_SECRET)
+
+    $secretsPath = [System.IO.Path]::Combine($ProjectRoot, "config", "secrets.json")
+    $sec = if (Test-Path $secretsPath) { Read-Utf8Json -Path $secretsPath } else { $null }
+
+    $savedToken = if ($sec -and $sec.PSObject.Properties["fbAccessToken"]) { [string]$sec.fbAccessToken } else { "" }
+    $savedAppId = if ($sec -and $sec.PSObject.Properties["fbAppId"]) { [string]$sec.fbAppId } else { "" }
+    $savedAppSecret = if ($sec -and $sec.PSObject.Properties["fbAppSecret"]) { [string]$sec.fbAppSecret } else { "" }
+
+    $hasSavedToken = (& $isReal $savedToken)
+    $hasSavedApp = (& $isReal $savedAppId) -and (& $isReal $savedAppSecret)
+    $maskedAppId = ""
+    if ($hasSavedApp -and $savedAppId.Trim().Length -ge 4) {
+        $trimId = $savedAppId.Trim()
+        $maskedAppId = ("*" * [Math]::Max(4, $trimId.Length - 4)) + $trimId.Substring($trimId.Length - 4)
+    }
+
+    return [PSCustomObject]@{
+        configured = [bool]($hasEnvToken -or $hasEnvApp -or $hasSavedToken -or $hasSavedApp)
+        hasEnvToken = [bool]$hasEnvToken
+        hasEnvApp = [bool]$hasEnvApp
+        hasSavedToken = [bool]$hasSavedToken
+        hasSavedApp = [bool]$hasSavedApp
+        savedAppIdMasked = $maskedAppId
+    }
+}
+
 function Build-AdminPayload {
     param([string]$ProjectRoot)
     $news = Read-Utf8Json -Path ([System.IO.Path]::Combine($ProjectRoot, "data", "news.json"))
@@ -392,6 +426,8 @@ function Build-AdminPayload {
 
     $songsData = Get-CultureData -ProjectRoot $ProjectRoot -Kind "songs"
     $tifosData = Get-CultureData -ProjectRoot $ProjectRoot -Kind "tifos"
+    $cultureSync = Read-Utf8Json -Path ([System.IO.Path]::Combine($ProjectRoot, "data", "culture_sync.json"))
+    $facebookAuth = Get-CultureAuthStatus -ProjectRoot $ProjectRoot
 
     return [PSCustomObject]@{
         generatedAt = if ($news) { [string]$news.generatedAt } else { (Get-Date).ToString("o") }
@@ -405,6 +441,8 @@ function Build-AdminPayload {
         }
         site = $publicSite
         statsSync = $statsSync
+        cultureSync = $cultureSync
+        facebookAuth = $facebookAuth
         feeds = [object[]]$mergedFeeds
         sources = [object[]]$sources
         articles = [object[]]$allArticles

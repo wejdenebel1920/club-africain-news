@@ -1,5 +1,5 @@
 window.__CA_TIFOS_DATA__ = {
-    "generatedAt":  "2026-12-08T16:06:11.6953689+01:00",
+    "generatedAt":  "2026-12-10T11:32:52.9872949+01:00",
     "notice":  "Archives visuelles et historiques des tifos (dakhlas) du Club Africain. Photos vérifiées issues des pages Facebook ultras (Ultras World, Ultras Clips, Clash Ultras, Ultras Spirit, North Vandals Official), de la presse tunisienne et de Wikimedia Commons.",
     "tifos":  [
                   {

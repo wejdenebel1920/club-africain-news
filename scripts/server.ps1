@@ -10,6 +10,7 @@ $PublicDir = Join-Path $ProjectRoot "public"
 $DataDir = Join-Path $ProjectRoot "data"
 $CollectScript = Join-Path $PSScriptRoot "collect.ps1"
 $CollectStatsScript = Join-Path $PSScriptRoot "collect_stats.ps1"
+$CollectCultureScript = Join-Path $PSScriptRoot "collect_culture.ps1"
 $SessionsPath = Join-Path $DataDir "sessions.json"
 
 if (-not (Test-Path (Join-Path $DataDir "news.json"))) {
@@ -224,6 +225,53 @@ try {
                     }
                     $state = Build-AdminPayload -ProjectRoot $ProjectRoot
                     Add-Member -InputObject $state -MemberType NoteProperty -Name "collectStatsLog" -Value $statsOutput.Trim() -Force
+                    Send-Json -Response $Res -Data $state
+                }
+                elseif ($Path -eq "/api/admin/culture/collect" -and $Method -eq "POST") {
+                    $cultureOutput = if (Test-Path $CollectCultureScript) {
+                        (& $CollectCultureScript -ProjectRoot $ProjectRoot *>&1 | Out-String)
+                    } else {
+                        "collect_culture.ps1 introuvable."
+                    }
+                    $state = Build-AdminPayload -ProjectRoot $ProjectRoot
+                    Add-Member -InputObject $state -MemberType NoteProperty -Name "collectCultureLog" -Value $cultureOutput.Trim() -Force
+                    Send-Json -Response $Res -Data $state
+                }
+                elseif ($Path -eq "/api/admin/culture/credentials" -and $Method -eq "POST") {
+                    $body = Read-RequestJson -Request $Req
+                    $secretsPath = Join-Path $ProjectRoot "config\secrets.json"
+                    $secObj = if (Test-Path $secretsPath) { Read-Utf8Json -Path $secretsPath } else { $null }
+                    if ($null -eq $secObj) { $secObj = [PSCustomObject]@{} }
+
+                    if ($body -and $body.PSObject.Properties["clearFb"] -and [bool]$body.clearFb) {
+                        foreach ($k in @("fbAccessToken", "fbAppId", "fbAppSecret")) {
+                            if ($secObj.PSObject.Properties[$k]) {
+                                $secObj.PSObject.Properties.Remove($k)
+                            }
+                        }
+                    } elseif ($body) {
+                        if ($body.PSObject.Properties["fbAccessToken"]) {
+                            $tok = [string]$body.fbAccessToken
+                            if (-not [string]::IsNullOrWhiteSpace($tok)) {
+                                Add-Member -InputObject $secObj -MemberType NoteProperty -Name "fbAccessToken" -Value $tok.Trim() -Force
+                            }
+                        }
+                        if ($body.PSObject.Properties["fbAppId"]) {
+                            $aid = [string]$body.fbAppId
+                            if (-not [string]::IsNullOrWhiteSpace($aid)) {
+                                Add-Member -InputObject $secObj -MemberType NoteProperty -Name "fbAppId" -Value $aid.Trim() -Force
+                            }
+                        }
+                        if ($body.PSObject.Properties["fbAppSecret"]) {
+                            $asec = [string]$body.fbAppSecret
+                            if (-not [string]::IsNullOrWhiteSpace($asec)) {
+                                Add-Member -InputObject $secObj -MemberType NoteProperty -Name "fbAppSecret" -Value $asec.Trim() -Force
+                            }
+                        }
+                    }
+
+                    Write-Utf8Json -Path $secretsPath -Object $secObj -Depth 6
+                    $state = Build-AdminPayload -ProjectRoot $ProjectRoot
                     Send-Json -Response $Res -Data $state
                 }
                 elseif ($Path -eq "/api/admin/articles" -and $Method -eq "POST") {

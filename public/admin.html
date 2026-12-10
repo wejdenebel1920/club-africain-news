@@ -347,6 +347,51 @@
       <section id="tab-culture" class="admin-tab">
         <div class="panel" style="margin-bottom: 18px;">
           <div class="panel-head">
+            <div>
+              <h3 data-i18n="cultureSyncTitle">Collecte automatique (Facebook Graph API &amp; YouTube)</h3>
+              <p class="muted-text" id="adm-culture-sync-meta" style="margin:4px 0 0;font-size:0.84rem;">—</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <span id="adm-fb-auth-badge" class="badge badge-info">developers.facebook : —</span>
+              <button type="button" id="btn-collect-culture" class="btn btn-sm btn-primary" data-sync-action="culture" data-i18n="collectCultureBtn">↻ Synchroniser Tifos &amp; Chansons</button>
+            </div>
+          </div>
+
+          <div id="adm-culture-sources-status" class="feeds-grid" style="margin-top:14px;"></div>
+
+          <hr class="sep" style="margin:18px 0;" />
+
+          <form id="fb-credentials-form" class="form-grid" autocomplete="off">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+              <div>
+                <h4 style="margin:0;font-size:0.96rem;" data-i18n="fbCredsTitle">Accès developers.facebook.com (stocké localement dans config/secrets.json)</h4>
+                <p class="muted-text" style="margin:4px 0 0;font-size:0.82rem;" data-i18n="fbCredsHint">Renseignez un Token d'accès Graph API (FB_ACCESS_TOKEN) ou votre couple App ID + App Secret (FB_APP_ID / FB_APP_SECRET). Les secrets ne sont jamais renvoyés en clair ni poussés sur Git.</p>
+              </div>
+              <button type="button" id="btn-clear-fb-creds" class="btn btn-sm btn-outline" data-i18n="fbClearBtn">Effacer les clés FB</button>
+            </div>
+            <div>
+              <label class="field-label" for="cfg-fb-token">FB_ACCESS_TOKEN (Token Graph API / Page / App)</label>
+              <input type="password" id="cfg-fb-token" placeholder="EAA... (laisser vide si inchangé)" autocomplete="new-password" />
+            </div>
+            <div class="two-cols">
+              <div>
+                <label class="field-label" for="cfg-fb-app-id">FB_APP_ID (optionnel si Token fourni)</label>
+                <input type="text" id="cfg-fb-app-id" placeholder="Ex: 123456789012345" autocomplete="off" />
+              </div>
+              <div>
+                <label class="field-label" for="cfg-fb-app-secret">FB_APP_SECRET</label>
+                <input type="password" id="cfg-fb-app-secret" placeholder="Secret App Facebook (laisser vide si inchangé)" autocomplete="new-password" />
+              </div>
+            </div>
+            <div class="form-actions" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <button type="submit" class="btn btn-sm btn-primary" data-i18n="fbSaveBtn">Enregistrer l'accès Facebook</button>
+              <span class="muted-text" style="font-size:0.8rem;" data-i18n="fbGhHint">Pour la collecte quotidienne sur GitHub Actions (.github/workflows/daily-culture.yml), ajoutez aussi ces clés dans GitHub Secrets.</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="panel" style="margin-bottom: 18px;">
+          <div class="panel-head">
             <h3 data-i18n="songsManageTitle">Bibliothèque des Chansons &amp; Paroles</h3>
             <div style="display:flex;gap:8px;">
               <a href="/tifos-chansons?tab=songs" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Voir Chansons ↗</a>

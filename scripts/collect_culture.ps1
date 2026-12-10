@@ -76,13 +76,55 @@ function Download-VerifiedTifoImage {
     }
 }
 
+$SecretsPath = [System.IO.Path]::Combine($ProjectRoot, "config", "secrets.json")
+$Secrets = if (Test-Path $SecretsPath) { Read-Utf8Json -Path $SecretsPath } else { $null }
+$GraphBase = if ($Config.PSObject.Properties["graphApiBase"] -and $Config.graphApiBase) { ([string]$Config.graphApiBase).TrimEnd('/') } else { "https://graph.facebook.com" }
+$ApiVer = if ($Config.graphApiVersion) { [string]$Config.graphApiVersion } else { "v21.0" }
+$script:FacebookAuthMode = "none"
+$script:FacebookAuthError = $null
+
+function Test-RealCredential {
+    param([string]$Val)
+    return (-not [string]::IsNullOrWhiteSpace($Val) -and $Val -notmatch '^VOTRE_')
+}
+
 function Resolve-FacebookToken {
-    if (-not [string]::IsNullOrWhiteSpace($env:FB_ACCESS_TOKEN)) {
+    if (Test-RealCredential $env:FB_ACCESS_TOKEN) {
+        $script:FacebookAuthMode = "env_token"
         return $env:FB_ACCESS_TOKEN.Trim()
     }
-    if (-not [string]::IsNullOrWhiteSpace($env:FB_APP_ID) -and -not [string]::IsNullOrWhiteSpace($env:FB_APP_SECRET)) {
-        return "$($env:FB_APP_ID.Trim())|$($env:FB_APP_SECRET.Trim())"
+    if ($Secrets -and $Secrets.PSObject.Properties["fbAccessToken"] -and (Test-RealCredential ([string]$Secrets.fbAccessToken))) {
+        $script:FacebookAuthMode = "secrets_token"
+        return ([string]$Secrets.fbAccessToken).Trim()
     }
+
+    $appId = ""
+    $appSecret = ""
+    if ((Test-RealCredential $env:FB_APP_ID) -and (Test-RealCredential $env:FB_APP_SECRET)) {
+        $appId = $env:FB_APP_ID.Trim()
+        $appSecret = $env:FB_APP_SECRET.Trim()
+        $script:FacebookAuthMode = "env_app"
+    } elseif ($Secrets -and $Secrets.PSObject.Properties["fbAppId"] -and $Secrets.PSObject.Properties["fbAppSecret"] `
+              -and (Test-RealCredential ([string]$Secrets.fbAppId)) -and (Test-RealCredential ([string]$Secrets.fbAppSecret))) {
+        $appId = ([string]$Secrets.fbAppId).Trim()
+        $appSecret = ([string]$Secrets.fbAppSecret).Trim()
+        $script:FacebookAuthMode = "secrets_app"
+    }
+
+    if ($appId -and $appSecret) {
+        $oauthUrl = "$GraphBase/$ApiVer/oauth/access_token?client_id=$([System.Uri]::EscapeDataString($appId))&client_secret=$([System.Uri]::EscapeDataString($appSecret))&grant_type=client_credentials"
+        try {
+            $tokResp = Invoke-GraphGetJson -Url $oauthUrl
+            if ($tokResp -and $tokResp.PSObject.Properties["access_token"] -and -not [string]::IsNullOrWhiteSpace([string]$tokResp.access_token)) {
+                return ([string]$tokResp.access_token).Trim()
+            }
+        } catch {
+            $script:FacebookAuthError = $_.Exception.Message
+        }
+        return "$appId|$appSecret"
+    }
+
+    $script:FacebookAuthMode = "none"
     return ""
 }
 
@@ -182,8 +224,6 @@ $YtStatuses = New-Object System.Collections.Generic.List[object]
 
 # 1. Meta Graph API collection (developers.facebook.com)
 $GlobalToken = Resolve-FacebookToken
-$GraphBase = if ($Config.PSObject.Properties["graphApiBase"] -and $Config.graphApiBase) { ([string]$Config.graphApiBase).TrimEnd('/') } else { "https://graph.facebook.com" }
-$ApiVer = if ($Config.graphApiVersion) { [string]$Config.graphApiVersion } else { "v21.0" }
 $Limit = if ($Config.maxPostsPerPage) { [int]$Config.maxPostsPerPage } else { 25 }
 $TifoRx = [string]$Config.tifoKeywordsRegex
 $SongRx = [string]$Config.songKeywordsRegex
@@ -193,8 +233,18 @@ foreach ($page in @($Config.facebookPages)) {
     if ($null -ne $page.enabled -and -not [bool]$page.enabled) { continue }
     $pageToken = $GlobalToken
     if ($page.PSObject.Properties["pageAccessTokenEnv"] -and $page.pageAccessTokenEnv) {
-        $envVal = [Environment]::GetEnvironmentVariable([string]$page.pageAccessTokenEnv)
-        if (-not [string]::IsNullOrWhiteSpace($envVal)) { $pageToken = $envVal.Trim() }
+        $envName = [string]$page.pageAccessTokenEnv
+        $envVal = [Environment]::GetEnvironmentVariable($envName)
+        if (Test-RealCredential $envVal) {
+            $pageToken = $envVal.Trim()
+        } elseif ($Secrets -and $Secrets.PSObject.Properties["fbPageTokens"] -and $Secrets.fbPageTokens -and $Secrets.fbPageTokens.PSObject.Properties[$envName]) {
+            $secPageTok = [string]$Secrets.fbPageTokens.$envName
+            if (Test-RealCredential $secPageTok) { $pageToken = $secPageTok.Trim() }
+        }
+    }
+    if ($Secrets -and $Secrets.PSObject.Properties["fbPageTokens"] -and $Secrets.fbPageTokens -and $Secrets.fbPageTokens.PSObject.Properties[[string]$page.id]) {
+        $secById = [string]$Secrets.fbPageTokens.([string]$page.id)
+        if (Test-RealCredential $secById) { $pageToken = $secById.Trim() }
     }
 
     $st = [ordered]@{
@@ -208,7 +258,7 @@ foreach ($page in @($Config.facebookPages)) {
     }
 
     if ([string]::IsNullOrWhiteSpace($pageToken)) {
-        $st.error = "Token developers.facebook.com absent (FB_ACCESS_TOKEN ou FB_APP_ID/FB_APP_SECRET)."
+        $st.error = if ($script:FacebookAuthError) { $script:FacebookAuthError } else { "Token developers.facebook.com absent (FB_ACCESS_TOKEN ou FB_APP_ID/FB_APP_SECRET)." }
         $FbStatuses.Add([PSCustomObject]$st)
         continue
     }
@@ -325,6 +375,7 @@ foreach ($yt in @($Config.youtubeSongChannels)) {
         name = [string]$yt.name
         ok = $false
         fetched = 0
+        addedTifos = 0
         addedSongs = 0
         error = $null
     }
@@ -351,6 +402,8 @@ foreach ($yt in @($Config.youtubeSongChannels)) {
             $pubRaw = if ($pubNode) { $pubNode.InnerText } else { "" }
             $descNode = $entry.SelectSingleNode("media:group/media:description", $ns)
             $desc = if ($descNode) { $descNode.InnerText.Trim() } else { "" }
+            $thumbNode = $entry.SelectSingleNode("media:group/media:thumbnail", $ns)
+            $thumbUrl = if ($thumbNode) { $thumbNode.GetAttribute("url") } else { "" }
 
             if ([string]::IsNullOrWhiteSpace($title) -or [string]::IsNullOrWhiteSpace($audioUrl)) { continue }
             $dt = try { ([DateTimeOffset]::Parse($pubRaw)).UtcDateTime } catch { (Get-Date).ToUniversalTime() }
@@ -358,6 +411,45 @@ foreach ($yt in @($Config.youtubeSongChannels)) {
             if ($title -match '(?i)\b(teasing|teaser|communiqu[eé]|match\s+highlight|résumé)\b') { continue }
 
             $ytHash = (Get-Sha256Hex -Text $audioUrl).Substring(0, 10)
+            $isYtTifo = ($title -match '(?i)\b(tifo|dakhla|choreo|chor[eé]graphie|voile)\b|دخلة|تيفو|كوريغرافي') -and ($title -notmatch '(?i)\b(paroles|lyrics|audio|mp3|album|chanson|chant)\b|أغنية|كلمات') -and (-not [string]::IsNullOrWhiteSpace($thumbUrl))
+            if ($isYtTifo) {
+                $tifoId = "tifo_yt_$ytHash"
+                $tk = Normalize-CultureKey -Text $title
+                if (-not ($SeenTifoIds.ContainsKey($tifoId) -or $SeenTifoUrls.ContainsKey($audioUrl) -or ($tk -and $SeenTifoTitles.ContainsKey($tk)))) {
+                    $dateStrYt = $dt.ToString("yyyy-MM-dd")
+                    $localImgYt = Download-VerifiedTifoImage -ImageUrl $thumbUrl -TargetBaseName "yt-$dateStrYt-$ytHash"
+                    if (-not [string]::IsNullOrWhiteSpace($localImgYt)) {
+                        $isArYt = ($title -match '[\u0600-\u06FF]')
+                        $newYtTifo = [PSCustomObject]@{
+                            id = $tifoId
+                            title = $title
+                            titleAr = if ($isArYt) { $title } else { "" }
+                            group = [string]$yt.group
+                            groupCode = [string]$yt.groupCode
+                            creator = [string]$yt.name
+                            date = $dateStrYt
+                            year = [int]$dt.Year
+                            match = "Club Africain ($dateStrYt)"
+                            competition = "Curva Nord / Tribunes"
+                            stadium = "Stade Hammadi Agrebi, Radès"
+                            bannerText = ""
+                            story = if (-not [string]::IsNullOrWhiteSpace($desc)) { $desc } else { "Vidéo officielle publiée sur $($yt.name) le $dateStrYt." }
+                            imageUrl = $localImgYt
+                            sourceUrl = $audioUrl
+                        }
+                        if (Test-TifoHasValidPhoto -ProjectRoot $ProjectRoot -TifoItem $newYtTifo) {
+                            $TifosList.Add($newYtTifo)
+                            $SeenTifoIds[$tifoId] = $true
+                            $SeenTifoUrls[$audioUrl] = $true
+                            if ($tk) { $SeenTifoTitles[$tk] = $true }
+                            $st.addedTifos++
+                            $NewTifosCount++
+                        }
+                    }
+                }
+                continue
+            }
+
             $songId = "song_yt_$ytHash"
             $sk = Normalize-CultureKey -Text $title
             if ($SeenSongIds.ContainsKey($songId) -or $SeenSongAudioUrls.ContainsKey($audioUrl) -or ($sk -and $SeenSongTitles.ContainsKey($sk))) {
@@ -406,6 +498,7 @@ Save-CultureData -ProjectRoot $ProjectRoot -Kind "songs" -ItemsList $SortedSongs
 $SyncReport = [PSCustomObject]@{
     generatedAt = (Get-Date).ToString("o")
     facebookConfigured = (-not [string]::IsNullOrWhiteSpace($GlobalToken))
+    facebookAuthMode = $script:FacebookAuthMode
     totalTifos = $SortedTifos.Count
     totalSongs = $SortedSongs.Count
     newTifosAdded = $NewTifosCount
@@ -420,5 +513,5 @@ foreach ($fs in $FbStatuses) {
     Write-Host (" - FB {0}: ok={1}, fetched={2}, +tifos={3}, +songs={4} {5}" -f $fs.id, $fs.ok, $fs.fetched, $fs.addedTifos, $fs.addedSongs, $fs.error)
 }
 foreach ($ys in $YtStatuses) {
-    Write-Host (" - YT {0}: ok={1}, fetched={2}, +songs={3} {4}" -f $ys.id, $ys.ok, $ys.fetched, $ys.addedSongs, $ys.error)
+    Write-Host (" - YT {0}: ok={1}, fetched={2}, +tifos={3}, +songs={4} {5}" -f $ys.id, $ys.ok, $ys.fetched, $ys.addedTifos, $ys.addedSongs, $ys.error)
 }
