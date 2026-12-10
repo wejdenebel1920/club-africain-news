@@ -1,5 +1,5 @@
 window.__CA_NEWS_DATA__ = {
-  "generatedAt": "12/10/2026 11:26:02",
+  "generatedAt": "12/10/2026 13:02:39",
   "scope": "football-v1",
   "totalArticles": 120,
   "site": {
@@ -94,29 +94,6 @@ window.__CA_NEWS_DATA__ = {
   ],
   "articles": [
     {
-      "id": "358c72ef3345",
-      "title": "النجم الساحلي يفقد خدمات 3 لاعبين في مواجهة النادي الإفريقي",
-      "summary": "انهى النجم الرياضي الساحلي تحضيراته لمواجهة الكلاسيكو امام النادي الإفريقي لحساب الجولة التاسعة ذهاب ...",
-      "body": "وستشهد هذه المباراة تواصل غياب مو سانغاري متوسط الميدان الليبيري لاسباب فنية فيما سيغيب عزمي غومة واوسكار بداعي الإصابة\n\nيشار إلى ان مباراة النجم الساحلي والنادي الإفريقي سيستضيفها ملعب سوسة الاولمبي بداية من الساعة 14:00\n\nكاتب المقال La rédaction",
-      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A%3A-3-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/10/2026 11:25:11",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 100
-    },
-    {
       "id": "ffec7d1210b8",
       "title": "الرابطة1: التشكيلة الرسمية لمباراة النجم الساحلي والنادي الإفريقي",
       "summary": "يستضيف الملعب الاولمبي بسوسة اليوم بداية من الساعة 14:00 مواجهة متأخرة لحساب الجولة التاسعة للبطولة تجمع النجم الساحلي بضيفه النادي الإفريقي ...",
@@ -125,7 +102,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/10/2026 11:25:11",
+      "publishedAt": "12/10/2026 12:58:36",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -148,7 +125,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/10/2026 11:25:11",
+      "publishedAt": "12/10/2026 12:58:36",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -171,7 +148,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/10/2026 11:25:11",
+      "publishedAt": "12/10/2026 12:58:35",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -183,7 +160,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "official",
       "featured": false,
       "isManual": false,
-      "score": 93
+      "score": 97
     },
     {
       "id": "32dddb089ff2",
@@ -194,7 +171,7 @@ window.__CA_NEWS_DATA__ = {
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "12/10/2026 11:25:11",
+      "publishedAt": "12/10/2026 12:58:35",
       "lang": "ar",
       "topic": "ligue1",
       "isVideo": false,
@@ -207,6 +184,98 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 93
+    },
+    {
+      "id": "1c8628e61889",
+      "title": "النادي الإفريقي يصعّد اللهجة.. التحكيم وبرمجة المباريات والإعلام تحت مجهر الهيئة المديرة",
+      "summary": "أصدرت الهيئة المديرة للنادي الإفريقي بلاغاً عبّرت من خلاله عن استيائها من تواصل الأخطاء التحكيمية التي اعتبرت أنها ألحقت أضراراً مباشرة بالفريق، معتبرة أن ما يحدث لم يعد من الممكن التعامل معه باعتباره مجرد أخطاء معزولة...",
+      "body": "أصدرت الهيئة المديرة للنادي الإفريقي بلاغاً عبّرت من خلاله عن استيائها من تواصل الأخطاء التحكيمية التي اعتبرت أنها ألحقت أضراراً مباشرة بالفريق، معتبرة أن ما يحدث لم يعد من الممكن التعامل معه باعتباره مجرد أخطاء معزولة...",
+      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B5%D8%B9%D9%91%D8%AF-%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9..-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%8A%D9%85-%D9%88%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%AA%D8%AD%D8%AA-%D9%85%D8%AC%D9%87%D8%B1-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D8%A9",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/10/2026 12:58:35",
+      "lang": "ar",
+      "topic": "official",
+      "isVideo": false,
+      "sourceId": "diwanfm",
+      "sourceName": "Diwan FM",
+      "sourceNameAr": "ديوان أف أم",
+      "sourceDomain": "diwanfm.net",
+      "sourceCategory": "tunisian_sports",
+      "verification": "official",
+      "featured": false,
+      "isManual": false,
+      "score": 89
+    },
+    {
+      "id": "d14b889fe9b9",
+      "title": "النادي الإفريقي يصعّد ضد التحكيم: حقوقنا ليست محل مساومة",
+      "summary": "",
+      "body": "Express Radio Le programme encours\n\nقداش اسوام اللحوم البيضاء الفترة هاذي؟ مع إبراهيم النفزاوي رئيس الغرفة الوطنية لتجار لحوم الدواجن قطاع تجارة الدواجن و اللحوم البيضاء\n\nوأكد النادي، في بلاغ رسمي، أن تكرار الأخطاء التحكيمية، سواء على مستوى حكام الساحة أو تقنية حكم الفيديو المساعد «VAR»، لم يعد بالإمكان التعامل معه باعتباره مجرد أحداث معزولة، مشيرًا إلى أن هذه الوضعية تطرح تساؤلات جدية بشأن أداء إدارة التحكيم ومعايير التعيينات.\n\nكما انتقد الإفريقي طريقة إدارة بعض الملفات المرتبطة بالمنافسة، معتبرًا أن غياب الوضوح وتفاوت المعايير في برمجة المباريات يثيران مخاوف بشأن مبدأ تكافؤ الفرص بين الأندية.\n\nوتطرّق البلاغ أيضًا إلى ما وصفه بمحاولات توظيف الأرقام المتعلقة بمداخيل النادي في الخطاب الإعلامي، إلى جانب محاولات التشويش على الفريق، مؤكدًا أن مثل هذه المسائل لن تصرفه عن الدفاع عن مصالحه وحقوقه المشروعة.\n\nوفي ختام موقفه، شدّد النادي الإفريقي على تمسكه باتخاذ كل الوسائل القانونية والرياضية المتاحة للدفاع عن حقوقه، مؤكّدًا أن حقوق النادي ليست محل مساومة، وأنه لن يتراجع عن المطالبة بضمان ظروف تنافسية عادلة.\n\n«النادي الإفريقي أكبر من كل محاولات الاستهداف، وحقوقه ليست محل مساومة، والدفاع عنها مسؤولية لن نتراجع عنها» ، وفق ما جاء في ختام البلاغ.\n\nالكاتب: Oumaima Jbeli\n\nالنقل التلفزي لمباريات اليوم من الرابطة الأولى\n\nتعيينات حكام المواجهات المتأخرة من الجولة التاسعة\n\nبرنامج مباريات الأندية التونسية في المسابقات الإفريقية\n\nمواعيد مباريات الجولة الثالثة من دور مجموعات دوري أبطال إفريقيا\n\n2025 © Tous les droits sont réservés.",
+      "url": "https://radioexpressfm.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/333981/",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/10/2026 12:15:42",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "اكسبراس أف أم",
+      "sourceNameAr": "اكسبراس أف أم",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "press",
+      "featured": false,
+      "isManual": false,
+      "score": 82
+    },
+    {
+      "id": "9186bcb77f1d",
+      "title": "Le Club Africain dénonce un ciblage systématique et menace de défendre ses droits",
+      "summary": "Le comité directeur du Club Africain a publié un communiqué dans lequel il dénonce ce qu'il considère comme un ciblage systématique du club, notamment sur le plan de l'arbitrage....",
+      "body": "Le comité directeur du Club Africain a publié un communiqué dans lequel il dénonce ce qu'il considère comme un ciblage systématique du club, notamment sur le plan de l'arbitrage.\n\nLa direction clubiste estime que les erreurs répétées enregistrées au fil des journées ne peuvent plus être considérées comme de simples incidents isolés et déplore l'absence de contrôle et de sanctions.\n\nElle remet également en question l'efficacité de la VAR et interpelle directement la Direction nationale de l'arbitrage, ainsi que son responsable Naji Jouini, appelés à assumer leurs responsabilités et à garantir les mêmes critères d'arbitrage pour tous les clubs.\n\nLe club conteste également la programmation des rencontres, dénonçant une différence de traitement entre les équipes. Il cite notamment le fait que le Club Africain doit jouer samedi, tandis qu'une formation concurrente est programmée dimanche, alors que les deux équipes ont disputé leur précédent match mercredi.\n\nPour la direction, cette situation ne respecte pas le principe d'égalité sportive et soulève des interrogations sur les critères retenus pour fixer les calendriers.\n\nPar ailleurs, le comité directeur dénonce la diffusion de données financières qu'il juge partielles et trompeuses par certains médias, estimant que ces publications visent à détériorer les relations entre la direction et les supporters et à déstabiliser le club.\n\nIl rappelle que les questions relatives au recrutement et aux besoins de l'équipe seront abordées au moment opportun, dans un cadre de dialogue transparent avec les supporters, tout en appelant à concentrer les efforts sur les prochaines échéances nationales et continentales.\n\nEn conclusion, le Club Africain affirme qu'il ne renoncera à aucun de ses droits et qu'il utilisera tous les moyens légaux et sportifs à sa disposition pour défendre ses intérêts et faire respecter le principe d'égalité des chances.\n\nInscrivez-vous à notre newsletter",
+      "url": "https://www.kawarji.com/actu-104561-le-club-africain-denonce-un-ciblage-systematique-et-menace-de-defendre-ses-droits.html",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/10/2026 11:47:00",
+      "lang": "fr",
+      "topic": "official",
+      "isVideo": false,
+      "sourceId": "kawarji",
+      "sourceName": "Kawarji",
+      "sourceNameAr": "كوارجي",
+      "sourceDomain": "kawarji.com",
+      "sourceCategory": "tunisian_sports",
+      "verification": "official",
+      "featured": false,
+      "isManual": false,
+      "score": 91
+    },
+    {
+      "id": "13c4a75dfa8e",
+      "title": "Le Club Africain monte au créneau et dénonce des injustices répétées",
+      "summary": "Dans un communiqué officiel, le Club Africain a vivement dénoncé la répétition des erreurs d’arbitrage dont il estime être victime, remettant notamment en question l’efficacité de la VAR et appelant à davantage de transparence et de responsabilité de la part de l’administratio...",
+      "body": "Dans un communiqué officiel, le Club Africain a vivement dénoncé la répétition des erreurs d’arbitrage dont il estime être victime, remettant notamment en question l’efficacité de la VAR et appelant à davantage de transparence et de responsabilité de la part de l’administration nationale de l’arbitrage, présidée par Naji Jouini. La direction clubiste a également contesté […]\n\nL’article Le Club Africain monte au créneau et dénonce des injustices répétées est apparu en premier sur La Presse de Tunisie .",
+      "url": "https://www.lapresse.tn/2026/12/10/le-club-africain-monte-au-creneau-et-denonce-des-injustices-repetees/",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/10/2026 11:25:39",
+      "lang": "fr",
+      "topic": "official",
+      "isVideo": false,
+      "sourceId": "lapresse",
+      "sourceName": "La Presse de Tunisie",
+      "sourceNameAr": "لا بريس التونسية",
+      "sourceDomain": "lapresse.tn",
+      "sourceCategory": "tunisian_press",
+      "verification": "official",
+      "featured": false,
+      "isManual": false,
+      "score": 88
     },
     {
       "id": "a9c6e69658e5",
@@ -548,10 +617,10 @@ window.__CA_NEWS_DATA__ = {
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "verification": "verified",
+      "verification": "press",
       "featured": false,
       "isManual": false,
-      "score": 84
+      "score": 80
     },
     {
       "id": "f0f9ef5b9851",
@@ -574,7 +643,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "official",
       "featured": false,
       "isManual": false,
-      "score": 84
+      "score": 80
     },
     {
       "id": "cfa88eb4e2c6",
@@ -597,7 +666,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "0a1dd04db175",
@@ -620,7 +689,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 82
+      "score": 78
     },
     {
       "id": "11b50c428542",
@@ -643,7 +712,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 90
+      "score": 86
     },
     {
       "id": "66bdc6f23b2b",
@@ -666,7 +735,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 93
+      "score": 89
     },
     {
       "id": "6d7d1c92f7ff",
@@ -942,7 +1011,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "26a6f120f69f",
@@ -1034,7 +1103,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 78
+      "score": 82
     },
     {
       "id": "7a575798bb89",
@@ -1080,7 +1149,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "51865c6d4bf7",
@@ -1195,7 +1264,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 74
+      "score": 78
     },
     {
       "id": "36625ba54c1a",
@@ -1218,7 +1287,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "rumor",
       "featured": false,
       "isManual": false,
-      "score": 70
+      "score": 66
     },
     {
       "id": "730cc20de10e",
@@ -1311,29 +1380,6 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 84
-    },
-    {
-      "id": "cef4566e62d3",
-      "title": "دوري أبطال إفريقيا والكونفدرالية.. فوز الإفريقي والأهلي طرابلس وخسارة الرجاء | التلفزيون العربي",
-      "summary": "",
-      "body": "افتتح الإفريقي التونسي رصيده في المجموعة الثانية من دوري أبطال إفريقيا بفوزه على ضيفه يانغ أفريكانز التنزاني بهدف من دون رد، يوم أمس السبت، على الملعب الأولمبي حمادي العقربي في رادس.\n\nوسجّل قائد الإفريقي غيث الزعلوني هدف المباراة في الدقيقة 72، بعدما فرض الفريق التونسي أفضليته في فترات من اللقاء أمام منافس اعتمد على الهجمات المرتدة.\n\nوحافظ أصحاب الأرض على تقدمهم حتى صافرة النهاية، ليحصدوا أول ثلاث نقاط بعدما خسروا أمام الزمالك المصري بهدف دون رد في الجولة الافتتاحية. أما يانغ أفريكانز فتلقّى خسارته الثانية، بعدما سقط أمام مولودية الجزائر بالنتيجة نفسها.\n\nملخص المباراة 🎥 الإفريقي يفوز على يانج أفريكانز بهدف وحيد 🇹🇳 #TotalEnergiesCAFCL https://t.co/03AMFlMpfh\n\nوفي المجموعة الثالثة، تعادل نهضة بركان المغربي مع مضيفه أورلاندو بايرتس الجنوب إفريقي من دون أهداف. وكاد أيوب خيري يمنح الفريق المغربي الفوز في الدقيقة الأخيرة، لكن حارس أصحاب الأرض تصدّى لمحاولته.\n\nورفع نهضة بركان رصيده إلى أربع نقاط في الصدارة، بعدما فاز في الجولة الأولى على كولومب الكاميروني بنتيجة 4-1. ووصل أورلاندو بايرتس إلى نقطتين في المركز الثاني، إثر تعادله في مباراته الأولى مع سيمبا التنزاني.\n\nوفي مكناس، تعادل المغرب الفاسي مع ضيفه الهلال السوداني 2-2 على الملعب الشرفي. وافتتح نينا التسجيل للهلال، قبل أن يدرك المهراري التعادل ويضيف عادل الرحيلي الهدف الثاني لأصحاب الأرض. وعاد نينا ليسجّل هدفه الشخصي الثاني ويمنح الفريق السوداني نقطة.\n\nوكان المغرب الفاسي قد خسر أمام بيراميدز المصري بهدفين دون رد في الجولة الأولى، فيما تعادل الهلال مع حورويا كوناكري الغيني.\n\nكأس الكونفدرالية الإفريقية\n\nتغلّب الأهلي طرابلس الليبي على ضيفه الجيش الملكي المغربي بهدفين دون رد. وافتتح جيروموجيشا التسجيل في الدقيقة 12، وأضاف فيستون مايلي الهدف الثاني في الدقيقة الرابعة من الوقت بدل الضائع للشوط الأول، قبل أن يحافظ الفريق الليبي على تقدمه حتى نهاية المباراة.\n\nجماهير أهلي طرابلس ترسم لوحة فنية في المدرجات 🎨 #TotalEnergiesCAFCC https://t.co/ox6HHJLE5B\n\nوفي المجموعة الأولى، خسر الرجاء البيضاوي المغربي أمام مضيفه أول أغسطس الأنغولي بنتيجة 2-1، بعدما تقدّم بهدف محمد بولاكسوت في الدقيقة 15. وأدرك داجو سامو التعادل لأصحاب الأرض في الدقيقة 32، ثم سجّل فرناندو هدف الفوز في الدقيقة الثانية من الوقت بدل الضائع للشوط الثاني.\n\nوحصد أول أغسطس أول ثلاث نقاط له بعد خسارته أمام الأهلي برباعية في الجولة الافتتاحية، ليتساوى معه في الرصيد ويتأخر عنه بفارق الأهداف.\n\nوبقي الرجاء عند نقطة واحدة في المركز الرابع، متساوياً مع أسكو كارا التوغولي، الذي يواجه الأهلي الأحد في ختام مباريات الجولة بالمجموعة.",
-      "url": "https://www.alaraby.com/news/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D9%83%D9%88%D9%86%D9%81%D8%AF%D8%B1%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%88%D8%B2-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%88%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%88%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/06/2026 06:55:59",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "التلفزيون العربي",
-      "sourceNameAr": "التلفزيون العربي",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 66
     },
     {
       "id": "c24fa3ae0321",
@@ -1451,6 +1497,29 @@ window.__CA_NEWS_DATA__ = {
       "score": 83
     },
     {
+      "id": "d09bfd58a8b7",
+      "title": "Ligue des Champions (2e journée) : le Club Africain renoue avec la victoire contre les Young Africans",
+      "summary": "",
+      "body": "Le Club africain a retrouvé le chemin de la victoire en phase de poules de la Ligue des champions africaine en s’imposant difficilement devant les Tanzaniens des Young Africans (1-0), samedi soir au stade Hamadi Agrebi de Radès, pour le compte de la deuxième journée du groupe B. Un succès précieux, acquis grâce à un penalty transformé par le capitaine Ghaith Zaalouni à la 70e minute, qui permet aux hommes de Maher Kanzari de reprendre espoir dans la course à la qualification pour les quarts de finale.",
+      "url": "https://letemps.news/2026/12/05/ligue-des-champions-2e-journee-le-club-africain-renoue-avec-la-victoire-contre-les-young-africans/",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "12/05/2026 19:00:57",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Le Temps News",
+      "sourceNameAr": "Le Temps News",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 78
+    },
+    {
       "id": "29f1594b4c5c",
       "title": "Ligue des champions CAF : le Club Africain bat les Young Africans et se relance",
       "summary": "",
@@ -1517,7 +1586,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 77
+      "score": 81
     },
     {
       "id": "9ad4ecaeff8e",
@@ -1560,10 +1629,10 @@ window.__CA_NEWS_DATA__ = {
       "sourceNameAr": "اليوم السابع",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "rumor",
+      "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 66
+      "score": 70
     },
     {
       "id": "a640f9cfc3d0",
@@ -1632,7 +1701,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 70
+      "score": 74
     },
     {
       "id": "c7b0129eed1c",
@@ -1701,30 +1770,7 @@ window.__CA_NEWS_DATA__ = {
       "verification": "verified",
       "featured": false,
       "isManual": false,
-      "score": 70
-    },
-    {
-      "id": "cf792f77cf56",
-      "title": "Ligue des Champions – Club Africain vs Young Africans (17h00) : rien que les trois points",
-      "summary": "",
-      "body": "Le Club Africain affrontera aujourd’hui l’équipe tanzanienne des Young Africans. Ce sera le deuxième match de la phase de Poules de la Ligue des Champions après celui du Caire contre le Zamalek. Le contexte est le même et le but sera le rachat après la défaite de samedi dernier. Il va sans dire que les Clubistes n’auront guère le choix s’ils entendent préserver leurs chances de qualification aux quarts de finale. Ils doivent s’imposer et peu importe la manière.\n\nLa formation qui sera alignée par Maher Kanzari devrait subir quelques changements et les trois compartiments sont concernés. Ainsi, Mamadou Diatta pourrait prendre la place de Yassine Bouabid dans l’axe. Dans l’entrejeu, Allan Kanté pourrait être aligné aux côtés de Saidou Khan et d’Osama Elsharimi. Enfin, en attaque, le technicien clubiste aurait l’intention d’aligner Rayan Tetego à gauche avec Philippe Kinzumbi à droite et Sadok Kadida en pointe. Pour certains, c’est la formation idéale du moment.\n\nMaher Kanzari n’est plus adulé comme il l’était au lendemain de la qualification à la phase de Poules. À un certain moment, il était considéré comme le meilleur recrutement du mercato d’été. Aujourd’hui, le vent a tourné. Après de bons résultats au début du championnat, les performances ont changé et, lors des quatre derniers matchs, le Club Africain a réalisé deux nuls et perdu deux fois. Des résultats qui ont changé beaucoup de choses et qui ont fait perdre au groupe sa sérénité. La victoire aujourd’hui face aux Tanzaniens de Young Africans est impérative. Autrement, c’est la qualification aux quarts de finale qui pourrait être remise en question. Et c’est la permanence de Maher Kanzari à la tête du club qui ne sera plus certaine. Selon des sources bien informées, le technicien clubiste ne jouit plus de la confiance totale de ses employeurs. Certains joueurs seraient, également, très peu satisfaits de leur situation, à l’instar du Libyen Osama Elsharimi qui se retrouve ballotté à des postes qu’il n’a pas l’habitude d’occuper. Enfin, toujours à propos de voix et de rumeurs, on a également évoqué un probable retour de Faouzi Benzarti, d’autant plus que les résultats obtenus par ce dernier avec Al Ittihad de Tripoli sont loin d’être probants.\n\nChikhaoui avec le groupe, Bilel Aït Malek pourrait partir\n\nMaher Kanzari a décidé de réintégrer Haykeul Chikhaoui avec le groupe. Une sage décision car le joueur est capable d’aider le club dans le contexte actuel. Par contre, Bilel Aït Malek peut partir s’il le veut. Ce sont les dernières décisions de Maher Kanzari qui a certainement agi en accord avec ses responsables. Le technicien clubiste a tranché et il aurait dû le faire depuis quelque temps déjà. Pourquoi maintenant ? C’est la question que se posent tous les Clubistes. Certains considèrent que Bilel Aït Malek pouvait être utile à l’équipe qui compte sur un effectif peu fourni. Pour ceux qui ont la mémoire courte, Bilel Aït Malek a très peu joué lors de l’exercice écoulé avec Faouzi Benzarti.\n\nMouhib Chamekh, Ghaïth Zaâlouni, Yassine Bouabid, Ismaïla Simpara, Houssem Ben Ali, Saidou Khan, Allan Kante, Moêtez Zaddem, Rayan Tetego, Philippe Kinzumbi, Sadok Kadida.",
-      "url": "https://letemps.news/2026/12/05/ligue-des-champions-club-africain-vs-young-africans-17h00-rien-que-les-trois-points/",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "12/05/2026 13:25:30",
-      "lang": "fr",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "Le Temps News",
-      "sourceNameAr": "Le Temps News",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 78
+      "score": 74
     },
     {
       "id": "5b90209c8ab2",
@@ -2325,29 +2371,6 @@ window.__CA_NEWS_DATA__ = {
       "score": 77
     },
     {
-      "id": "36f24b02f48e",
-      "title": "مباراة الزمالك ضد النادي الإفريقي : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
-      "summary": "",
-      "body": "دوري أبطال أفريقيا | مرحلة المجموعات\n\nإستاد القاهرة الدولي\n\nbeIN Sports Mena 2 HD\n\nجلال جيد (الحكم الرئيسي)\n\nزكريا برينسي (المساعد الأول)\n\nمصطفى أكركاد (المساعد الثاني)\n\nكشاف مصطفى (الحكم الرابع)\n\nبيير أتشو (حكم الفيديو الرئيسي)\n\nتونجي ميبيام (مساعد حكم الفيديو الأول)\n\nدوري أبطال إفريقيا - TotalEnergies 2026/2027 مرحلة المجموعات\n\nالترجي الرياضي التونسي\n\nالإبداع والطاقة.. عبد الله وشحاتة أعادا فاعلية وسط الزمالك\n\nبيان ناري وشكوى رسمية.. الزمالك يصعد ضد الحكم أمين عمر\n\nمدرب الزمالك يعتذر من الجمهور والكوكي يتحدث عن الثأر\n\nهل استحق عبد الله السعيد جائزة رجل مباراة الزمالك والمصري؟\n\nسر التعادل.. حدث نادر لاحق الزمالك هذا الموسم أمام المصري\n\nماذا قال عبد الله السعيد بعد تعادل الزمالك أمام المصري؟\n\nكأس الإنتركونتيننتال (كأس القارات للأندية)\n\nكأس العالم تحت 17 سنة قطر 2026\n\nدوري الأمم الأوروبية\n\nتصفيات كأس الأمم الأفريقية\n\nالدوري الإنجليزي الممتاز\n\nدوري أبطال الخليج للأندية\n\nسوريا يوجه رسالة ليونس محمود.. والكبيسي يشيد بروح لاعبي قطر\n\nخاص | أصول عربية وحلم مؤجل.. الوجه الآخر لمدرب تولوكا\n\nمورينيو بعد الفوز على أرسنال: لا تعليق!\n\nالأهلي يفتح ملف التعاون مع بالميراس.. ماذا حدث في البرازيل؟\n\nكيف دمر مورينيو سمعة أرتيتا التدريبية بلعبة واحدة فقط؟\n\nكيف استعان بالميراس بالعلم لتجنب التعب في الإنتركونتيننتال؟\n\nجمال الغندور يحلل أداء حكم مباراة أرسنال وريال مدريد\n\nكم عدد أهداف مبابي في مسيرته؟",
-      "url": "https://www.winwin.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%B6%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-2026-11-28",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/28/2026 08:00:00",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "verification": "press",
-      "featured": false,
-      "isManual": false,
-      "score": 73
-    },
-    {
       "id": "f2f5c727e819",
       "title": "Groupe B — Stade du Caire (17h00) : EZZamalek SC-Club Africain: Si bien motivés…",
       "summary": "",
@@ -2394,52 +2417,6 @@ window.__CA_NEWS_DATA__ = {
       "score": 71
     },
     {
-      "id": "249b61bc0f6d",
-      "title": "9 غيابات تضرب الزمالك أمام النادي الإفريقي في دوري أبطال أفريقيا",
-      "summary": "",
-      "body": "كتب : محمد عبد السلام\n\nالزمالك ومصر للتأمين (6) (1)\n\nالزمالك ومصر للتأمين (2) (1)\n\nالزمالك ومصر للتأمين (3) (1)\n\nالزمالك ومصر للتأمين (4) (1)\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nريال مدريد يضرب أرسنال برباعية في عقر داره بدوري الأبطال\n\nشقيقة كريستيانو تعلن انضمام نجلها إلى منتخب البرتغال تحت 17 عاماً\n\nموعد مباراة الزمالك المقبلة بعد التعادل مع المصري البورسعيدي\n\nيتجاوز سعرها 5 آلاف جنيه.. باربي تطلق دمية خاصة لميسي مستوحاة من حياته\n\nيدخل الفريق الأول لكرة القدم بنادي الزمالك مواجهته أمام النادي الإفريقي، في افتتاح مشواره بدور المجموعات من بطولة دوري أبطال أفريقيا، وسط غيابات عديدة في صفوفه لأسباب مختلفة.\n\nويستضيف استاد القاهرة الدولي مواجهة الزمالك والنادي الإفريقي، مساء اليوم السبت، ضمن منافسات الجولة الأولى من دور المجموعات بالبطولة القارية.\n\nويفتقد الزمالك خدمات 9 لاعبين خلال اللقاء، بواقع 3 لاعبين بسبب الإصابة، و3 آخرين لعدم اكتمال جاهزيتهم، إلى جانب 3 غيابات لأسباب فنية.\n\nوتضم قائمة المصابين محمد السيد ومحمد إبراهيم ومحمد حمد، فيما يغيب مصطفى الزناري وعمرو ناصر وأحمد الجفالي لعدم الجاهزية.\n\nكما خرج من حسابات الجهاز الفني لأسباب فنية كل من محمد صبحي وسيف جعفر وعمر عبد العزيز.\n\nموعد مباراة الزمالك والنادي الإفريقي في دوري أبطال أفريقيا\n\nومن المقرر أن تنطلق مباراة الزمالك والنادي الإفريقي في تمام الساعة السادسة مساء اليوم السبت، على استاد القاهرة الدولي، بحضور 40 ألف مشجع.\n\nمجموعة الزمالك في دوري أبطال أفريقيا\n\nويتواجد الزمالك في المجموعة الثانية من دور المجموعات ببطولة دوري أبطال أفريقيا، إلى جانب أندية النادي الإفريقي ومولودية الجزائر ويانج أفريكانز التنزاني.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا\n\nتشكيل الزمالك المتوقع أمام الإفريقي التونسي في دوري أبطال أفريقيا\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
-      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085739/9-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/28/2026 08:00:00",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "Masrawy",
-      "sourceNameAr": "Masrawy",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 70
-    },
-    {
-      "id": "9a2dfa0c53e0",
-      "title": "تشكيل الزمالك أمام النادي الإفريقي بدوري أبطال أفريقيا",
-      "summary": "",
-      "body": "كتب : محمد عبد السلام\n\nالزمالك ومصر للتأمين (7) (1)\n\nالزمالك ومصر للتأمين (3) (1)\n\nالزمالك ومصر للتأمين (2) (1)\n\nالزمالك ومصر للتأمين (6) (1)\n\nالزمالك ومصر للتأمين (4) (1)\n\nالزمالك ومصر للتأمين (5) (1)\n\nالزمالك ومصر للتأمين (1) (1)\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nريال مدريد يضرب أرسنال برباعية في عقر داره بدوري الأبطال\n\nشقيقة كريستيانو تعلن انضمام نجلها إلى منتخب البرتغال تحت 17 عاماً\n\nموعد مباراة الزمالك المقبلة بعد التعادل مع المصري البورسعيدي\n\nيتجاوز سعرها 5 آلاف جنيه.. باربي تطلق دمية خاصة لميسي مستوحاة من حياته\n\nأعلن معتمد جمال المدير الفني للفريق الأول لنادي الزمالك عن التشكيل الرسمي للفريق لمواجهة النادي الإفريقي في دوري أبطال أفريقيا.\n\nويلاقي نادي الزمالك نظيره النادي الإفريقي، اليوم السبت ضمن مواجهات الجولة الأولى والافتتاحية في مشواره بدور المجموعات لدوري أبطال أفريقيا.\n\nومن المقرر أن تنطلق صافرة بداية المباراة في تمام الساعة السادسة مساء، وتقام المباراة على ملعب ستاد القاهرة الدولي.\n\nوجاء تشكيل الزمالك أمام النادي الإفريقي كالتالي:\n\nحراسة المرمى: محمد عواد.\n\nخط الدفاع: أحمد فتوح - محمود حمدي الونش - محمد إسماعيل - عمر جابر.\n\nخط الوسط: محمد شحاتة - آدم كايد - عبد الله السعيد.\n\nخط الهجوم: شيكو بانزا - عدي الدباغ - أحمد شريف.\n\nبمشاركة صلاح.. طرابزون سبور يواصل استعداداته لمواجهة جوزتيبي في الدوري\n\nإصابة مفاجئة تضرب الزمالك قبل مواجهة الإفريقي التونسي بساعات\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
-      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085896/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/28/2026 08:00:00",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "Masrawy",
-      "sourceNameAr": "Masrawy",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 70
-    },
-    {
       "id": "6daba867c832",
       "title": "قناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا",
       "summary": "",
@@ -2463,11 +2440,57 @@ window.__CA_NEWS_DATA__ = {
       "score": 70
     },
     {
+      "id": "249b61bc0f6d",
+      "title": "9 غيابات تضرب الزمالك أمام النادي الإفريقي في دوري أبطال أفريقيا",
+      "summary": "",
+      "body": "كتب : محمد عبد السلام\n\nالزمالك ومصر للتأمين (6) (1)\n\nالزمالك ومصر للتأمين (2) (1)\n\nالزمالك ومصر للتأمين (3) (1)\n\nالزمالك ومصر للتأمين (4) (1)\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nريال مدريد يضرب أرسنال برباعية في عقر داره بدوري الأبطال\n\nشقيقة كريستيانو تعلن انضمام نجلها إلى منتخب البرتغال تحت 17 عاماً\n\nموعد مباراة الزمالك المقبلة بعد التعادل مع المصري البورسعيدي\n\nيتجاوز سعرها 5 آلاف جنيه.. باربي تطلق دمية خاصة لميسي مستوحاة من حياته\n\nيدخل الفريق الأول لكرة القدم بنادي الزمالك مواجهته أمام النادي الإفريقي، في افتتاح مشواره بدور المجموعات من بطولة دوري أبطال أفريقيا، وسط غيابات عديدة في صفوفه لأسباب مختلفة.\n\nويستضيف استاد القاهرة الدولي مواجهة الزمالك والنادي الإفريقي، مساء اليوم السبت، ضمن منافسات الجولة الأولى من دور المجموعات بالبطولة القارية.\n\nويفتقد الزمالك خدمات 9 لاعبين خلال اللقاء، بواقع 3 لاعبين بسبب الإصابة، و3 آخرين لعدم اكتمال جاهزيتهم، إلى جانب 3 غيابات لأسباب فنية.\n\nوتضم قائمة المصابين محمد السيد ومحمد إبراهيم ومحمد حمد، فيما يغيب مصطفى الزناري وعمرو ناصر وأحمد الجفالي لعدم الجاهزية.\n\nكما خرج من حسابات الجهاز الفني لأسباب فنية كل من محمد صبحي وسيف جعفر وعمر عبد العزيز.\n\nموعد مباراة الزمالك والنادي الإفريقي في دوري أبطال أفريقيا\n\nومن المقرر أن تنطلق مباراة الزمالك والنادي الإفريقي في تمام الساعة السادسة مساء اليوم السبت، على استاد القاهرة الدولي، بحضور 40 ألف مشجع.\n\nمجموعة الزمالك في دوري أبطال أفريقيا\n\nويتواجد الزمالك في المجموعة الثانية من دور المجموعات ببطولة دوري أبطال أفريقيا، إلى جانب أندية النادي الإفريقي ومولودية الجزائر ويانج أفريكانز التنزاني.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا\n\nتشكيل الزمالك المتوقع أمام الإفريقي التونسي في دوري أبطال أفريقيا\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
+      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085739/9-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "11/28/2026 08:00:00",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "Masrawy",
+      "sourceNameAr": "Masrawy",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 70
+    },
+    {
       "id": "e3c62b040eb4",
       "title": "موعد مباراة الزمالك والنادي الإفريقي بدوري الأبطال والقنوات الناقلة",
       "summary": "",
       "body": "كتب : محمد عبد السلام\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nريال مدريد يضرب أرسنال برباعية في عقر داره بدوري الأبطال\n\nشقيقة كريستيانو تعلن انضمام نجلها إلى منتخب البرتغال تحت 17 عاماً\n\nموعد مباراة الزمالك المقبلة بعد التعادل مع المصري البورسعيدي\n\nيتجاوز سعرها 5 آلاف جنيه.. باربي تطلق دمية خاصة لميسي مستوحاة من حياته\n\nيلاقي نادي الزمالك نظيره النادي الإفريقي، اليوم السبت الموافق 28 نوفمبر، ضمن مواجهات الجولة الأولى من دوري أبطال أفريقيا.\n\nموعد مباراة الزمالك والنادي الأفريقي\n\nومن المقرر أن تنطلق صافرة بداية المباراة في تمام الساعة السادسة مساء، وتقام المباراة على ملعب ستاد القاهرة الدولي.\n\nويدخل نادي الزمالك المباراة وهو في المجموعة الثانية بجانب كلا من الأندية، يانج أفريكانز، النادي الأفريقي، مولودية الجزائر.\n\nالقنوات الناقلة لمباراة الزمالك والنادي الإفريقي\n\nومن المقرر أن تنقل قنوات \"بي إن سبورتس\" القطرية الحاصلة على حقوق بث دوري أبطال أفريقيا، وتذاع المباراة عبر قناة \"بي إن سبورت 2\".\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي ويمكن لعشاق القلعة البيضاء داخل مصر متابعة مباراة الزمالك والنادي الإفريقي مجانًا عبر البث الأرضي لقناة \"أون سبورت\"، التي تتيح للجماهير مشاهدة اللقاء دون الحاجة إلى اشتراك.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا\n\nتشكيل الزمالك المتوقع أمام الإفريقي التونسي في دوري أبطال أفريقيا\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
       "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085710/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "11/28/2026 08:00:00",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "Masrawy",
+      "sourceNameAr": "Masrawy",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "verification": "verified",
+      "featured": false,
+      "isManual": false,
+      "score": 70
+    },
+    {
+      "id": "9a2dfa0c53e0",
+      "title": "تشكيل الزمالك أمام النادي الإفريقي بدوري أبطال أفريقيا",
+      "summary": "",
+      "body": "كتب : محمد عبد السلام\n\nالزمالك ومصر للتأمين (7) (1)\n\nالزمالك ومصر للتأمين (3) (1)\n\nالزمالك ومصر للتأمين (2) (1)\n\nالزمالك ومصر للتأمين (6) (1)\n\nالزمالك ومصر للتأمين (4) (1)\n\nالزمالك ومصر للتأمين (5) (1)\n\nالزمالك ومصر للتأمين (1) (1)\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nريال مدريد يضرب أرسنال برباعية في عقر داره بدوري الأبطال\n\nشقيقة كريستيانو تعلن انضمام نجلها إلى منتخب البرتغال تحت 17 عاماً\n\nموعد مباراة الزمالك المقبلة بعد التعادل مع المصري البورسعيدي\n\nيتجاوز سعرها 5 آلاف جنيه.. باربي تطلق دمية خاصة لميسي مستوحاة من حياته\n\nأعلن معتمد جمال المدير الفني للفريق الأول لنادي الزمالك عن التشكيل الرسمي للفريق لمواجهة النادي الإفريقي في دوري أبطال أفريقيا.\n\nويلاقي نادي الزمالك نظيره النادي الإفريقي، اليوم السبت ضمن مواجهات الجولة الأولى والافتتاحية في مشواره بدور المجموعات لدوري أبطال أفريقيا.\n\nومن المقرر أن تنطلق صافرة بداية المباراة في تمام الساعة السادسة مساء، وتقام المباراة على ملعب ستاد القاهرة الدولي.\n\nوجاء تشكيل الزمالك أمام النادي الإفريقي كالتالي:\n\nحراسة المرمى: محمد عواد.\n\nخط الدفاع: أحمد فتوح - محمود حمدي الونش - محمد إسماعيل - عمر جابر.\n\nخط الوسط: محمد شحاتة - آدم كايد - عبد الله السعيد.\n\nخط الهجوم: شيكو بانزا - عدي الدباغ - أحمد شريف.\n\nبمشاركة صلاح.. طرابزون سبور يواصل استعداداته لمواجهة جوزتيبي في الدوري\n\nإصابة مفاجئة تضرب الزمالك قبل مواجهة الإفريقي التونسي بساعات\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
+      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085896/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -2601,52 +2624,6 @@ window.__CA_NEWS_DATA__ = {
       "score": 74
     },
     {
-      "id": "3c6960f33a66",
-      "title": "Young Africans – Club Africain : La délégation clubiste victime de violences en Tanzanie",
-      "summary": "",
-      "body": "CA : Oussama Sellami nommé directeur sportif, Saïd Saibi nouvel entraîneur\n\nLe Club Africain, dont l'équipe première de football traverse une grave crise de résultats ces derniers temps, a décidé de ...",
-      "url": "https://www.webdo.tn/fr/actualite/club-africain/page/15/",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/25/2026 19:59:48",
-      "lang": "fr",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "webdo",
-      "sourceName": "Webdo.tn",
-      "sourceNameAr": "ويبدو تونس",
-      "sourceDomain": "webdo.tn",
-      "sourceCategory": "tunisian_press",
-      "verification": "rumor",
-      "featured": false,
-      "isManual": false,
-      "score": 71
-    },
-    {
-      "id": "19dccec11606",
-      "title": "النادي الإفريقي يستعيد ورقة مهمة قبل مواجهة الزمالك",
-      "summary": "",
-      "body": "تلقى النادي الإفريقي التونسي أخبارا سارة قبل أن يطير إلى العاصمة المصرية القاهرة لمواجهة الزمالك، يوم السبت 28 نوفمبر/ تشرين الثاني 2026، ضمن الجولة الأولى من دور المجموعات لمسابقة دوري أبطال أفريقيا .\n\nوتأكد تعافي لاعب خط الوسط البوركيني آلان كانتي من الإصابة العضلية التي حرمته من المشاركة في ديربي العاصمة أمام الترجي الرياضي في التعادل السلبي مؤخرا في الدوري التونسي.\n\nوأصبح كانتي جاهزا للعودة إلى حسابات الجهاز الفني بقيادة المدرب ماهر الكنزاري، بعد تعافيه من الإصابة العضلية التي أبعدته عن مواجهة الترجي ضد الإفريقي، يوم الأحد الماضي.\n\nوكان غياب اللاعب مؤثرا في حسابات الجهاز الفني، بالنظر إلى دوره في وسط الملعب، وحاجة الفريق إلى خيارات إضافية في مرحلة مهمة من الموسم، تجمع بين المنافسات المحلية والقارية.\n\nكانتي يمنح الكنزاري خيارا إضافيا\n\nتمثل عودة ألان كانتي إضافة مهمة للنادي الإفريقي، بالنظر إلى حاجة الفريق إلى امتلاك خيارات متعددة في خط الوسط، خصوصا أمام منافس يمتلك خبرة كبيرة في المسابقات القارية بحجم الزمالك بطل مصر.\n\nويمنح تعافي اللاعب مدربه ماهر الكنزاري إمكانية الاستفادة من خدماته في ضبط التوازن بين الواجبات الدفاعية وبناء الهجمات، في انتظار تحديد مدى جاهزيته البدنية والفنية للمشاركة أساسيا أو الاحتفاظ به ضمن البدلاء.\n\nوتأتي عودته في توقيت يحتاج فيه الفريق التونسي إلى أفضل عناصره قبل بداية مشواره في مجموعة قوية تضم أيضا مولودية الجزائر ويانغ أفريكانز التنزاني.\n\nالإفريقي يضبط رحلة القاهرة\n\nمن المنتظر أن يسافر وفد النادي الإفريقي إلى القاهرة يوم الخميس المقبل 26 نوفمبر؛ استعدادا لمواجهة الزمالك المقررة يوم السبت على ملعب القاهرة الدولي.\n\nوتنطلق المباراة في الساعة 5.00 مساء بتوقيت تونس، 6.00 مساء بتوقيت القاهرة، 7.00 بتوقيت مكة المكرمة، في مواجهة تمثل اختبارا مهما لطموحات ممثل كرة القدم التونسية في بداية مشواره بدور المجموعات.\n\nويسعى النادي الإفريقي إلى تحقيق بداية إيجابية خارج قواعده، في مجموعة لن تكون مهمتها سهلة، خصوصا مع وجود الزمالك ومولودية الجزائر ويانغ أفريكانز، ما يجعل حصد النقاط منذ الجولات الأولى عاملا مهما في حسابات التأهل.",
-      "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%88%D8%B1%D9%82%D8%A9-%D9%85%D9%87%D9%85%D8%A9-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "11/24/2026 17:31:36",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "winwin",
-      "sourceName": "Winwin / Kooora",
-      "sourceNameAr": "وين وين / كووورة",
-      "sourceDomain": "winwin.com",
-      "sourceCategory": "international",
-      "verification": "verified",
-      "featured": false,
-      "isManual": false,
-      "score": 77
-    },
-    {
       "id": "6e506acba142",
       "title": "Zamalek – Club Africain : 2 000 billets pour les supporters clubistes au Caire",
       "summary": "",
@@ -2710,10 +2687,10 @@ window.__CA_NEWS_DATA__ = {
       "sourceNameAr": "365Scores",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "verification": "verified",
+      "verification": "rumor",
       "featured": false,
       "isManual": false,
-      "score": 70
+      "score": 66
     },
     {
       "id": "bfcca4b590a6",
@@ -2852,6 +2829,29 @@ window.__CA_NEWS_DATA__ = {
       "featured": false,
       "isManual": false,
       "score": 80
+    },
+    {
+      "id": "60dbd9b96046",
+      "title": "لاعبان تحت المجهر.. الديربي يفتح ملفاً ساخناً في الإفريقي",
+      "summary": "",
+      "body": "لم تمر مواجهة الديربي أمام الترجي الرياضي التونسي مرور الكرام على بعض لاعبي النادي الإفريقي، بعدما أثارت تفاصيل المباراة وأرقام الموسم الحالي تساؤلات بشأن مردود عدد من العناصر، رغم نجاح فريق باب الجديد في الخروج بنقطة التعادل من ملعب غريمه التقليدي.\n\nويبرز اسما أسامة بوقرة وحمزة الخضراوي ضمن اللاعبين الذين سلطت عليهم الأضواء بعد القمة التي انتهت بالتعادل السلبي (0-0)، لكن لأسباب مختلفة، بين الجانب الانضباطي والفاعلية الهجومية.\n\nوتصدر أسامة بوقرة أبرز العناوين المثيرة للجدل، بعدما تعرض للطرد في الدقيقة 70، إثر تدخله على أحد لاعبي الترجي ، ليضطر النادي الإفريقي إلى استكمال الدقائق المتبقية بعشرة لاعبين.\n\nوتكتسب هذه البطاقة الحمراء أهمية إضافية عند النظر إلى أرقام اللاعب قبل الديربي، إذ خاض 3 مباريات في الدوري بمجموع 32 دقيقة، دون تسجيل أي هدف أو تقديم تمريرة حاسمة، وفق البيانات الإحصائية المتاحة.\n\nلاعبا الإفريقي يثيران الجدل بعد الديربي\n\nمن جهته، وجد حمزة الخضراوي نفسه أمام تساؤلات تتعلق بقدرته على مواصلة تقديم الإضافة الهجومية، بعدما توقف رصيده التهديفي عند هدفين في الدوري التونسي ، دون تقديم أي تمريرة حاسمة خلال 339 دقيقة لعب قبل مواجهة الترجي.\n\nواللافت أن هدفي الخضراوي جاءا في مباراة واحدة أمام النادي البنزرتي يوم 29 أكتوبر/تشرين الأول، حين سجل ثنائية خلال 57 دقيقة، في مواجهة انتهت بفوز الإفريقي بنتيجة 3-2.\n\nومنذ تلك الثنائية، لم يتمكن اللاعب من التسجيل خلال مواجهتي الملعب التونسي وساقية الداير، اللتين خاض خلالهما 151 دقيقة دون هز الشباك قبل الديربي.\n\nوبين الطرد الذي تعرض له بوقرة والبحث عن استعادة الفاعلية التهديفية بالنسبة إلى الخضراوي، يجد النادي الإفريقي نفسه مطالباً بمعالجة بعض التفاصيل الفردية، في وقت تتواصل فيه المنافسة على المراكز المتقدمة في الدوري التونسي الممتاز.\n\nوكان التعادل السلبي قد رفع رصيد النادي الإفريقي إلى 14 نقطة، مقابل 17 نقطة للترجي الرياضي التونسي، ليخرج الفريقان بنقطة لكل منهما من قمة العاصمة.",
+      "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D8%A7%D8%B9%D8%A8%D8%A7%D9%86-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D9%85%D9%84%D9%81%D8%A7%D9%8B-%D8%B3%D8%A7%D8%AE%D9%86%D8%A7%D9%8B-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "11/22/2026 08:00:00",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "verification": "press",
+      "featured": false,
+      "isManual": false,
+      "score": 73
     }
   ]
 };
