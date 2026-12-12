@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:56:54.9019418+00:00",
+  "generatedAt": "2026-12-12T00:57:43.8631665+00:00",
   "scope": "football-v1",
   "totalArticles": 120,
   "feeds": [
@@ -106,12 +106,12 @@
       "id": "realites_fr",
       "url": "https://www.realites.com.tn/feed/",
       "lang": "fr",
-      "ok": false,
-      "fetchedCount": 0,
+      "ok": true,
+      "fetchedCount": 25,
       "keptCount": 0,
       "usedCache": false,
       "discoveredUrl": null,
-      "error": "Exception calling \"DownloadData\" with \"1\" argument(s): \"The operation has timed out.\""
+      "error": null
     },
     {
       "id": "businessnews_fr",
@@ -130,7 +130,7 @@
       "lang": "fr",
       "ok": true,
       "fetchedCount": 100,
-      "keptCount": 44,
+      "keptCount": 45,
       "usedCache": false,
       "discoveredUrl": null,
       "error": null
@@ -141,7 +141,7 @@
       "lang": "ar",
       "ok": true,
       "fetchedCount": 100,
-      "keptCount": 63,
+      "keptCount": 96,
       "usedCache": false,
       "discoveredUrl": null,
       "error": null
@@ -326,7 +326,7 @@
       "D": 78,
       "B": 84,
       "baseScore": 85,
-      "articleCount": 9
+      "articleCount": 3
     },
     {
       "id": "beinsports",
@@ -344,7 +344,7 @@
       "D": 85,
       "B": 94,
       "baseScore": 85,
-      "articleCount": 1
+      "articleCount": 2
     },
     {
       "id": "winwin",
@@ -362,7 +362,7 @@
       "D": 88,
       "B": 82,
       "baseScore": 85,
-      "articleCount": 16
+      "articleCount": 18
     },
     {
       "id": "lapresse",
@@ -380,7 +380,7 @@
       "D": 82,
       "B": 92,
       "baseScore": 84,
-      "articleCount": 21
+      "articleCount": 22
     },
     {
       "id": "kapitalis",
@@ -434,7 +434,7 @@
       "D": 88,
       "B": 86,
       "baseScore": 83,
-      "articleCount": 1
+      "articleCount": 3
     },
     {
       "id": "businessnews",
@@ -488,7 +488,7 @@
       "D": 75,
       "B": 85,
       "baseScore": 82,
-      "articleCount": 7
+      "articleCount": 2
     },
     {
       "id": "footballtunisien",
@@ -578,7 +578,7 @@
       "D": 70,
       "B": 74,
       "baseScore": 76,
-      "articleCount": 5
+      "articleCount": 4
     },
     {
       "id": "google_news_fr",
@@ -596,7 +596,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 11
+      "articleCount": 13
     },
     {
       "id": "google_news_ar",
@@ -614,7 +614,7 @@
       "D": 72,
       "B": 78,
       "baseScore": 78,
-      "articleCount": 32
+      "articleCount": 36
     },
     {
       "id": "x_twitter",
@@ -647,7 +647,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-11T23:52:44.2763060Z",
+      "publishedAt": "2026-12-12T00:56:45.4564133Z",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -677,7 +677,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-11T23:52:44.2615605Z",
+      "publishedAt": "2026-12-12T00:56:45.4315844Z",
       "lang": "ar",
       "topic": "squad",
       "isVideo": false,
@@ -707,7 +707,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-11T23:52:44.2275741Z",
+      "publishedAt": "2026-12-12T00:56:45.3789391Z",
       "lang": "ar",
       "topic": "official",
       "isVideo": false,
@@ -806,12 +806,12 @@
       "sourceNameAr": "懂球帝",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 94,
+      "score": 90,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 12,
+        "corroborationBonus": 8,
         "freshnessDelta": 4,
         "rumorPenalty": 0
       }
@@ -908,7 +908,7 @@
     },
     {
       "id": "d9301f23e293",
-      "feedId": "gnews_tn_press_ar",
+      "feedId": "gnews_ca_ar",
       "title": "هيئة النادي الإفريقي تصعد قانونيا ضد الإدارة الوطنية للتحكيم",
       "summary": "",
       "body": "الاستقبال > أخبار > رياضة\n\nرياضة 2026/12/11 20:00\n\nأعلنت الهيئة المديرة للنادي الإفريقي دخولها في مسار تصعيدي وقانوني ضد الإدارة الوطنية للتحكيم مؤكدة تمسكها بمبادئ النزاهة والشفافية وتكافؤ الفرص التي نادت بتكريسها منذ انطلاق الموسم .\n\nوشددت على أن مرحلة الإكتفاء بالتنبيه و الإحتجاج قد إنتهت و أنها لن تتوانى عن التصدي بكل حزم لكل ما من شأنه المساس بحقوقه وذلك من خلال إتخاذ كل الإجراءات التتبعية ورفع القضايا لدى الجهات القضائية المختصة ضد كل من ثبت مسؤوليته عن التجاوزات أو التلاعب بنتائج المباريات بداية من ملف الحكم الذي أدر مباراة النادي الإفريقي و إتحاد بن قردان يوم 10 أكتوبر 2026دون إستثناء أي ملف أخر.\n\nبعد رفع أسعار الوقود.. مصر تدرس تطبيق نظام العمل عن بُعد\n\nالمسعودي: 'واقع الصحّة في تونس بعيد كلّ البعد عن تحقيق التغطية الصحية الشاملة'\n\nالكونغو: حالات إيبولا تتجاوز 13 ألفاً والوفيات نحو 6500\n\nوزير الاقتصاد يجتمع بوفد من البنك الدولي\n\nرئيسة الحكومة تشرف على أيام المؤسسة في سوسة\n\nالنادي الإفريقي يساند ماهر الكنزاري\n\nدوري أبطال أوروبا: ريال مدريد ينفرد مجددا بالطليعة\n\nترامب يهنئ الشّرع بذكرى الإطاحة بنظام الأسد\n\nالدورة الـ37 لأيام قرطاج السينمائية: 57 فيلما تتنافس على التانيت\n\nتوقيع اتفاقية بين تونس والسنغال لتعزيز المبادلات التجارية\n\nالقيروان: إقامة صلاة الاستسقاء يوم الجمعة المقبل\n\nتوقيع خطة عمل لتطوير التعاون الثنائي بين تونس والدنمارك\n\nمشروع 'ستيب أول': خبراء إيطاليون في زيارة إلى معاصر زيتون في سوسة\n\nاختتام برنامج COINNOV لدعم المؤسسات التونسية الصغرى والمتوسطة\n\nالذكاء الاصطناعي في خدمة المؤسسات.. نحو إدارة مترابطة دون تكرار الوثائق والمعلومات\n\nأكاديمية معز نوار الدولية: مناقشة مشاريع تخرج في اختصاص تقني سامي في التجميل\n\nمعرض في إطار الاحتفال بالذكرى السبعين لانبعاث الحرس الوطني بمدينة الثقافة",
@@ -956,13 +956,13 @@
       "sourceNameAr": "الصباح نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 82,
+      "score": 78,
       "verification": "press",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -986,13 +986,13 @@
       "sourceNameAr": "المصدر تونس",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 82,
+      "score": 78,
       "verification": "press",
       "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 0,
-        "freshnessDelta": 4,
+        "freshnessDelta": 0,
         "rumorPenalty": 0
       }
     },
@@ -1027,36 +1027,6 @@
       }
     },
     {
-      "id": "a4b4e48703b4",
-      "feedId": "gnews_ca_ar",
-      "title": "النادي الإفريقي يفتح باب بيع تذاكر مواجهة مولودية الجزائر",
-      "summary": "",
-      "body": "أعلن النادي الإفريقي عن انطلاق عملية بيع تذاكر مباراته أمام مولودية الجزائر، لحساب الجولة الثالثة من دور مجموعات دوري أبطال إفريقيا لكرة القدم.\n\nتنطلق عملية البيع بداية من اليوم الجمعة 11 ديسمبر 2026، عبر الموقع الرسمي للنادي وتطبيق Lefri9i App ، وفق البرنامج التالي:\n\nالمرحلة الأولى: أصحاب اشتراكات E-PASSEPORT SPONSOR\n\nمن الجمعة 11 ديسمبر إلى يوم الإثنين 14 ديسمبر، على الساعة العاشرة صباحًا، ستكون عملية البيع حصرية لأصحاب اشتراكات E-PASSEPORT SPONSOR، مع إمكانية اقتناء تذكرتين لكل شخص.\n\nالمرحلة الثانية: البيع للعموم\n\nتنطلق عملية البيع للعموم يوم الإثنين 14 ديسمبر، بداية من الساعة العاشرة صباحًا، وتتواصل إلى غاية يوم الأربعاء 16 ديسمبر، مع تحديد سقف تذكرتين لكل شخص.\n\nودعا النادي جماهيره إلى شحن حساباتهم مسبقة الدفع بالمبلغ اللازم قبل الشروع في عملية اقتناء التذاكر، وذلك لضمان إتمام عملية الشراء في أفضل الظروف وفي أسرع وقت.\n\nاقتناء التذاكر عبر الرابط: https://clubafricain.s.gy/AI1XjA\n\nوزارة الأسرة تنشر القائمات النهائية للمقبولين في مناظرة انتداب متصرفين مستشارين\n\nعاجل : رسميًا.. صدور قانون المالية لسنة 2027 بالرائد الرسمي!\n\nبشرى لمتساكني الساحل.. 5 قطارات جديدة ورفع السفرات اليومية إلى 60 بداية من 2028!\n\nالإفريقي وشبيبة العمران غدوة في رادس.. وزارة الداخلية تعلن عن تحويلات مرورية\n\n5 سنوات سجناً لمسؤول سابق بشركة فسفاط قفصة في قضية فساد مالي وإداري!\n\nمع أول موجة برد...علاش التونسي يشتهي اللبلابي والشكشوكة؟\n\nمازال 20 يوم على 2027... 10 حاجات اعملهم قبل ما يوفى العام!\n\nتونس تعزز حضورها في الاتحاد العربي للرياضة العسكرية بمناصب جديدة\n\nعاجل:شحنة مخبّية في صناديق الخضرة...الأمن الجزائري يحجز 682 ألف كبسولة بريغابالين\n\nعاجل: تغييرات مرتقبة في الوظيفة العمومية.. الحكومة تعلن مراجعة النظام الأساسي للموظفين!\n\nعاجل: دكتورة تحذّر التوانسة ''ردّوا بالكم من الماعون الأليمنيوم...سامّ ويتسببّ في الموت البطيء''\n\nرئيسة الحكومة تكشف عن مشاريع كبرى في تونس.. ميناء النفيضة وطاقات متجددة\n\nعاجل : اختراق أمني يهزّ العالم.. جوازات سفر ماكرون وهاري وبيل غيتس ضمن التسريبات!\n\nعاجل : وفاة التيكتوكر التونسي «سي نزار» في حادث مرور أليم\n\nتشرب في ورق الزيتون المغلّي؟ هذه فوائده والاحتياطات اللازمة",
-      "url": "https://www.tuniscope.com/ar/article/446655/arabe/actu-arabe/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A8%D9%8A%D8%B9-%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-552617",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPLU1mOXJIQlpEODQtNlJsNUg0czhRWDJ4dUszSVhMcWVraUpZMG9OTWMwMXRfNU9YUlB5Nmw3YUlBZVhWSGdaQVYxNG9YVGF2VW5QOHE1NW5YRG93WUdTNkY2UVpFOWN6OTlHVWo4RzZMandSQnNDWk1TREZCZHFaZzdwY1o0SDJxV3JUcG5VdEFYU2JtRXFHUDRJY2hXd2d0ZnZ6R1lWaGZIaEx1alpXWWZfZ1RQYWdpdlNnY1l1TDJDYjNvVlF4ei1MYldndGU4Nlp0bnpDY1kzbzl4YXUzVTVHdUFVeHdUYzRIVzg4aFlyVmw5R01hLXhQRy1tTXdJSTgtSFBia1lORzlUbk5tQWNoUUU1NEVBS1Y4Sm14djhJb1V5dHVBZ05WUnBRb0lsYmFqQWR5alhHWmN6OGlla0tkQjhZNFBsTU1UN1lNcUpLQjlBSDdtcENrWkpiVnpjV1dPWW1GQThTSGdCd1A4VU1fWnBFZGxDZjZUUW9zLTNZTlg3RC1KaVRKejV1MzZtOGkzNUkycml1NUd6ckNDb0pWRU1QUlRnR3N2V2VCMTNXcmZ6eUNfalNSQmktZ0lVY3ZQQlNGNVM1Q0RsY1NFMTBIdENhRlZvOFd1UDJoeUdEX2pkVVVxbUJlUWdSVFcweHdSZC10cHVJci1Ddm50SkNmS2wyUl9CcGc?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-11T16:25:09.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "nessma_tuniscope",
-      "sourceName": "Nessma / Tuniscope / Gnet",
-      "sourceNameAr": "نسمة / تونيسكوب / جي نت",
-      "sourceDomain": "tuniscope.com",
-      "sourceCategory": "tunisian_press",
-      "score": 84,
-      "verification": "verified",
-      "corroborationCount": 2,
-      "scoreBreakdown": {
-        "baseScore": 76,
-        "corroborationBonus": 8,
-        "freshnessDelta": 0,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "8d52d804a291",
       "feedId": "gnews_tn_press_fr",
       "title": "Le Club Africain face à plusieurs absences contre la JS Omrane",
@@ -1076,12 +1046,42 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 92,
+      "score": 88,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 8,
+        "corroborationBonus": 4,
+        "freshnessDelta": 0,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "8f1989e10965",
+      "feedId": "gnews_ca_ar",
+      "title": "\"لم يعد مقبولًا الصمت\".. النادي الإفريقي يصعّد ضد التحكيم التونسي",
+      "summary": "",
+      "body": "أعلن النادي الأفريقي التونسي مساندته الكاملة لماهر الكنزاري، المدير الفني للفريق، وجهازه المعاون، على خلفية الجدل المتعلق بالقرارات التحكيمية، مطالبًا بضرورة ضمان العدالة والشفافية في إدارة المباريات.\n\nوقال النادي الأفريقي، في بلاغ رسمي أصدره اليوم الجمعة، إن ضمان عدالة التحكيم ووضوح المعايير، سواء داخل الملعب أو من خلال تقنية حكم الفيديو المساعد، يمثل ركيزة أساسية لحماية نزاهة المنافسة وتحقيق تكافؤ الفرص بين الأندية.\n\nوأكد النادي أن احترام المنظومة التحكيمية لهذه المبادئ يعكس أيضًا تقديرًا للعمل الجاد والمجهودات الكبيرة التي يبذلها اللاعبون والجهاز الفني.\n\nوشدد الأفريقي على أنه لم يعد مقبولًا استمرار الصمت أو الاكتفاء بتبريرات وبيانات لا تتناسب مع حجم الأضرار التي يرى النادي أنها تعرض لها.\n\nكما طالب بضرورة إخضاع الإدارة الوطنية للتحكيم للمساءلة والنقد، مؤكدًا أنه لم يعد من الممكن أن تظل بعيدة عن المحاسبة، وفي مقدمتها ناجي الجويني، رئيس الإدارة الوطنية للتحكيم.\n\nوينضم الأفريقي التونسي للمجموعة الثانية في بطولة دوري أبطال أفريقيا والتي تضم كلاً من يانج أفريكانز والزمالك ومولودية الجزائر، حيث خسر الفريق التونسي في الجولة الأولى أمام الأبيض بهدف نظيف.\n\nوفي الجولة الثانية، تغلب نادي الأفريقي التونسي على ضيفه، يانج أفريكانز التنزاني، بهدف دون رد، في المباراة التي جمعت الفريقين، على ملعب رادس.\n\nمصدر بالأهلي يكشف ليلا كورة.. موقف كباكا وياسين مرعي من الرحيل في يناير\n\nبوسيتش يتحدى جماهير الأهلي: لن أتحدث عن الهتافات.. وركلة الاتحاد \"نكتة\"\n\nالمقاولون العرب يعلن تعيين باسم علي مديرًا للكرة\n\nرسميًا.. الإسماعيلي يعلن رحيل أحمد كشري وجهازه الفني\n\nأهلي طرابلس يكشف ليلا كورة.. حقيقة الاهتمام بمصطفى محمد ونجم بيراميدز",
+      "url": "https://www.yallakora.com/tunisian-league/3044/news/577468/-%D9%84%D9%85-%D9%8A%D8%B9%D8%AF-%D9%85%D9%82%D8%A8%D9%88%D9%84-%D8%A7-%D8%A7%D9%84%D8%B5%D9%85%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B5%D8%B9-%D8%AF-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%8A%D9%85-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxOT3d6S2N0MFloLVRFZ2V2Q0pOVG5CLWZ4X1NZRzVkVmtpb0Nsb1N0OUxNc2FXVjJwVURtcmZNQVpmSGw4NzRub0FTMUlfd2lQa3NUM3cyRVM3MlgzSEVPNkZMOTJJY2xCejNJQ2pMS1EzZzZNV2xBNWExRkYzVlNCVlNOT1VsNXVFSnJUR01UUktONnNLcVhVSGlZS3h3UFdZeGxXb1lRbUp0U1VCaUNyNElfX2R0bVhJaXFPVFpKY29XVnFVRFFXaUQ1NnFHdjNJM1lETGZ3aXpfQ2VQS1Z0dkVQUUhSQlJkU0N1ZUxXNXY2QV9VLWp0VjAzb2R3T3RXRlRKYTZWSjE4bVNFNEJPSEJMNG9YQTZUQ3A3ckNyd2MwVGg1YnM4azlQSFlCUDA3cWw2YlhmTjVJVTJ5Y0pnaVQ1QlkzMkNpNGFfc1IzS2EzLWhiUDdKOE81anI3UENQTVZ3eER4UjZNN05QeXdjODBzVzZERHJYZFgxc1V6WW9UbEZpVktRUHRYeEJoVkdibzVYTlpNR3NRVEQtSG5rOFVRWU4ydlc0Tng0dW9wYS13WkFrNzVtdWpjMXRDMThQYVRyNHR1bDBLNGVYcXMxaXBrWVcycEpDcjFIUWRmbGhLLUN0ckdxM0lITXJzdUFtQUlWZEkzb3dTNnNsb0U5VVZfNUNiYncxQkdj0gGQBEFVX3lxTE9UcWRMWFFya3ZuMTlYa3phdXAtdEtQYlJBYktUQlJVWHJ6eHJhd2hxekFxNWdFSlFtQkFmdzBqUVBTZ1RzMVVaSDgwMExyUkpVaUlxcTNsemEyaUdkVUNTNjZjeDdpeDBQYXNlTzNwY01ndGJOak1oSDdlajJNVm5McG5BSkY5cEhHbnptOWZzVmxNa2tGNGZLWDNOVk9KUFRsME1sOElfQTNMcWtrUVlVUWtJOW10VW1DM2pNcEozNmdoZG93THhLYnltWHdyMHJzS0l3V2xfLXlqcWFPQ2pZSExaUTUtRGM1clZ3SmwtUzktT3A3WTJsOHNuREZBM0dYUXNhRkt5ZFkyZzl4d0RYMGlZMEt4NUIwYUpVVUFlVGxVOHNTLXlIclV0Z19LZ3hHd1FPSUQzX0lxNmVJSUV6SFMyR3NoVWE1aTU3Tkh1NTJwV2dqd2Mzd194T1BnczZnUHVpWDV5cUVMMDByMUVXeHFRQ0I2WVZqS05VYjVnbEpCRm5UR1ZqMkNCRVdNMFZMX2ZWSERmT3NpRnB6c2djR1ZwbTR6cHJibWVkRmpmbGNnWkc3dGtLc19odnQ4YkNGdG56V0pRT25yZnBhMDhvWkdEMm45ZFoyRjlULUZVX3R3dWkyRGFpQ2x1Wmlib3MyOU80MF9KYy1kaXRPTm1ncU5TUlExSXptemNNZ0RDOA?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-12-11T15:49:00.0000000Z",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "يلاكورة",
+      "sourceNameAr": "يلاكورة",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 78,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
         "freshnessDelta": 0,
         "rumorPenalty": 0
       }
@@ -1378,7 +1378,7 @@
       "sourceCategory": "tunisian_press",
       "score": 86,
       "verification": "verified",
-      "corroborationCount": 4,
+      "corroborationCount": 3,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -1436,12 +1436,12 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 86,
+      "score": 78,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 12,
+        "corroborationBonus": 4,
         "freshnessDelta": -4,
         "rumorPenalty": 0
       }
@@ -1466,42 +1466,12 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 86,
+      "score": 78,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": -4,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "431cef7e18f4",
-      "feedId": "gnews_ca_ar",
-      "title": "مجموعة الزمالك.. لاعب مودرن سبورت السابق يلوّح بالرحيل عن الإفريقي التونسي بسبب الإساءة لوالديه",
-      "summary": "",
-      "body": "مجموعة الزمالك.. لاعب مودرن سبورت السابق يلوّح بالرحيل عن الإفريقي التونسي بسبب الإساءة لوالديه\n\nأثار معتز زدام، لاعب النادي الإفريقي التونسي ومودرن سبورت السابق، حالة من الجدل بعدما نشر رسالة مؤثرة عبر صفحته الشخصية على مواقع التواصل الاجتماعي، عبّر خلالها عن غضبه الشديد من التجاوزات التي تعرض لها، على خلفية الإساءة إلى والديه والتطاول على عائلته بسبب كرة القدم.\n\nولم تتوقف رسالة لاعب الإفريقي عند التعبير عن استيائه من هذه التصرفات، بل ألمح إلى إمكانية اتخاذ قرار بالابتعاد عن الملاعب أو التوقف عن ممارسة كرة القدم في تونس، إذا استمرت التجاوزات التي طالت كرامته وعائلته، مؤكدًا أن الإساءة إلى الوالدين تمثل خطًا أحمر لا يمكن القبول بتجاوزه.\n\nوقال زدام في رسالته: \"قد أتحمّل الانتقاد، وقد أتقبّل الغضب، ولكم الحق في النقد والغيرة على شعاراتكم، لكن أن تمتدّ الإساءة إلى والديّ، اللذين كانا بعد الله سببًا في وجودي، فهذا وجع لا يعرفه إلا من يعرف قيمة الوالدين\".\n\nوأضاف: \"تذكّروا أن وراء كل لاعب أبًا وأمًا، يسهران ويدعوان ويفتخران، وأن الكلمة قد تجرح قلبًا لا تعلمون ما يحمل\".\n\nوتابع لاعب النادي الإفريقي: \"إذا أصبح التطاول على كرامة اللاعبين وعائلاتهم أمرًا يُتسامح معه، والتهجم على منازل الناس من أجل كرة قدم، فمن الواجب على الجهات المسؤولة مراجعة هذه التجاوزات والتصدي لها، لأن حماية كرامة الإنسان مسؤولية لا تقل أهمية عن حماية الرياضة\".\n\nمعتز زدام يعتذر لجماهير الإفريقي ويلوح بالابتعاد عن الملاعب\n\nوتطرق زدام إلى علاقته بالنادي الإفريقي وجماهيره، مقدمًا اعتذارًا مسبقًا للنادي وإدارته وزملائه في حال اضطراره إلى اتخاذ قرار الابتعاد عن الملاعب أو التوقف عن ممارسة كرة القدم في تونس.\n\nوقال في هذا الشأن: \"أودّ أن أتقدم باعتذاري المسبق إلى النادي الإفريقي، إدارته وجماهيره وزملائي، في حال اضطررت إلى اتخاذ قرار الابتعاد عن الملاعب أو التوقف عن ممارسة كرة القدم في تونس\".\n\nوأوضح: \"هذا النادي وجماهيره لهم مكانة خاصة عندي، ولم يكن يومًا هدفي أن أكون سببًا في حزنهم أو خيبة أملهم، بل بالعكس أنا عازم على تقديم أفضل ما لدي من أجل نجاحنا من جديد\".\n\nواستشهد لاعب الإفريقي بآيات من القرآن الكريم تتعلق ببر الوالدين ومراقبة الإنسان لأقواله وأفعاله، قبل أن يختتم رسالته قائلًا: \"كرة القدم أخلاق، وكرامة الوالدين خط أحمر لا يقبل المساومة، وآخر كلامي حسبي الله ونعم الوكيل\".\n\nمجموعة الزمالك في دوري أبطال أفريقيا\n\nوتأتي رسالة معتز زدام في توقيت مهم بالنسبة للنادي الإفريقي، الذي ينافس ضمن المجموعة نفسها التي تضم الزمالك في بطولة دوري أبطال أفريقيا، ما يجعل مستجدات الفريق التونسي محل اهتمام جماهير القلعة البيضاء أيضًا.\n\nوكان الزمالك قد استهل مشواره في دور المجموعات بتحقيق الفوز في أول جولتين، ليحصد العلامة الكاملة، بعدما تفوق على النادي الإفريقي في الجولة الأولى بهدف دون رد، قبل أن يحقق انتصاره الثاني على المولودية 1-0.\n\nفي المقابل، بدأ النادي الإفريقي مشواره بالخسارة أمام الزمالك بنتيجة 1-0، قبل أن يستعيد توازنه في الجولة الثانية، ويحقق الفوز على يانج أفريكانز بهدف دون مقابل.\n\nوبذلك، يتصدر الزمالك المشهد في المجموعة بتحقيقه الفوز في أول مباراتين، بينما يسعى الإفريقي لمواصلة نتائجه الإيجابية بعد تعويض خسارته الافتتاحية أمام الفريق الأبيض.\n\nمصدر لـ يلا كورة: خلاف جديد داخل لجنة الحكام بسبب أمين عمر\n\nالزمالك يكشف موعد استئناف تدريباته استعدادًا لمواجهة سموحة",
-      "url": "https://www.yallakora.com/african-champions-league/3050/news/577334/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%84%D8%A7%D8%B9%D8%A8-%D9%85%D9%88%D8%AF%D8%B1%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%8A%D9%84%D9%88-%D8%AD-%D8%A8%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%A5%D8%B3%D8%A7%D8%A1%D8%A9-%D9%84%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%87?amp",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNcDRUdzZkNVNKQjVheDBVU0FDQVBObU5nX0diQ0k4OFNrQXpaNUlRV3l0Qmtoc2RIUDgtZUlPUV9rTGJqX25QTnIyMVJrN1ppbzRkMnloUF84U1hqSm9lLWc3YVJ6aTJwUFEtSmdIa21xYUw1RjZlcVZuVUo0OUxfYVQ5X0hzZWlDS3d4VVk2ZGhWR0VKU0RZOUNOaTJzWDRCMlFLLW9YSzh5QkdNVThxUEJLVVNLUkJtMW9UUzhZT05tUFdoU2pPLWRpay1OdmFZd1hpR1hITk9SQzVCVk9QX0F0SUlhVXU4SDgtbTFSckhiVkxNTG9TX2M2SnVHRENPVVNDTDd4TnhXRWhBUW9qSkVibUFrYnRmNG5RWnZRb2lheXpMZGdiOE1raUc4SWU4UDQ1cE9oM0ZiNEdUTHpuUEJuYWtkTUhqZDBNQzVVZjgyd1BZdHA5VVVhWlptWjR1ZUE4TmxWMmt6UUQ3RUtJdHRvd0c5NTVtem9ITmMyZ0pYbVNmYU9OVzUyWHhUdlVRc2hzelA2V2FnaFhkU09KRUdWV19QMUN0eG9rMHFDTjJMbW5vbWh6T0VIZjYycUZGRzFIVTA3S3o0S1Fray1JTkJxUWlaXzdMc2pIeGppZU42NTM3Z0NVVXA1VnhPVmZaY1V2dkJERlExUzA5bUlWQktfQnRvZFVkMEFNbGZyRWd3bWpxTXA0YVdsZWNPaDNIWkFtRWlfSnFzalhqeVpfMUpmakdlR3pfMm1IejNUbkNnazlTaTIxcXFrQWFVVU55WHdORmlfOTZVYmEzcERxZ2ZsdGptb0RIZ1VpcEdFY2pfbW9sd1d5LU5EZS1tQlNkbG9Vb29jM0xiaVV6RnVodkxyMGZ1NW5LSVhFUVFaclZFVklGX1hCeGtmNjZ1R3VqOVFmS2FLTzhRSWg5enhxN05BYjl2TkpKQTVYLTd1aHBoOWo0OHpXdEs2XzJURHN5SExBZUdSTnBob2kyWlZXaWxrM1BGX1pZZGFiaWVFbjVTOHBtY2RZ0gGHBkFVX3lxTE1wNFR3NmQ1U0pCNWF4MFVTQUNBUE5tTmdfR2JDSTg4U2tBelo1SVFXeXRCa2hzZEhQOC1lSU9RX2tMYmpfblBOcjIxUms3WmlvNGQyeWhQXzhTWGpKb2UtZzdhUnppMnBQUS1KZ0hrbXFhTDVGNmVxVm5VSjQ5TF9hVDlfSHNlaUNLd3hVWTZkaFZHRUpTRFk5Q05pMnNYNEIyUUstb1hLOHlCR01VOHFQQktVU0tSQm0xb1RTOFlPTm1QV2hTak8tZGlrLU52YVl3WGlHWEhOT1JDNUJWT1BfQXRJSWFVdThIOC1tMVJySGJWTE1Mb1NfYzZKdUdEQ09VU0NMN3hOeFdFaEFRb2pKRWJtQWtidGY0blFadlFvaWF5ekxkZ2I4TWtpRzhJZThQNDVwT2gzRmI0R1RMem5QQm5ha2RNSGpkME1DNVVmODJ3UFl0cDlVVWFaWm1aNHVlQThObFYya3pRRDdFS0l0dG93Rzk1NW16b0hOYzJnSlhtU2ZhT05XNTJYeFR2VVFzaHN6UDZXYWdoWGRTT0pFR1ZXX1AxQ3R4b2swcUNOMkxtbm9taHpPRUhmNjJxRkZHMUhVMDdLejRLUWtrLUlOQnFRaVpfN0xzakh4amllTjY1MzdnQ1VVcDVWeE9WZlpjVXZ2QkRGUTFTMDltSVZCS19CdG9kVWQwQU1sZnJFZ3dtanFNcDRhV2xlY09oM0haQW1FaV9KcXNqWGp5Wl8xSmZqR2VHel8ybUh6M1RuQ2drOVNpMjFxcWtBYVVVTnlYd05GaV85NlViYTNwRHFnZmx0am1vREhnVWlwR0Vjal9tb2x3V3ktTkRlLW1CU2Rsb1Vvb2MzTGJpVXpGdWh2THIwZnU1bktJWEVRUVpyVkVWSUZfWEJ4a2Y2NnVHdWo5UWZLYUtPOFFJaDl6eHE3TkFiOXZOSkpBNVgtN3VocGg5ajQ4eld0SzZfMlREc3lITEFlR1JOcGhvaTJaVldpbGszUEZfWllkYWJpZUVuNVM4cG1jZFk?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-10T15:41:00.0000000Z",
-      "lang": "ar",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_ar",
-      "sourceName": "يلاكورة",
-      "sourceNameAr": "يلاكورة",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 74,
-      "verification": "press",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 0,
+        "corroborationBonus": 4,
         "freshnessDelta": -4,
         "rumorPenalty": 0
       }
@@ -1537,8 +1507,38 @@
       }
     },
     {
+      "id": "431cef7e18f4",
+      "feedId": "gnews_ca_ar",
+      "title": "مجموعة الزمالك.. لاعب مودرن سبورت السابق يلوّح بالرحيل عن الإفريقي التونسي بسبب الإساءة لوالديه",
+      "summary": "",
+      "body": "مجموعة الزمالك.. لاعب مودرن سبورت السابق يلوّح بالرحيل عن الإفريقي التونسي بسبب الإساءة لوالديه\n\nأثار معتز زدام، لاعب النادي الإفريقي التونسي ومودرن سبورت السابق، حالة من الجدل بعدما نشر رسالة مؤثرة عبر صفحته الشخصية على مواقع التواصل الاجتماعي، عبّر خلالها عن غضبه الشديد من التجاوزات التي تعرض لها، على خلفية الإساءة إلى والديه والتطاول على عائلته بسبب كرة القدم.\n\nولم تتوقف رسالة لاعب الإفريقي عند التعبير عن استيائه من هذه التصرفات، بل ألمح إلى إمكانية اتخاذ قرار بالابتعاد عن الملاعب أو التوقف عن ممارسة كرة القدم في تونس، إذا استمرت التجاوزات التي طالت كرامته وعائلته، مؤكدًا أن الإساءة إلى الوالدين تمثل خطًا أحمر لا يمكن القبول بتجاوزه.\n\nوقال زدام في رسالته: \"قد أتحمّل الانتقاد، وقد أتقبّل الغضب، ولكم الحق في النقد والغيرة على شعاراتكم، لكن أن تمتدّ الإساءة إلى والديّ، اللذين كانا بعد الله سببًا في وجودي، فهذا وجع لا يعرفه إلا من يعرف قيمة الوالدين\".\n\nوأضاف: \"تذكّروا أن وراء كل لاعب أبًا وأمًا، يسهران ويدعوان ويفتخران، وأن الكلمة قد تجرح قلبًا لا تعلمون ما يحمل\".\n\nوتابع لاعب النادي الإفريقي: \"إذا أصبح التطاول على كرامة اللاعبين وعائلاتهم أمرًا يُتسامح معه، والتهجم على منازل الناس من أجل كرة قدم، فمن الواجب على الجهات المسؤولة مراجعة هذه التجاوزات والتصدي لها، لأن حماية كرامة الإنسان مسؤولية لا تقل أهمية عن حماية الرياضة\".\n\nمعتز زدام يعتذر لجماهير الإفريقي ويلوح بالابتعاد عن الملاعب\n\nوتطرق زدام إلى علاقته بالنادي الإفريقي وجماهيره، مقدمًا اعتذارًا مسبقًا للنادي وإدارته وزملائه في حال اضطراره إلى اتخاذ قرار الابتعاد عن الملاعب أو التوقف عن ممارسة كرة القدم في تونس.\n\nوقال في هذا الشأن: \"أودّ أن أتقدم باعتذاري المسبق إلى النادي الإفريقي، إدارته وجماهيره وزملائي، في حال اضطررت إلى اتخاذ قرار الابتعاد عن الملاعب أو التوقف عن ممارسة كرة القدم في تونس\".\n\nوأوضح: \"هذا النادي وجماهيره لهم مكانة خاصة عندي، ولم يكن يومًا هدفي أن أكون سببًا في حزنهم أو خيبة أملهم، بل بالعكس أنا عازم على تقديم أفضل ما لدي من أجل نجاحنا من جديد\".\n\nواستشهد لاعب الإفريقي بآيات من القرآن الكريم تتعلق ببر الوالدين ومراقبة الإنسان لأقواله وأفعاله، قبل أن يختتم رسالته قائلًا: \"كرة القدم أخلاق، وكرامة الوالدين خط أحمر لا يقبل المساومة، وآخر كلامي حسبي الله ونعم الوكيل\".\n\nمجموعة الزمالك في دوري أبطال أفريقيا\n\nوتأتي رسالة معتز زدام في توقيت مهم بالنسبة للنادي الإفريقي، الذي ينافس ضمن المجموعة نفسها التي تضم الزمالك في بطولة دوري أبطال أفريقيا، ما يجعل مستجدات الفريق التونسي محل اهتمام جماهير القلعة البيضاء أيضًا.\n\nوكان الزمالك قد استهل مشواره في دور المجموعات بتحقيق الفوز في أول جولتين، ليحصد العلامة الكاملة، بعدما تفوق على النادي الإفريقي في الجولة الأولى بهدف دون رد، قبل أن يحقق انتصاره الثاني على المولودية 1-0.\n\nفي المقابل، بدأ النادي الإفريقي مشواره بالخسارة أمام الزمالك بنتيجة 1-0، قبل أن يستعيد توازنه في الجولة الثانية، ويحقق الفوز على يانج أفريكانز بهدف دون مقابل.\n\nوبذلك، يتصدر الزمالك المشهد في المجموعة بتحقيقه الفوز في أول مباراتين، بينما يسعى الإفريقي لمواصلة نتائجه الإيجابية بعد تعويض خسارته الافتتاحية أمام الفريق الأبيض.\n\nمصدر لـ يلا كورة: خلاف جديد داخل لجنة الحكام بسبب أمين عمر\n\nالزمالك يكشف موعد استئناف تدريباته استعدادًا لمواجهة سموحة",
+      "url": "https://www.yallakora.com/african-champions-league/3050/news/577334/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%84%D8%A7%D8%B9%D8%A8-%D9%85%D9%88%D8%AF%D8%B1%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%8A%D9%84%D9%88-%D8%AD-%D8%A8%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%A5%D8%B3%D8%A7%D8%A1%D8%A9-%D9%84%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%87?amp",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNcDRUdzZkNVNKQjVheDBVU0FDQVBObU5nX0diQ0k4OFNrQXpaNUlRV3l0Qmtoc2RIUDgtZUlPUV9rTGJqX25QTnIyMVJrN1ppbzRkMnloUF84U1hqSm9lLWc3YVJ6aTJwUFEtSmdIa21xYUw1RjZlcVZuVUo0OUxfYVQ5X0hzZWlDS3d4VVk2ZGhWR0VKU0RZOUNOaTJzWDRCMlFLLW9YSzh5QkdNVThxUEJLVVNLUkJtMW9UUzhZT05tUFdoU2pPLWRpay1OdmFZd1hpR1hITk9SQzVCVk9QX0F0SUlhVXU4SDgtbTFSckhiVkxNTG9TX2M2SnVHRENPVVNDTDd4TnhXRWhBUW9qSkVibUFrYnRmNG5RWnZRb2lheXpMZGdiOE1raUc4SWU4UDQ1cE9oM0ZiNEdUTHpuUEJuYWtkTUhqZDBNQzVVZjgyd1BZdHA5VVVhWlptWjR1ZUE4TmxWMmt6UUQ3RUtJdHRvd0c5NTVtem9ITmMyZ0pYbVNmYU9OVzUyWHhUdlVRc2hzelA2V2FnaFhkU09KRUdWV19QMUN0eG9rMHFDTjJMbW5vbWh6T0VIZjYycUZGRzFIVTA3S3o0S1Fray1JTkJxUWlaXzdMc2pIeGppZU42NTM3Z0NVVXA1VnhPVmZaY1V2dkJERlExUzA5bUlWQktfQnRvZFVkMEFNbGZyRWd3bWpxTXA0YVdsZWNPaDNIWkFtRWlfSnFzalhqeVpfMUpmakdlR3pfMm1IejNUbkNnazlTaTIxcXFrQWFVVU55WHdORmlfOTZVYmEzcERxZ2ZsdGptb0RIZ1VpcEdFY2pfbW9sd1d5LU5EZS1tQlNkbG9Vb29jM0xiaVV6RnVodkxyMGZ1NW5LSVhFUVFaclZFVklGX1hCeGtmNjZ1R3VqOVFmS2FLTzhRSWg5enhxN05BYjl2TkpKQTVYLTd1aHBoOWo0OHpXdEs2XzJURHN5SExBZUdSTnBob2kyWlZXaWxrM1BGX1pZZGFiaWVFbjVTOHBtY2RZ0gGHBkFVX3lxTE1wNFR3NmQ1U0pCNWF4MFVTQUNBUE5tTmdfR2JDSTg4U2tBelo1SVFXeXRCa2hzZEhQOC1lSU9RX2tMYmpfblBOcjIxUms3WmlvNGQyeWhQXzhTWGpKb2UtZzdhUnppMnBQUS1KZ0hrbXFhTDVGNmVxVm5VSjQ5TF9hVDlfSHNlaUNLd3hVWTZkaFZHRUpTRFk5Q05pMnNYNEIyUUstb1hLOHlCR01VOHFQQktVU0tSQm0xb1RTOFlPTm1QV2hTak8tZGlrLU52YVl3WGlHWEhOT1JDNUJWT1BfQXRJSWFVdThIOC1tMVJySGJWTE1Mb1NfYzZKdUdEQ09VU0NMN3hOeFdFaEFRb2pKRWJtQWtidGY0blFadlFvaWF5ekxkZ2I4TWtpRzhJZThQNDVwT2gzRmI0R1RMem5QQm5ha2RNSGpkME1DNVVmODJ3UFl0cDlVVWFaWm1aNHVlQThObFYya3pRRDdFS0l0dG93Rzk1NW16b0hOYzJnSlhtU2ZhT05XNTJYeFR2VVFzaHN6UDZXYWdoWGRTT0pFR1ZXX1AxQ3R4b2swcUNOMkxtbm9taHpPRUhmNjJxRkZHMUhVMDdLejRLUWtrLUlOQnFRaVpfN0xzakh4amllTjY1MzdnQ1VVcDVWeE9WZlpjVXZ2QkRGUTFTMDltSVZCS19CdG9kVWQwQU1sZnJFZ3dtanFNcDRhV2xlY09oM0haQW1FaV9KcXNqWGp5Wl8xSmZqR2VHel8ybUh6M1RuQ2drOVNpMjFxcWtBYVVVTnlYd05GaV85NlViYTNwRHFnZmx0am1vREhnVWlwR0Vjal9tb2x3V3ktTkRlLW1CU2Rsb1Vvb2MzTGJpVXpGdWh2THIwZnU1bktJWEVRUVpyVkVWSUZfWEJ4a2Y2NnVHdWo5UWZLYUtPOFFJaDl6eHE3TkFiOXZOSkpBNVgtN3VocGg5ajQ4eld0SzZfMlREc3lITEFlR1JOcGhvaTJaVldpbGszUEZfWllkYWJpZUVuNVM4cG1jZFk?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-12-10T15:41:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "يلاكورة",
+      "sourceNameAr": "يلاكورة",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 74,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -4,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "08235cfe3f35",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Arbitrage : Le Club Africain et l’Espérance adressent de nouvelles protestations",
       "summary": "",
       "body": "Les tensions autour de l’arbitrage dans le championnat tunisien se poursuivent. Le Club Africain et l’Espérance ont saisi la Direction nationale de l’arbitrage pour contester certaines décisions et désignations. De son côté, l’instance a dénoncé les déclarations de Maher Kanzari après le match face à l’Étoile du Sahel et évoqué d’éventuelles poursuites judiciaires.\n\nLa contestation de l’arbitrage connaît un nouvel épisode en Tunisie. Le Club Africain et l’Espérance sportive de Tunis ont exprimé, jeudi 10 décembre 2026, leurs réserves auprès de la Direction nationale de l’arbitrage (DNA), tandis que cette dernière a réagi aux déclarations de l’entraîneur clubiste, Maher Kanzari.\n\nCes prises de position interviennent dans un contexte de tensions récurrentes entre les deux clubs et les instances chargées de l’arbitrage. Un différend déjà marqué par plusieurs communiqués et échanges publics au cours des dernières semaines.\n\nLe Club Africain dénonce des erreurs répétées\n\nDans un communiqué, le Club Africain a dénoncé ce qu’il considère comme un ciblage systématique, particulièrement sur le plan arbitral. Le club estime que plusieurs erreurs se sont répétées et remet également en question l’efficacité de l’assistance vidéo à l’arbitrage (VAR), ainsi que l’absence de mesures correctives et de sanctions.\n\nLa formation de Bab Jedid a adressé ses réserves au directeur de la DNA, Neji Jouini. Elle a également contesté la programmation de son match, prévu samedi, alors que son concurrent doit jouer dimanche, bien que les deux équipes aient disputé une rencontre mercredi.\n\nLe club a, par ailleurs, réagi à la publication de données financières qu’il juge partielles et susceptibles de donner une image trompeuse de sa situation. Il affirme ne renoncer à aucun de ses droits et annonce son intention d’emprunter les voies légales et sportives à sa disposition.\n\nL’Espérance réclame des arbitres étrangers\n\nDe son côté, l’Espérance a adressé une correspondance à Neji Jouini pour contester l’arbitrage de la rencontre face à l’ES Hammam-Sousse. Le club met en cause l’arbitre central Mohamed Ali Karouia et l’arbitre VAR Hamza Jaied, leur reprochant de ne pas avoir sanctionné une action qu’il considère comme violente contre son joueur Raed Cheikhoui, impliquant Taieb Ben Zitoun.\n\nL’Espérance évoque également un précédent incident survenu lors d’un match contre l’ES Zarzis, impliquant Florian Danho. Elle demande que Mohamed Ali Karouia et Hamza Jaied ne soient plus désignés pour ses rencontres, que ce soit comme arbitre central ou à la VAR.\n\nLe club réitère enfin sa demande de recourir à des arbitres étrangers pour les grandes affiches, notamment pour son prochain rendez-vous face au Stade Tunisien, malgré l’expiration du délai prévu à cet effet.\n\nLa DNA répond aux déclarations de Maher Kanzari\n\nLa Direction nationale de l’arbitrage a également publié un communiqué en réaction aux déclarations de Maher Kanzari après le match nul du Club Africain contre l’Étoile sportive du Sahel (1-1), disputé le 9 décembre à Sousse.\n\nL’instance dénonce des propos comportant, selon elle, de graves accusations et remettant en cause l’intégrité des arbitres étrangers chargés de la VAR lors de cette rencontre. Elle estime que ces déclarations portent atteinte à la crédibilité et à l’impartialité de l’arbitrage, ainsi qu’à l’image de la direction, de son superviseur général et des arbitres concernés.\n\nRéaffirmant son attachement aux principes d’intégrité, de transparence et d’indépendance, la DNA indique se réserver le droit d’engager les procédures légales et judiciaires nécessaires pour défendre la réputation de l’arbitrage et la dignité des arbitres.\n\nCes nouvelles prises de position illustrent la persistance des tensions entre les clubs et les instances arbitrales, alors que les contestations se multiplient autour des décisions prises sur les terrains et de la désignation des officiels.\n\nTunisie Telecom partenaire légendaire des Journées de l’Entreprise\n\nTunisie : Le gouvernement vise 3,1% de croissance et un taux d’investissement de 16,4% en 2027\n\nTickets-repas à la CPG : Cinq ans de prison pour un ancien directeur\n\nSnapshot : Cette rue devrait vite changer de nom\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
@@ -1597,36 +1597,6 @@
       }
     },
     {
-      "id": "043f4d17430a",
-      "feedId": "gnews_tn_press_ar",
-      "title": "النادي الإفريقي يصعّد ويهدّد باللجوء إلى الوسائل القانونية",
-      "summary": "",
-      "body": "الاستقبال > أخبار > رياضة\n\nرياضة 2026/12/10 12:46\n\nأصدرت الهيئة المديرة للنادي الإفريقي بلاغاً عبّرت فيه عن استيائها من تواصل الأخطاء التحكيمية التي اعتبرت أنها ألحقت أضراراً مباشرة بالفريق، مطالبةً بمراجعة أداء تقنية الفيديو ومحاسبة المسؤولين عن المنظومة التحكيمية، وعلى رأسهم رئيس الإدارة الوطنية للتحكيم ناجي الجويني.\n\nكما أثارت إدارة النادي مسألة برمجة المباريات، معتبرةً أن بعض القرارات لا تضمن مبدأ تكافؤ الفرص بين الأندية، إلى جانب انتقادها لما وصفته بتوظيف المعطيات المالية للنادي من قبل بعض المنابر الإعلامية بهدف التشويش على استقراره الداخلي.\n\nوأكدت الهيئة المديرة أن النادي لن يتنازل عن حقوقه، وأنه مستعد لاعتماد جميع الوسائل القانونية والرياضية المشروعة للدفاع عن مصالحه، داعيةً جماهيره إلى مواصلة الالتفاف حول الفريق والتركيز على الاستحقاقات المحلية والقارية القادمة.\n\nسوسة: شرطة النجدة تطيح بمروّج مخدرات و محلّ عدة مناشير تفتيش\n\nدوري أبطال أوروبا: ريال مدريد ينفرد مجددا بالطليعة\n\nترامب يهنئ الشّرع بذكرى الإطاحة بنظام الأسد\n\nوزارة الدفاع الوطني تنظم يوما إعلاميا بمدرسة الطيران ببرج العامري\n\nتوقيع اتفاقية بين تونس والسنغال لتعزيز المبادلات التجارية\n\nالرابطة الاولى:برنامج المقابلات المؤجلة من الجولة العاشرة\n\nتوقيع خطة عمل لتطوير التعاون الثنائي بين تونس والدنمارك\n\nمشروع 'ستيب أول': خبراء إيطاليون في زيارة إلى معاصر زيتون في سوسة\n\nاختتام برنامج COINNOV لدعم المؤسسات التونسية الصغرى والمتوسطة\n\nالذكاء الاصطناعي في خدمة المؤسسات.. نحو إدارة مترابطة دون تكرار الوثائق والمعلومات\n\nأكاديمية معز نوار الدولية: مناقشة مشاريع تخرج في اختصاص تقني سامي في التجميل\n\nمعرض في إطار الاحتفال بالذكرى السبعين لانبعاث الحرس الوطني بمدينة الثقافة",
-      "url": "https://www.jawharafm.net/ar/article/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B5%D8%B9%D9%91%D8%AF-%D9%88%D9%8A%D9%87%D8%AF%D9%91%D8%AF-%D8%A8%D8%A7%D9%84%D9%84%D8%AC%D9%88%D8%A1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9/96/303272",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNX20xT1l5UjJEdk9UeDd2dnUzam1DTmd5YUd6UmVONGREZmJKck5aZWctOUNZSGlHSmtuQVFzSW5TMW96UG1RV2pvSXFUWGhhZFJ4VHJEcG15WnJaWHU3d3BLSUs3YU9TT1NRNmNtR0IzcjB5X3FKQ1RBODBVY0lhemtoYnIxRk9SYmVOLXp4Z1U0OHhGUm1RcnladGZZV2FGOEtONWRrLUQ3cmdsSTkzMVh4SUFNak1KYWVSZ3BON2E1Y1VVRlkxY3U0RWgxWDJxZlUwb2VubVhPY2dNTE5lQ3hwYUttcVN4WDl6YkpfUEJZbi1QZ1JIVEFXRVF6OERENjlPU2g5Ny0xNUZpTFRtZkQ0M0E3aDNweHdlTjZSdmlIVVBya1p1U0tEdV8xQzZkcHBCRzNxellaN0FmS0UtX2dxTGFnUnExZUlqU0RsMkp5R0U0Y0MyRHYzQUVIMzd2Um5DTTRRTXktVFFUbmg5X2tyeFlsck9nTEhGdWkzSU5zd0ZzaU1uWlJ0UVJxNVBBbEw2SXNnZmxkaVY1bXJQMzJTa0xfQzVtQ3gweVhraENXVXFKeElBTUNEV1c2MFBJeEdXTGdib1E3TFBNa1Ytcmh4MFVoTVBBRVFmaGhoWlRMVllUSjRaQkQxX3l0STVlZWJEcXc2OTlzRm5O?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-10T11:46:00.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "jawharafm",
-      "sourceName": "Jawhara FM",
-      "sourceNameAr": "جوهرة أف أم",
-      "sourceDomain": "jawharafm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 78,
-      "verification": "press",
-      "corroborationCount": 0,
-      "scoreBreakdown": {
-        "baseScore": 82,
-        "corroborationBonus": 0,
-        "freshnessDelta": -4,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "f77061d911c5",
       "feedId": "gnews_ca_fr",
       "title": "Le Club Africain monte au créneau et dénonce des injustices répétées",
@@ -1678,69 +1648,9 @@
       "sourceCategory": "tunisian_press",
       "score": 86,
       "verification": "verified",
-      "corroborationCount": 4,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": -4,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "a6784772d3e8",
-      "feedId": "gnews_tn_press_ar",
-      "title": "الرابطة المحترفة الأولى: انطلاق بيع تذاكر مواجهة النجم الساحلي والنادي الإفريقي",
-      "summary": "",
-      "body": "وحدّدت إدارة النجم أسعار التذاكر بـ15 ديناراً لمدارج «الشينواز» و30 ديناراً لمدارج «الغرادان»، فيما سيكون الدخول إلى مدارج «الفيراج» مخصصاً للمشتركين فقط.\n\nوتنطلق عملية بيع التذاكر عبر الموقع الرسمي للنجم الساحلي ( billetterie.etoile-du-sahel.com )، إضافة إلى نقاط البيع المعتمدة، بداية من يوم الاثنين على الساعة الثانية بعد الظهر، مع التأكيد على إجبارية طباعة التذكرة قبل دخول الملعب.\n\nوفي ما يتعلق بشروط الدخول، لن يُسمح لمن هم دون 18 سنة بدخول مدارج الفيراج، فيما يُشترط على من هم دون هذا السن والراغبين في دخول بقية المدارج أن يكونوا مصحوبين بمرافق، مع ضرورة امتلاك كل منهما تذكرة خاصة بالمباراة.\n\nكما أعلنت إدارة النجم عن تواصل تسويق الاشتراكات والقميص الرسمي للفريق للموسم الرياضي 2026-2027 عبر منصتها الإلكترونية .\n\nكاتب المقال La rédaction",
-      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89%3A-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D9%8A%D8%B9-%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxOVHpoYnc4bXkzemlWVGFkVlpYS3JUcE02OTltQ25RRU1uQVVha245QTJScFZSZEI5SjRhWjhQYy1FeW5TcldGWjlBNFZyanlzLXBJMkZTMmNEZ2J2cmo5WTRUQlVsQVQ5eWtMMUZ2bThKWlNZZk9mdmhvNzgwVlktMlVsNnZiQjNUNEhGWGp3X0F4N3ZQSTM1Rnd5UzBYQUtxb3UxRGdKZUdoY25LU253ajNnUVdkT3NfVUtuUm0wVzFLbVJWUzdIS1ZyeUdNZkJpTXQybFdycVNqNEcwRUN1VncyMTlLQkZUNjFQUUw3ZF9kbXpWOHkyRVlVNXRWdjNVLTdfNGRzZlFiNmpUR2pPR0haWDVZZXJaNXczQnVGQl9hUG5BNmNNXzA3Mk1GckM0TGJZQzdQQ3AyaXluMFVwcloyWWdidEM5U3hxZ05wYTFFNXR3T2lXV2RkOXlKbVZST25lcXdXRGVROEo5Z2M4R1h6bjNlUkpoajlEWTdUdF96WXhYX1dJcDV0eHZlb2VfdXlfMFg3eU5PR01jWDdDeWx4cUgyaXZvZlhaTHFqcVF0RmxIMHJlTHFsSkFIekk4TkFDd04wTFJacXVtN2Q1X01qNzZ2S3hFS1JQWjRENkgySXV5QUtXQmlYb3M5amhmLVA4TjF0eWYycTJVNFkwMU1mZ1VuMklfc1h2NFBJalgwSkptNlUtRzdNZXZVMkVvY096anZYczN1NTVpWmxpRnhoQm94QkE5TmIzeXl0dkloaDN4YU4zb1o1TjdKOFJ5RGF4c1pQUEVOOUk5alNQVV9obWNkY0VhTFQ3a0hJQnRnN0RFa3RlTVFJV0R5LXQzTnEzVndKN2pLM1g1ODVnZFA0dmZqR2M2VlE5TEUyOWpobjN5TjIzVHpmVXpUbFREYS1HZXQtMWNlU3dDcC1PbThTMVFtTVIyUEJpc1ctSDM5UQ?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-10T04:54:19.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 93,
-      "verification": "verified",
-      "corroborationCount": 4,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 12,
-        "freshnessDelta": -4,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "0b3d55958c7a",
-      "feedId": "gnews_tn_press_ar",
-      "title": "النادي الإفريقي يفقد خدمات مهيب الشامخ في الكلاسيكو أمام النجم الساحلي",
-      "summary": "",
-      "body": "وكان الشامخ قد تحصّل على إنذار خلال مباراة الجولة الماضية أمام الترجي الرياضي التونسي، ليرتفع رصيده إلى ثلاثة إنذارات.\n\nهذا ومن المنتظر أن يتولى غيث اليفرني حراسة مرمى فريق \"باب الجديد\" في هذه المواجهة الهامة للفريق في سباق البطولة.\n\nكاتب المقال La rédaction",
-      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D9%81%D9%82%D8%AF-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D9%87%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D8%AE-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgVBVV95cUxNS0xFVkcwXzE0SWdOY1VEa0dyTUh2UGRiTnNxTkIyWFB4YndJWnpsYklfcUd1V1lwMmlHbnVXcFRSbWhFT3lxUmZFVUZGT3hpaXFOaWZZMGNDZ2EtVDUtWDZvSzVFNmFZc2RvZDhTaU9IZkF1QzlCdXFQZ2pIajdFejlsLXVObDZEdDhsV2tHbnFHZEhOX2JVTlJiT3N0UWpfT0VrcTdKX3RwUVZoa2dlM3ZRbXZOb3lOSVNRNFdlU0x3eWd3ZVM5dUg1Sjh2cHJaRDFFRXBkcjludk8xSWlYN0hwRThPcVYtTWdJdXliRkliRXoxYUVwUWdwMVNQN3dmLUVQd29lWWRXTVZhWHdDZ0RWYXRsU0RReVAwTnRmUV9FRDItMGhZYjZ4MkJEdGRUYWJlR1U1TmhxaHg3WExFazN3R0lhOUlsUTBlZGViWEk2MVNnS2c1RURtcnQxWWJxWWVhVGJmajNhMV9OSWcwcFVpNnR6M0pXMUs4cTNTemhRUl9OX3JiejJ5eEJVUFpDU0J1ZXljMnRINFBNQUpNQ0hYRFA0c3F6MEl4RXBVZzNPR0NPTm42eTN3c1RvVlVCMHRHWDhBY0FHb2o2TU11ZlhFMERQSEFORzR1NnNzYUJwVHdzQ2R2SkowLThHZlZmOE1USXZQYzdVN0lmZFJpZmY5ZDU0eHNKc2Y4dHl4MVI0V0tOa1JaSEpvRU52b3BacGxGeFpjcHpLeFBEeHZZU1pZM3JJMnBkRkdJR0pzd09FU0VfWHpVNDFNMmd6ZTQ5b2NsWjh2djNKNktPdWxtQW9yZlA5SzVnMGx3RnN1LUtwcWZveThWN2RBc3E0TDdHSGxoU2VYQzFBSTdsM0E?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-10T03:14:23.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 93,
-      "verification": "verified",
       "corroborationCount": 3,
       "scoreBreakdown": {
-        "baseScore": 85,
+        "baseScore": 78,
         "corroborationBonus": 12,
         "freshnessDelta": -4,
         "rumorPenalty": 0
@@ -1766,42 +1676,12 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 84,
+      "score": 80,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 8,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "6a8cb0d264fc",
-      "feedId": "gnews_tn_press_ar",
-      "title": "الرابطة المحترفة الأولى: التعادل يحسم كلاسيكو النجم الساحلي والنادي الإفريقي",
-      "summary": "",
-      "body": "وإفتتح النجم الساحلي التسجيل في الدقيقة 20 عن طريق أشرف بن ضياف، ليضيع بعد ذلك أسامة عبيد ضربة جزاء لفريق جوهرة الساحل (دق 45) وجاء هدف التعادل لفريق باب الجديد في الدقيقة 45+3 بإمضاء غيث الزعلوني.\n\nوبهذه النتيجة يبقى النجم في المركز التاسع برصيد 12 نقطة فيما صعد الإفريقي للمركز الخامس برصيد 15 نقطة.\n\nكاتب المقال La rédaction",
-      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89%3A-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%8A%D8%AD%D8%B3%D9%85-%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxNZngwSndaNnRuQzhxV3pYa2IwcGlZZEVMREpPRkloZVIybnpKcjRGcTdKN0RTZVQ0d0NZek9YV09lZGx5YkNEekFWaG9rT09WbE56NDA5Q0ZZVmx3Zm14STZ2RGIwVFJEZS04M184ZUNHbW1BTGxnSFJfWXY2aXJYcW0xVnlwQV81WWprdGFvWkcwSzVCNWtvMVFNbnd5VngwVUJ6T1ZoVUcyVTlOVXFmeXE3QU55RW40WVI1OVp2ZzN3aHB1UVV1eF9WWnZLTll5Y0s3V09FeEZMeUVrMkFQYWJYLVhRMEhiUEN6MldfbFhvTFlWSmsxRHZNZGllcXZ2S29JLTVwY001MzVaNThtS3d4WmtmQjk0Sy1iSm4tRkhSbmc5NGgwRFZfRTIyamlqRDBoVTNKaVhXUGtVdWFzWXZ3eFJGTmdyalM2X2RWU1pqSVM5Q0RCcl9naTUzNGljb2pBNHFfV0lST00zNlhQYi1sZjg4Q2VzMzREcEVWVjZ5b1l4bV9nLUEtNjRZSVNZTVVDZ0Y4SU81Qkd6UVEtTWYydUhlUzJ4X0pod25paEtyQmxobXk2NHp5Mm9TNERPWE5VRzFfZzhuWjAzSmJ2bHdVMU9ESFhGQ0JwUFU0aEJFWmNrdGdjNUFyUWJwSGZQNlJFSkp4NnZBSGxGMlJvQ2ZHX19UZjNuQzNPblZJVFRpbmJLQU9FVU9PdElZaklkOFEwS2drdWszamNVUzJDaUluMld5UFlrZWxyMjV3Mkw4NTRkbEQ0NGNYaDltaTc1amdIQlJnSVRtQ19zWlI1N0xJWUpNakN0UTZZRDByS3laSE90ZDdvV3ZXR1FBTHN2S0JqbkpJR1dxZFRzMUxoRl85ZjNjcUN6eTVGa3lRQVVhdmhjYzhKR2hpaTk4R01ZSzNZNFBrdkdZTHloUEo1Qg?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-09T20:18:06.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 89,
-      "verification": "verified",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 12,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -1826,19 +1706,19 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 88,
+      "score": 84,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 12,
+        "corroborationBonus": 8,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
     },
     {
       "id": "0bce64c3c5c4",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Ligue 1 : L’Espérance s’impose, l’Étoile et le Club Africain se neutralisent",
       "summary": "",
       "body": "Deux rencontres en retard de la 9e journée de Ligue 1 se sont disputées ce mercredi 9 décembre 2026. L’Espérance sportive de Tunis a remporté son match face à l’Espoir sportif de Hammam-Sousse (1-0), tandis que l’Étoile sportive du Sahel et le Club Africain se sont quittés sur un score de parité (1-1).\n\nAu stade de Radès, l’Espérance a assuré l’essentiel en décrochant une victoire sur la plus petite des marges face à Hammam-Sousse. Un succès qui permet aux Sang et Or de conforter leur position dans la course au classement.\n\nUn point pour l’Étoile et le Club Africain\n\nDans l’autre rencontre, disputée à Sousse, l’Étoile sportive du Sahel et le Club Africain n’ont pas réussi à se départager. Les deux formations ont inscrit chacune un but, concluant leur confrontation sur un résultat de 1-1.\n\nJeudi 10 décembre (14h00)\n\nArbitrage : Le Club Africain et l’Espérance adressent de nouvelles protestations\n\nJournées de l’Entreprise : Tunisie Telecom réaffirme son engagement auprès des entreprises tunisiennes\n\nTunisie-Danemark : Un plan d’action signé pour renforcer la coopération bilatérale\n\nCanada : 2000 candidats tunisiens sélectionnés pour rencontrer des employeurs\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
@@ -1856,12 +1736,12 @@
       "sourceNameAr": "ويبدو تونس",
       "sourceDomain": "webdo.tn",
       "sourceCategory": "tunisian_press",
-      "score": 87,
+      "score": 83,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 83,
-        "corroborationBonus": 12,
+        "corroborationBonus": 8,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -1916,42 +1796,12 @@
       "sourceNameAr": "365Scores",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 82,
+      "score": 74,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "26205ce1e25b",
-      "feedId": "gnews_tn_press_ar",
-      "title": "الرابطة الأولى : التعادل يحسم لقاء الكلاسيكو بين النجم الساحلي والنادي الإفريقي",
-      "summary": "",
-      "body": "الاستقبال > أخبار > رياضة\n\nرياضة 2026/12/09 16:01\n\nحسم التعادل الإيجابي كلاسيكو النجم الساحلي والنادي الإفريقي اليوم الإربعاء 9 ديسمبر 2026 بالملعب الأولمبي بسوسة لحساب الجولة التاسعة المؤجلة من بطولة الرابطة المحترفة الأولى.\n\nوإفتتح النجم الساحلي التسجيل عن طريق أشرف بن ضياف في الدقيقة 20 قبل أن يدرك الإفريقي التعادل عن طريق غيث الزعلوني في الدقيقة 45+1 ليتقاسم الفريقان نقاط المباراة.\n\nالمسعودي: 'واقع الصحّة في تونس بعيد كلّ البعد عن تحقيق التغطية الصحية الشاملة'\n\nبعد رفع أسعار الوقود.. مصر تدرس تطبيق نظام العمل عن بُعد\n\nالكونغو: حالات إيبولا تتجاوز 13 ألفاً والوفيات نحو 6500\n\nوزير الاقتصاد يجتمع بوفد من البنك الدولي\n\nالهلال الرياضي بمساكن يعلن عن تركيبة إطاره الفني الجديد لكرة اليد\n\nرئيسة الحكومة: يجري العمل على المراجعة الشاملة لمنظومة الإستثمار\n\nدوري أبطال أوروبا: ريال مدريد ينفرد مجددا بالطليعة\n\nالدورة الـ37 لأيام قرطاج السينمائية: 57 فيلما تتنافس على التانيت\n\nترامب يهنئ الشّرع بذكرى الإطاحة بنظام الأسد\n\nكان كرة اليد سيدات: تونس تفوز على مصر و تتأهل للمونديال\n\nالقيروان: إقامة صلاة الاستسقاء يوم الجمعة المقبل\n\nتوقيع اتفاقية بين تونس والسنغال لتعزيز المبادلات التجارية\n\nمشروع 'ستيب أول': خبراء إيطاليون في زيارة إلى معاصر زيتون في سوسة\n\nاختتام برنامج COINNOV لدعم المؤسسات التونسية الصغرى والمتوسطة\n\nالذكاء الاصطناعي في خدمة المؤسسات.. نحو إدارة مترابطة دون تكرار الوثائق والمعلومات\n\nأكاديمية معز نوار الدولية: مناقشة مشاريع تخرج في اختصاص تقني سامي في التجميل\n\nمعرض في إطار الاحتفال بالذكرى السبعين لانبعاث الحرس الوطني بمدينة الثقافة",
-      "url": "https://www.jawharafm.net/ar/article/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89--%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%8A%D8%AD%D8%B3%D9%85-%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A/96/303226",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggVBVV95cUxNMmk4aG0ySjZ4MHRmc1huTnoyZ3MyTzFQTFMyNXdEdkF1cG1SSm5Yak11LUFXRDRfZFV1U3hpZDY0T3llbVUtWGZSVkRQZkd0cUthU0xneTBmTWZ3aWhsSEQtUExaaVpxRVFRRGtsVG5hX2tYd2lVWWtYeDB2aTZCVEVGR3VfT0NkRDFCYnJUaWJTVVNPSDdFbGViUGxwYTV4Mk5Ga1ktSmxQcWtLQUxodXRRRzAxcU03QUtrOTk3bnloX1JLTzkzbk55UEJrd2FMV1ZKTnoteWxpbjJLS1l6V1g1SldOdHVBR2xMSlJGSDVxeHdLTFBoSDRWOV9yM3FEWGQ1LTEtYkx6Z3ZzdDRfa3lHbnlxbTdBYkozdFQ1VGQ3cXQ1U3BjU0NsTGIwLUlFYUpxNU5UODZkcnNmNlhYZ3ZtY3huTFNvRTlBS3hRRU1QcV9fVDQxemJUUlk1SXJ1Zlg4X0NKWF9uUUk0dnk4TlRnYkVOT0RjTW42X2lHQWdSWlN0Zi01Nk9aUFoyR0gxcWZtYTVJQk0xaElYREtsc2d0TFJvbEVZUk1mR29CVDdNT0xja3kxQU9SNUQ5VkRJUkl3T1pRVGthcXJTRzU3QUVFUWlyV1VPZU05ZkE1STQwSDZiTWdKajNFQzJ3QTQ4QnRpd0hWUS1lSWNyX0pxTWxQOE5vOHpxa01oZldKamdBZ1NQRV9CME83X1hGUTg5TlZleWlHWklzZkd5LURpRXNlM1gxend2MHFINXdsX1hlelNzc3ZUR25MYjd0Ul85WVM2Slowd0lYcVdyRnI0ajc0dDRIeHJScXBtYXRKRm8tb2tJUE93ZDk4QUZvVl95cVE?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-09T15:01:00.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "jawharafm",
-      "sourceName": "Jawhara FM",
-      "sourceNameAr": "جوهرة أف أم",
-      "sourceDomain": "jawharafm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 86,
-      "verification": "verified",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 82,
-        "corroborationBonus": 12,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -1976,19 +1826,19 @@
       "sourceNameAr": "نسمة / تونيسكوب / جي نت",
       "sourceDomain": "tuniscope.com",
       "sourceCategory": "tunisian_press",
-      "score": 76,
+      "score": 72,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 76,
-        "corroborationBonus": 8,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
     },
     {
       "id": "d1d6557c4bc4",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Étoile du Sahel – Club Africain : où suivre le classique en direct aujourd’hui ?",
       "summary": "",
       "body": "La chaîne qatarie Al Kass a annoncé la retransmission du classique opposant l’Étoile Sportive du Sahel au Club Africain, une affiche très attendue du championnat tunisien.\n\nCe duel entre deux grandes formations du football national s’annonce particulièrement disputé, les deux équipes étant déterminées à décrocher la victoire et à s’imposer dans ce nouveau chapitre de leur rivalité historique.\n\nLes supporters des deux clubs pourront suivre cette rencontre en direct sur les chaînes qataries Al Kass, qui assureront sa retransmission télévisée.",
@@ -2036,12 +1886,12 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 84,
+      "score": 80,
       "verification": "official",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 8,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2126,41 +1976,11 @@
       "sourceNameAr": "Tunisie Telegraph",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 82,
+      "score": 74,
       "verification": "verified",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "bf9750616789",
-      "feedId": "gnews_tn_press_ar",
-      "title": "الرابطة الاولى: التشكيلة الرسمية للنجم الساحلي والنادي الإفريقي",
-      "summary": "",
-      "body": "الاستقبال > أخبار > رياضة\n\nرياضة 2026/12/09 12:48\n\nيستضيف الملعب الاولمبي بسوسة اليوم بداية من الساعة 14:00 مواجهة متأخرة لحساب الجولة التاسعة للبطولة تجمع النجم الساحلي بضيفه النادي الإفريقي.\n\nوفي ما يلي التشكيلة الرسمية للفريقين:\n\nالنجم الساحلي: صبري بن حسن ، وجدي كشريدة ، ناجح الفرجاني ، حسام دڨدوڨ ، فيليب لاكونتان ، عصمان دياخيتي ، اوشيغبو ، اسامة عبيد ، اشرف بن ضياف ، نزار السيمشي ، ايوب الفجاري\n\nغيث اليفرني ، غيث الزعلوني ، سيمبارا ، ياسين بوعبيد ، حسام بن علي ، اسامة الشريمي ، معتز زدام ، ريان الجبالي ، تتيغو ، كينزومبي ، صادق قديدة\n\nيشار إلى أن مواجهة اليوم بين النجم الساحلي والنادي الإفريقي ستكون بإدارة الحكم الدولي نضال بن لطيف وفي تقنية الفار سيكون البرتغالي فابيو أوليفايرا\n\nالكونغو: حالات إيبولا تتجاوز 13 ألفاً والوفيات نحو 6500\n\nرئيسة الحكومة توضح بخصوص مشروع ميناء النفيضة\n\nالنادي الإفريقي يساند ماهر الكنزاري\n\nوزير الاقتصاد يجتمع بوفد من البنك الدولي\n\nبعد رفع أسعار الوقود.. مصر تدرس تطبيق نظام العمل عن بُعد\n\nالمسعودي: 'واقع الصحّة في تونس بعيد كلّ البعد عن تحقيق التغطية الصحية الشاملة'\n\nدوري أبطال أوروبا: ريال مدريد ينفرد مجددا بالطليعة\n\nترامب يهنئ الشّرع بذكرى الإطاحة بنظام الأسد\n\nتوقيع اتفاقية بين تونس والسنغال لتعزيز المبادلات التجارية\n\nالقيروان: إقامة صلاة الاستسقاء يوم الجمعة المقبل\n\nالرابطة الاولى:برنامج المقابلات المؤجلة من الجولة العاشرة\n\nتوقيع خطة عمل لتطوير التعاون الثنائي بين تونس والدنمارك\n\nمشروع 'ستيب أول': خبراء إيطاليون في زيارة إلى معاصر زيتون في سوسة\n\nاختتام برنامج COINNOV لدعم المؤسسات التونسية الصغرى والمتوسطة\n\nالذكاء الاصطناعي في خدمة المؤسسات.. نحو إدارة مترابطة دون تكرار الوثائق والمعلومات\n\nأكاديمية معز نوار الدولية: مناقشة مشاريع تخرج في اختصاص تقني سامي في التجميل\n\nمعرض في إطار الاحتفال بالذكرى السبعين لانبعاث الحرس الوطني بمدينة الثقافة",
-      "url": "https://www.jawharafm.net/ar/article/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-/96/303214",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingRBVV95cUxOUjY5NURKdHQtTVctWng5bnd4aHpZeTJqRWRleGtWT0I2ZDZZQVh3MTZMMXRzV2s4a3F1S2FTbGhfMzdjb1AzVDBXRUdOTU5MTmJFdXo4ME5HUFk2UGV5TnFjb3hzYnZhc3dWN1VNdFE5WUQyazd4SWhYQnV0ODlfeDNaYklBZjhWbWR0Mmk2bHBGQVl6OV9TSXU2NXdjQzdXRzZvdXRicW9ZN0szc05jRmo1YTBPQjFPNFlnZXNkZzYzQ1R0TnM5UU1RT0htMUZHME9xMU5Mc2dRNFlIdnF3QlpkYlBkcml3YV91SkV4WmZKZ3BXcHg0cEoyX0pyVkVacTZsdTB5ZHdaUEtaY0NRSGxIS2JrbFBZZllyTkZqVzhndzAyb0tpSF9jOWx3MHdzb042NndBbDNTLWhlcTE5QWhtUXhQTzN2dlhmWnYwOVRuRWFaSm5Wc0FoYm1XX2tXYjE1ODB3RUQ0aUU0bHFtNkZJXzR3a013bGNkM1VuTWRNMlR6S2dxY3JKOEVXak9jNGNwczN5NDNLdUJ6QnlGQ0p1bkRVUVdTRldwdk1CaVVLeGZlWjE3enkwMHNqVFhZTzJnY3lOLW01TzFaS2pkaksyTFdRc1RHbTQzRXFkSTl0cnl6aUlXM2pZMmZ5ZEktMUNKN2M0UnQzdHhtU2FqQ20wcUtmS2ozTDdEdFZyMGhrNElVbHpwbVdiQVNQdw?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-09T11:48:00.0000000Z",
-      "lang": "ar",
-      "topic": "official",
-      "isVideo": false,
-      "sourceId": "jawharafm",
-      "sourceName": "Jawhara FM",
-      "sourceNameAr": "جوهرة أف أم",
-      "sourceDomain": "jawharafm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 78,
-      "verification": "official",
       "corroborationCount": 1,
       "scoreBreakdown": {
-        "baseScore": 82,
+        "baseScore": 78,
         "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
@@ -2186,42 +2006,12 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 85,
+      "score": 81,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 85,
-        "corroborationBonus": 8,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "ad26cc2ac57f",
-      "feedId": "gnews_tn_press_ar",
-      "title": "الرابطة1: التشكيلة الرسمية لمباراة النجم الساحلي والنادي الإفريقي",
-      "summary": "",
-      "body": "وفي ما يلي التشكيلة الرسمية للفريقين:\n\nالنجم الساحلي: صبري بن حسن ، وجدي كشريدة ، ناجح الفرجاني ، حسام دڨدوڨ ، فيليب لاكونتان ، عصمان دياخيتي ، اوشيغبو ، اسامة عبيد ، اشرف بن ضياف ، نزار السيمشي ، ايوب الفجاري\n\nغيث اليفرني ، غيث الزعلوني ، سيمبارا ، ياسين بوعبيد ، حسام بن علي ، اسامة الشريمي ، معتز زدام ، ريان الجبالي ، تتيغو ، كينزومبي ، صادق قديدة\n\nيشار إلى أن مواجهة اليوم بين النجم الساحلي والنادي الإفريقي ستكون بإدارة الحكم الدولي نضال بن لطيف وفي تقنية الفار سيكون البرتغالي فابيو أوليفايرا\n\nكاتب المقال La rédaction",
-      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A91%3A-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%C2%A0",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxQamQwRnRGNGs1LXVEX2doSVUyaEZoWExMbmhuWDBiQ1JGWksyblhxYnlPVzhEcTQ0LVdiNXVwTjk4U3diZ0VsSlRkVFhZUlh5OHJ6cHZQaEpJNm5ua08zNV9la3JkUF9rdzdyamV5R2puSzVVRUdBbzNCbkhfV1JRTGt0ZjBTWUFNSmpfdkcyMVptRXl3V3o3TlVBYXgxeWI3SWpXV1VwTWdhS1hvNjlmWlVaa1pBT0VxUnJ0UUw3SnRHcldsekoyTEdUMFdtTUJ6OXlKamZtWnFfSjE0LUdWOERULU1jN2t3cmZMTEZYU1RxTnhVaGxLRHVwQm1tS3R4d1V2eXFld0g2U2daUkZ2RWJTa1A3d1NGblhPNURycjl5bUZ3R0dsYlQ3U25NTTdxMng1LUQwenlGV1VibkQ4ell6c3lyQXRiZks1UUpscXpXVDNnLXZ1Qmc4NzBxSmpmWXRUN25nVUVMbjJFVHc2Qjk5U0l5b2ZqNmlsQ00tU1BoTFZPVjJSNVMyTVZrb3ZobWNBVGpTc1NHWVVUa2JHVkVTZE9ZMU1oUlpNYUpDVWhlcEIwSXpIX2lLS2xMZWJRNmxwemdzOUl0MlhvMFV0NjE3QUdKblJJcUpCWjVkMnNjV3ExeFdyMEZDX1F0M0N6SlNvM3N3cF9ybUd3VzYzT3pfNWZEa3Zfa2R5LWtjOXFTeGYyR3ZrQTV5dVZEM0d5dGNFb09zS2NtZk13aW54bXF2dU9GcGgwWk9jZkpzbnFiQVRla2FVVjVKTnQ4OWdRdENUckpxLWpVZlJhRW1NaDR2WWRrS2JQaXJRa2VXS1dzNEhWUzdR?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-09T11:28:23.0000000Z",
-      "lang": "ar",
-      "topic": "official",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 89,
-      "verification": "official",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 12,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2246,12 +2036,12 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 88,
+      "score": 84,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 12,
+        "corroborationBonus": 8,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2306,12 +2096,12 @@
       "sourceNameAr": "ويبدو تونس",
       "sourceDomain": "webdo.tn",
       "sourceCategory": "tunisian_press",
-      "score": 87,
+      "score": 79,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 83,
-        "corroborationBonus": 12,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2336,42 +2126,12 @@
       "sourceNameAr": "懂球帝",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 74,
-      "verification": "verified",
-      "corroborationCount": 1,
+      "score": 70,
+      "verification": "rumor",
+      "corroborationCount": 0,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 4,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "e7a8df88cf54",
-      "feedId": "gnews_tn_press_ar",
-      "title": "النجم الساحلي يفقد خدمات 3 لاعبين في مواجهة النادي الإفريقي",
-      "summary": "",
-      "body": "وستشهد هذه المباراة تواصل غياب مو سانغاري متوسط الميدان الليبيري لاسباب فنية فيما سيغيب عزمي غومة والمهاجم النيجيري اوسكار بداعي الإصابة\n\nيشار إلى ان مباراة النجم الساحلي والنادي الإفريقي سيستضيفها ملعب سوسة الاولمبي بداية من الساعة 14:00\n\nكاتب المقال La rédaction",
-      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A%3A-3-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNbWNVelYzLVd0MmFONXFWNWk2VkZtQWl6Z0xRUE10aDVldjFObk1QbUVKcVU4OFBpM2dtQW1rNXRhRkFncW5vOC1oVTBvdDRwSjh2dk9PQXQxV2hZeGhHOU1FcmkzeEYyMFBYMDRwa1J6bnE5NEExZWRVZnd3dUxoeWRTcGxzbHNEYzNzZjlQaVk5clRPVThOS1VvWmNncTNBREg1U3VWOTlRamU3TE5DSm9QeDVCWFAxZ0FxNm54UUQyZEFxdVNOMmVaSmk4WjZ0ZHBHMDl1OWc0bWYySmxKMG1IVlJBWVpMemxSSnluZXE0QUpmaFBNdmZIWWJSelJFb2ItRE5HM0tGUEotd05wSjlsMGgtYzB3VGF0U0xRVDVyb2NLTWZKWnVQZ194eTA0X2QxeUNvWGRjWE9yS29SM2ZqdU1MWlBrMzlSWVJBM2YzX3g3ZmY5bS1CUF9uYTJWSWsxaXpSTDdkYkN4VXp3MGpKTm5CZHJuQjEzaDUzR2FZaG54UE1qUkZoMXNBdElsVnlRcW92Y0tGc3E3Y3VicW8yX2trWkxpbXYyOFlmTFNWeFR5dG02cHk0OEZkOXE4UXk3dkRqWnZsTHJQbTVubDdZeXYwTmFtUXpZREFyOXJZUlVHMnJoVmdrOGZ5cEU?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-09T07:53:57.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 89,
-      "verification": "verified",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 12,
+        "corroborationBonus": 0,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2402,36 +2162,6 @@
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 4,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "951e9969300c",
-      "feedId": "gnews_tn_press_ar",
-      "title": "الرابطة الأولى : كلاسيكو مشوّق بين النجم الساحلي و النادي الإفريقي",
-      "summary": "",
-      "body": "الاستقبال > أخبار > رياضة\n\nرياضة 2026/12/09 06:42\n\nيستضيف النجم الرياضي الساحلي نظيره النادي الإفريقي اليوم الأربعاء 9 ديسمبر 2026 على أرضية الملعب الأولمبي بسوسة، في كلاسيكو مشوّق لحساب الجولة التاسعة من مرحلة الذهاب لبطولة الرابطة المحترفة الأولى لكرة القدم بداية من الساعة 14:00 بإدارة الحكم نضال اللطيف وفي غرفة الفار fabio oliveira من البرتغال.\n\nتشكيلة الإفريقي تعرف غياب الحارس مهيب شامخ بسبب الإنذار الثالث وأسامة بوقرة بسبب الإقصاء إضافة لسايدو خان لأسباب فنية. النجم يدخل المباراة في غياب الثنائي عزمي غومة وأوسكار . مباراة ستكون منقولة تلفزيا على الوطنية الأولى.\n\nسوسة: شرطة النجدة تطيح بمروّج مخدرات و محلّ عدة مناشير تفتيش\n\nدوري أبطال أوروبا: ريال مدريد ينفرد مجددا بالطليعة\n\nترامب يهنئ الشّرع بذكرى الإطاحة بنظام الأسد\n\nوزارة الدفاع الوطني تنظم يوما إعلاميا بمدرسة الطيران ببرج العامري\n\nتوقيع اتفاقية بين تونس والسنغال لتعزيز المبادلات التجارية\n\nالرابطة الاولى:برنامج المقابلات المؤجلة من الجولة العاشرة\n\nتوقيع خطة عمل لتطوير التعاون الثنائي بين تونس والدنمارك\n\nمشروع 'ستيب أول': خبراء إيطاليون في زيارة إلى معاصر زيتون في سوسة\n\nاختتام برنامج COINNOV لدعم المؤسسات التونسية الصغرى والمتوسطة\n\nالذكاء الاصطناعي في خدمة المؤسسات.. نحو إدارة مترابطة دون تكرار الوثائق والمعلومات\n\nأكاديمية معز نوار الدولية: مناقشة مشاريع تخرج في اختصاص تقني سامي في التجميل\n\nمعرض في إطار الاحتفال بالذكرى السبعين لانبعاث الحرس الوطني بمدينة الثقافة",
-      "url": "https://www.jawharafm.net/ar/article/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89--%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-%D9%85%D8%B4%D9%88%D9%91%D9%82-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D9%88-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-/96/303194",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQbWloUDFpbFlycklaeFhmclRvcFlNaHVZSmFMeDVjdFJRNkpITUE5ZEMwOWE1R3dEc1FlQ3dqY0pPeEN6TGpWM0tIclk1UFVTTllMOE50STlWc0IwTzMyMXJmWk5DNVFZbmdHOUNiVWQtUUVhcjA1SGU2S1RjZ2hsak8yVGZjck1FU18wY3hQOFVIMzBlRFVFdFZKa21zTjVNSDRtU0NfQVJrLXV0WFZ2WGZsX2ZTS05WMGI5OFJ5WlNGekxKRHJDaTdibTUzUGlfMWtlSzRFSmpIRFhYSVBNWEl1OG12R0tZZkRZakhYV2NfOXdZdDczUW8tRjN0WGx0WlZFUmJMUVpiNXFkZUZXU1loZjVVQlhPMjhjbFhkYmhRajBOaU94eFN0c1Y3WnZ3Mk1UeGtmYlVXbHItY3F4RFVKR1h3TDBFWjNKVmxFVXloQnF4ZldKeDVyNmJ3NDVpVEMwZWsxSGEzN0hsLUUySlRmQkZWWnF3SGEwcW9mM3BVTEU1VHc2VWR6MFBxMlhLcFcwR3lqbW1aZnlsaHhvSGlPMzNBemtIcnJFMXp4RXQyMVljSk1vUDlSMDRia2M1WmlVTXNjcGY2LTM0REc0UFozWVJOelRnMllqd1JEa0VmZzJqUUhYOXJyUTJ4SnpKVVpzMk1zUVkyZXJNOWtqUGxhU1FVQUpaSkFrbEUySkdOX0huSXhDdzFTWElkQjFfYUE?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-09T05:42:00.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "jawharafm",
-      "sourceName": "Jawhara FM",
-      "sourceNameAr": "جوهرة أف أم",
-      "sourceDomain": "jawharafm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 86,
-      "verification": "verified",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 82,
-        "corroborationBonus": 12,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2486,12 +2216,12 @@
       "sourceNameAr": "نسمة / تونيسكوب / جي نت",
       "sourceDomain": "tuniscope.com",
       "sourceCategory": "tunisian_press",
-      "score": 80,
+      "score": 76,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 76,
-        "corroborationBonus": 12,
+        "corroborationBonus": 8,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2516,12 +2246,12 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 89,
+      "score": 81,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 85,
-        "corroborationBonus": 12,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2546,42 +2276,12 @@
       "sourceNameAr": "إرم نيوز",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 82,
+      "score": 74,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": -8,
-        "rumorPenalty": 0
-      }
-    },
-    {
-      "id": "9eafddb9e733",
-      "feedId": "gnews_tn_press_ar",
-      "title": "النادي الإفريقي: سايدو خان يغيب عن مباراة النجم الساحلي",
-      "summary": "",
-      "body": "وبحسب ما تحصلت عليه ديوان اف ام من معلومات فإن هذا الإختيار اسبابه فنية وليست بدنية حيث لا يعاني اللاعب من اي إصابة\n\nيشار إلى ان سايدو خان سيغيب ايضا عن مباراة مولودية الجزائر بسبب عقوبة الإنذار الثاني\n\nكاتب المقال La rédaction",
-      "url": "https://diwanfm.net/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%3A-%D8%B3%D8%A7%D9%8A%D8%AF%D9%88-%D8%AE%D8%A7%D9%86-%D9%8A%D8%BA%D9%8A%D8%A8-%D8%B9%D9%86-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A%C2%A0",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOZS01YUowWE9YR3hhWGZSQ0ZlNmUtQ0pGSjVpQUFFZUpWLUVtVi1DZktyWHVsejY0ZkpyXzJiVXBJQktSb2daUWpwWDUyTW8xTEJXOHEyaXgtU1ZPNjg3Umw2UmVoYmVHNHJ2QTlXbFNPOElDaVkwaWJZRXYxT0dEdzVKMWNxenpqM1piWVJtY1NGVXd3MGRWUmE4SzREQ2dLMkFRYmdXb010NWJzdDBaeTFKMURPYjdsMG9RZ2c2NXhIc183eXJjcml5UEIwSzN2ak1UcHVjRlhfNTJvVlN6ZFB5US00WFlvbzNGRG13S20zeE5WbEItOFZuTm1HeWFWSTBKeElwZXo0NU1RUEE5MkwtYUVqZ3pCVmREdm5vQVpiQWNnZ0JyUXNtdnFjYXFXcl9fZzV3a1hveXlUWENMcjZIN3hvSWg1dzNmcXFXVjFvYTJCMUNiU0lKbGlibXBVUm1ES19mSWJySm9rSlJTRDFzdElsWHR6ZUJJZXg5R1plWmdMOGVqNHJmeHlGRWY1U0F5SUdpQUpLMGdESVRKMlhEOG42NTYwUXVyLTlSNkExX3ZWcXQxc2lOSUQ2Z2I1bUpWRHVvZGhNYWp2ZWJ0Vmo2WV8za3hWUk9iMXRucDA3WjhrblZfRDY3Y25HMzFfMHRhUkcwcUExbEVJOHZmRmZRSkw4VXU2bFpaaGJXdkJrekw2OGcyclB2QWtVQmFwR3NtSW9TSQ?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-08T16:41:09.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "diwanfm",
-      "sourceName": "Diwan FM",
-      "sourceNameAr": "ديوان أف أم",
-      "sourceDomain": "diwanfm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 89,
-      "verification": "verified",
-      "corroborationCount": 3,
-      "scoreBreakdown": {
-        "baseScore": 85,
-        "corroborationBonus": 12,
+        "corroborationBonus": 4,
         "freshnessDelta": -8,
         "rumorPenalty": 0
       }
@@ -2647,36 +2347,6 @@
       }
     },
     {
-      "id": "26a6f120f69f",
-      "feedId": "gnews_ca_fr",
-      "title": "Club Africain s'impose face à Young Africans en CAF Champions League",
-      "summary": "",
-      "body": "Dans la chaleur de Radès, au Stade Olympique Hammadi Agrebi, ce Club Africain – Young Africans de la phase de groupes de la CAF Champions League (saison 2026, Regular season - 2) s’est refermé sur un score sec, 1-0, qui raconte une histoire de contrôle progressif et de bascule psychologique. Le club tunisois, porté par son public, a signé une victoire fondatrice qui le laisse deuxième du groupe B avec 3 points, une différence de buts globale de 0 (1 but marqué, 1 encaissé en tout), tandis que Young Africans s’enfonce à la quatrième place, sans point, sans but marqué et avec une différence de buts totale de -2 (0 pour, 2 contre).\n\n:fire::trophy: Bonus rapide pour les lecteurs : Mettez votre intellect sportif à profit ! Utilisez le code promo PINBET2026 sur Pin-Up au moment de placer un pari. Les conditions sont simples : placez 1 pari = obtenez 1 Pari Gratuit (jusqu’à $10) . Ne manquez pas l’occasion de booster votre bankroll pour le prochain match ! :gift: :point_right: Claim Your Free Bet Now ➔\n\nI. Le grand cadre : deux 4-2-3-1, deux identités opposées\n\nLes deux entraîneurs ont choisi le miroir tactique : un 4-2-3-1 de part et d’autre. Côté Club Africain, Abdelmouhib Chamakh dans le but, une ligne défensive compacte avec Houssem Ben Ali, Ismaila Simpara, Yassine Bouabid et Ghaith Zaalouni, double pivot Alla Franck Alain Kanté – Saidou Khan, et un trio offensif mobile Philippe Kinzumbi – Rayan El Djebali – Ryan Tetego derrière Sadok Kadida. En face, Young Africans a répondu avec Djigui Diarra, protégé par Mohamed Hussein, Dickson Job, Ibrahim Hamad et Kouassi Yao, un double pivot Mudathir Yahya – Duke Abuya, et une ligne de trois créative Housseine Zakouani – Stephane Aziz Ki – Clement Mzize au service de Cheikh Toure.\n\nLes chiffres de la saison donnent le ton : globalement, Club Africain tourne à 1 but marqué par match, avec 3 buts inscrits à domicile pour 3 encaissés à l’extérieur, mais aucun but concédé chez lui en Champions League cette saison. Sur leurs terres, ils ont disputé 3 rencontres pour 3 victoires, 3 clean sheets et une moyenne de 1.0 but marqué par match. Young Africans, eux, arrivent avec un ADN plus offensif : en tout, ils marquent 1.8 but par rencontre, avec 2.0 buts en moyenne à domicile et 1.7 en déplacement, mais leur campagne de groupes les a vus rester muets en 2 matches (0 but pour, 2 contre).\n\nII. Les manques et la discipline : un duel de nerfs\n\nAucune liste officielle d’absents n’est fournie, ce qui laisse penser que les deux entraîneurs ont pu aligner leurs ossatures principales. La question s’est donc jouée davantage sur la gestion des cartons et de l’intensité.\n\nClub Africain, cette saison, concentre 33.33 % de ses avertissements entre la 31e et la 45e minute et 66.67 % entre la 61e et la 75e. Ce profil raconte une équipe qui pousse le curseur de l’agressivité au cœur de chaque mi-temps, au moment où la bataille pour le contrôle s’intensifie. Ryan Tetego, déjà averti en Champions League, incarne ce fil du rasoir dans les zones intermédiaires, tout comme Yassine Bouabid et Saidou Khan, chacun déjà sanctionné d’un jaune.\n\nEn face, Young Africans vivent une relation beaucoup plus explosive avec la discipline. Djigui Diarra affiche déjà un jaune et un rouge en deux matches de Champions League, symbole d’une équipe qui flirte avec la ligne rouge dans les moments de bascule. Leurs avertissements sont répartis sur tout le match, avec 25.00 % de jaunes dans les 0-15, 25.00 % entre 16-30, 25.00 % entre 76-90 et 25.00 % dans le temps additionnel (91-105), sans oublier un carton rouge déjà reçu dans cette même tranche de temps additionnel. Cela raconte une équipe qui peut perdre ses nerfs précisément quand la pression du score se fait maximale.\n\nIII. Les duels clés : chasseur contre bouclier, moteur contre destructeur\n\nLe premier face-à-face structurant oppose la menace offensive de Young Africans à la solidité défensive de Club Africain. Globalement, les Tanzaniens marquent 45.45 % de leurs buts entre la 46e et la 60e minute et 27.27 % entre la 76e et la 90e : ils sont une équipe de retours des vestiaires et de sprints finaux. En face, Club Africain encaisse 25.00 % de ses buts dans chacun des segments 0-15, 16-30, 31-45 et 46-60, mais n’a encore rien concédé après la 60e minute cette saison. Le croisement est clair : l’intervalle 46-60’ est la zone rouge, où la puissance offensive de Young Africans rencontre la seule vraie fenêtre de vulnérabilité tunisienne.\n\nIndividuellement, Ghaith Zaalouni est la figure charnière de ce « bouclier ». Défenseur le plus en vue de Club Africain, il a déjà marqué 1 but en Champions League, avec 2 tirs dont 1 cadré, 50 passes réussies (1 passe clé) et 10 duels gagnés sur 18. Son profil hybride – latéral capable d’apporter le surnombre et de défendre en un contre un – sera essentiel pour contenir les décrochages de Cheikh Toure et les courses diagonales de Housseine Zakouani.\n\nDans l’axe, Yassine Bouabid complète ce rempart : 3 tacles réussis, 2 tirs bloqués, 3 interceptions, 9 duels gagnés sur 12. Sa capacité à lire les trajectoires et à bloquer les frappes sera testée par la frappe lointaine de Stephane Aziz Ki, qui a déjà tenté 6 tirs pour 4 cadrés, tout en distillant 8 passes clés. Ki, véritable « numéro 10 moderne », est le cerveau offensif de Young Africans : s’il trouve des poches entre les lignes, il peut renverser le tempo du match.\n\nAu cœur du jeu, l’« engine room » oppose le double pivot tuniso-gambien à la paire tanzanienne. Saidou Khan, avec 80 passes réussies à 88 % de précision, 4 tacles, 1 tir bloqué et 2 interceptions, incarne le métronome destructeur de Club Africain. En face, Mudathir Yahya répond par 103 passes à 77 %, 8 tacles, 1 tir bloqué et 3 interceptions : un profil de récupérateur-relanceur qui peut briser la première vague de pressing et lancer les transitions. Ce duel dans la zone 6 déterminera qui impose son rythme.\n\nIV. Verdict statistique et perspective tactique\n\nEn tout, Club Africain a disputé 6 matches de Champions League cette saison pour 3 victoires, 2 nuls et 1 défaite, avec 6 buts marqués et 4 encaissés (différence de buts globale +2). À domicile, ils affichent 3 victoires en 3 rencontres, 3 clean sheets et 3 buts marqués. Young Africans, eux, ont également joué 6 fois : 3 victoires, 1 nul, 2 défaites, 11 buts marqués et 5 encaissés (différence de buts totale +6), mais leur campagne de groupes reste vierge offensivement.\n\nLes courbes de buts racontent une histoire complémentaire : Club Africain répartit ses réalisations avec 16.67 % entre 16-30, 33.33 % entre 31-45, 33.33 % entre 61-75 et 16.67 % entre 76-90. Ils sont dangereux à la fin de chaque mi-temps, là où Young Africans concèdent 20.00 % de leurs buts entre 31-45, puis 40.00 % entre 61-75 et 40.00 % entre 76-90. L’intersection critique est limpide : la fenêtre 61-90’ est l’instant où l’attaque tunisienne, naturellement portée vers un second souffle, rencontre la plus grande fragilité défensive tanzanienne.\n\nEn intégrant la fiabilité des Tunisiens sur penalty (1 tentative globale cette saison, 1 transformée, aucun manqué) et la tendance de Young Africans à finir à la limite de la rupture, le pronostic tactique penche vers un Club Africain capable de verrouiller derrière et de frapper dans le dernier tiers du match. Si Stephane Aziz Ki ne parvient pas à fissurer le bloc central Khan – Kanté et la charnière Bouabid – Simpara, la supériorité structurelle des Tunisiens dans la gestion des temps forts devrait continuer à dicter le scénario des prochaines confrontations de groupe.\n\nÇa pourrait vous intéresser\n\nES Tunis domine Nouadhibou en CAF Champions League",
-      "url": "https://rdcsport.cd/news/club-africain-victorie-young-africans-caf-champions-league",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWVVkQ1NqQ1BDVFBRRTZRaGY5R2FMRi1wSG1wM2hmWW1SUDFTcWUwNEE1cVVlT3p5aVNpNlRldDE2UVN2eWFoSlJxRk5uLU1wUi1UUWprMXA5d2JueG50NWliVWhmY1dUSFBoQ1Q3dXlvTm1FdE1Vc2FvaTV5OVZuV2RMY01hRk9YZnQw?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-07T17:00:39.0000000Z",
-      "lang": "fr",
-      "topic": "caf",
-      "isVideo": false,
-      "sourceId": "google_news_fr",
-      "sourceName": "rdcsport.cd",
-      "sourceNameAr": "rdcsport.cd",
-      "sourceDomain": "news.google.com",
-      "sourceCategory": "tunisian_press",
-      "score": 78,
-      "verification": "verified",
-      "corroborationCount": 8,
-      "scoreBreakdown": {
-        "baseScore": 78,
-        "corroborationBonus": 12,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "e8d57a735233",
       "feedId": "gnews_tn_press_fr",
       "title": "Ligue des champions : le rendez-vous entre le Club Africain et le MC Alger décalé à cette date",
@@ -2698,7 +2368,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 7,
+      "corroborationCount": 5,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -2707,38 +2377,8 @@
       }
     },
     {
-      "id": "42e2bacfb4eb",
-      "feedId": "gnews_tn_press_ar",
-      "title": "الرابطة الأولى: نضال اللطيف يدير كلاسيو النجم و الافريقي",
-      "summary": "",
-      "body": "الاستقبال > أخبار > رياضة\n\nرياضة 2026/12/07 15:45\n\nتدور وسط الأسبوع الحالي المباريات المتأخرة من الجولة التاسعة لبطولة الرابطة المحترفة الأولى، و في ما يلي البرنامج و تعيينات الحكام:\n\nالأربعاء 9 ديسمبر 2026 14:00 النجم الساحلي - النادي الإفريقي / الحكم نضال اللطيف / حكم الفار fabio oliveira من البرتغال الترجي الرياضي التونسي - الأمل الرياضي بحمام سوسة/ الحكم محمد علي قروية/ حكم الفار حمزة جعيد الخميس 10 ديسمبر 2026 14:00 مستقبل المرسى - النادي الصفاقسي / الحكم أحمد الذوادي /حكم الفار أمير لوصيف\n\nسوسة: شرطة النجدة تطيح بمروّج مخدرات و محلّ عدة مناشير تفتيش\n\nدوري أبطال أوروبا: ريال مدريد ينفرد مجددا بالطليعة\n\nترامب يهنئ الشّرع بذكرى الإطاحة بنظام الأسد\n\nوزارة الدفاع الوطني تنظم يوما إعلاميا بمدرسة الطيران ببرج العامري\n\nتوقيع اتفاقية بين تونس والسنغال لتعزيز المبادلات التجارية\n\nالرابطة الاولى:برنامج المقابلات المؤجلة من الجولة العاشرة\n\nتوقيع خطة عمل لتطوير التعاون الثنائي بين تونس والدنمارك\n\nمشروع 'ستيب أول': خبراء إيطاليون في زيارة إلى معاصر زيتون في سوسة\n\nاختتام برنامج COINNOV لدعم المؤسسات التونسية الصغرى والمتوسطة\n\nالذكاء الاصطناعي في خدمة المؤسسات.. نحو إدارة مترابطة دون تكرار الوثائق والمعلومات\n\nأكاديمية معز نوار الدولية: مناقشة مشاريع تخرج في اختصاص تقني سامي في التجميل\n\nمعرض في إطار الاحتفال بالذكرى السبعين لانبعاث الحرس الوطني بمدينة الثقافة",
-      "url": "https://www.jawharafm.net/ar/article/%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%86%D8%B6%D8%A7%D9%84-%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81-%D9%8A%D8%AF%D9%8A%D8%B1-%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%88-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D9%88-%D8%A7%D9%84%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A-/96/303114",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQQVhFWlZKMnZhRHBOTlZsUUdBLTVEdVNRaEVod241V2p3RDRNT1BsbjRHNUlJS3hwQ05ZaFVBNy1mMHhfYWJoV1F4aFB2Vl93cWx3NnMxN1hqUmdNaURVTHdqVmVVTGR6Y1A4S0pMNHpCd213dVFBMk9tYXBrQUF0U3IxQ2lWbjBYVWlXTzZMb08xSFB3ZzQxRGNHYl9laURrVkUtMUFFcXpNdnZRNVZic3ZsaDFfYkstb2VBUnE4aTc3WGF1ejN1RHFuUDZTdW9qTW5YY0l4WEF6UThydjFNMVFjVjRJYU10d0xDWEl5RkJrRTdKXzdVZnNVdTIzb0lSNktBN1VLLTh6QjJRNFU4M2ZDYzNxdEFMM01scm85VTNmWkRvU1N5WEp6Zy11R3N4LUEzZldOYmV1dmFzbDlROFFGY1FqZ05JMUZXQzhfdlRkTU4xUTZ5M0JrTUhKYWR4YWxvU28yTWFPRGlpck5qNS0xUl84LWV3akZ1N1NCUVp0cEEzV1c2WUJIZGZ5cWdybVdfNkgzNTRuejEybnBPdjNKMENNVklnelp1bTFaRDlyckJNUWRvcnoxLVRwNVc4UFVmV1hPaTh0UjM0LW9teFMxUEpNYjBTd0JaTm9LZw?oc=5",
-      "thumbnail": "",
-      "images": [],
-      "videos": [],
-      "publishedAt": "2026-12-07T14:45:00.0000000Z",
-      "lang": "ar",
-      "topic": "ligue1",
-      "isVideo": false,
-      "sourceId": "jawharafm",
-      "sourceName": "Jawhara FM",
-      "sourceNameAr": "جوهرة أف أم",
-      "sourceDomain": "jawharafm.net",
-      "sourceCategory": "tunisian_sports",
-      "score": 74,
-      "verification": "verified",
-      "corroborationCount": 1,
-      "scoreBreakdown": {
-        "baseScore": 82,
-        "corroborationBonus": 4,
-        "freshnessDelta": -12,
-        "rumorPenalty": 0
-      }
-    },
-    {
       "id": "7a575798bb89",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Club Africain : les préparatifs du classique face à l’Étoile du Sahel se poursuivent",
       "summary": "",
       "body": "Après avoir accordé une journée de repos à l’ensemble de son effectif hier, dimanche, l’entraîneur du Club Africain, Maher Kanzari, retrouvera ses joueurs ce lundi soir à l’occasion de la reprise des entraînements.\n\nLes préparatifs se poursuivront demain, mardi, avec l’entrée du groupe en stage fermé dans la ville de Hammamet. Ce rassemblement permettra au staff technique de peaufiner les derniers réglages et de préparer les différentes options tactiques avant le prochain rendez-vous.\n\nLes Clubistes auront ainsi l’occasion de mettre les dernières touches à leur préparation avant d’affronter l’Étoile Sportive du Sahel, mercredi, dans le cadre du très attendu classique du championnat. Une rencontre importante pour les Rouge et Blanc, qui chercheront à aborder cette échéance dans les meilleures dispositions.",
@@ -2747,7 +2387,7 @@
       "thumbnail": "",
       "images": [],
       "videos": [],
-      "publishedAt": "2026-12-07T11:13:35.0000000Z",
+      "publishedAt": "2026-12-07T15:08:07.0000000Z",
       "lang": "fr",
       "topic": "ligue1",
       "isVideo": false,
@@ -2756,12 +2396,12 @@
       "sourceNameAr": "لا بريس التونسية",
       "sourceDomain": "lapresse.tn",
       "sourceCategory": "tunisian_press",
-      "score": 84,
+      "score": 76,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 84,
-        "corroborationBonus": 12,
+        "corroborationBonus": 4,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -2788,7 +2428,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -2858,7 +2498,7 @@
     },
     {
       "id": "4357d02c9236",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Ligue des champions : Le Club Africain relance sa campagne",
       "summary": "",
       "body": "<!-- wp:paragraph -->\n\n<p><strong>Longtemps mis sous pression par les Tanzaniens, le Club Africain a arraché une victoire précieuse (1-0), samedi à Radès, grâce à un penalty de Ghaith Zaalouni. Un succès qui permet aux Clubistes de rejoindre provisoirement le MC Alger au classement du groupe B.</strong></p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Le Club Africain a décroché sa première victoire dans la phase de groupes de la Ligue des champions africaine en venant à bout de Young Africans (1-0), samedi 5 décembre, au stade Hamadi Agrebi de Radès. Un résultat important pour les hommes de Maher Kanzari, qui ont dû s'employer pour préserver leur avantage face à une formation tanzanienne particulièrement dangereuse.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>La première période a été globalement à l'avantage des visiteurs. Plus entreprenants, les joueurs de Young Africans ont multiplié les offensives et se sont procuré plusieurs situations intéressantes, sans toutefois parvenir à tromper la vigilance du gardien clubiste Chamekh.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>En face, le Club Africain a éprouvé des difficultés à construire ses offensives. Les tentatives de Ghaith Zaalouni et de Kanté n'ont pas véritablement inquiété la défense adverse. Les deux équipes ont regagné les vestiaires sur un score nul et vierge.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"anchor\":\"h-le-poteau-sauve-les-clubistes-a-deux-reprises\"} -->\n\n<h2 id=\"h-le-poteau-sauve-les-clubistes-a-deux-reprises\" class=\"wp-block-heading\">Le poteau sauve les Clubistes à deux reprises</h2>\n\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n\n<p>Au retour de la pause, les Tanzaniens ont poursuivi sur le même rythme et ont frôlé l'ouverture du score à deux reprises. Le montant des cages clubistes s'est interposé aux 50e et 63e minutes, évitant au représentant tunisien de se retrouver en difficulté.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Young Africans a également manqué une occasion sur une tête qui n'a pas trouvé le cadre à la 56e minute. À ce moment de la rencontre, les visiteurs semblaient avoir les arguments pour faire basculer le match.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Mais le scénario a changé à la suite d'une intervention de la VAR. Après examen d'une main dans la surface tanzanienne, l'arbitre a désigné le point de penalty en faveur du Club Africain.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Ghaith Zaalouni s'est présenté devant le ballon et a transformé la sanction, donnant l'avantage aux siens à la 72e minute (1-0).</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"anchor\":\"h-une-victoire-a-preserver-jusqu-au-bout\"} -->\n\n<h2 id=\"h-une-victoire-a-preserver-jusqu-au-bout\" class=\"wp-block-heading\">Une victoire à préserver jusqu'au bout</h2>\n\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n\n<p>Mené au score, Young Africans a tenté de réagir et de revenir dans la partie. Les Tanzaniens ont notamment obtenu une nouvelle situation dangereuse à la 81e minute, sans parvenir à concrétiser.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>La fin de rencontre a également été marquée par l'expulsion du gardien de Young Africans, Djigui Diarra, dans le temps additionnel (90e+6).</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Malgré les difficultés rencontrées durant une bonne partie du match, le Club Africain a conservé son avantage jusqu'au coup de sifflet final. Trois points précieux qui lui permettent de rester dans la course à la qualification.</p>\n\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n\n<p>Au classement du groupe B, le Zamalek occupe la première place avec six points. Le Club Africain rejoint le MC Alger avec trois points, tandis que Young Africans ferme la marche sans la moindre unité.</p>\n\n<!-- /wp:paragraph -->\n\n<blockquote class=\"wp-block-quote\"><!-- wp:quote -->\n\n<blockquote class=\"wp-block-quote\"><!-- wp:paragraph -->\n\n<p><strong>Lire aussi :</strong></p>\n\n<!-- /wp:paragraph -->\n\n<ul class=\"wp-block-list\"><!-- wp:list-item {\"fontSize\":\"medium\"} -->\n\n<li class=\"has-medium-font-size\"><a href=\"https://www.webdo.tn/fr/actualite/sport/club-africain-young-africans-kanzari-reclame-un-sans-faute-a-domicile/408173/\">Club Africain – Young Africans : Kanzari réclame un sans-faute à domicile</a></li>\n\n<!-- /wp:list-item --></ul>\n\n<!-- /wp:list --></blockquote>\n\n<!-- /wp:quote --></blockquote>",
@@ -2878,7 +2518,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 8,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -2908,7 +2548,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 10,
+      "corroborationCount": 8,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -2938,7 +2578,7 @@
       "sourceCategory": "official",
       "score": 90,
       "verification": "official",
-      "corroborationCount": 10,
+      "corroborationCount": 8,
       "scoreBreakdown": {
         "baseScore": 90,
         "corroborationBonus": 12,
@@ -2998,7 +2638,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3026,12 +2666,12 @@
       "sourceNameAr": "وين وين / كووورة",
       "sourceDomain": "winwin.com",
       "sourceCategory": "international",
-      "score": 85,
+      "score": 81,
       "verification": "verified",
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 85,
-        "corroborationBonus": 12,
+        "corroborationBonus": 8,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3088,7 +2728,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 10,
+      "corroborationCount": 8,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -3118,7 +2758,7 @@
       "sourceCategory": "official",
       "score": 90,
       "verification": "official",
-      "corroborationCount": 10,
+      "corroborationCount": 8,
       "scoreBreakdown": {
         "baseScore": 90,
         "corroborationBonus": 12,
@@ -3176,12 +2816,12 @@
       "sourceNameAr": "اليوم السابع",
       "sourceDomain": "news.google.com",
       "sourceCategory": "tunisian_press",
-      "score": 74,
+      "score": 70,
       "verification": "verified",
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "scoreBreakdown": {
         "baseScore": 78,
-        "corroborationBonus": 8,
+        "corroborationBonus": 4,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3208,7 +2848,7 @@
       "sourceCategory": "official",
       "score": 90,
       "verification": "official",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 90,
         "corroborationBonus": 12,
@@ -3238,7 +2878,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3268,7 +2908,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3298,7 +2938,7 @@
       "sourceCategory": "tunisian_press",
       "score": 81,
       "verification": "verified",
-      "corroborationCount": 10,
+      "corroborationCount": 8,
       "scoreBreakdown": {
         "baseScore": 81,
         "corroborationBonus": 12,
@@ -3328,7 +2968,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3358,7 +2998,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 10,
+      "corroborationCount": 8,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3418,7 +3058,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3508,7 +3148,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -3518,7 +3158,7 @@
     },
     {
       "id": "28dad5c0ab2a",
-      "feedId": "gnews_tn_press_fr",
+      "feedId": "gnews_ca_fr",
       "title": "Club Africain – Young Africans : Kanzari réclame un sans-faute à domicile",
       "summary": "",
       "body": "Crédit : clubafricain.com\n\nA la veille de la réception de Young Africans, samedi à Radès, Maher Kanzari a rappelé l’importance de prendre les trois points après la défaite concédée face au Zamalek. L’entraîneur du Club Africain mise notamment sur l’avantage du terrain et le soutien du public pour relancer son équipe dans la course aux quarts de finale.\n\nLe Club Africain n’a déjà plus beaucoup de marge de manœuvre. Battus par le Zamalek lors de la première journée de la phase de groupes de la Ligue des champions, les Clubistes doivent réagir face à Young Africans, samedi 5 décembre à 17 heures, au stade Hamadi Agrebi de Radès.\n\nLors de la conférence de presse organisée vendredi, Maher Kanzari a insisté sur l’importance de cette deuxième sortie dans le groupe B. Pour le technicien, les trois points sont indispensables afin de préserver les chances de qualification de son équipe pour les quarts de finale.\n\nIl a également fixé une exigence claire pour les rencontres disputées à domicile : le Club Africain devra viser la victoire à chaque fois. Les cinq matches encore au programme seront abordés avec la même détermination, a-t-il assuré, chacun pouvant peser dans le classement final du groupe.\n\nKanzari veut tourner la page du Zamalek\n\nAprès le revers concédé au Caire, l’entraîneur affirme que son groupe a déjà dépassé cette déception. Il assure que l’ambiance reste positive et que les joueurs comme le staff technique sont mobilisés autour de l’objectif de qualification.\n\nKanzari estime que le faux pas initial n’a pas affecté son équipe. Il rappelle aussi que Young Africans a, lui aussi, commencé cette phase de groupes par une défaite. Les deux formations abordent donc ce rendez-vous avec la même nécessité de prendre leurs premiers points.\n\nLe technicien entend surtout exploiter l’avantage du terrain et l’appui des supporters. Il a évoqué le rôle joué par le public clubiste lors des précédentes rencontres continentales à Radès, notamment face à Djoliba et au TP Mazembe, lors des tours préliminaires.\n\nKhadhraoui reste un élément important\n\nInterrogé sur la situation de Hamza Khadhraoui, Kanzari a reconnu que le joueur avait connu une baisse de régime ces derniers temps, qu’il a liée à l’enchaînement des rencontres. Il a toutefois tenu à souligner son influence et son importance au sein de l’effectif, le considérant toujours comme un élément capable de faire la différence.\n\nL’entraîneur a également tenu à relativiser la pression autour de cette confrontation. « Je ne considère pas le match de demain comme celui de la saison, mais simplement comme une rencontre de football importante, ni plus ni moins », a-t-il déclaré.\n\nPrésent à ses côtés lors de la conférence de presse, le Camerounais Ryan Teteguo a partagé le même objectif : obtenir les trois points et offrir une satisfaction aux supporters de Bab Jedid. Ces derniers sont appelés à jouer pleinement leur rôle dans les tribunes du stade de Radès.\n\nKairouan : En vidéo, que devient le gigantesque chantier de l’hôpital Roi Salman ?\n\nVignettes impayées : Comment bénéficier de l’amnistie fiscale ?\n\nAssurances en Tunisie : Les bénéfices bondissent de 26,67% en 2025\n\nTunisie : L’expertise du FBI contre le trafic d’antiquités\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
@@ -3538,7 +3178,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -3568,7 +3208,7 @@
       "sourceCategory": "tunisian_press",
       "score": 84,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 84,
         "corroborationBonus": 12,
@@ -3598,7 +3238,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -3628,7 +3268,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -3658,7 +3298,7 @@
       "sourceCategory": "tunisian_press",
       "score": 76,
       "verification": "verified",
-      "corroborationCount": 8,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 76,
         "corroborationBonus": 12,
@@ -3668,7 +3308,7 @@
     },
     {
       "id": "6c49ba22b539",
-      "feedId": "gnews_ca_fr",
+      "feedId": "gnews_tn_press_fr",
       "title": "Ligue des champions : Le Club Africain dos au mur, l’Espérance en déplacement pour confirmer",
       "summary": "",
       "body": "Battu par le Zamalek lors de la première journée, le Club Africain reçoit Young Africans samedi à Radès avec l’obligation de réagir. L’Espérance, victorieuse de Wiliete SC (3-0), se déplace dimanche en Mauritanie pour tenter de consolider sa première place dans le groupe A.\n\nLa deuxième journée de la phase de groupes de la Ligue des champions africaine met les deux représentants tunisiens face à des enjeux différents. Le Club Africain joue déjà une partie de ses chances de qualification, tandis que l’Espérance de Tunis cherchera à confirmer son bon départ sur le terrain du FC Nouadhibou.\n\nLe Club Africain doit retrouver le chemin des filets\n\nLe Club Africain accueille Young Africans, samedi 5 décembre à 17 heures, au stade Hamadi-Agrebi de Radès. Après sa défaite face au Zamalek (0-1), au Caire, lors de la journée inaugurale, le club de Bab Jedid ne peut se permettre un nouveau faux pas s’il veut rester dans la course aux quarts de finale.\n\nLa situation est d’autant plus délicate que les Tanzaniens arrivent eux aussi après une défaite, concédée à domicile face au MC Alger sur le même score. Les deux équipes sont donc à la recherche de leurs premiers points dans le groupe B, dominé pour l’instant par le Zamalek et le MC Alger, qui comptent chacun trois unités.\n\nLes Clubistes devront surtout corriger leurs difficultés offensives. Ils restent sur trois rencontres sans avoir inscrit le moindre but : deux matches de championnat conclus sur un score vierge face au PS Sakiet Eddaier et à l’Espérance, puis la défaite contre le Zamalek.\n\nLe staff de Maher Kanzari devrait ainsi chercher davantage de solutions dans le secteur offensif. Sadok Kaddida est notamment pressenti pour occuper la pointe de l’attaque, avec Hamza Khadhraoui et le Congolais Philippe Kinzumbi susceptibles de compléter le dispositif.\n\nFace à une équipe de Young Africans qui cherchera également à se relancer, le Club Africain pourra compter sur le soutien du public de Radès.\n\nL’Espérance veut enchaîner à Nouakchott\n\nDans le groupe A, l’Espérance abordera son déplacement en Mauritanie avec davantage de sérénité. Les Sang et Or ont parfaitement lancé leur campagne en dominant Wiliete SC (3-0), grâce notamment à une prestation offensive convaincante.\n\nDimanche 6 décembre à 20 heures, les hommes de Pablo Franco affronteront le FC Nouadhibou, qui a obtenu un match nul vierge sur le terrain du Petro Atlético lors de la première journée. Une victoire permettrait aux Espérantistes de conforter leur position de leader et de prendre une option intéressante dans la course à la qualification.\n\nLe déplacement ne s’annonce cependant pas sans difficulté. Le club mauritanien pourra s’appuyer sur ses qualités athlétiques et sa capacité à exploiter les espaces en contre-attaque. L’Espérance devra donc éviter tout relâchement et faire preuve de la même maîtrise que lors de son premier match.\n\nKairouan : En vidéo, que devient le gigantesque chantier de l’hôpital Roi Salman ?\n\nVignettes impayées : Comment bénéficier de l’amnistie fiscale ?\n\nAssurances en Tunisie : Les bénéfices bondissent de 26,67% en 2025\n\nTunisie : L’expertise du FBI contre le trafic d’antiquités\n\nVotre journal électronique de Tunis. Suivez toute l’actualité en Tunisie en temps réel : politique, société, culture, économie et plus encore. Webdo, une source fiable et indépendante au cœur de l’info. Webdo.tn est édité par la société YNJ SARL – RNE : 1209226C – Tunisie.",
@@ -3688,7 +3328,7 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 8,
+      "corroborationCount": 6,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
@@ -3718,7 +3358,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 9,
+      "corroborationCount": 7,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -3866,12 +3506,12 @@
       "sourceNameAr": "ويبدو تونس",
       "sourceDomain": "webdo.tn",
       "sourceCategory": "tunisian_press",
-      "score": 83,
+      "score": 79,
       "verification": "verified",
-      "corroborationCount": 4,
+      "corroborationCount": 2,
       "scoreBreakdown": {
         "baseScore": 83,
-        "corroborationBonus": 12,
+        "corroborationBonus": 8,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -3907,6 +3547,36 @@
       }
     },
     {
+      "id": "5a010cd032d4",
+      "feedId": "gnews_ca_fr",
+      "title": "Ligue des champions : le Club Africain chute d’entrée face au Zamalek",
+      "summary": "",
+      "body": "Le Club Africain a manqué son entrée dans la phase de groupes de la Ligue des champions d’Afrique. Ce samedi 28 novembre, au stade international du Caire, les Clubistes se sont inclinés d’une courte défaite face au Zamalek (1-0), lors de la première journée du groupe B. La rencontre était dirigée par le Marocain Jalal Jayed.\n\nLes Égyptiens ont fait la différence très tôt. Dès la 5e minute, Chico Banza a ouvert le score, bien placé au second poteau, après une première parade de Mouhib Chamekh. Ce but allait rester le seul de la rencontre.\n\nLes Clubistes, dont la prestation a été très mitigée, n’ont pas réussi à revenir au score. Seul point positif : le gardien Mouhib Chamekh, auteur de plusieurs interventions décisives, a limité la casse.\n\nclub africain ligue des champions Réalités Online Zamalek Partager Facebook Twitter Pinterest Whatsapp Lire aussi Brahim Bouderbala reçoit Taïeb Zahar, président de la FTDJ: la...\n\nJournées de l’entreprise : Habib Karaouli alerte sur le coût...\n\nModernisation de l’administration : Emna Kharouf pointe quatre freins majeurs...\n\nPlanification : Samir Abdelhafidh défend une démarche « ascendante »\n\nCAN 2027 : trois pays organiseront chacun une cérémonie d’ouverture\n\nNabil Maâloul dément les informations sur son éventuel limogeage du...\n\nJournées de l’entreprise 2026 : Ségolène Royal plaide pour une...\n\nJournées de l’Entreprise : Sarra Zaâfrani Zenzri sonne l’heure de...\n\nTunisie-Danemark : le roi Frédéric X achève sa visite d’État",
+      "url": "https://realites.com.tn/fr/ligue-des-champions-le-club-africain-chute-dentree-face-au-zamalek/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY1R1MlRjUDgwWlBxOGNTVVh5MFdjOUNWZ1oxT295dkNKaVhqMmp5M2hMV1F0UkNhR3FuOWkyM19VOTgxcTF4aTZGTFdZZFV3a3MtWmtJaXoyOUVNMzZxXzgyMlNYY0c5NjNxUFRFNFdkcnMzM0M3azBaTUpybmlGODJNYnp1Z0VzNXo5a3NQU1FBUTNZaU9ONm13?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-28T18:41:31.0000000Z",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "realites",
+      "sourceName": "Réalités Online",
+      "sourceNameAr": "حقائق أونلاين",
+      "sourceDomain": "realites.com.tn",
+      "sourceCategory": "tunisian_press",
+      "score": 83,
+      "verification": "verified",
+      "corroborationCount": 3,
+      "scoreBreakdown": {
+        "baseScore": 83,
+        "corroborationBonus": 12,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "6991ff8c741a",
       "feedId": "gnews_ca_fr",
       "title": "Zamalek vs Club Africain : Sur quelle chaîne regarder le match en direct et live streaming ?",
@@ -3937,6 +3607,36 @@
       }
     },
     {
+      "id": "045cf1e20259",
+      "feedId": "gnews_ca_ar",
+      "title": "كيفية مشاهدة البث المباشر لمباراة الإفريقي والزمالك",
+      "summary": "",
+      "body": "تتجه أنظار جماهير كرة القدم التونسية والمصرية، اليوم السبت 28 نوفمبر 2026، إلى ملعب القاهرة الدولي، الذي يحتضن المواجهة المرتقبة بين النادي الإفريقي ومضيفه الزمالك ، ضمن منافسات الجولة الأولى من دور المجموعات لبطولة دوري أبطال أفريقيا موسم 2026-2027.\n\nوتحظى مباراة الإفريقي والزمالك باهتمام جماهيري كبير، بالنظر إلى قيمة الفريقين وتاريخهما في المسابقات الأفريقية، ورغبة كل منهما في تحقيق بداية إيجابية خلال مشواره في المجموعة الثانية.\n\nومع اقتراب موعد المواجهة، يبحث المشجعون عن كيفية مشاهدة مباراة الإفريقي والزمالك بث مباشر، والقنوات الناقلة للقاء، إضافة إلى تردد القناة التي ستتولى نقل المباراة عبر الأقمار الصناعية.\n\nما القنوات الناقلة لمباراة الإفريقي والزمالك اليوم؟\n\nتُنقل مباراة النادي الإفريقي والزمالك مباشرة عبر شبكة قنوات beIN SPORTS القطرية، المالكة لحقوق بث منافسات دوري أبطال أفريقيا في منطقة الشرق الأوسط وشمال أفريقيا.\n\nوستكون قناة beIN SPORTS 2 HD الناقلة للمواجهة المرتقبة، مع توفير إمكانية المشاهدة عبر المنصات الرقمية التابعة للشبكة، وعلى رأسها TOD وbeIN CONNECT، للمشتركين في الخدمات المعنية.\n\nكما يمكن للجماهير الموجودة داخل مصر متابعة المباراة عبر البث الأرضي لقناة (أون تايم سبورتس) الأرضية، وفق الترددات الأرضية المتاحة داخل الأراضي المصرية.\n\nتردد قناة beIN SPORTS 2 HD الناقلة لمباراة الإفريقي والزمالك\n\nيمكن للجماهير الراغبة في مشاهدة مباراة الإفريقي والزمالك عبر شاشة التلفزيون استقبال قناة beIN SPORTS 2 HD من خلال بيانات التردد التالية:\n\nتردد قناة beIN SPORTS 2 HD على نايل سات (يوتلسات 8 غرب)\n\n• القمر الصناعي: نايل سات/يوتلسات 8 غرب. • التردد: 11013. • الاستقطاب: أفقي (H). • معدل الترميز: 27500. • معامل تصحيح الخطأ: 2/3. • نظام البث: DVB-S2.\n\nتردد قناة beIN SPORTS 2 HD على سهيل سات:\n\n• القمر الصناعي: سهيل سات (Es’hail-2). • التردد: 10810. • الاستقطاب: أفقي (H). • معدل الترميز: 27500. • معامل تصحيح الخطأ: 2/3. • نظام البث: DVB-S2.\n\nملاحظة: القناة مشفرة وتتطلب اشتراكًا فعالًا في باقة beIN SPORTS، كما ينبغي التأكد من توافق جهاز الاستقبال مع نظام البث HD.\n\nكيفية مشاهدة مباراة الإفريقي والزمالك بث مباشر عبر الإنترنت؟\n\nيمكن متابعة مباراة الإفريقي والزمالك بث مباشر عبر الإنترنت من خلال المنصات الرقمية الرسمية لشبكة beIN SPORTS، وذلك باستخدام خدمة TOD أو beIN CONNECT، وفق الاشتراك المتاح والمنطقة الجغرافية.\n\nوتتيح هذه الخدمات مشاهدة المواجهة عبر الهواتف الذكية والأجهزة اللوحية والحواسيب والشاشات الذكية، مع ضرورة توفر اتصال جيد بالإنترنت واشتراك يسمح بمشاهدة المباراة.\n\nموعد مباراة الإفريقي والزمالك في دوري أبطال أفريقيا\n\nيحل النادي الإفريقي ضيفًا على الزمالك المصري، اليوم السبت 28 نوفمبر 2026، على أرضية ملعب القاهرة الدولي، لحساب الجولة الأولى من منافسات المجموعة الثانية في دور المجموعات من دوري أبطال أفريقيا.\n\nوفيما يلي توقيت انطلاق المباراة :\n\n• التاريخ: السبت 28 نوفمبر 2026. • الملعب: استاد القاهرة الدولي. • توقيت تونس: الساعة 17:00. • توقيت مصر: الساعة 18:00. • توقيت السعودية: الساعة 19:00. • القناة الناقلة: beIN SPORTS 2 HD.\n\nمجموعة الإفريقي والزمالك في دوري أبطال أفريقيا\n\nيخوض النادي الإفريقي منافسات دور المجموعات ضمن المجموعة الثانية، التي تضم إلى جانبه الزمالك المصري ومولودية الجزائر ويانغ أفريكانز التنزاني.\n\nوتكتسب مواجهة الافتتاح أهمية خاصة للفريق التونسي، الذي يسعى إلى العودة بنتيجة إيجابية من القاهرة، قبل مواصلة مشواره في المجموعة ومنافسة بقية الفرق على إحدى بطاقتي التأهل إلى الدور المقبل.\n\nوبالنسبة إلى جماهير الفريقين، تمثل هذه المواجهة واحدة من أبرز مباريات الجولة الافتتاحية، في ظل التاريخ القاري الكبير للنادي الإفريقي والزمالك، وما ينتظر أن تشهده من تنافس على النقاط الثلاث.",
+      "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%AB-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%88%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxObEVUbmpZNEJxc2RVTWprN1Q1czU3SVJWV25jWVctZTdLZkMwX3lSQkxqSGVwRVF5bDM3VlZKUGdxUE91MVVwLWZjSVl0cTNTOE5kUldVYkZjR0lNVkM5ZDdERlFhd3l6SVRRaG9STDdxbW5IVlBwZnhWMm5tZzZDbTBJWndnc0k1LXc5TFhiM0xJMjZGNHF4QkRubG1pYjR2d3VzZE43Wl9xNmtna21jam1LNUZUTXB5dE56b0c2a0tXTjR4akxiSjl5QnBjSTdGREIzVjdOa1QzWE1qV1NqbUlwaXR4Z3BYWm96ZEpxd2tOY2VYQ0ZEQ3Q4OGJqMnJUWXhVM2dwRW92aXdpUW4xODFlb1NTT1ZPRFI1amJMaVJ4dGtKd0pnOW9DWmNTcjdmWWc0akNkTlhMTXA4NGRfQmwyd2dLcHRrZUM0RlFqcG5QU1RjWGkyQWdKanZibEZiZEJqbkhtcF9NcUVYelU0ZlBVZEZrV3EwVDV0ZVlwTlBhU1ZlaVRWRm11NGowZ0Nya2UtaDdoVzhoWEFjQXIxRTJlQXpsY2lpbnYyYnh3M29Ja2JLSTZHQXNoZE1rbHlVZElabVFCVjFrNV9lMUxMTm80RU43M2tCZXhtcmdka2Y5UFJB?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-28T12:34:44.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 73,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
       "id": "4fabc140de95",
       "feedId": "gnews_ca_fr",
       "title": "Résultat Zamalek - Club Africain (1-0) la 1re journée de Ligue des Champions de la CAF 2026/2027 28/11",
@@ -3958,7 +3658,7 @@
       "sourceCategory": "tunisian_press",
       "score": 78,
       "verification": "verified",
-      "corroborationCount": 4,
+      "corroborationCount": 3,
       "scoreBreakdown": {
         "baseScore": 78,
         "corroborationBonus": 12,
@@ -3992,6 +3692,36 @@
       "scoreBreakdown": {
         "baseScore": 85,
         "corroborationBonus": 4,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "3e2c56c3d49c",
+      "feedId": "gnews_ca_ar",
+      "title": "مباراة الزمالك تفضح نقطة ضعف كبيرة في النادي الإفريقي",
+      "summary": "",
+      "body": "لم تكن خسارة النادي الإفريقي أمام الزمالك بهدف دون رد في القاهرة مجرد تعثر جديد في بداية المشوار القاري، بل كشفت عن مشكلة هجومية بات من الصعب تجاهلها، تتعلق أساسًا بغياب الفاعلية في قلب الهجوم، وعدم قدرة المهاجمين على استغلال الفرص وتهديد مرمى المنافسين بالشكل المطلوب.\n\nفالفريق الذي دخل المواجهة بطموحات كبيرة، وجد نفسه عاجزًا عن ترجمة محاولاته إلى أهداف، في مشهد أعاد إلى الواجهة التساؤلات بشأن الخيارات الهجومية التي وضعها المدرب ماهر الكنزاري، ومدى قدرة العناصر الموجودة على تقديم الحلول في المباريات الكبرى.\n\nأرقام الزمالك تكشف الخلل\n\nتكفي العودة إلى الإحصائيات المسجلة في مواجهة الزمالك لفهم حجم المشكلة التي يعاني منها الإفريقي هجوميًا.\n\nفبحسب أرقام موقع \"إنستاكورة\"، اكتفى فريق باب الجديد بخمس تسديدات طوال المباراة، مقابل 14 تسديدة للفريق المصري، كما بلغت نسبة الاستحواذ 38% مقابل 62% للزمالك.\n\nوالأكثر دلالة أن الإفريقي لم يسجل أي هدف، رغم نجاحه في الوصول إلى المرمى بثلاث تسديدات على الإطار، مقابل ست للزمالك.\n\nلكن الرقم الأكثر إثارة للاهتمام يتعلق بمناطق التسديد؛ إذ جاءت محاولة واحدة فقط للإفريقي من داخل منطقة الجزاء، مقابل أربع تسديدات من خارجها، وهو مؤشر على الصعوبات التي واجهها الفريق في الوصول إلى المناطق الخطرة وصنع فرص حقيقية أمام مرمى المنافس.\n\nكما حصل الإفريقي على ست ركنيات مقابل ثلاث للزمالك، لكنه لم ينجح في تحويل هذا التفوق في الكرات الثابتة إلى أهداف.\n\nنكينغ.. 59 دقيقة دون تسديدة\n\nمن بين الأسماء التي تستحق التوقف عندها المهاجم الكاميروني تاديوس نكينغ فوماكوانغ ، الذي انتظر منه الإفريقي تقديم الإضافة المطلوبة في الخط الأمامي، والمساهمة في حل مشكلة غياب المهاجم القادر على إنهاء الهجمات.\n\nلكن أرقام مشاركته أمام الزمالك لم تكن مقنعة؛ إذ خاض 59 دقيقة، دون تسجيل أي هدف أو تقديم تمريرة حاسمة، والأهم أنه لم يسدد أي كرة على المرمى، وفق إحصائيات المباراة.\n\nوحصل اللاعب على تقييم 6.5، وهو رقم يعكس مشاركة لم تترك أثرًا هجوميًا واضحًا في مواجهة احتاج خلالها الإفريقي إلى مهاجم قادر على الاحتفاظ بالكرة، والتحرك داخل منطقة الجزاء، واستغلال أنصاف الفرص.\n\nولا يعني ذلك تحميل اللاعب وحده مسؤولية الخسارة، لكن التعاقد مع مهاجم أجنبي، وتحديدًا في مركز قلب الهجوم، يفرض انتظار مردود أكثر تأثيرًا، خصوصًا عندما يتعلق الأمر بالمباريات القارية.\n\nمشكلة تتجاوز مواجهة الزمالك\n\nعند العودة إلى نتائج الإفريقي الأخيرة، تظهر مؤشرات إضافية على الصعوبات التي يواجهها الفريق في الجانب الهجومي.\n\nففي آخر خمس مباريات، بما فيها مواجهة الزمالك، جاءت النتائج على النحو التالي:\n\nوتكشف هذه النتائج أن الإفريقي لم يسجل في ثلاث مباريات من أصل خمس، بينها مواجهتان متتاليتان أمام الترجي والتقدم الرياضي، قبل أن تتواصل المشكلة في القاهرة أمام الزمالك.\n\nوباحتساب هذه المباريات، سجل الفريق خمسة أهداف فقط في خمس مواجهات، بمعدل هدف واحد في المباراة، وهو معدل لا يبدو كافيًا لفريق ينافس على الألقاب ويطمح إلى الذهاب بعيدًا في المسابقة القارية.\n\nكما أن تسجيل ثلاثة أهداف في مواجهة البنزرتي لا يلغي بقية المؤشرات، خاصة أن الفريق عجز عن التسجيل في ثلاث مباريات خلال الفترة نفسها.\n\nالكنزاري أمام ضرورة إيجاد الحل\n\nتضع هذه المعطيات ماهر الكنزاري أمام ملف يحتاج إلى معالجة عاجلة، خصوصًا أن المشكلة لا تتعلق فقط بأسماء المهاجمين، بل أيضًا بطريقة بناء الهجمات، والتحركات داخل منطقة الجزاء، ومدى قدرة لاعبي الوسط والأجنحة على صناعة الفرص الواضحة.\n\nففي مواجهة الزمالك، لم يكن الإفريقي بحاجة إلى الاستحواذ على الكرة بقدر حاجته إلى الوصول المنظم إلى مناطق المنافس، وتوفير الإمدادات الهجومية اللازمة للمهاجمين.\n\nومن المنتظر أن تزداد المنافسة على المراكز الهجومية في الفترة المقبلة، خاصة أن نكينغ مطالب بإظهار قدرات أكبر، وإثبات أن اختياره كان إضافة حقيقية للفريق، وليس مجرد حل لمشكلة ظلت قائمة منذ فترة.\n\nالسؤال الذي يفرض نفسه داخل الإفريقي\n\nفي المحصلة، كشفت مباراة الزمالك عن نقطة ضعف لا يمكن تجاوزها بسهولة: النادي الإفريقي يحتاج إلى مهاجم قادر على صناعة الفارق داخل منطقة الجزاء، وليس مجرد لاعب يشغل مركز قلب الهجوم.\n\nوبين مردود نكينغ، وصعوبات كينزومبي والخضراوي في تقديم الحلول الهجومية أمام المنافسين الأقوياء، سيكون على الكنزاري البحث عن صيغة أكثر فاعلية، لأن استمرار العجز عن التسجيل قد يحول المشكلة الهجومية إلى عقبة حقيقية أمام طموحات الفريق هذا الموسم.",
+      "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%AA%D9%81%D8%B6%D8%AD-%D9%86%D9%82%D8%B7%D8%A9-%D8%B6%D8%B9%D9%81-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQd2lNLUVXbnFVY1ladDdCd0VBRFNXR0lVVGc0VXVQbGItWjdOWXpERGtmMTYxOGljdmtzaGhrMkRMTW9pWlMzNjZpZzl5aFY4MDF6YlI0cDdOeVRCd1BfcjVxVmowdlRPX1Q0SjR0V1gtc1hXMHRRN092bzBQY255Y29LNEFsbWdLbTVRdGdmbFlrYUl6T0ZMNUlGRGlGZXFvdnh1ZTdHbGN6NFhZVGZmLTJCZ1dQd1lValFyNjhwcDJCNU9ZdTFiY0FSU3FTZk5hMmpOeDVKZ0RRZndBUks0U3h3UmhSa25EN1NYenVmVExJeU45WmRIMHJOXzhzRTdvSTEyT3N6VGxfeDlZVXF5LV9XSWpHV3l5cUNLYXJ0Q1VLTWc4TUNlZU5aVzFKdE5BdVdMSmQ1UktOenZMOXJQLTF3Qmh4YUV6akZNMkpJS0JQMVJpUjFsQ2NaTHlXbkRjUThwOGhkVlZLOGU0UTFRQndiTDl5SnE0S1hLZlJuRGxYYUcwM0lrbG5ySXdoNzdDMG5iMWtFTEdHMUxneVpjV0hNanp5dkNtMTZTX09hWmJGek1YTkNQbnFiand0ODJuakdnZk1kRC1CLXA2LXFWY1NfSmRzV3FtWEpudll0M19DWTdoelJR?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-28T08:00:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "winwin",
+      "sourceName": "Winwin / Kooora",
+      "sourceNameAr": "وين وين / كووورة",
+      "sourceDomain": "winwin.com",
+      "sourceCategory": "international",
+      "score": 73,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
@@ -4057,13 +3787,13 @@
       }
     },
     {
-      "id": "6daba867c832",
+      "id": "249b61bc0f6d",
       "feedId": "gnews_ca_ar",
-      "title": "قناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا",
+      "title": "9 غيابات تضرب الزمالك أمام النادي الإفريقي في دوري أبطال أفريقيا",
       "summary": "",
-      "body": "كتب : محمد عبد السلام\n\nمعتمد حمال مع لاعبي الزمالك\n\nالاتحاد القطري يعلن رحيل لوبيتيجي عن تدريب المنتخب\n\nندبة لا تنسى وأزمة فيرجسون.. قصة كارلوس تيفيز من حي الأباتشي إلى قمة البريميرليج\n\n\"موقف عبد الكريم\".. فليك يعلن قائمة برشلونة لمواجهة مالاجا بالدوري\n\n\"من الصحافة إلى عالم الرياضة\".. حكاية ليلى بيريرا رئيسة نادي بالميراس البرازيلي\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nتتجه أنظار جماهير الزمالك إلى استاد القاهرة الدولي، مساء اليوم السبت، لمتابعة مواجهة الزمالك أمام النادي الأفريقي، في افتتاح مشوار الفريقين بدور المجموعات من بطولة دوري أبطال أفريقيا موسم 2026-2027.\n\nوأسفرت قرعة دور المجموعات عن وقوع الزمالك في المجموعة الثانية، التي تضم إلى جانبه أندية، النادي الإفريقي ومولودية الجزائر ويانج أفريكانز التنزاني.\n\nويدخل الزمالك المواجهة بقيادة مدربه معتمد جمال، بحثًا عن تحقيق الفوز وحصد أول ثلاث نقاط في مشواره بالمجموعة، مستفيدًا من خوض اللقاء على ملعبه ووسط جماهيره.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي\n\nويمكن لعشاق القلعة البيضاء داخل مصر متابعة مباراة الزمالك والنادي الإفريقي مجانًا عبر البث الأرضي لقناة \"أون سبورت\"، التي تتيح للجماهير مشاهدة اللقاء دون الحاجة إلى اشتراك.\n\nكما ستنقل المباراة عبر قناة beIN Sports HD 2.\n\nموعد مباراة منتخب مصر وكولومبيا في دور الـ32 بكأس العالم للناشئين\n\nالزمالك وبيراميدز على موعد أفريقي.. أبرز مواعيد مباريات اليوم السبت 28 نوفمبر\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
-      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085690/%D9%82%D9%86%D8%A7%D8%A9-%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%86%D9%82%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPVEFOQVBUTVdRNE5fTW5ONV82RmJTVHZlUlRLNFZfbHNET25vQUlpUGkzRE5HNmdLbmZDdlp6cFBrcmpGSlZuUFFQbE1ZWHJUbmJnQzRCYy1CcnhWNXVEX0VkZmhyTWxLSlFEbUpLUVRiN0J6TUJPTmRoZVdJNmFUNS0yTThwQ3R5dWxKb1VJa3k2R0QxTDRmTzdiSldYNm1uS0RjM2VNYmZUcGIwVUtwMHR0My02cnpfODh3Zm5CYUVTQnZ5TGJKV251Q2tWbm8tYktuWjBIMzFTRktFTDlLTFpnbnZsUEFVSEllRW9HaFhBT0RzRzJzcDc0WENVWjBnNzZwemlBY0tvM0VvaHFVSTdza2lPMjZfcjhQaUZSb09Fa240dzc0Y0pjUDJVVjBFOWpDSWdLaFNkbm4xQjQ3bXFJN3NCNjhMdUlMbWk5d1hvTGxWUHdCZnM5dzUzSFBJQ2FYUHo2NVVtU0tCUVNqV1FQc1ZYVFlTYjRpZmRCZVVrcFlDNXI3YmQwdTctMGNLcGkzYzZDbEl3ak14bF9tSVVfZDFEbkt1U2pNeGdla2hDREpLXzNlZm83NDNfbWRDTzg1YkowWE81dGNlejRrbFNHTDFVYXNDcXJwSk1FWWN0WkZIOTVxT0pvaDdHbE5QNnUtNThHSWFBVm9jMzAxVGpNcGFOeFJnclkta0tleXpOVmtnUGh2VkhDeXRQWnY2UmJrNkttMnN3al9DX3JnZm1lRDU3NEZZLU1oS3dPQllhVVUtWUtENkNiSjE5aHlaLWNZcHl3dzdZVWlHSzVIdWFwQ0ltUWdVQnRDZmtyZktEZ9IB9wRBVV95cUxQQldjTGdOVlJOOXV2SldSREN4bTFnaVRCOUo3dEhabGlROTFHNmV3alExbGxZMFNsVDJ4RWJHXzRVQ0ItTFhKa2IwU0phSFhqVkhnMDQwek5HeU5ocHBTVXl1eHBQMktUemJ4WHJHSk9aeUU5VUY0Ml9BcmRDbDZfX05DM1RnelZ3OTZHcC01ZzhxLVZpMTluS1JINWI5VmR1MkZTWmU5ZmlWb2g1UkNvQWRwSmR1STFUNlBOdmxXYl9tYmF6S21zMUVCZjRNRTNsWGNRRDFaSm1YSjNpWkxoeWV4Z0dreGJwZ0NLZ1BKYW5TM3pYT1NkSmVfR3hGTzAyd0hodkdIM0ZFc0lQcUJnY2swWXpWTzhFTFZxT0c3eGhuTkxKTTlNTUJRUGlwSGJ3dndRS1FWMk5TbWp2UUExRWZ0NVpBdVVVREVWdHFrU2RqeE5KZUdzbkdYWGdKeGhxU0Fna2t0SHBiTzlWZG9rMTBvejU1eTlCR2M3V0VtV3hfcE5GWWMxS1BOQmZjVmNhMjhxTzRwbFMyZFNURllfNHQ3NFV0UmhReEROVE8xbThEQ3ZmSlR6QTJTbDdjVjJWS19VSVJ6cnBrcEVVV3I3bmhPY2pvazVhenRYM29QZEpvUFhmRDdEZ21lc0I1eTJFOGJaNUxab2h3NDhJR2UwcHlrNGplM2tBT251ZDd2VDZOZ0tId0hESnhKSDF3TThteFFwS2VZVkdSQWtyaFpIZG10SnJKcHZBaC1CTGh2aE9jVWFyeWFnUG1CNnZnV2xxWjAtMzY2NHdzZWZNVWRYaEpHODMyRmNTRmxjZnh1a0pEOXJtQnhj?oc=5",
+      "body": "كتب : محمد عبد السلام\n\nالزمالك ومصر للتأمين (6) (1)\n\nالزمالك ومصر للتأمين (2) (1)\n\nالزمالك ومصر للتأمين (3) (1)\n\nالزمالك ومصر للتأمين (4) (1)\n\nالاتحاد القطري يعلن رحيل لوبيتيجي عن تدريب المنتخب\n\nندبة لا تنسى وأزمة فيرجسون.. قصة كارلوس تيفيز من حي الأباتشي إلى قمة البريميرليج\n\n\"موقف عبد الكريم\".. فليك يعلن قائمة برشلونة لمواجهة مالاجا بالدوري\n\n\"من الصحافة إلى عالم الرياضة\".. حكاية ليلى بيريرا رئيسة نادي بالميراس البرازيلي\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nيدخل الفريق الأول لكرة القدم بنادي الزمالك مواجهته أمام النادي الإفريقي، في افتتاح مشواره بدور المجموعات من بطولة دوري أبطال أفريقيا، وسط غيابات عديدة في صفوفه لأسباب مختلفة.\n\nويستضيف استاد القاهرة الدولي مواجهة الزمالك والنادي الإفريقي، مساء اليوم السبت، ضمن منافسات الجولة الأولى من دور المجموعات بالبطولة القارية.\n\nويفتقد الزمالك خدمات 9 لاعبين خلال اللقاء، بواقع 3 لاعبين بسبب الإصابة، و3 آخرين لعدم اكتمال جاهزيتهم، إلى جانب 3 غيابات لأسباب فنية.\n\nوتضم قائمة المصابين محمد السيد ومحمد إبراهيم ومحمد حمد، فيما يغيب مصطفى الزناري وعمرو ناصر وأحمد الجفالي لعدم الجاهزية.\n\nكما خرج من حسابات الجهاز الفني لأسباب فنية كل من محمد صبحي وسيف جعفر وعمر عبد العزيز.\n\nموعد مباراة الزمالك والنادي الإفريقي في دوري أبطال أفريقيا\n\nومن المقرر أن تنطلق مباراة الزمالك والنادي الإفريقي في تمام الساعة السادسة مساء اليوم السبت، على استاد القاهرة الدولي، بحضور 40 ألف مشجع.\n\nمجموعة الزمالك في دوري أبطال أفريقيا\n\nويتواجد الزمالك في المجموعة الثانية من دور المجموعات ببطولة دوري أبطال أفريقيا، إلى جانب أندية النادي الإفريقي ومولودية الجزائر ويانج أفريكانز التنزاني.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا\n\nتشكيل الزمالك المتوقع أمام الإفريقي التونسي في دوري أبطال أفريقيا\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
+      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085739/9-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOeXRGZjM4ZDYwazgtRUkxRU1yMHpfQ0FIbDItdWdoLUhnOVRIVEx1N1ZKZUNIVFBBNVFESVFqVXZqN2JqWk0xa1NYUTY3bnhrOGtTajFFbDNTUHVXQjRZSTkteEdaTVJOeUF6alJDUzlsUTdPRW56WlJRMU9Hc1BRVFNzNHZZeGR4UVlHdUpMcU84b0dBQWRNRU9HZEx0UV9NX2pkdEZMLXczdzJBaDFkVTBfREVucjNVdEE1ZW9UMVlJN1NHUW5vSkVmeUM2cVcwT0NVSnVBNndHb2JIVTlkUmtmTXh3Q0doVnBZMjBZRFlxajVCdEFKb1N6dkgySmNYejJMS0VoTlRZWGgxd2hvNDRvNURUSkdmalJ4aHlUUEJ3Rlh5R0JpY0NPRE9YTGdiT09NVXNSbmc2WV93dnVhQmJFZDZIcXJVNTJGYTloVi1UWEU3NktuOFN1cWRzRWZ6XzZBejZ0N3BKS2FWQ3V5NkV1RGNxTEhBNklhX2hzaURQbWFnOTVTX1hha3J3THVmcDVBMXYtQlJ0aHlhbzVSUWJoZXJNcjNoeThrZDNJUU1rRW5mQjJnNEJ6ejFhbzJxVGpEZWxoUnpBRGdVdGpnRTc4RkJvT2tIV2FoM20wSzFtRGUzNWV3NWV5V1U4MWdYR1RwbFJ2SWhLRXFvMXAyc2tOVkdSTWZyTFdVc2Z2SFN4R1pZdnRmdlIwZEpBbEJQaHZ2WU00bEV2Tm1pZjZmVjNqTHhSOE9XN3E5VWdvYlU4MFHSAcgEQVVfeXFMTnl1WnVSUGNuSkJRTFNra1RIQWlhbjE0TXNhZ2ZMOXhNbnVqaWZrWmt5NGp4UGV4WDBxZTc0X2lyMDZNZUV2dkFYM01nV1U2bkdJMEN3ZFRmSUhtd1NoeUlyQlpUTF9iV081VUw5TllTWWQ4Tk5SYzAzTUhScFhaN1BrMUplbDRFUFRoOGVGWVpyQkZpWUdrNEhPeGpHNGxNMHcyQ2ZTSVNiU2M1bkFCU2NXT1FDOXp2OFE0aWdqTExtWno0UjZNSm0tZ1NJdzlWbnQ0bFZCejFaLU9fTnF5YTVaWWlJdlpSdkd1U1RORm80bGFpaDhPTU1fQ2Fla0dpdGpOeDR3NU5qRXJVRG1RQVhmWGx1NDRQbURFZGg0S01CMUx5MHR2R0xBbFBBM1NjMXZkc1otd21SZHNPZC0zZHhCSzNDTkdHVE1jdVI1cTlQUllwLXpPWHUtNjZIcG1oMVBTcWM0cXV1NHZSVnUzNzBMQVBKV2d5dmNlV0lFbW9hMVREbTEwMFU5ZDRTN0JvQVNJWm5rY1UxOHFZcGdZaUhWTlBtQVRvN3FuYkM3ZWsxYy00WkZDTnl1NGNOVlhrMFM5Q3FzekluRzZqQmxONURtR1lzalhRTFZPOHdaa2NGQTNQY3lueG5ENlprRE03ZG84NXBEWnItMmVCcWVCRi1kVFVGOEhCaXFqWThCUjRmc1FMU2ZOWnhpYTlCNWFScWZPYXpQWFRvSUhKYzZ4RS1YUV9JSjNWOHcwLXI1N3RUOTdvVVZyU0U?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -4117,13 +3847,13 @@
       }
     },
     {
-      "id": "249b61bc0f6d",
+      "id": "e3c62b040eb4",
       "feedId": "gnews_ca_ar",
-      "title": "9 غيابات تضرب الزمالك أمام النادي الإفريقي في دوري أبطال أفريقيا",
+      "title": "موعد مباراة الزمالك والنادي الإفريقي بدوري الأبطال والقنوات الناقلة",
       "summary": "",
-      "body": "كتب : محمد عبد السلام\n\nالزمالك ومصر للتأمين (6) (1)\n\nالزمالك ومصر للتأمين (2) (1)\n\nالزمالك ومصر للتأمين (3) (1)\n\nالزمالك ومصر للتأمين (4) (1)\n\nالاتحاد القطري يعلن رحيل لوبيتيجي عن تدريب المنتخب\n\nندبة لا تنسى وأزمة فيرجسون.. قصة كارلوس تيفيز من حي الأباتشي إلى قمة البريميرليج\n\n\"موقف عبد الكريم\".. فليك يعلن قائمة برشلونة لمواجهة مالاجا بالدوري\n\n\"من الصحافة إلى عالم الرياضة\".. حكاية ليلى بيريرا رئيسة نادي بالميراس البرازيلي\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nيدخل الفريق الأول لكرة القدم بنادي الزمالك مواجهته أمام النادي الإفريقي، في افتتاح مشواره بدور المجموعات من بطولة دوري أبطال أفريقيا، وسط غيابات عديدة في صفوفه لأسباب مختلفة.\n\nويستضيف استاد القاهرة الدولي مواجهة الزمالك والنادي الإفريقي، مساء اليوم السبت، ضمن منافسات الجولة الأولى من دور المجموعات بالبطولة القارية.\n\nويفتقد الزمالك خدمات 9 لاعبين خلال اللقاء، بواقع 3 لاعبين بسبب الإصابة، و3 آخرين لعدم اكتمال جاهزيتهم، إلى جانب 3 غيابات لأسباب فنية.\n\nوتضم قائمة المصابين محمد السيد ومحمد إبراهيم ومحمد حمد، فيما يغيب مصطفى الزناري وعمرو ناصر وأحمد الجفالي لعدم الجاهزية.\n\nكما خرج من حسابات الجهاز الفني لأسباب فنية كل من محمد صبحي وسيف جعفر وعمر عبد العزيز.\n\nموعد مباراة الزمالك والنادي الإفريقي في دوري أبطال أفريقيا\n\nومن المقرر أن تنطلق مباراة الزمالك والنادي الإفريقي في تمام الساعة السادسة مساء اليوم السبت، على استاد القاهرة الدولي، بحضور 40 ألف مشجع.\n\nمجموعة الزمالك في دوري أبطال أفريقيا\n\nويتواجد الزمالك في المجموعة الثانية من دور المجموعات ببطولة دوري أبطال أفريقيا، إلى جانب أندية النادي الإفريقي ومولودية الجزائر ويانج أفريكانز التنزاني.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا\n\nتشكيل الزمالك المتوقع أمام الإفريقي التونسي في دوري أبطال أفريقيا\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
-      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085739/9-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOeXRGZjM4ZDYwazgtRUkxRU1yMHpfQ0FIbDItdWdoLUhnOVRIVEx1N1ZKZUNIVFBBNVFESVFqVXZqN2JqWk0xa1NYUTY3bnhrOGtTajFFbDNTUHVXQjRZSTkteEdaTVJOeUF6alJDUzlsUTdPRW56WlJRMU9Hc1BRVFNzNHZZeGR4UVlHdUpMcU84b0dBQWRNRU9HZEx0UV9NX2pkdEZMLXczdzJBaDFkVTBfREVucjNVdEE1ZW9UMVlJN1NHUW5vSkVmeUM2cVcwT0NVSnVBNndHb2JIVTlkUmtmTXh3Q0doVnBZMjBZRFlxajVCdEFKb1N6dkgySmNYejJMS0VoTlRZWGgxd2hvNDRvNURUSkdmalJ4aHlUUEJ3Rlh5R0JpY0NPRE9YTGdiT09NVXNSbmc2WV93dnVhQmJFZDZIcXJVNTJGYTloVi1UWEU3NktuOFN1cWRzRWZ6XzZBejZ0N3BKS2FWQ3V5NkV1RGNxTEhBNklhX2hzaURQbWFnOTVTX1hha3J3THVmcDVBMXYtQlJ0aHlhbzVSUWJoZXJNcjNoeThrZDNJUU1rRW5mQjJnNEJ6ejFhbzJxVGpEZWxoUnpBRGdVdGpnRTc4RkJvT2tIV2FoM20wSzFtRGUzNWV3NWV5V1U4MWdYR1RwbFJ2SWhLRXFvMXAyc2tOVkdSTWZyTFdVc2Z2SFN4R1pZdnRmdlIwZEpBbEJQaHZ2WU00bEV2Tm1pZjZmVjNqTHhSOE9XN3E5VWdvYlU4MFHSAcgEQVVfeXFMTnl1WnVSUGNuSkJRTFNra1RIQWlhbjE0TXNhZ2ZMOXhNbnVqaWZrWmt5NGp4UGV4WDBxZTc0X2lyMDZNZUV2dkFYM01nV1U2bkdJMEN3ZFRmSUhtd1NoeUlyQlpUTF9iV081VUw5TllTWWQ4Tk5SYzAzTUhScFhaN1BrMUplbDRFUFRoOGVGWVpyQkZpWUdrNEhPeGpHNGxNMHcyQ2ZTSVNiU2M1bkFCU2NXT1FDOXp2OFE0aWdqTExtWno0UjZNSm0tZ1NJdzlWbnQ0bFZCejFaLU9fTnF5YTVaWWlJdlpSdkd1U1RORm80bGFpaDhPTU1fQ2Fla0dpdGpOeDR3NU5qRXJVRG1RQVhmWGx1NDRQbURFZGg0S01CMUx5MHR2R0xBbFBBM1NjMXZkc1otd21SZHNPZC0zZHhCSzNDTkdHVE1jdVI1cTlQUllwLXpPWHUtNjZIcG1oMVBTcWM0cXV1NHZSVnUzNzBMQVBKV2d5dmNlV0lFbW9hMVREbTEwMFU5ZDRTN0JvQVNJWm5rY1UxOHFZcGdZaUhWTlBtQVRvN3FuYkM3ZWsxYy00WkZDTnl1NGNOVlhrMFM5Q3FzekluRzZqQmxONURtR1lzalhRTFZPOHdaa2NGQTNQY3lueG5ENlprRE03ZG84NXBEWnItMmVCcWVCRi1kVFVGOEhCaXFqWThCUjRmc1FMU2ZOWnhpYTlCNWFScWZPYXpQWFRvSUhKYzZ4RS1YUV9JSjNWOHcwLXI1N3RUOTdvVVZyU0U?oc=5",
+      "body": "كتب : محمد عبد السلام\n\nالاتحاد القطري يعلن رحيل لوبيتيجي عن تدريب المنتخب\n\nندبة لا تنسى وأزمة فيرجسون.. قصة كارلوس تيفيز من حي الأباتشي إلى قمة البريميرليج\n\n\"موقف عبد الكريم\".. فليك يعلن قائمة برشلونة لمواجهة مالاجا بالدوري\n\n\"من الصحافة إلى عالم الرياضة\".. حكاية ليلى بيريرا رئيسة نادي بالميراس البرازيلي\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nيلاقي نادي الزمالك نظيره النادي الإفريقي، اليوم السبت الموافق 28 نوفمبر، ضمن مواجهات الجولة الأولى من دوري أبطال أفريقيا.\n\nموعد مباراة الزمالك والنادي الأفريقي\n\nومن المقرر أن تنطلق صافرة بداية المباراة في تمام الساعة السادسة مساء، وتقام المباراة على ملعب ستاد القاهرة الدولي.\n\nويدخل نادي الزمالك المباراة وهو في المجموعة الثانية بجانب كلا من الأندية، يانج أفريكانز، النادي الأفريقي، مولودية الجزائر.\n\nالقنوات الناقلة لمباراة الزمالك والنادي الإفريقي\n\nومن المقرر أن تنقل قنوات \"بي إن سبورتس\" القطرية الحاصلة على حقوق بث دوري أبطال أفريقيا، وتذاع المباراة عبر قناة \"بي إن سبورت 2\".\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي ويمكن لعشاق القلعة البيضاء داخل مصر متابعة مباراة الزمالك والنادي الإفريقي مجانًا عبر البث الأرضي لقناة \"أون سبورت\"، التي تتيح للجماهير مشاهدة اللقاء دون الحاجة إلى اشتراك.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا\n\nتشكيل الزمالك المتوقع أمام الإفريقي التونسي في دوري أبطال أفريقيا\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
+      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085710/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxOTzdfdXRLRTFXOG1aY0Z6aUZ6c21RX043S0N4MGRBNG02aVhjZFJjWVExcnlDQXNrYlpfODVJT1lqcm5ZSEh3V0VfdGJLZmZiYU1MTVR2cDVGS2FDN3J4V1N3aGhWc2JTc3dLTHUwT01TN0NyRXNaR25XRmZBdU10OFhFZ1MyLUVUU1IxempMM0MzenF5cURzelgxR3d5cEdSYWFVTW9GRU5nRlNyQW1lVGg3OUx4dDk0M2NNc1pkNkdRTWVISEJuQ0E1Z1RMaTN5Zmo5eWVGcVd0aXFNekk4c25GMVprSlRxOVVFTjMzZENlM0oxejFFLU56bjlJYjZvaXdsNmJzb3dZMDJOUkdBVmVDWDRpeVE0NkNPX29pbG5TRnRpVXJuYi0xaFVvWW05aEZJUDBHbWg1akZQemludmdKZEtDaUNEcklRbW52QU9wU3ZrNEo5SmpIclJubXNubGtROVhmTm82aGFWdFliaG12TDRDaDlYcmRMYmVXZkx2Y3gtNEVLLTRta2FRNl8xM1hBd2xucDRDZERjOW54eGYxMFlzVUxNNVF1MHR1ZXlGUVFVWVNIU2EwUVJHS202NTgxaEdiaVlQMjdOMXNlTlVpSDNoX0ZGSzZxUDJQTHptTHRpRXVrS3hPQ3NHM0E2bWE5NkcwTy03akc3UmdTMkNUcWVQUVdBSGNzVzNEa3ptU2N6d1ktSjBteTVicUdud1pxS1hlQlYtcWtDT0NuOU9iaUxZZkpsSU9ES0NXOTZybUZkYi1VS1JtRENRN0pFU0VKY2xMRnJyVmF4Y09qUXppcVVjbDlZazBNcDBoSmzSAfYEQVVfeXFMUER4RXowWjFNX2IwRERqS2FIZ1VjNThYNUlzSGVVcURjV1MwZnZVMzRuejlyam42SWI5ZXV4UUQ3bnhUakU1MFVzaWFhRkRxZVNFeldkRURqN2RnTmNYU1QtOU9LMFhzQm1vNlc1NWkxc1MydXptOHF6bnk2Q0NtUlZ1WDNQdGl0X0hMQWdNdlJUS0RXUlQwOXRTX0ltMmk2OGJvdGNxakxVc0lZa0VMbkV2TUw5QkpXT0hHY2ZYeGJVNGdWdGxaaHR6cENDU2MzMTJzVnl3MG93Qm1vNXZyOW50RjVZWFNxRHVtREF2SUFyc1k0MV96OXAzUl92X210anRLX0JBWXVpUVNaaWVGWmZkWC0wR216clhfS3Jkdlo5UWxoMDQ5bWY1VTFpREU4cVhuUWloeFNFdHZUWEhDRGlIcmdYRE5wZ1JxeHBjallyaFBYbnRmOW1Id1pidWNRZjJMbUVVWUU3eFFGQ195akV4NDJMSzRwblVxVng3X0ZaaEFJREo0Unl1V1JpZkJOR1NYNGpWZzJFdlNmZWVaZzczaEwxMHpOcmxweUxVVm5TaUN5S1lNWlpyYzhBUWpuc3FJbzZJSFpCbmlQcEh2aHAtUXlKR3Q3V2N0UHR4ajNONVBrMnpOX2tvQzdNcXpjY3h6VTcteFVWdjVVcldabEtvdjhLVmpJYm5xOEZ5a2I2c2lRLUlpSGtIa2hWOUc0aGVFX2RtbXJSQnJxVnhQZ2tvc2Q5bDlFdHZtZ1VNS2dVanU3M1B4djljTGx4QzVPWUFPajgtdTNPLVBMS3NpUDI4MTA3UkhHRmtPLW1nXy0wdWpwT0tn?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -4147,13 +3877,13 @@
       }
     },
     {
-      "id": "e3c62b040eb4",
+      "id": "6daba867c832",
       "feedId": "gnews_ca_ar",
-      "title": "موعد مباراة الزمالك والنادي الإفريقي بدوري الأبطال والقنوات الناقلة",
+      "title": "قناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا",
       "summary": "",
-      "body": "كتب : محمد عبد السلام\n\nالاتحاد القطري يعلن رحيل لوبيتيجي عن تدريب المنتخب\n\nندبة لا تنسى وأزمة فيرجسون.. قصة كارلوس تيفيز من حي الأباتشي إلى قمة البريميرليج\n\n\"موقف عبد الكريم\".. فليك يعلن قائمة برشلونة لمواجهة مالاجا بالدوري\n\n\"من الصحافة إلى عالم الرياضة\".. حكاية ليلى بيريرا رئيسة نادي بالميراس البرازيلي\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nيلاقي نادي الزمالك نظيره النادي الإفريقي، اليوم السبت الموافق 28 نوفمبر، ضمن مواجهات الجولة الأولى من دوري أبطال أفريقيا.\n\nموعد مباراة الزمالك والنادي الأفريقي\n\nومن المقرر أن تنطلق صافرة بداية المباراة في تمام الساعة السادسة مساء، وتقام المباراة على ملعب ستاد القاهرة الدولي.\n\nويدخل نادي الزمالك المباراة وهو في المجموعة الثانية بجانب كلا من الأندية، يانج أفريكانز، النادي الأفريقي، مولودية الجزائر.\n\nالقنوات الناقلة لمباراة الزمالك والنادي الإفريقي\n\nومن المقرر أن تنقل قنوات \"بي إن سبورتس\" القطرية الحاصلة على حقوق بث دوري أبطال أفريقيا، وتذاع المباراة عبر قناة \"بي إن سبورت 2\".\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي ويمكن لعشاق القلعة البيضاء داخل مصر متابعة مباراة الزمالك والنادي الإفريقي مجانًا عبر البث الأرضي لقناة \"أون سبورت\"، التي تتيح للجماهير مشاهدة اللقاء دون الحاجة إلى اشتراك.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي بدوري أبطال أفريقيا\n\nتشكيل الزمالك المتوقع أمام الإفريقي التونسي في دوري أبطال أفريقيا\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
-      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085710/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxOTzdfdXRLRTFXOG1aY0Z6aUZ6c21RX043S0N4MGRBNG02aVhjZFJjWVExcnlDQXNrYlpfODVJT1lqcm5ZSEh3V0VfdGJLZmZiYU1MTVR2cDVGS2FDN3J4V1N3aGhWc2JTc3dLTHUwT01TN0NyRXNaR25XRmZBdU10OFhFZ1MyLUVUU1IxempMM0MzenF5cURzelgxR3d5cEdSYWFVTW9GRU5nRlNyQW1lVGg3OUx4dDk0M2NNc1pkNkdRTWVISEJuQ0E1Z1RMaTN5Zmo5eWVGcVd0aXFNekk4c25GMVprSlRxOVVFTjMzZENlM0oxejFFLU56bjlJYjZvaXdsNmJzb3dZMDJOUkdBVmVDWDRpeVE0NkNPX29pbG5TRnRpVXJuYi0xaFVvWW05aEZJUDBHbWg1akZQemludmdKZEtDaUNEcklRbW52QU9wU3ZrNEo5SmpIclJubXNubGtROVhmTm82aGFWdFliaG12TDRDaDlYcmRMYmVXZkx2Y3gtNEVLLTRta2FRNl8xM1hBd2xucDRDZERjOW54eGYxMFlzVUxNNVF1MHR1ZXlGUVFVWVNIU2EwUVJHS202NTgxaEdiaVlQMjdOMXNlTlVpSDNoX0ZGSzZxUDJQTHptTHRpRXVrS3hPQ3NHM0E2bWE5NkcwTy03akc3UmdTMkNUcWVQUVdBSGNzVzNEa3ptU2N6d1ktSjBteTVicUdud1pxS1hlQlYtcWtDT0NuOU9iaUxZZkpsSU9ES0NXOTZybUZkYi1VS1JtRENRN0pFU0VKY2xMRnJyVmF4Y09qUXppcVVjbDlZazBNcDBoSmzSAfYEQVVfeXFMUER4RXowWjFNX2IwRERqS2FIZ1VjNThYNUlzSGVVcURjV1MwZnZVMzRuejlyam42SWI5ZXV4UUQ3bnhUakU1MFVzaWFhRkRxZVNFeldkRURqN2RnTmNYU1QtOU9LMFhzQm1vNlc1NWkxc1MydXptOHF6bnk2Q0NtUlZ1WDNQdGl0X0hMQWdNdlJUS0RXUlQwOXRTX0ltMmk2OGJvdGNxakxVc0lZa0VMbkV2TUw5QkpXT0hHY2ZYeGJVNGdWdGxaaHR6cENDU2MzMTJzVnl3MG93Qm1vNXZyOW50RjVZWFNxRHVtREF2SUFyc1k0MV96OXAzUl92X210anRLX0JBWXVpUVNaaWVGWmZkWC0wR216clhfS3Jkdlo5UWxoMDQ5bWY1VTFpREU4cVhuUWloeFNFdHZUWEhDRGlIcmdYRE5wZ1JxeHBjallyaFBYbnRmOW1Id1pidWNRZjJMbUVVWUU3eFFGQ195akV4NDJMSzRwblVxVng3X0ZaaEFJREo0Unl1V1JpZkJOR1NYNGpWZzJFdlNmZWVaZzczaEwxMHpOcmxweUxVVm5TaUN5S1lNWlpyYzhBUWpuc3FJbzZJSFpCbmlQcEh2aHAtUXlKR3Q3V2N0UHR4ajNONVBrMnpOX2tvQzdNcXpjY3h6VTcteFVWdjVVcldabEtvdjhLVmpJYm5xOEZ5a2I2c2lRLUlpSGtIa2hWOUc0aGVFX2RtbXJSQnJxVnhQZ2tvc2Q5bDlFdHZtZ1VNS2dVanU3M1B4djljTGx4QzVPWUFPajgtdTNPLVBMS3NpUDI4MTA3UkhHRmtPLW1nXy0wdWpwT0tn?oc=5",
+      "body": "كتب : محمد عبد السلام\n\nمعتمد حمال مع لاعبي الزمالك\n\nالاتحاد القطري يعلن رحيل لوبيتيجي عن تدريب المنتخب\n\nندبة لا تنسى وأزمة فيرجسون.. قصة كارلوس تيفيز من حي الأباتشي إلى قمة البريميرليج\n\n\"موقف عبد الكريم\".. فليك يعلن قائمة برشلونة لمواجهة مالاجا بالدوري\n\n\"من الصحافة إلى عالم الرياضة\".. حكاية ليلى بيريرا رئيسة نادي بالميراس البرازيلي\n\nتشكيل طرابزون المتوقع أمام يابلونك في دوري المؤتمر الأوروبي.. محمد صلاح\n\nتتجه أنظار جماهير الزمالك إلى استاد القاهرة الدولي، مساء اليوم السبت، لمتابعة مواجهة الزمالك أمام النادي الأفريقي، في افتتاح مشوار الفريقين بدور المجموعات من بطولة دوري أبطال أفريقيا موسم 2026-2027.\n\nوأسفرت قرعة دور المجموعات عن وقوع الزمالك في المجموعة الثانية، التي تضم إلى جانبه أندية، النادي الإفريقي ومولودية الجزائر ويانج أفريكانز التنزاني.\n\nويدخل الزمالك المواجهة بقيادة مدربه معتمد جمال، بحثًا عن تحقيق الفوز وحصد أول ثلاث نقاط في مشواره بالمجموعة، مستفيدًا من خوض اللقاء على ملعبه ووسط جماهيره.\n\nقناة مجانية تنقل مباراة الزمالك والنادي الإفريقي\n\nويمكن لعشاق القلعة البيضاء داخل مصر متابعة مباراة الزمالك والنادي الإفريقي مجانًا عبر البث الأرضي لقناة \"أون سبورت\"، التي تتيح للجماهير مشاهدة اللقاء دون الحاجة إلى اشتراك.\n\nكما ستنقل المباراة عبر قناة beIN Sports HD 2.\n\nموعد مباراة منتخب مصر وكولومبيا في دور الـ32 بكأس العالم للناشئين\n\nالزمالك وبيراميدز على موعد أفريقي.. أبرز مواعيد مباريات اليوم السبت 28 نوفمبر\n\nللمشاركة فى استفتاء مصراوي والتصويت للأفضل في دراما رمضان .. اضغط هنا\n\nلمعرفة مواعيد المباريات المحلية والعالمية اضغط هنا\n\nتابع آخر أخبار مصراوي على Google News",
+      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/28/3085690/%D9%82%D9%86%D8%A7%D8%A9-%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%86%D9%82%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPVEFOQVBUTVdRNE5fTW5ONV82RmJTVHZlUlRLNFZfbHNET25vQUlpUGkzRE5HNmdLbmZDdlp6cFBrcmpGSlZuUFFQbE1ZWHJUbmJnQzRCYy1CcnhWNXVEX0VkZmhyTWxLSlFEbUpLUVRiN0J6TUJPTmRoZVdJNmFUNS0yTThwQ3R5dWxKb1VJa3k2R0QxTDRmTzdiSldYNm1uS0RjM2VNYmZUcGIwVUtwMHR0My02cnpfODh3Zm5CYUVTQnZ5TGJKV251Q2tWbm8tYktuWjBIMzFTRktFTDlLTFpnbnZsUEFVSEllRW9HaFhBT0RzRzJzcDc0WENVWjBnNzZwemlBY0tvM0VvaHFVSTdza2lPMjZfcjhQaUZSb09Fa240dzc0Y0pjUDJVVjBFOWpDSWdLaFNkbm4xQjQ3bXFJN3NCNjhMdUlMbWk5d1hvTGxWUHdCZnM5dzUzSFBJQ2FYUHo2NVVtU0tCUVNqV1FQc1ZYVFlTYjRpZmRCZVVrcFlDNXI3YmQwdTctMGNLcGkzYzZDbEl3ak14bF9tSVVfZDFEbkt1U2pNeGdla2hDREpLXzNlZm83NDNfbWRDTzg1YkowWE81dGNlejRrbFNHTDFVYXNDcXJwSk1FWWN0WkZIOTVxT0pvaDdHbE5QNnUtNThHSWFBVm9jMzAxVGpNcGFOeFJnclkta0tleXpOVmtnUGh2VkhDeXRQWnY2UmJrNkttMnN3al9DX3JnZm1lRDU3NEZZLU1oS3dPQllhVVUtWUtENkNiSjE5aHlaLWNZcHl3dzdZVWlHSzVIdWFwQ0ltUWdVQnRDZmtyZktEZ9IB9wRBVV95cUxQQldjTGdOVlJOOXV2SldSREN4bTFnaVRCOUo3dEhabGlROTFHNmV3alExbGxZMFNsVDJ4RWJHXzRVQ0ItTFhKa2IwU0phSFhqVkhnMDQwek5HeU5ocHBTVXl1eHBQMktUemJ4WHJHSk9aeUU5VUY0Ml9BcmRDbDZfX05DM1RnelZ3OTZHcC01ZzhxLVZpMTluS1JINWI5VmR1MkZTWmU5ZmlWb2g1UkNvQWRwSmR1STFUNlBOdmxXYl9tYmF6S21zMUVCZjRNRTNsWGNRRDFaSm1YSjNpWkxoeWV4Z0dreGJwZ0NLZ1BKYW5TM3pYT1NkSmVfR3hGTzAyd0hodkdIM0ZFc0lQcUJnY2swWXpWTzhFTFZxT0c3eGhuTkxKTTlNTUJRUGlwSGJ3dndRS1FWMk5TbWp2UUExRWZ0NVpBdVVVREVWdHFrU2RqeE5KZUdzbkdYWGdKeGhxU0Fna2t0SHBiTzlWZG9rMTBvejU1eTlCR2M3V0VtV3hfcE5GWWMxS1BOQmZjVmNhMjhxTzRwbFMyZFNURllfNHQ3NFV0UmhReEROVE8xbThEQ3ZmSlR6QTJTbDdjVjJWS19VSVJ6cnBrcEVVV3I3bmhPY2pvazVhenRYM29QZEpvUFhmRDdEZ21lc0I1eTJFOGJaNUxab2h3NDhJR2UwcHlrNGplM2tBT251ZDd2VDZOZ0tId0hESnhKSDF3TThteFFwS2VZVkdSQWtyaFpIZG10SnJKcHZBaC1CTGh2aE9jVWFyeWFnUG1CNnZnV2xxWjAtMzY2NHdzZWZNVWRYaEpHODMyRmNTRmxjZnh1a0pEOXJtQnhj?oc=5",
       "thumbnail": "",
       "images": [],
       "videos": [],
@@ -4228,10 +3958,280 @@
       "sourceCategory": "tunisian_press",
       "score": 83,
       "verification": "verified",
-      "corroborationCount": 4,
+      "corroborationCount": 3,
       "scoreBreakdown": {
         "baseScore": 83,
         "corroborationBonus": 12,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "f93da20fec88",
+      "feedId": "gnews_ca_ar",
+      "title": "قمّة الزمالك والنادي الإفريقي محطّ الأنظار",
+      "summary": "",
+      "body": "يستقبل الزمالك المصري في القاهرة ضيفه النادي الإفريقي التونسي في الجولة الأولى من مباريات المجموعة الثانية لدوري أبطال إفريقيا حيث يبحث كل طرف عن انطلاقة مثالية في المسابقة.\n\nشاهد مواجهة الزمالك والنادي الإفريقي مباشرةً وحصرياً عبر beIN SPORTS 2 السبت على الساعة 19:00 بتوقيت مكّة المكرّمة.\n\nلمشاهدة جميع المباريات والأحداث الرياضية، اضغط على هذا الرابط للاشتراك",
+      "url": "https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D9%82%D9%85-%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%85%D8%AD%D8%B7-%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D8%A7%D8%B1-2026-11-27",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswVBVV95cUxQdFFrNmw1RmVLRTQ4Q1BzZjdQaFBnZjRkWmtTX3hkMjlFOHg3ak1lZV9YVURaY2wwaVp5eWdVcVRVeFh0eE9rRkFjTjgxY1lNRVdMNjlXVGtiai1wR3R0OFhKZDB4UzhkaDlNWlp3MWVGU2JaVGtUWGJHemo1c0dxT1FnU3lwWjNkV09Gdk5MMENfaWxVNnVnV0ZGbjhad0RuSXVOM2pjSk5CLXBsRFdnVXdYVUxvQmdEdGl3cnNEMGdZZWZGUGRlSVJBZy1SSXBtWl9ZNTVZdHFXRHdfeHNIazlyWFZIVXA4bF9UcmFZU2YyVjF2XzY4OTFJRUZSaDY4RFhSTm9QU2pqUnlXOWxCQWVVVnRISVZDUk1SS3QyeU03S0J1WGhzN2xmc29wTmowcDc2WTd1RXpXRGhOM1NmTjdTRWx0ODI0bXpXX1N6c0lHMTNZcTNvLWhabFVEckwxc3VqSE81SmNyb2hsRjVrZVllR25sV3pQb2lrWDFrMlhQbGZXczVuZ3BTcU1JMzBNMTRaU1B2MmF2X25YekZyX3RLYTJDOTJVRFZLN3RvOG15TkpBWnhMaFhlRFBKbmNRQkl5eWtJX2pFckI0ZUtIT3d5ZmVmaGhSUFZ6TzhSMWtFaUZsMlRHc1lvVG5SbV9GbEJFX01maDdvU1gyWERxaHNnc1NWa0lEZEYzbjFBNWFFaVVMaHJfQlVTWVdsU2IzWVI0aWMyRWM5TG1rU09qUEptT2hYZF9xYUFiVWJCM3BsbWNHX1B2a2ZKMlpzbExnc3lVUElHY2s2V2FsNllnaVpTODN1UGJ6QlVibkVBQUpmeV8zMzRfNlBiWnZSMmF6NGlEN2dOQTlWUFdZYVFBTVRKWGVaU1pRbVV4eTVnNmItNUlvdGRHa0F0dUFCYUg5NWJV?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-27T08:00:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "beinsports",
+      "sourceName": "beIN Sports",
+      "sourceNameAr": "بي إن سبورتس",
+      "sourceDomain": "beinsports.com",
+      "sourceCategory": "international",
+      "score": 77,
+      "verification": "verified",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 85,
+        "corroborationBonus": 4,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "1d3312381e24",
+      "feedId": "gnews_ca_fr",
+      "title": "L'Espérance en quête de confirmation à Radès, le Club Africain à l'épreuve du Zamalek au Caire",
+      "summary": "",
+      "body": "Les deux représentants tunisiens en Ligue des champions d’Afrique de football, l’Espérance sportive de Tunis et le Club Africain, abordent samedi leur entrée en lice dans la phase de groupes avec l’ambition de réussir leur démarrage continental et prendre une première option dans la course aux quarts de finale. Les « Sang et Or », qui accueillent le club angolais de Wiliete SC au stade Hamadi Agrebi de Radès, entendent prolonger une tradition statistique favorable face aux formations angolaises et préserver leur invincibilité lors des premières journées de la phase de groupes, qui remonte à 2014. Le Club Africain, de son côté, sera confronté à un déplacement autrement plus délicat au Caire, où l’attend le Zamalek, quintuple champion d’Afrique. Les protégés de Maher Kanzari tenteront de conjurer une statistique peu flatteuse : ils n’ont encore jamais remporté leur premier match d’une phase de groupes de la compétition, avec un bilan d’une défaite et d’un nul en deux participations. A Radès, l’Espérance ST entamera samedi à domicile sa campagne africaine face à Wiliete SC, avec la ferme intention de transformer l’avantage du terrain en trois points, dans une poule A où figure également le Petro Atlético, autre représentant angolais, et le FC Nouadhibou de Mauritanie. Les statistiques plaident en faveur de la formation de Bab Souika. En neuf confrontations disputées en Tunisie contre des clubs angolais, l’Espérance n’a jamais connu la défaite, avec huit victoires et un match nul. Plus significatif encore, le club de la capitale n’a plus perdu une rencontre inaugurale de la phase de groupes depuis 2014. Ces deux références constituent un encouragement certain, mais ne sauraient dispenser les hommes de Pablo Franco de la vigilance nécessaire face à un adversaire qui vient de réaliser l’une des grandes surprises de cette édition en éliminant le tenant du titre, Mamelodi Sundowns, au deuxième tour préliminaire. Sur le plan de l’effectif, la principale satisfaction du staff technique espérantiste concerne le retour annoncé de l’attaquant Hazem Mastouri, préservé lors du derby face au Club Africain en raison d’une blessure. Mastouri, qui fera très probablement en entrée en cours de jeu, offre à Pablo Franco une solution offensive supplémentaire, notamment dans le jeu de profondeur et la présence dans la surface adverse. L’attaquant, qui compte déjà quatre buts en huit apparitions cette saison, pourrait jouer un rôle important dans l’animation offensive. En revanche, l’Espérance devra composer sans Danho, annoncé forfait à la suite d’une blessure contractée lors du derby. Cette absence pourrait réduire les possibilités de rotation dans le secteur offensif. Le latéral gauche, Nidhal Laifi est lui aussi incertain après avoir ressenti des douleurs aux adducteurs, ce qui risque de compliquer davantage la tâche du staff technique devra donc trouver le juste équilibre entre la nécessité d’imposer un rythme élevé dès les premières minutes et celle de préserver les ressources physiques de ses joueurs. Toutefois, face à un adversaire susceptible de privilégier un bloc défensif compact, l’Espérance devra éviter de tomber dans le piège d’une domination stérile. En face, Wiliete FC sera un adversaire qui a déjà démontré ses capacités de résistance. La qualification de Wiliete face à la formation sud-africaine n’est pas le fruit du hasard. Après un nul vierge à l’aller à Benguela, les Angolais ont arraché un nul (1-1) à Pretoria, grâce notamment à l’égalisation de Cristovao Paciencia, dit « Mabululu », pour obtenir leur billet pour la phase de groupes grâce à la règle du but inscrit à l’extérieur. Cette performance révèle deux caractéristiques essentielles de la formation angolaise : sa capacité à défendre collectivement sous pression et son efficacité dans les moments décisifs. Wiliete dispose également d’un secteur offensif intéressant, articulé notamment autour de Mabululu, attaquant international angolais de 33 ans, dont l’expérience du football égyptien et libyen constitue un atout appréciable. L’ailier Gibelé, arrivé du Petro Atlético, figure également parmi les éléments susceptibles d’apporter de la vitesse et de la percussion sur les côtés. L’équipe dirigée par le technicien espagnol Beto Bianchi possède ainsi des arguments pour compliquer la tâche de l’Espérance, particulièrement si elle parvient à fermer les espaces et à exploiter les transitions rapide.\n\nUn déplacement à haut risque et un défi historique pour les clubistes\n\nLe Club Africain sera soumis à un nouveau défi continental samedi, à l’occasion de son déplacement au stade international du Caire pour y affronter le Zamalek, dans le cadre de la première journée du groupe B. La formation de Bab Jedid abordera cette confrontation avec une motivation particulière : décrocher sa première victoire lors d’une journée inaugurale de la phase de groupes de la Ligue des champions africaine. En deux précédentes participations, les Clubistes ont enregistré une défaite et un match nul, un bilan qu’ils ambitionnent désormais d’améliorer. La mission s’annonce toutefois délicate devant une formation égyptienne expérimentée, habituée aux grands rendez-vous continentaux et qui pourra compter sur le soutien de son public. Le groupe B, composé également du MC Alger et des Tanzaniens de Young Africans, ne laisse guère de place à l’improvisation. Chaque point pourrait peser lourd dans la perspective de la qualification pour les quarts de finale. Pour Maher Kanzari, le principal défi consistera à trouver le compromis entre la prudence nécessaire à l’extérieur et l’obligation de produire suffisamment de jeu pour ne pas subir continuellement les initiatives adverses. L’une des principales préoccupations du staff technique clubiste concernera, forcément, le secteur défensif. Le défenseur axial Ammar Abdelhak, toujours convalescent, sera privé de cette première sortie continentale. Cette indisponibilité est susceptible de faire perdurer le casse-tête de la meilleure défense à aligner pour Kanzari face à une attaque égyptienne qui dispose de joueurs expérimentés et particulièrement habiles dans les déplacements entre les défenseurs. Le retour du milieu burkinabé Alain Kanté constitue, en revanche, une nouvelle encourageante. Rétabli, le joueur est annoncé de nouveau disponible pour le déplacement au Caire. Sa présence pourrait apporter davantage de densité et de mobilité à l’entrejeu clubiste, en soutien à Seydou Khan et Oussama Chrimi. Son aptitude à récupérer les ballons, à couvrir les espaces et à accompagner les transitions pourrait s’avérer précieuse dans une rencontre où le Club Africain devra probablement consentir des efforts défensifs importants. Dans l’autre camp, on retrouve une machine offensive à surveiller qu’est le Zamalek. La seule formation Cairote après l’absence surprise du club le plus capé de la compétition, Al-Ahly d’Egypte, possède plusieurs arguments susceptibles de mettre en difficulté l’arrière-garde tunisienne. Son expérience africaine, sa qualité technique et sa capacité à accélérer le jeu dans les trente derniers mètres constituent ses principaux atouts. Parmi les joueurs à surveiller figure particulièrement Abdallah El Said, dont la qualité de passe, la vision du jeu et la capacité à se projeter dans la surface peuvent faire la différence. Le milieu offensif a notamment signé un triplé lors de la victoire du Zamalek face à l’AS Port (4-0), au deuxième tour préliminaire. L’attaquant palestinien Oday Dabbagh représente également une menace importante. Sa mobilité, ses appels en profondeur et son efficacité dans les derniers mètres constituent des armes que la défense clubiste devra surveiller de près. Le secteur offensif égyptien peut également compter sur Chico Banza et Ahmed Sherif, deux joueurs capables d’apporter de la percussion et de profiter des espaces laissés par l’adversaire. Les récentes prestations du Zamalek témoignent d’une équipe capable de produire du jeu et de trouver des solutions offensives, même si elle n’est pas à l’abri de certaines difficultés défensives. Néanmoins, le Zamalek aborde cette rencontre avec quelques incertitudes concernant son effectif. Le défenseur Mostafa El Zenary et l’attaquant Amr Nasser figurent parmi les joueurs signalés indisponibles ou incertains en raison de problèmes physiques. En revanche, plusieurs retours sont annoncés, notamment ceux de Mohamed Awad, Ahmed Abdel Rahim Esho et Ahmed Al Jafali, ce qui pourrait élargir les choix du staff technique égyptien. L’éventuelle disponibilité d’Esho constitue notamment une option supplémentaire dans l’animation offensive, même si son utilisation dépendra de son état physique et des choix de l’entraîneur.\n\nLAISSER UN COMMENTAIRE Annuler la réponse\n\nRéformes et projets: Abdelhafidh veut accélérer la cadence\n\nWalid Ben Salah : La pression fiscale en Tunisie est la...\n\nTunis capitale de l’industrie spatiale africaine\n\nLa Tunisie 116ème mondiale en compétitivité durable\n\nMaroc-Etats-Unis: Les échanges de marchandises s’envolent de 28,2 %\n\nCPG: 5 ans de prison pour un haut responsable",
+      "url": "https://africanmanager.com/lesperance-en-quete-de-confirmation-a-rades-le-club-africain-a-lepreuve-du-zamalek-au-caire/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQME1DNTZvcUZ0UFhnMXNUd3JDZ2U1VjBZVjVWRXNlNFpUbDRCSGpRamxLYnBvTkNNZGpBQ3lhN3dpbDZXekc0SDNvQ0lncUE1NTJ1WUd6dFlDQlRCTVQxNWNzLXh5NzdoM1ZwVk9OdU9vLTBYRk5uaXp0VW1UcDNxQkI2ZlU1aVBEcEV2X1hZbG0tdkdXX2kwX2tGWUxoeUJRbkFkUnJ1S3d6XzZTNnNkc1pmUW1jTzZaSENj?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-27T08:00:00.0000000Z",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "African Manager",
+      "sourceNameAr": "African Manager",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 74,
+      "verification": "verified",
+      "corroborationCount": 2,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 8,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "49f1d9ae2bef",
+      "feedId": "gnews_ca_ar",
+      "title": "عقوبة قوية على الإفريقي التونسي تربك حساباته قبل صدام الزمالك في دوري الأبطال",
+      "summary": "",
+      "body": "تلقى نادي الإفريقي التونسي صدمة قوية بقرارات تأديبية مشددة صادرة عن رابطة الأندية التونسية، وذلك قبل ساعات قليلة من موقعته المرتقبة أمام نادي الزمالك في افتتاح مشوار الفريقين بالمعترك القاري.\n\nويستعد الفريق التونسي لخوض اختبار صعب خارج الديار حينما يحل ضيفًا ثقيلًا على الفارس الأبيض، على أرضية استاد القاهرة الدولي مساء غدٍ السبت، ضمن منافسات الجولة الأولى من دور المجموعات لبطولة دوري أبطال إفريقيا.\n\nوجاءت هذه العقوبة بعد أن أصدرت رابطة الأندية التونسية قرارا بتغريم النادي الإفريقي مبلغًا ماليًا قدره 12 ألف دينار تونسي، على خلفية الانفلات الجماهيري وأحداث الشغب التي شهدتها مواجهة الديربي أمام الترجي في الجولة الثامنة من الدوري المحلي، وهي المباراة التي حسمها التعادل السلبي دون أهداف. أخبار متعلقة تفاصيل مران الزمالك.. محاضرة فنية من معتمد جمال.. وفقرة بدنية وخططية\n\nحارس الأهلي السابق: إيقاف القيد منعني من الانتقال إلى الزمالك\n\nكاف يجري تعديلاً على حكام مباراة الزمالك ومولودية الجزائر\n\nولم تجد الرابطة مفرا من تغليظ العقوبة بعدما أقدمت جماهير الإفريقي على رشق أرضية الملعب بالمقذوفات، في واقعة تُعد الثالثة من نوعها للفريق خلال منافسات الدوري التونسي هذا الموسم، مما وضع إدارة النادي في مأزق جديد.\n\nيُذكر أن قرعة دور المجموعات لدوري أبطال إفريقيا قد أوقعت الإفريقي التونسي في المجموعة الثانية النارية إلى جانب الزمالك المصري، فضلًا عن فريقي يانج أفريكانز التنزاني ومولودية الجزائر، في مجموعة تعد بالكثير من الإثارة والندية.",
+      "url": "https://www.almasryalyoum.com/news/details/4421877",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NQ3BLWTFXX3hRTmp6VFZSN3ZENEwwcV9iNE90WVh6cEY5Q3pxN04yZ1V0ZWFQYUVYYnplV0JZSkU4U1VsMEM5Z0pIMG1iU0ppLTJaZnVPd2NZc3VvREJv?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-27T08:00:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "المصري اليوم",
+      "sourceNameAr": "المصري اليوم",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "85d87b91616c",
+      "feedId": "gnews_tn_press_fr",
+      "title": "Club Africain-Zamalek : les Tunisiens sont arrivés au Caire",
+      "summary": "",
+      "body": "Le Club Africain est arrivé au Caire, jeudi 26 novembre 2026, en prévision de son match face au Zamalek, prévu samedi 28 novembre, dans le cadre de la première journée de la phase de groupes de la Ligue des champions africaine.\n\nLa délégation tunisienne a atterri en Égypte vers 15 heures, heure tunisienne. Elle comprend l’ensemble de l’effectif, à l’exception des défenseurs Mamadou Diatta et Ammar Abdelhaq.\n\nLe programme prévoit une séance d’entraînement légère après l’arrivée, suivie d’une deuxième séance vendredi à 17 heures, au stade international du Caire, qui accueillera la rencontre.\n\nSur un autre plan, le Zamalek a sollicité la Confédération africaine de football (CAF) pour observer une minute de silence avant le coup d’envoi, en hommage aux victimes de l’incendie survenu mercredi sur le périphérique de Gizeh, en Égypte.\n\nLa Fédération tunisienne de football a, de son côté, exprimé sa solidarité avec le peuple égyptien. Elle a également salué le geste des supporters du Club Africain, qui ont manifesté leur soutien aux victimes de cet accident.\n\nLa rencontre entre le Zamalek et le Club Africain se disputera samedi 28 novembre, à 17 heures, heure tunisienne, au stade international du Caire, pour le compte de la première journée du groupe B.",
+      "url": "https://realites.com.tn/fr/club-africain-zamalek-les-tunisiens-sont-arrives-au-caire/amp/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0pZOTRRV0YxZEQxQnU0SERlSTdjNXMzajJzZXY1MEFESDFmQjlTaUJsVkhMeTN0Y3czSlBIeElGelVtSHdndGpsc0pWTHZGTTUwN25uek5WRGRXSkRrLWFzZmRraldxWjNjdVdhWldGQ2V3eEV2SGpUQ0tZb2VEeFZNcTl6NnBXRE5GMWQzT19LRUE?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-26T08:00:00.0000000Z",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "realites",
+      "sourceName": "Réalités Online",
+      "sourceNameAr": "حقائق أونلاين",
+      "sourceDomain": "realites.com.tn",
+      "sourceCategory": "tunisian_press",
+      "score": 75,
+      "verification": "verified",
+      "corroborationCount": 1,
+      "scoreBreakdown": {
+        "baseScore": 83,
+        "corroborationBonus": 4,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "63d241c4d2c5",
+      "feedId": "gnews_ca_fr",
+      "title": "Le Zamalek demande une minute de silence face au Club Africain, Yassin Mansour offre 10 millions aux familles des victimes de l'accident d'Al-Warraq",
+      "summary": "",
+      "body": "Les marques de solidarité avec les victimes du terrible incendie survenu sur le périphérique, dans le quartier d'Al-Warraq, se multiplient. Le Zamalek a annoncé avoir saisi la Confédération africaine de football (CAF) afin de demander l'observation d'une minute de silence avant le match contre le Club Africain, prévu samedi soir. De son côté, le Conseil des ministres a fait état de dons d'un montant de 30 millions de livres égyptiennes, versés par trois hommes d'affaires pour soutenir les familles des victimes et les blessés.\n\nLe drame s'est produit mercredi soir, lorsqu'un incendie s'est déclaré sur le périphérique, dans le quartier d'Al-Warraq. Un camion transportant des produits pétroliers a pris feu et les flammes se sont propagées à plusieurs autres véhicules, causant de lourdes pertes humaines et matérielles. Les services de la protection civile et des ambulances ont dû intervenir pour maîtriser la situation et transporter les blessés vers les hôpitaux.\n\nL'initiative du Zamalek se veut une marque de solidarité du club envers les familles des victimes de cet accident survenu mercredi, qui a fait un grand nombre de morts et de blessés. Le club a ainsi demandé l'observation d'une minute de silence à la mémoire des défunts avant le coup d'envoi de son match face au Club Africain, comptant pour la première journée de la phase de groupes de la Ligue des champions de la CAF.\n\nDans un communiqué officiel, le Zamalek a confirmé avoir adressé une demande officielle à la Confédération africaine de football et attendre une réponse quant à l'autorisation d'observer une minute de silence avant le début de la rencontre, afin de s'associer à la douleur des familles des victimes et de leur présenter ses condoléances dans cette épreuve.\n\nLe Zamalek a également exprimé ses sincères condoléances aux familles des victimes et souhaité un prompt rétablissement à toutes les personnes blessées dans l'accident, soulignant que son initiative s'inscrit dans une démarche de solidarité et de soutien envers les personnes touchées en ces moments difficiles.\n\nYassin Mansour fait un don de 10 millions de livres égyptiennes\n\nPar ailleurs, le Conseil des ministres a annoncé avoir reçu des dons d'un montant de 30 millions de livres égyptiennes de la part de trois hommes d'affaires, dans le cadre des initiatives lancées par des représentants du monde des affaires pour soutenir les familles des victimes et les blessés de l'incendie survenu sur le périphérique, dans le quartier d'Al-Warraq.\n\nDans un communiqué officiel, le conseiller Mohamed Adel, porte-parole officiel de la présidence du Conseil des ministres, a précisé que Hisham Talaat Moustafa, l'ingénieur Ahmed Ezz et Yassin Mansour, vice-président d'Al Ahly, ont chacun versé 10 millions de livres égyptiennes, portant le montant total des dons à 30 millions, dans le but de soutenir les familles touchées et de contribuer à atténuer les conséquences de l'accident.\n\nLe porte-parole a indiqué que ces initiatives s'inscrivent dans les efforts d'intervention rapide visant à appuyer l'action de l'État en faveur des familles des victimes et des blessés, face aux conséquences humaines d'un accident qui a suscité une vive émotion.\n\nDe son côté, le Premier ministre, le docteur Mostafa Madbouly, a remercié les trois hommes d'affaires pour leur initiative et chargé le ministère de la Solidarité sociale de remettre les dons à leurs bénéficiaires parmi les familles des victimes et les blessés, afin de garantir que l'aide parvienne bien aux personnes touchées.\n\nLe ministère de la Santé a annoncé un bilan de 31 morts et 26 blessés. Au total, 39 ambulances ont été mobilisées pour faire face à l'accident et transporter les blessés afin qu'ils reçoivent les soins nécessaires, les cas restant suivis dans les hôpitaux.",
+      "url": "https://www.goal.com/fr/news/le-zamalek-demande-une-minute-de-silence-face-au-club-africain-yassin-mansour-offre-10-millions-aux-familles-des-victimes-de-l-accident-d-al-warraq/blt3ff5b52099c82527",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPYVY4bFFIZVNrZkdBd2V0RWlrRXg5a21adXNaWFhhc2dYVDJLMUl3WmZWOE1fcTJOUzJwdTlzN0pWc0pQMks0anp6NTQzNzlBckpGWkRHeFZaVUZEVmdDSVBpN3ozU2hfbDBSVUpUclByc2JkbFkzbnFjQ29ockV5Smd0d3Noa05obFBmcmlKc0IzWHE4QWlCWVN0LTEzZXl2V21vWVRDNFpSc2plMmk0MDZFeUhCVklrOERfaFRwN3lpcFJJbmlXMkd6aDhnZThZR2VyUThyT1dDaTJieTFGeGNRMkE2QkYtOTVBSjk3TmExeTdHaENqODBEWUJhOGEwX3ZSVG5sek5YUU1mMkRTUVg1VmZrNmRaOHcyWjFuaU9ZQQ?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-26T08:00:00.0000000Z",
+      "lang": "fr",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Goal.com",
+      "sourceNameAr": "Goal.com",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 74,
+      "verification": "verified",
+      "corroborationCount": 2,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 8,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "2f6228d856d9",
+      "feedId": "gnews_tn_press_fr",
+      "title": "Le Club Africain met le cap sur le Caire pour un premier rendez-vous continental de taille",
+      "summary": "",
+      "body": "Le Club Africain prend ce jeudi la direction du Caire, où il affrontera le Zamalek dans le cadre de la première journée de la phase de groupes de la Ligue des champions de la CAF. Les hommes de Maher Kanzari entament ainsi leur parcours continental par un déplacement particulièrement relevé face à un adversaire de référence sur la scène africaine.\n\nConscients de l’importance de cette première sortie, les Clubistes chercheront à aborder ce rendez-vous avec ambition et détermination afin de réussir leur entrée en compétition. Face au Zamalek, l’objectif sera de ramener un résultat positif et de poser les premiers jalons d’une campagne africaine à la hauteur des attentes de leurs supporters.",
+      "url": "https://www.lapresse.tn/2026/11/26/le-club-africain-met-le-cap-sur-le-caire-pour-un-premier-rendez-vous-continental-de-taille/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSEFySTBuVmlOa0k5MnNoVEhtYVA2ZUN4NllQaVVHUThFUF93bzNWeFhhNHZzSUFiR2FPRnd0TU5tTDlxZXFEaUhfTlUxcWlLQ3hwTVRPOGlUY3h3b0pDZGNRLTFWN1B6X3RjeGZKdlFyel8xVkFiNkxWUUg3RnR4VV9pa0ZfMThnNDktNENaZHNkOHhieU5sTnA2b3FlbTBqY0VtWmlTbm93VkRIMDdFUFl1UDZpY0xnbS1BSExQdFh5bXZj?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-26T08:00:00.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "lapresse",
+      "sourceName": "La Presse de Tunisie",
+      "sourceNameAr": "لا بريس التونسية",
+      "sourceDomain": "lapresse.tn",
+      "sourceCategory": "tunisian_press",
+      "score": 72,
+      "verification": "press",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 84,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "43df170e92ed",
+      "feedId": "gnews_ca_ar",
+      "title": "النادي الإفريقي يستعيد نجمه المصاب قبل مباراة الزمالك في دوري أبطال إفريقيا",
+      "summary": "",
+      "body": "تلقى الجهاز الفني لنادي الإفريقي التونسي دفعة معنوية قوية قبل انطلاق مشواره في دور المجموعات لبطولة دوري أبطال إفريقيا، وذلك بعد تأكيد جاهزية أحد أبرز لاعبيه في خط الوسط.\n\nوذكرت إذاعة “موزاييك” التونسية أن الفحوصات الطبية الإضافية التي خضع لها البوركينابي ألان كانتي، لاعب وسط الإفريقي، أثبتت جاهزيته للمشاركة في مواجهة نادي الزمالك المقبلة.\n\nويحل الفريق التونسي ضيفًا على نظيره الزمالك يوم السبت المقبل، ضمن منافسات الجولة الافتتاحية لمرحلة المجموعات بدوري أبطال إفريقيا، حيث سيكون اللاعب متاحًا أمام الجهاز الفني للإفريقي في هذا اللقاء.\n\n‏‎ تمت مشاركة منشور بواسطة ‏‎Kante-Alla Franck‎‏ (@‏‎kantealla7‎‏) ‎‏\n\nتفاصيل تعافي ألان كانتي قبل مواجهة الزمالك\n\nوأوضح التقرير أن الفحوصات الطبية التي أجراها ألان كانتي أكدت تعافيه تمامًا من الإصابة العضلية التي كان يعاني منها في الفترة الماضية، والتي تسببت في غيابه ومنعته من الظهور مع فريقه في مواجهة الترجي يوم الأحد، ليصبح جاهزًا للعودة إلى صفوف الفريق في اللقاء القاري.\n\nما هو موعد مباراة الزمالك ضد النادي الإفريقي والقنوات الناقلة؟\n\nيستعد نادي الزمالك لخوض أولى مبارياته في دور المجموعات لبطولة دوري أبطال إفريقيا أمام منافسه الإفريقي التونسي يوم السبت الموافق 28 نوفمبر الجاري.\n\nوتقام المباراة في تمام الساعة السادسة مساءً على أرضية استاد القاهرة، ومن المقرر أن تُذاع عبر قنوات “بي إن سبورتس”.",
+      "url": "https://www.365scores.com/ar/news/magazine/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%86%D8%AC%D9%85%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D9%82%D8%A8/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPSFFKTVAxdVo0azdzbmdWaVU3RXd6VFQza2Y1anBfQi1DWlhqOENRMjFmaGZHbldrWWZMSVdzdV93TzZ0SzNreXA3dHhWbFRkLUNCb0tvUnN4MmZxd0NBUkYzMGxNb2N5SnQ5eVh6VFlkQUNZa2xfOEUzYjBmY0ZaSHh2Y0diV19KcjU1ZnVNZlhsWWJubmRmcUY5UC1aT1Bka3Y1djZLbTVIZjlMY1NaZkEwUmtWSVFGZEt5SE0wZTllV1dGYzBVY2FfWDJFa3B3VE9SWHJiQWJITVVkUnpMcGo0dEpuN0dvcU96TnhUel9BZHdVN3RaM01ZN2l6STVnYUhCX1VmU3RCZ0RyeTJfM01UQ0xJUVNJNHhfYlZ3QWJ2eUM3UlFZX3doQ1A3TnNPQkdoMGg5NnNCb0VLRzZEcDdQRm9MN3owWDJLSmpKbjdTMEFUTzVhRzlYQ0lidw?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-24T08:00:00.0000000Z",
+      "lang": "ar",
+      "topic": "caf",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "365Scores",
+      "sourceNameAr": "365Scores",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "bfcca4b590a6",
+      "feedId": "gnews_ca_ar",
+      "title": "الإفريقي التونسي يطلب زيادة حصته من تذاكر مباراة.. وحسين لبيب يرد: ندرس الموقف (خاص)",
+      "summary": "",
+      "body": "كشف مصدر مطلع داخل نادي الزمالك عن وجود اعتراض من جانب مسؤولي النادي الإفريقي التونسي على عدد التذاكر المخصصة لجماهيره خلال مواجهة الفريقين المرتقبة في بطولة دوري أبطال أفريقيا، بعدما تم تخصيص 2000 تذكرة فقط لجماهير الفريق التونسي.\n\nوقال المصدر، في تصريحات خاصة لـ«المصري اليوم»، إن رئيس النادي الإفريقي طلب من حسين لبيب، رئيس مجلس إدارة نادي الزمالك، زيادة حصة جماهير فريقه من التذاكر لتصل إلى 5 آلاف تذكرة، بدلًا من 2000 تذكرة، في ظل رغبة أعداد كبيرة من جماهير الإفريقي في مساندة فريقها خلال المواجهة المرتقبة.\n\nوأضاف المصدر أن حسين لبيب رد على طلب رئيس النادي الإفريقي قائلًا: «هندرس الموقف»، مؤكدًا أن إدارة الزمالك ستبحث إمكانية زيادة الحصة المخصصة لجماهير الفريق التونسي، وفقًا للترتيبات والتنظيمات الخاصة بالمباراة. أخبار متعلقة الزمالك يجدد عقد موهبة الفريق لمدة 5 مواسم\n\nالزمالك يحسم مصير أحمد صفوت ويكشف حقيقة العروض الأوروبية\n\nالزمالك يقرر رحيل نجم الفريق في نهاية الموسم\n\nوتأتي هذه التطورات في إطار التواصل بين إدارتي الناديين قبل المواجهة، حيث حرص حسين لبيب على التواصل مع رئيس النادي الإفريقي التونسي، من أجل التنسيق بشأن استقبال بعثة الفريق في القاهرة، وترتيب إقامتها وتوفير الأجواء المناسبة لها، بما يعكس العلاقات الطيبة بين الناديين قبل اللقاء المرتقب في البطولة الأفريقية.\n\nومن المنتظر أن تشهد الساعات المقبلة مزيدًا من التنسيق بين الجانبين لحسم ملف تذاكر جماهير الإفريقي، في ظل تمسك الجانب التونسي بالحصول على حصة أكبر تتيح لجماهيره الحضور بأعداد أكبر في المباراة.",
+      "url": "https://www.almasryalyoum.com/news/details/4419554",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lR3hfN2czOWlXampTTkxkY0Q3MWp0d2p4UW93N0s4YmhESWMzd0RvTHVCcmJobk5pVFhza3pSZ3RXRzhQeENQcjNETmtGSENmV3hmSUxYQmVWSlBEYjRN?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-24T08:00:00.0000000Z",
+      "lang": "ar",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_ar",
+      "sourceName": "المصري اليوم",
+      "sourceNameAr": "المصري اليوم",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
+        "freshnessDelta": -12,
+        "rumorPenalty": 0
+      }
+    },
+    {
+      "id": "44156e42577f",
+      "feedId": "gnews_ca_fr",
+      "title": "Club Africain – Espérance de Tunis : lien streaming, chaîne tv pour regarder le match",
+      "summary": "",
+      "body": "Le football tunisien sera Ã lâhonneur ce dimanche 22 novembre 2026, avec le derby trÃ¨s attendu entre le Club Africain et lâEspÃ©rance Sportive de Tunis, comptant pour la 8e journÃ©e du championnat de Ligue 1 professionnelle.\n\nLa rencontre se dÃ©roulera au stade olympique Hammadi Agrebi de RadÃ¨s et dÃ©butera Ã 14h30, heure tunisienne, soit 16h30, heure de La Mecque.\n\nLes supporters des deux Ã©quipes et les amateurs de football pourront suivre cette affiche en direct et gratuitement sur plusieurs chaÃ®nes de tÃ©lÃ©vision.\n\nEn Tunisie, la tÃ©lÃ©vision nationale diffusera le derby sur Al Watania 1, avec un studio spÃ©cial consacrÃ© Ã lâavant-match.\n\nLa chaÃ®ne qatarie Al Kass 4 assurera Ã©galement la retransmission en direct de cette confrontation entre les deux grands rivaux du football tunisien.\n\nCe derby constitue lâun des rendez-vous majeurs de cette journÃ©e de championnat, dans un contexte marquÃ© par la rivalitÃ© historique entre les deux formations.",
+      "url": "https://directinfo.webmanagercenter.com/2026/11/22/club-africain-esperance-de-tunis-lien-streaming-chaine-tv-pour-regarder-le-match/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcVh5SFphUUdTb2tfYi1CT1hjODVYMVVhVWNmTFoyYnNxVTFwYm5nUkU5RFVNMEloOHJiS0ZRLUJ5ZlA1VmE1TjFHUkhodjZpd1NKX0ROdzJiSjMzSW9yLWM0QzAxMUF5b2VEdTVkVG1ZTU5mdW5rVk15ZFltZVhrNC1faTRmZEI1WnFTR1ZtOGRQcGhzZldsSk5pazZONVlmWGZ1cHBwZEhhcWdDT2ZqQTFJTzV3eTBDdDU0M2FiVnk0TktOVC1ScEFtOUk?oc=5",
+      "thumbnail": "",
+      "images": [],
+      "videos": [],
+      "publishedAt": "2026-11-22T08:00:00.0000000Z",
+      "lang": "fr",
+      "topic": "ligue1",
+      "isVideo": false,
+      "sourceId": "google_news_fr",
+      "sourceName": "Webmanagercenter",
+      "sourceNameAr": "Webmanagercenter",
+      "sourceDomain": "news.google.com",
+      "sourceCategory": "tunisian_press",
+      "score": 66,
+      "verification": "rumor",
+      "corroborationCount": 0,
+      "scoreBreakdown": {
+        "baseScore": 78,
+        "corroborationBonus": 0,
         "freshnessDelta": -12,
         "rumorPenalty": 0
       }
